@@ -4,7 +4,7 @@
 
 **Kein vollständiger Beweis.** Die feste Addition erklärt die Einzigartigkeit des bekannten Zyklus mit genau einem ungeraden Wert. Für beliebige Perioden bleibt eine Teilbarkeitsfrage, für unbeschränkte Bahnen eine Frage über unendliche Folgen von Restklassen. Beide lassen sich exakt formulieren.
 
-[Versuch A · Nicht-Null](BEWEISVERSUCH_NICHT_NULL.md) · [Versuch B · Beschränktheit](BEWEISVERSUCH_UNBESCHRAENKT.md) · [Übergabe 02](UEBERGABE_AN_CHATGPT_COLLATZ.md) · [Versuch C · Konstruktion der Null](BEWEISVERSUCH_NULL_KONSTRUKTION.md) · [Übergabe 03](UEBERGABE_AN_CHATGPT_COLLATZ_03.md)
+[Versuch A · Nicht-Null](BEWEISVERSUCH_NICHT_NULL.md) · [Versuch B · Beschränktheit](BEWEISVERSUCH_UNBESCHRAENKT.md) · [Übergabe 02](UEBERGABE_AN_CHATGPT_COLLATZ.md) · [Versuch C · Konstruktion der Null](BEWEISVERSUCH_NULL_KONSTRUKTION.md) · [Übergabe 03](UEBERGABE_AN_CHATGPT_COLLATZ_03.md) · [Versuch D · Operationsmuster](BEWEISVERSUCH_OPERATIONS_RHYTHMUS.md) · [Übergabe 04](UEBERGABE_AN_CHATGPT_COLLATZ_04.md)
 
 ## Was voneinander abhängt
 
@@ -82,8 +82,37 @@ $$
 
 **Offen.** Gibt es ein primitives Wort der Länge $k\ge2$ mit $D_k>0$ und $q=1$? Primitiv bedeutet, dass das Wort keine Wiederholung eines kürzeren Wortes ist. Ein einziges solches Wort würde einen tatsächlichen weiteren positiven Zyklus liefern. Die bisher ausgeschlossenen Familien decken nicht alle Wörter ab. Es gibt weder einen universellen Ausschluss noch ein konstruiertes Gegenbeispiel.
 
+## Forschungsversuch D – Variable Operationsmuster und Rückkehrlängen
+
+**Runde 04 · 13. Dezember 2026** · [Forschungsbericht](BEWEISVERSUCH_OPERATIONS_RHYTHMUS.md) · [Übergabe 04](UEBERGABE_AN_CHATGPT_COLLATZ_04.md) · [Prüfprogramm](pruefe_operations_rhythmus.py)
+
+Der Buchstabe D im Titel bezeichnet die vierte Untersuchung. Die Aussage D in der ersten Tabelle bleibt der allgemeine Abstiegssatz.
+
+**Zwei Modelle.** Freie Wörter aus $G(x)=3x+1$ und $H(x)=x/2$ dürfen bei geraden Zahlen $G$ wählen. So schließt $4\to13\to40\to20\to10\to5\to16\to8\to4$ frei. Unter der Collatz-Regel muss 4 zuerst halbiert werden. Der freie Zyklus ist kein Gegenbeispiel.
+
+**Bewiesen.** Für $k$ Anwendungen von $G$, $A$ Halbierungen und $2^A>3^k$ ist das größte mögliche Minimum über alle freien rationalen Rückkehrbahnen dieser Anzahlen
+
+$$
+X(A/k)=\frac{\sum_{j<k}3^{k-1-j}2^{\lfloor jA/k\rfloor}}{2^A-3^k}.
+$$
+
+Dieses Maximum erfordert die Präfixsummen $\lfloor jA/k\rfloor$ bis auf Rotation. Die optimale Anordnung ist in Modell II außer beim bekannten Zyklus ganzzahlig ausgeschlossen. Satz D6 liefert dort eine zusätzliche strikte Lücke. Die folgende Tabelle zählt ungerade Schritte ab der Mindestschwelle $n_d=\max(3,10^{d-1}+1)$. Die erste Zeile prüft nur $3^k<2^A\le(3+1/n_d)^k$, die zweite verlangt zusätzlich $X(A/k)\ge n_d$.
+
+| Stellen | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Bilanz | 3 | 5 | 17 | 41 | 200 | 971 | 2966 | 10946 |
+| Mit Reihenfolge | 3 | 5 | 17 | 94 | 253 | 971 | 3631 | 12276 |
+
+Für echte weitere Zyklusminima ist zusätzlich $N\ge7$ bekannt, was die erste Spalte bei beiden Tests auf 5 erhöht. Die Zahlen sind Mindestlängen der jeweiligen Tests. Die Existenz ganzzahliger Perioden folgt daraus nicht.
+
+**Widerlegt** ist die Annahme, dass alle Starts einer Stellenklasse vor der Bilanzgrenze unter ihren Anfangswert fallen. Bei 31 sinkt die Bahn erst nach 35 ungeraden Schritten auf 23, während die zweistellige Grenze 5 beträgt.
+
+**Bewiesene Alternative.** Überschreitet $2^{S_j}$ erstmals vor der schärferen Längengrenze die Potenz $3^j$, so ist $j$ der erste ungerade Abstiegsschritt. Der Anteil ungerader Starts, die die reine Bilanzfrist verfehlen, geht über die Stellenklassen gegen null (D8–D9).
+
+**Offen.** Die Zählung schließt einzelne Ausnahmen nicht aus. Es fehlt ein Ausschluss aller verbleibenden primitiven Wörter mit $D_k\mid B_k$ aus Versuch C. Die Beschränktheitsfrage aus Versuch B bleibt ebenfalls offen.
+
 ## Bezug zu früheren Arbeiten
 
 - Der [Prüfbericht zum +1, §§ 5–6](PRUEFBERICHT_PLUS_EINS.md#L156-L305) ordnet die frühere Abstandszahl von ungefähr 0,00418 ein und konstruiert beliebig gute relative Annäherungen mit wechselnden Starts. Eine solche Konstruktion liefert weder eine Rückkehr noch eine unbeschränkte Bahn eines festen Starts.
 - [*Das Paradoxon der Eins*, Version 1.1](DAS_PARADOXON_DER_EINS.md) untersucht das Verhältnis von Erklärung und Beweis. Die Einzigartigkeit des lokalen Verhältnisses ist bewiesen. Seine Notwendigkeit für jeden geschlossenen Verlauf bleibt Gegenstand von Versuch A.
-- Diese Arbeitsrunde verwendet ausschließlich symbolische Herleitungen, exakte Ungleichungen und Abzählungen für beliebige ganzzahlige Parameter. Frühere Messreihen und Annahmen über zufällige Paritäten werden für keinen Schluss benötigt. Die Literatur zur Kehrwertsumme und zur Unterscheidung der Abstiegszeiten steht am Ende von Versuch B.
+- Die Versuche verwenden symbolische Herleitungen, exakte Ungleichungen und Abzählungen. Runde 04 ergänzt endliche ganzzahlige Zertifikate und einzelne Gegenläufe. Frühere Messreihen und Annahmen über zufällige Paritäten werden für keinen Schluss benötigt. Die Literatur zur Kehrwertsumme und zur Unterscheidung der Abstiegszeiten steht am Ende von Versuch B.
