@@ -4,7 +4,7 @@
 
 **Kein vollständiger Beweis.** Die feste Addition erklärt die Einzigartigkeit des bekannten Zyklus mit genau einem ungeraden Wert. Für beliebige Perioden bleibt eine Teilbarkeitsfrage, für unbeschränkte Bahnen eine Frage über unendliche Folgen von Restklassen. Beide lassen sich exakt formulieren.
 
-[Versuch A · Nicht-Null](BEWEISVERSUCH_NICHT_NULL.md) · [Versuch B · Beschränktheit](BEWEISVERSUCH_UNBESCHRAENKT.md) · [Eigenständige Übergabe an GPT-6](UEBERGABE_AN_CHATGPT_COLLATZ.md)
+[Versuch A · Nicht-Null](BEWEISVERSUCH_NICHT_NULL.md) · [Versuch B · Beschränktheit](BEWEISVERSUCH_UNBESCHRAENKT.md) · [Übergabe 02](UEBERGABE_AN_CHATGPT_COLLATZ.md) · [Versuch C · Konstruktion der Null](BEWEISVERSUCH_NULL_KONSTRUKTION.md) · [Übergabe 03](UEBERGABE_AN_CHATGPT_COLLATZ_03.md)
 
 ## Was voneinander abhängt
 
@@ -59,6 +59,28 @@ Für einen tatsächlichen Abstieg zum Zeitpunkt $k$ ist $Q_k>P_k$ nötig und hin
 **Teilausschluss.** Liegen ab Index $i$ jeweils $L$ aufeinanderfolgende Einsen im Exponentenwort, so muss jeder gemeinsame Start $N+1\ge2^{L+1}(2/3)^i$ erfüllen. Satz B10 schließt damit auch nichtperiodische Wörter aus, etwa Zweien genau an den Stellen $2,4,8,16,\ldots$ und sonst Einsen. Für dieses Beispiel gilt sogar $Q_k^2\le(8/9)^k$.
 
 **Offen.** Kann ein einziges positives $N$ die verschachtelten Restklassen eines unendlichen Wortes mit $2^{S_k}<3^k$ für sämtliche $k\ge1$ realisieren? Ausschließen müsste man die Stabilisierung der kleinsten positiven Vertreter aus Versuch B, Lemma B9. Die Dichte null der möglichen Ausnahmestarts aus B8 beweist ihre Leerheit nicht.
+
+## Forschungsversuch C – Konstruktion der Null
+
+**Runde 03 · Fall C, Teilresultat** · [Forschungsbericht](BEWEISVERSUCH_NULL_KONSTRUKTION.md) · [Übergabe 03 zur unabhängigen Prüfung](UEBERGABE_AN_CHATGPT_COLLATZ_03.md)
+
+Versuch A sucht den Ausschluss der Null. Versuch C setzt $\Delta_k=0$ und rekonstruiert den einzigen rationalen Kandidaten. Beide entscheiden dieselbe Zyklusfrage, sobald sie für alle Längen gelöst sind. Versuch B behandelt zusätzlich die Möglichkeit einer unbeschränkten Bahn.
+
+Für ein Wort aus positiven Halbierungszahlen mit $A=S_k$, $D_k=2^A-3^k>0$ und Rotationszählern $B^{(i)}$ definiere
+
+$$
+g=\gcd(D_k,B_k),\qquad q=D_k/g,\qquad z_i=B^{(i)}/g.
+$$
+
+| Bewiesenes Ergebnis | Geltungsbereich und Fundstelle |
+|---|---|
+| $3z_i+q=2^{a_i}z_{i+1}$. Die kleinste mögliche positive ganzzahlige Addition ist $q$. | C1–C2. Beim Originaloperator ist genau $q=1$ erforderlich. Für ein primitives Wort ist die kleinste Rotation bereits eindeutig. |
+| Für ein festes nichtleeres Präfix bleiben höchstens zwei mögliche letzte Exponenten. | C3. Im Bereich $2^A\ge2\cdot3^k$ kommt nur der kleinste positive Vertreter der Startklasse infrage. |
+| Ein Schlussblock aus $s$ Zweien erzwingt $3^s\mid N-1$. Ein echtes Präfix mit $2^{S_j}>3^j$ erzwingt am Minimum $0<x_j-N<j/3$. | C4–C5. Gemeinsame vorausgehende und folgende Exponenten verschärfen die Abstandsbedingung. |
+| Sind die Summen gleich langer zyklischer Fenster für jede Länge um höchstens 1 verschieden, schließt ganzzahlig nur das Wort aus Zweien. | C6–C8. Für $k\ge2$ und teilerfremde $A,k$ genügt eine Fensterlänge $t$ mit $tA\equiv1\pmod k$, wenn die Summen um höchstens 1 variieren. Weitere Ausschlüsse betreffen gezielt vertauschte Blöcke. |
+| Wiederholungen mit einem Restblock, mit einer erhöhten Halbierungszahl oder mit wiederkehrenden Blockgrenzen sind eingeschränkt. | C9–C11 mit den dortigen Größen- und Strukturvoraussetzungen. Bei $m>1$ Blöcken gleicher Länge und Summe aus $r$ Sorten muss in einer kleinsten Periode $m\le r(r-1)$ gelten. |
+
+**Offen.** Gibt es ein primitives Wort der Länge $k\ge2$ mit $D_k>0$ und $q=1$? Primitiv bedeutet, dass das Wort keine Wiederholung eines kürzeren Wortes ist. Ein einziges solches Wort würde einen tatsächlichen weiteren positiven Zyklus liefern. Die bisher ausgeschlossenen Familien decken nicht alle Wörter ab. Es gibt weder einen universellen Ausschluss noch ein konstruiertes Gegenbeispiel.
 
 ## Bezug zu früheren Arbeiten
 
