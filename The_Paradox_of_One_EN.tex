@@ -31,7 +31,7 @@
 \newcommand{\runningline}{\color{rulegray}\hrule height .55pt}
 \def\ps@paper{%
   \def\@oddhead{\vbox{\hbox to\textwidth{\sffamily\small\bfseries\color{ink}The Paradox of One\hfil\color{sea} COLLATZ\enspace/\enspace EN}\vskip5pt\runningline}}%
-  \def\@oddfoot{\vbox{\runningline\vskip6pt\hbox to\textwidth{\sffamily\small\color{ink}Stevan Menicanin\hfill 13 December 2026\enspace\textperiodcentered\enspace v1.0\hspace{9mm}\color{sea}\bfseries\thepage}}}%
+  \def\@oddfoot{\vbox{\runningline\vskip6pt\hbox to\textwidth{\sffamily\small\color{ink}Stevan Menicanin\hfill 13 December 2026\enspace\textperiodcentered\enspace v1.1\hspace{9mm}\color{sea}\bfseries\thepage}}}%
   \let\@evenhead\@oddhead\let\@evenfoot\@oddfoot}
 \renewcommand\section{\@startsection{section}{1}{0pt}{-2.1ex plus -.4ex minus -.2ex}{.85ex}{\sffamily\bfseries\LARGE\color{ink}\raggedright}}
 \renewcommand\subsection{\@startsection{subsection}{2}{0pt}{-1.6ex plus -.25ex minus -.1ex}{.5ex}{\sffamily\bfseries\large\color{sea}\raggedright}}
@@ -43,7 +43,7 @@
 \pagestyle{paper}
 \thispagestyle{empty}
 \pdfbookmark[0]{The Paradox of One}{title}
-\noindent\kicker{Collatz\quad / \quad Mathematics and Philosophy}\hfill\kicker{EN\enspace 1.0}\par\vspace{2mm}
+\noindent\kicker{Collatz\quad / \quad Mathematics and Philosophy}\hfill\kicker{EN\enspace 1.1}\par\vspace{2mm}
 {\color{sea}\hrule height 1.2pt}
 \vspace*{15mm}
 {\sffamily\bfseries\fontsize{38}{44}\selectfont\raggedright The Paradox of One\par}
@@ -70,7 +70,7 @@
 \vspace{3mm}
 {\color{sea}\hrule height 1pt}
 \vspace{2mm}
-{\sffamily First edition \enspace\textperiodcentered\enspace 13 December 2026\hfill\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}}
+{\sffamily First revision \enspace\textperiodcentered\enspace 13 December 2026\hfill\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}}
 \clearpage
 \pdfbookmark[0]{Abstract}{abstract}
 \section*{Abstract}
@@ -386,6 +386,35 @@ The two open possibilities for orbit behaviour impose no obligation to give two 
 holds. By the product equation the sum is exactly $\log_2(x_0/x_k)$. Its positivity therefore means $x_k<x_0$. Every even number greater than 1 decreases immediately. Strong induction on the starting value would then bring every orbit to one. Conversely, every orbit reaching one from an odd starting value greater than 1 supplies such a segment.
 
 The philosophical demand for a unified explanation now takes concrete mathematical form. We seek a reason why the residue classes actually encountered by each orbit eventually force enough halvings. The formula specifies the goal exactly. It does not yet guarantee a time at which the goal is reached.
+
+\clearpage
+\subsection*{A First Algebraic Attempt to Prove Nonvanishing}
+
+Can the choice of the smallest value in a cycle force the missing exclusion? The minimum $N$ of a positive cycle is odd, since an even minimum would be halved at the next step. For the least period $k$ under $U$ we would have $x_0=N$, all $x_j>N$ for $0<j<k$ and $x_k=N$. For any segment actually traversed, the quantities defined in this chapter give
+\begin{equation}
+R_k(N)=U^k(N)-N,\qquad
+\Delta_k(N)=2^A R_k(N)=B-(2^A-3^k)N.
+\end{equation}
+
+A positive difference misses the minimum at the time in question. A negative difference refutes the assumption that $N$ is the minimum of the orbit being traversed as a cycle. A zero difference would mean exact return. Along $7\to11\to17\to13\to5$ under $U$, the exponents $(1,1,2,3)$ give $\Delta_1(7)=8$ and ultimately $\Delta_4(7)=-256$. The local shortfall $7-1$ stays the same. All three intermediate values even exceed 7.
+
+\textbf{A partial result.} Consider a block $w$ of $\ell$ positive halving counts with sum $H$ and $P=2^H>Q=3^\ell$. Repeat it $m\ge3$ times. Replace exactly one copy by a different sequence $v$ of the same length and sum. Every pattern obtained in this way rules out a zero difference.
+
+In the unchanged pattern, $D=P^m-Q^m$ and the sum $B(w^m)$ share the factor
+\begin{equation}
+T=\sum_{i=0}^{m-1}P^iQ^{m-1-i},\qquad B(w^m)=T B(w).
+\end{equation}
+
+It is coprime to 6. The replacement changes $B$ by the product of a power of two, a power of three and the difference $B(v)-B(w)$. This difference is nonzero. At the first unequal prefix sums the smaller power of two occurs exactly once with an odd coefficient. Both block sums are smaller than $PQ<P^2<T$, as is seen by bounding each $2^{S_j}$ by $P$ and summing the powers of three. Hence the difference is not a multiple of $T$, so $D$ cannot divide the modified sum.
+
+Choosing the minimum has another exact consequence. In a nontrivial cycle of least period $k$ the odd values are distinct and none is divisible by 3. In the list sorted by size, neighbours are at least two units apart. Only two positions are available in any six consecutive integers. The report uses these spacings in the product equation to prove
+\begin{equation}
+(N-2)\bigl(2^{9A}-3^{9k}\bigr)<3k\,3^{9k}.
+\end{equation}
+
+For given $k$ and $A$ this bounds the size of a possible minimum. It has yet to yield an exclusion valid for all periods.
+
+The \href{https://github.com/Clickybunty/Collatz/blob/main/BEWEISVERSUCH_NICHT_NULL.md}{research report on nonvanishing} generalises this exclusion. For arbitrary patterns it remains open why positive differences at every proper prefix should prevent a final difference of zero.
 
 \clearpage
 \section{Conclusion: What Does the Number One Explain, and What Remains to Be Shown?}\label{ch:10}

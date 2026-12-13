@@ -31,7 +31,7 @@
 \newcommand{\runningline}{\color{rulegray}\hrule height .55pt}
 \def\ps@paper{%
   \def\@oddhead{\vbox{\hbox to\textwidth{\sffamily\small\bfseries\color{ink}Das Paradoxon der Eins\hfil\color{sea} COLLATZ\enspace/\enspace DE}\vskip5pt\runningline}}%
-  \def\@oddfoot{\vbox{\runningline\vskip6pt\hbox to\textwidth{\sffamily\small\color{ink}Stevan Menicanin\hfill 13. Dezember 2026\enspace\textperiodcentered\enspace v1.0\hspace{9mm}\color{sea}\bfseries\thepage}}}%
+  \def\@oddfoot{\vbox{\runningline\vskip6pt\hbox to\textwidth{\sffamily\small\color{ink}Stevan Menicanin\hfill 13. Dezember 2026\enspace\textperiodcentered\enspace v1.1\hspace{9mm}\color{sea}\bfseries\thepage}}}%
   \let\@evenhead\@oddhead\let\@evenfoot\@oddfoot}
 \renewcommand\section{\@startsection{section}{1}{0pt}{-2.1ex plus -.4ex minus -.2ex}{.85ex}{\sffamily\bfseries\LARGE\color{ink}\raggedright}}
 \renewcommand\subsection{\@startsection{subsection}{2}{0pt}{-1.6ex plus -.25ex minus -.1ex}{.5ex}{\sffamily\bfseries\large\color{sea}\raggedright}}
@@ -43,7 +43,7 @@
 \pagestyle{paper}
 \thispagestyle{empty}
 \pdfbookmark[0]{Das Paradoxon der Eins}{title}
-\noindent\kicker{Collatz\quad / \quad Mathematik und Philosophie}\hfill\kicker{DE\enspace 1.0}\par\vspace{2mm}
+\noindent\kicker{Collatz\quad / \quad Mathematik und Philosophie}\hfill\kicker{DE\enspace 1.1}\par\vspace{2mm}
 {\color{sea}\hrule height 1.2pt}
 \vspace*{15mm}
 {\sffamily\bfseries\fontsize{38}{44}\selectfont\raggedright Das Paradoxon der Eins\par}
@@ -70,7 +70,7 @@
 \vspace{3mm}
 {\color{sea}\hrule height 1pt}
 \vspace{2mm}
-{\sffamily Erstausgabe \enspace\textperiodcentered\enspace 13. Dezember 2026\hfill\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}}
+{\sffamily Erste Revision \enspace\textperiodcentered\enspace 13. Dezember 2026\hfill\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}}
 \clearpage
 \pdfbookmark[0]{Zusammenfassung}{abstract}
 \section*{Zusammenfassung}
@@ -384,6 +384,35 @@ Die beiden offenen Verhaltensklassen verpflichten niemanden zu zwei getrennten B
 genügen. Die Summe ist nach der Produktgleichung genau $\log_2(x_0/x_k)$. Ihre Positivität bedeutet also $x_k<x_0$. Jede gerade Zahl größer als 1 sinkt sofort. Starke Induktion über den Startwert würde dann jede Bahn zur Eins führen. Umgekehrt liefert jede Bahn zur Eins für ihren ungeraden Start größer als 1 einen solchen Abschnitt.
 
 Hier wird die philosophische Forderung nach einer einheitlichen Erklärung mathematisch konkret. Gesucht wäre ein Grund dafür, dass die tatsächlichen Restklassen jeder Bahn irgendwann genügend Halbierungen erzwingen. Die Formel gibt das Ziel exakt an. Sie garantiert noch keinen Zeitpunkt, an dem es erreicht wird.
+
+\clearpage
+\subsection*{Erster algebraischer Nicht-Null-Beweisversuch}
+
+Kann die Wahl des kleinsten Zykluswerts den fehlenden Ausschluss erzwingen? Das Minimum $N$ eines positiven Zyklus ist ungerade, da ein gerades Minimum im nächsten Schritt halbiert würde. Für die kleinste Periode $k$ unter $U$ wären $x_0=N$, alle $x_j>N$ für $0<j<k$ und $x_k=N$. Für jeden tatsächlich durchlaufenen Abschnitt gilt mit den Größen aus diesem Kapitel
+\begin{equation}
+R_k(N)=U^k(N)-N,\qquad
+\Delta_k(N)=2^A R_k(N)=B-(2^A-3^k)N.
+\end{equation}
+
+Ein positiver Rest verfehlt das Minimum zum betrachteten Zeitpunkt. Ein negativer Rest widerlegt die Annahme, dass $N$ Minimum der durchlaufenen Periode ist. Genau der Nullrest wäre die Rückkehr. Bei $7\to11\to17\to13\to5$ unter $U$ liefern die Exponenten $(1,1,2,3)$ zunächst $\Delta_1(7)=8$ und schließlich $\Delta_4(7)=-256$. Der lokale Fehlbetrag $7-1$ bleibt derselbe. Die drei echten Zwischenwerte liegen sogar alle über 7.
+
+\textbf{Ein Teilergebnis.} Betrachte einen Block $w$ aus $\ell$ positiven Halbierungszahlen mit Summe $H$ und $P=2^H>Q=3^\ell$. Wiederhole ihn $m\ge3$ Mal. Ersetze genau eine Kopie durch eine andere Folge $v$ gleicher Länge und Summe. Für jedes so veränderte Muster ist ein Nullrest ausgeschlossen.
+
+Im unveränderten Muster teilen sich $D=P^m-Q^m$ und die Summe $B(w^m)$ den Faktor
+\begin{equation}
+T=\sum_{i=0}^{m-1}P^iQ^{m-1-i},\qquad B(w^m)=T B(w).
+\end{equation}
+
+Er ist teilerfremd zu 6. Der Austausch ändert $B$ um das Produkt einer Zweierpotenz, einer Dreierpotenz und der Differenz $B(v)-B(w)$. Diese ist ungleich null, denn bei der ersten abweichenden Präfixsumme tritt die kleinere Zweierpotenz mit ungeradem Koeffizienten genau einmal auf. Beide Blocksummen sind kleiner als $PQ<P^2<T$, wie das Abschätzen jedes $2^{S_j}$ durch $P$ und Summieren der Dreierpotenzen zeigt. Die Differenz ist folglich kein Vielfaches von $T$. Daher kann $D$ die veränderte Summe nicht teilen.
+
+Die Wahl des Minimums hat eine weitere exakte Folge. In einer kleinsten anderen Periode sind die $k$ ungeraden Werte verschieden und keiner ist durch 3 teilbar. In der nach Größe sortierten Liste haben Nachbarn mindestens Abstand zwei. In jeder Gruppe von sechs aufeinanderfolgenden ganzen Zahlen stehen nur zwei Stellen zur Verfügung. Der Bericht nutzt diese Abstände in der Produktgleichung und beweist
+\begin{equation}
+(N-2)\bigl(2^{9A}-3^{9k}\bigr)<3k\,3^{9k}.
+\end{equation}
+
+Bei vorgegebenem $k$ und $A$ begrenzt dies die Größe eines möglichen Minimums. Eine von der Periodenlänge unabhängige Unmöglichkeit folgt daraus bisher nicht.
+
+Der \href{https://github.com/Clickybunty/Collatz/blob/main/BEWEISVERSUCH_NICHT_NULL.md}{Forschungsbericht zum Nicht-Null-Beweisversuch} verallgemeinert diesen Ausschluss. Für beliebige Muster bleibt offen, weshalb die positiven Reste aller echten Anfangsabschnitte einen abschließenden Nullrest verhindern sollten.
 
 \clearpage
 \section{Schlussbetrachtung: Was erklärt die Eins, und was bleibt logisch zu zeigen?}\label{ch:10}

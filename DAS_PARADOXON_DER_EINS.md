@@ -3,7 +3,7 @@
 *Eine mathematisch-philosophische Untersuchung über Einzigartigkeit, Asymmetrie und die Grenzen struktureller Beweisführung*
 
 **Stevan Menicanin** ist Autor und Urheber der hier untersuchten Argumentation.
-Version 1.0 · Erstausgabe · 13. Dezember 2026 · [Forschungsstand im Repository](https://github.com/Clickybunty/Collatz/tree/9813cf9a62eb6166a0e23a2b1dec8c3ed9df8f43)
+Version 1.1 · Erste Revision · 13. Dezember 2026 · [Erstausgabe 1.0](https://github.com/Clickybunty/Collatz/tree/13e08af10156535be0ec1572f0071da0a1f2e32e)
 
 **Zusammenfassung.** Könnte die Schwierigkeit der Collatz-Vermutung weniger in der einzigartigen Struktur des bekannten Zyklus liegen als in den Anforderungen an die Anerkennung eines Beweises? Wir verfolgen die Differenz $4n-(3n+1)=n-1$ über eine ganze Periode. Sie beweist die Einzigartigkeit des bekannten Zyklus unter allen positiven Zyklen mit durchschnittlich mindestens zwei Halbierungen je ungeradem Schritt. Ob jede positive ganzzahlige Periode diesen Mittelwert erreichen muss, ist eine zusätzliche arithmetische Frage. Die Geschichte einer widerlegten Abstandsschranke verdeutlicht, wie sich Erklärung, Beweis und wissenschaftliche Anerkennung zueinander verhalten. Ein vollständiger Beweis der Vermutung wird nicht beansprucht.
 
@@ -309,6 +309,37 @@ $$
 genügen. Die Summe ist nach der Produktgleichung genau $\log_2(x_0/x_k)$. Ihre Positivität bedeutet also $x_k<x_0$. Jede gerade Zahl größer als 1 sinkt sofort. Starke Induktion über den Startwert würde dann jede Bahn zur Eins führen. Umgekehrt liefert jede Bahn zur Eins für ihren ungeraden Start größer als 1 einen solchen Abschnitt.
 
 Hier wird die philosophische Forderung nach einer einheitlichen Erklärung mathematisch konkret. Gesucht wäre ein Grund dafür, dass die tatsächlichen Restklassen jeder Bahn irgendwann genügend Halbierungen erzwingen. Die Formel gibt das Ziel exakt an. Sie garantiert noch keinen Zeitpunkt, an dem es erreicht wird.
+
+### Erster algebraischer Nicht-Null-Beweisversuch
+
+Kann die Wahl des kleinsten Zykluswerts den fehlenden Ausschluss erzwingen? Das Minimum $N$ eines positiven Zyklus ist ungerade, da ein gerades Minimum im nächsten Schritt halbiert würde. Für die kleinste Periode $k$ unter $U$ wären $x_0=N$, alle $x_j>N$ für $0<j<k$ und $x_k=N$. Für jeden tatsächlich durchlaufenen Abschnitt gilt mit den Größen aus diesem Kapitel
+
+$$
+R_k(N)=U^k(N)-N,\qquad
+\Delta_k(N)=2^A R_k(N)=B-(2^A-3^k)N.
+$$
+
+Ein positiver Rest verfehlt das Minimum zum betrachteten Zeitpunkt. Ein negativer Rest widerlegt die Annahme, dass $N$ Minimum der durchlaufenen Periode ist. Genau der Nullrest wäre die Rückkehr. Bei $7\to11\to17\to13\to5$ unter $U$ liefern die Exponenten $(1,1,2,3)$ zunächst $\Delta_1(7)=8$ und schließlich $\Delta_4(7)=-256$. Der lokale Fehlbetrag $7-1$ bleibt derselbe. Die drei echten Zwischenwerte liegen sogar alle über 7.
+
+**Ein Teilergebnis.** Betrachte einen Block $w$ aus $\ell$ positiven Halbierungszahlen mit Summe $H$ und $P=2^H>Q=3^\ell$. Wiederhole ihn $m\ge3$ Mal. Ersetze genau eine Kopie durch eine andere Folge $v$ gleicher Länge und Summe. Für jedes so veränderte Muster ist ein Nullrest ausgeschlossen.
+
+Im unveränderten Muster teilen sich $D=P^m-Q^m$ und die Summe $B(w^m)$ den Faktor
+
+$$
+T=\sum_{i=0}^{m-1}P^iQ^{m-1-i},\qquad B(w^m)=T B(w).
+$$
+
+Er ist teilerfremd zu 6. Der Austausch ändert $B$ um das Produkt einer Zweierpotenz, einer Dreierpotenz und der Differenz $B(v)-B(w)$. Diese ist ungleich null, denn bei der ersten abweichenden Präfixsumme tritt die kleinere Zweierpotenz mit ungeradem Koeffizienten genau einmal auf. Beide Blocksummen sind kleiner als $PQ<P^2<T$, wie das Abschätzen jedes $2^{S_j}$ durch $P$ und Summieren der Dreierpotenzen zeigt. Die Differenz ist folglich kein Vielfaches von $T$. Daher kann $D$ die veränderte Summe nicht teilen.
+
+Die Wahl des Minimums hat eine weitere exakte Folge. In einer kleinsten anderen Periode sind die $k$ ungeraden Werte verschieden und keiner ist durch 3 teilbar. In der nach Größe sortierten Liste haben Nachbarn mindestens Abstand zwei. In jeder Gruppe von sechs aufeinanderfolgenden ganzen Zahlen stehen nur zwei Stellen zur Verfügung. Der Bericht nutzt diese Abstände in der Produktgleichung und beweist
+
+$$
+(N-2)\bigl(2^{9A}-3^{9k}\bigr)<3k\,3^{9k}.
+$$
+
+Bei vorgegebenem $k$ und $A$ begrenzt dies die Größe eines möglichen Minimums. Eine von der Periodenlänge unabhängige Unmöglichkeit folgt daraus bisher nicht.
+
+Der [Forschungsbericht zum Nicht-Null-Beweisversuch](BEWEISVERSUCH_NICHT_NULL.md) verallgemeinert diesen Ausschluss. Für beliebige Muster bleibt offen, weshalb die positiven Reste aller echten Anfangsabschnitte einen abschließenden Nullrest verhindern sollten.
 
 ## 10. Schlussbetrachtung: Was erklärt die Eins, und was bleibt logisch zu zeigen?
 

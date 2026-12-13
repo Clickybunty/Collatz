@@ -2,7 +2,7 @@
 
 *Mathematical and Philosophical Investigation of the Collatz Conjecture*
 
-**Stevan Menicanin** · Version 1.0 · 13 December 2026 / 13. Dezember 2026
+**Stevan Menicanin** · Version 1.1 · 13 December 2026 / 13. Dezember 2026 · [v1.0](https://github.com/Clickybunty/Collatz/tree/13e08af10156535be0ec1572f0071da0a1f2e32e)
 
 **[English PDF](The_Paradox_of_One_EN.pdf)** · [LaTeX source](The_Paradox_of_One_EN.tex)
 
@@ -52,9 +52,9 @@ als Beweis?
 
 ## Evidence and history | Nachweise und Geschichte
 
-[Technical report · Prüfbericht](PRUEFBERICHT_PLUS_EINS.md)
-· [Python](pruefe_plus_eins.py)
-· [Data · Daten (CSV)](filtered_collatz_results.csv)
+**[First attempt to prove nonvanishing · Erster Nicht-Null-Beweisversuch](BEWEISVERSUCH_NICHT_NULL.md)** (DE) — Partial results for families of halving patterns · Teilergebnisse für Familien von Halbierungsmustern.
+
+[Technical report · Prüfbericht](PRUEFBERICHT_PLUS_EINS.md) · [Python](pruefe_plus_eins.py) · [Data · Daten (CSV)](filtered_collatz_results.csv)
 
 The [first paper][first] appeared on 29 January 2025. Version 3.1 of
 12 February 2025 proposed a lower bound of 0.00418 for the smallest distance
