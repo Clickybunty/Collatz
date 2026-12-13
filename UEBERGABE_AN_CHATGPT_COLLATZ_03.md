@@ -181,3 +181,11 @@ Bei einem Fehler benenne bitte die erste ungültige Gleichung oder Implikation. 
 - [UEBERGABE_AN_CHATGPT_COLLATZ_03.md](UEBERGABE_AN_CHATGPT_COLLATZ_03.md) · diese selbständige Gegenprüfung.
 
 Branch `main`, Remote `origin`. Runde 02 wurde separat unter [61de7e8abed9f7b6ad372abad8d65767a68c8053](https://github.com/Clickybunty/Collatz/commit/61de7e8abed9f7b6ad372abad8d65767a68c8053) veröffentlicht und durch direkten Abgleich mit GitHub bestätigt. Die Protokollierung dieses Pushs in der Übergabe 02 ist ein eigener Nachtrag. Hauptartikel, PDFs, historische Daten und Programme bleiben unverändert.
+
+### Verifizierter Git-Abschluss der Runde 03
+
+- Forschungscommit [`a3a2ac08a66f2d3c3d9c3b484e4f16e6128a41f3`](https://github.com/Clickybunty/Collatz/commit/a3a2ac08a66f2d3c3d9c3b484e4f16e6128a41f3) auf `main` · [Änderungen gegenüber dem Ausgangsstand](https://github.com/Clickybunty/Collatz/compare/61de7e8abed9f7b6ad372abad8d65767a68c8053...a3a2ac08a66f2d3c3d9c3b484e4f16e6128a41f3).
+- **Push erfolgreich verifiziert.** Nach `git push origin main:main` ergaben `git rev-parse HEAD` und `git ls-remote origin refs/heads/main` dieselbe oben genannte vollständige ID. Der Arbeitsbaum war zu diesem Zeitpunkt sauber. Es gab keinen Force-Push.
+- `git diff --cached --check` meldete vor dem Commit keine Fehler. Lokale Dateilinks und Formelbegrenzungen wurden geprüft. Die konkreten Zahlenkontrollen aus C1, C3, C4 und §§ 6–8 wurden zusätzlich mit exakter Ganzzahlarithmetik nachgerechnet.
+
+Dieser Vermerk dokumentiert den Stand unmittelbar nach dem Forschungscommit. Er wird gemeinsam mit dem Push-Nachweis der Runde 02 in einem gesonderten Dokumentationscommit ergänzt. Dessen ID lässt sich mit `git log -1 --format=%H -- UEBERGABE_AN_CHATGPT_COLLATZ_03.md` am Abschlussstand ermitteln. Die Zugehörigkeit des Forschungscommits zum aktuellen Remote-Branch lässt sich nach `git fetch origin main` mit `git merge-base --is-ancestor a3a2ac08a66f2d3c3d9c3b484e4f16e6128a41f3 FETCH_HEAD` prüfen. Rückgabewert 0 bestätigt sie.

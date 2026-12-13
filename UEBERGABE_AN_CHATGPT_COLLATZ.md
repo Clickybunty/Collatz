@@ -298,3 +298,11 @@ Die Rechnungen verwenden exakte Arithmetik, endliche Abzählungen für allgemein
 - [UEBERGABE_AN_CHATGPT_COLLATZ.md](UEBERGABE_AN_CHATGPT_COLLATZ.md) · diese eigenständige Prüfgrundlage.
 
 **Git-Ausgangsstand.** Branch `main`, Upstream `origin/main`, Remote [Clickybunty/Collatz](https://github.com/Clickybunty/Collatz). Vor Beginn war der Arbeitsbaum sauber. Ausgangscommit war [34d935f](https://github.com/Clickybunty/Collatz/commit/34d935f30a6cfd2e26d81c3e3d9291ea4ed79800). Die Hauptarbeit in Version 1.1, die historischen Fassungen, die Messdaten und die Prüfprogramme bleiben unverändert.
+
+### Verifizierter Git-Abschluss der Runde 02
+
+- Forschungscommit [`61de7e8abed9f7b6ad372abad8d65767a68c8053`](https://github.com/Clickybunty/Collatz/commit/61de7e8abed9f7b6ad372abad8d65767a68c8053) auf `main` · [Änderungen gegenüber dem Ausgangsstand](https://github.com/Clickybunty/Collatz/compare/34d935f30a6cfd2e26d81c3e3d9291ea4ed79800...61de7e8abed9f7b6ad372abad8d65767a68c8053).
+- **Push erfolgreich verifiziert.** Nach `git push origin main:main` ergaben `git rev-parse HEAD` und `git ls-remote origin refs/heads/main` dieselbe oben genannte vollständige ID. Der Arbeitsbaum war zu diesem Zeitpunkt sauber. Es gab keinen Force-Push.
+- `git diff --cached --check` meldete vor dem Commit keine Fehler. Lokale Dateilinks und Formelbegrenzungen wurden geprüft.
+
+Dieser Vermerk dokumentiert den Stand unmittelbar nach dem Forschungscommit. Er wird gemeinsam mit dem Push-Nachweis der Runde 03 in einem gesonderten Dokumentationscommit ergänzt. Dessen ID lässt sich mit `git log -1 --format=%H -- UEBERGABE_AN_CHATGPT_COLLATZ.md` am Abschlussstand ermitteln. Die Zugehörigkeit des Forschungscommits zum aktuellen Remote-Branch lässt sich nach `git fetch origin main` mit `git merge-base --is-ancestor 61de7e8abed9f7b6ad372abad8d65767a68c8053 FETCH_HEAD` prüfen. Rückgabewert 0 bestätigt sie.
