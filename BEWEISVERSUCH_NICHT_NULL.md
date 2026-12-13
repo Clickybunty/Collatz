@@ -372,3 +372,35 @@ Ein konkreter nächster Versuch wäre, für die nach §§ 4–5 verbleibenden W�
 - [Prüfbericht zum +1, §§ 2–4](PRUEFBERICHT_PLUS_EINS.md#L35-L155) enthält die frühere Fixpunkt-, Produkt- und Rotationsrechnung. Die dortige Mindestlänge aus einer endlichen Prüfung wird hier an keiner Stelle vorausgesetzt.
 - [*Das Paradoxon der Eins*, Version 1.0, Kapitel 9](https://github.com/Clickybunty/Collatz/blob/13e08af10156535be0ec1572f0071da0a1f2e32e/DAS_PARADOXON_DER_EINS.md#L237-L311) formuliert bereits die gewichtete Differenz für eine geschlossene Periode. Gleichung (4) verfolgt sie auch für offene Abschnitte. Neu im vorliegenden Versuch sind insbesondere die Prüfung der Vorzeichen am Minimum, die paarweise Produktabschätzung und das Argument für veränderte Wiederholungsmuster. Damit wird kein historischer Prioritätsanspruch erhoben.
 - Die Kurzfassung steht in Kapitel 9 der [deutschen](Das_Paradoxon_der_Eins_DE.pdf) und der [englischen Ausgabe](The_Paradox_of_One_EN.pdf) von Version 1.1. Die vollständigen Herleitungen stehen hier. Keine der Aussagen stützt sich auf eine Suche über Startwerte, Gleitkommarechnungen oder einen empirischen Grenzwert.
+
+## 11. Nachtrag zum zweiten Versuch – was ohne Rückkehr gilt
+
+Die §§ 1–10 dokumentieren den ersten Versuch. Der [zweite Beweisversuch](BEWEISVERSUCH_UNBESCHRAENKT.md) prüft nun, welche Argumente auch für eine unbeschränkte Bahn gelten würden. Der Zyklenausschluss (Z) wird dabei nur dort als Hypothese verwendet, wo aus dauerhafter Nicht-Unterschreitung auf Unbeschränktheit geschlossen wird.
+
+**Übertragbare Aussagen.** Die Herleitungen von (2), (4), (5) und (8) setzen keine Schließung voraus. Für einen Block mit Summe $H$, Länge $\ell$, Zähler $b$ und $d=2^H-3^\ell$ ergibt sich durch Einsetzen von $2^Hy=3^\ell x+b$ die Gleichung $2^H(dy-b)=3^\ell(dx-b)$. Wiederholt sich dieser Block ab $x$ unmittelbar $m$ Mal, folgt $2^{mH+1}\mid(dx-b)$, da auch der letzte Ausdruck in Klammern gerade ist. Auf einer unbeschränkten Bahn ist $dx-b\ne0$, sonst käme $x$ nach einem Block zurück. Dies begrenzt die Wiederholungszahl für einen festen Block an einer festen Stelle. Ein schließlich periodisches Exponentenwort ist damit ausgeschlossen.
+
+Auch die Paarabschätzung in § 5 benutzt bis zum Einsetzen der Rückkehr nur verschiedene ungerade Werte, die nicht durch 3 teilbar sind. Für $k\ge1$ aufeinanderfolgende ungerade Eingaben einer unbeschränkten Bahn ab Index $i\ge1$ mit Minimum $M>2$ auf diesem Abschnitt ergibt sie
+
+$$
+\left(\prod_{j=i}^{i+k-1}\left(1+\frac1{3x_j}\right)\right)^9
+<1+\frac{3k}{M-2}.
+$$
+
+Den linken Ausdruck durch eine reine Potenz ersetzen darf man hier erst nach Berücksichtigung des Faktors $(x_{i+k}/x_i)^9$. Die Gleichheit der Endpunkte ist gerade die zusätzliche Voraussetzung in § 5.
+
+**Rückwirkung auf Versuch A.** Eine kleinste Periode liefert durch Zusammenfassen von $3x+1$ mit der ersten Halbierung eine Periode der Abbildung $T$ aus § 4 des zweiten Berichts. Sie enthält alle $k$ ungeraden Werte genau einmal. Satz B5 gilt für diese endliche Wertemenge, denn auf ihr sind die Nachfolger eine Permutation. Setze für ganze $s\ge0$
+
+$$
+\varepsilon_s=\frac{928}{3}\left(\frac{29}{32}\right)^s.
+$$
+
+Bei $N\ge32^s$ gilt daher $\sum_{i<k}1/(3x_i)\le\varepsilon_s$. Aus $\prod_i(1-t_i)\ge1-\sum_i t_i$ und $1+t_i\le1/(1-t_i)$ für $t_i=1/(3x_i)$ folgt für $\varepsilon_s<1$ die von der Periodenlänge unabhängige Bedingung
+
+$$
+1<\frac{2^A}{3^k}\le\frac1{1-\varepsilon_s},
+\qquad 0<\frac{2^A-3^k}{2^A}\le\varepsilon_s .
+$$
+
+Die Abschätzung zählt nur **einen** Umlauf. Auch eine enge obere Schranke für diese relative Potenzdifferenz liefert keine allgemeine Nichtteilbarkeit in (11).
+
+**Logische Grenze.** Setze $Q_j=2^{S_j}/3^j$ und $P_j=\prod_{i<j}(1+1/(3x_i))$. Für jeden tatsächlichen Abschnitt gilt $x_j/N=P_j/Q_j$. Versuch A behandelt die Gleichheit $Q_j=P_j$ bei $N>1$. Der allgemeine Abstieg verlangt für jeden solchen Start irgendwann $Q_j>P_j$. Selbst unter (Z) bleibt zu zeigen, dass der Fall $Q_j<P_j$ für alle $j\ge1$ unmöglich ist. Satz B7 des zweiten Berichts reduziert die zusätzliche Beschränktheitsfrage auf ein Kriterium, das über **alle** ungeraden Starts quantifiziert. Die offenen Schritte sind im [Forschungsstatus](FORSCHUNGSSTATUS.md) zusammengefasst.

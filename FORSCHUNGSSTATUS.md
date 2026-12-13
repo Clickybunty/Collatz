@@ -1,0 +1,67 @@
+# Forschungsstatus · Collatz
+
+**13. Dezember 2026 · Stevan Menicanin, Ausgangshypothese · GPT-6, algebraische Ausarbeitung**
+
+**Kein vollständiger Beweis.** Die feste Addition erklärt die Einzigartigkeit des bekannten Zyklus mit genau einem ungeraden Wert. Für beliebige Perioden bleibt eine Teilbarkeitsfrage, für unbeschränkte Bahnen eine Frage über unendliche Folgen von Restklassen. Beide lassen sich exakt formulieren.
+
+[Versuch A · Nicht-Null](BEWEISVERSUCH_NICHT_NULL.md) · [Versuch B · Beschränktheit](BEWEISVERSUCH_UNBESCHRAENKT.md) · [Eigenständige Übergabe an GPT-6](UEBERGABE_AN_CHATGPT_COLLATZ.md)
+
+## Was voneinander abhängt
+
+$C$ halbiert gerade Zahlen und bildet ungerade auf $3n+1$ ab. Die folgenden Aussagen betreffen positive ganze Zahlen.
+
+| Aussage | Mathematischer Status in dieser Arbeit | Begründung oder fehlender Schritt |
+|---|---|---|
+| Nur bei $n=1$ ist $3n+1=4n$. Nur 1 kehrt nach einem ungeraden Schritt zurück. | Bewiesen | $4n-(3n+1)=n-1$ und $(2^a-3)n=1$. Versuch A, §§ 1–3. |
+| **A** · Es gibt keinen weiteren positiven Zyklus. | Offen | Teilfamilien ausgeschlossen. Für alle übrigen Wörter fehlt die Nichtteilbarkeit aus Versuch A, (11). |
+| **B** · Jede Bahn hat eine endliche, vom Start abhängige obere Schranke. | Offen | Äquivalent zum Potenzkriterium (K) in Versuch B, § 6. Der Nachweis für jeden Start fehlt. |
+| **D** · Für jedes $n>1$ gibt es $t\ge1$ mit $C^t(n)<n$. | Offen | Äquivalent zur vollen Collatz-Vermutung durch starke Induktion. |
+| $\mathrm D\iff(\mathrm A\land\mathrm B)$ | Bewiesen | Eine beschränkte Bahn wiederholt einen Wert und ist dann periodisch. Versuch B, Lemma B1. |
+
+Unter der **Annahme A** genügt B. Ohne diese Annahme würde B auch eine Welt mit weiteren endlichen Zyklen zulassen. Ein direkter Beweis von D würde beide Fragen entscheiden. Damit wird keine formallogische Unabhängigkeit von A und B behauptet.
+
+## Die gemeinsame Rechnung
+
+Für einen ungeraden Start $x_0=N$ sei $a_i=v_2(3x_i+1)$, $x_{i+1}=(3x_i+1)/2^{a_i}$, $S_j=\sum_{i<j}a_i$ und $S_0=0$. Mit $B_k=\sum_{i<k}3^{k-1-i}2^{S_i}$ gilt
+
+$$
+\Delta_k=B_k-(2^{S_k}-3^k)N=2^{S_k}(x_k-N),\qquad
+\frac{x_k}{N}=\frac{P_k}{Q_k},\quad
+P_k=\prod_{i<k}\left(1+\frac1{3x_i}\right),\quad Q_k=\frac{2^{S_k}}{3^k}.
+$$
+
+### A · Exakte Rückkehr
+
+Bei einer neuen kleinsten Periode müsste der Rest auf allen echten Anfangsabschnitten positiv sein und am Ende null. Die positive lokale Differenz $x_i-1$ entscheidet das Vorzeichen der Gesamtdifferenz nicht. Die Invariante in Versuch A, § 6 erhält auch den Nullfall.
+
+**Bewiesen.** Für ein Wort mit $D_k=2^{S_k}-3^k>0$ ist $D_k\mid B_k$ notwendig und hinreichend für eine positive ganzzahlige Rückkehr einschließlich der exakten Halbierungen. Die Sätze 1–3 beschränken das Minimum und schließen bestimmte Änderungen von Wiederholungsmustern und Teilfälle mit genau einem Abstieg aus. § 11 ergänzt eine von der Periodenlänge unabhängige Potenzschranke für große Minima.
+
+**Offen.** Für jedes Wort der Länge $k\ge2$ mit $D_k>0$, dessen kleinste zyklisch verschobene Summe $B_{\min}$ eindeutig ist und $D_k$ übersteigt, müsste $D_k\nmid B_{\min}$ gelten.
+
+### B · Unbeschränkte Bahnen
+
+**Bewiesen.** Eine unbeschränkte Bahn wäre injektiv und würde jede feste Grenze endgültig überschreiten. Die Zählung in Versuch B, §§ 4–5 liefert auf einer solchen Bahn $\sum_i1/x_i\le928$ und $1<P_k<2^{1024}$ für $k\ge1$. Die Konstanten sind grobe Obergrenzen. Daraus folgen für einen festen ungeraden Start
+
+$$
+\text{unbeschränkt}\iff\sum_{j\ge0}Q_j<\infty\iff Q_j\to0,
+\qquad
+\text{beschränkt}\iff Q_j\to\infty.
+$$
+
+Wählt man auf einer hypothetischen unbeschränkten Bahn den Start am Maximum der $Q_j$ neu, gelten ab dort alle strikten Ungleichungen $Q_h<1$ für $h\ge1$. Deshalb ist **B äquivalent** zu
+
+$$
+\forall N\ge1\text{ ungerade}\quad\exists k\ge1:\quad 2^{S_k(N)}>3^k. \tag{K}
+$$
+
+Für einen tatsächlichen Abstieg zum Zeitpunkt $k$ ist $Q_k>P_k$ nötig und hinreichend. Das universelle Kriterium (K) behauptet keinen Abstieg genau beim ersten $Q_k>1$.
+
+**Teilausschluss.** Liegen ab Index $i$ jeweils $L$ aufeinanderfolgende Einsen im Exponentenwort, so muss jeder gemeinsame Start $N+1\ge2^{L+1}(2/3)^i$ erfüllen. Satz B10 schließt damit auch nichtperiodische Wörter aus, etwa Zweien genau an den Stellen $2,4,8,16,\ldots$ und sonst Einsen. Für dieses Beispiel gilt sogar $Q_k^2\le(8/9)^k$.
+
+**Offen.** Kann ein einziges positives $N$ die verschachtelten Restklassen eines unendlichen Wortes mit $2^{S_k}<3^k$ für sämtliche $k\ge1$ realisieren? Ausschließen müsste man die Stabilisierung der kleinsten positiven Vertreter aus Versuch B, Lemma B9. Die Dichte null der möglichen Ausnahmestarts aus B8 beweist ihre Leerheit nicht.
+
+## Bezug zu früheren Arbeiten
+
+- Der [Prüfbericht zum +1, §§ 5–6](PRUEFBERICHT_PLUS_EINS.md#L156-L305) ordnet die frühere Abstandszahl von ungefähr 0,00418 ein und konstruiert beliebig gute relative Annäherungen mit wechselnden Starts. Eine solche Konstruktion liefert weder eine Rückkehr noch eine unbeschränkte Bahn eines festen Starts.
+- [*Das Paradoxon der Eins*, Version 1.1](DAS_PARADOXON_DER_EINS.md) untersucht das Verhältnis von Erklärung und Beweis. Die Einzigartigkeit des lokalen Verhältnisses ist bewiesen. Seine Notwendigkeit für jeden geschlossenen Verlauf bleibt Gegenstand von Versuch A.
+- Diese Arbeitsrunde verwendet ausschließlich symbolische Herleitungen, exakte Ungleichungen und Abzählungen für beliebige ganzzahlige Parameter. Frühere Messreihen und Annahmen über zufällige Paritäten werden für keinen Schluss benötigt. Die Literatur zur Kehrwertsumme und zur Unterscheidung der Abstiegszeiten steht am Ende von Versuch B.
