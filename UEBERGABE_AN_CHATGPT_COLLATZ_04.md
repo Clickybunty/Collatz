@@ -236,3 +236,11 @@ Neben den fünf tabellierten Starts wurden 6171, 2047, 4095, 8191, 3071, 6143 un
 - [UEBERGABE_AN_CHATGPT_COLLATZ_04.md](UEBERGABE_AN_CHATGPT_COLLATZ_04.md) · diese unabhängige Prüfgrundlage.
 
 Branch `main`, Remote `origin`, sauberer Ausgangsstand [b3cceaf2727b5cf5c77e7ad6f9a76a748b9f8d2a](https://github.com/Clickybunty/Collatz/commit/b3cceaf2727b5cf5c77e7ad6f9a76a748b9f8d2a). Die Berichte A bis C, die Hauptartikel und PDFs blieben unverändert.
+
+### Verifizierter Git-Abschluss der Runde 04
+
+- Forschungscommit [`33b05fe98ab860aaad56807bc1b4ac2a70215b2c`](https://github.com/Clickybunty/Collatz/commit/33b05fe98ab860aaad56807bc1b4ac2a70215b2c) · [Änderungen gegenüber Runde 03](https://github.com/Clickybunty/Collatz/compare/b3cceaf2727b5cf5c77e7ad6f9a76a748b9f8d2a...33b05fe98ab860aaad56807bc1b4ac2a70215b2c).
+- **Push auf `origin/main` bestätigt.** Unmittelbar nach `git push origin main:main` meldeten `git rev-parse HEAD` und `git ls-remote origin refs/heads/main` dieselbe vollständige ID. Der Arbeitsbaum war sauber. Es gab keinen Force-Push.
+- `git diff --cached --check` und `python pruefe_operations_rhythmus.py` liefen erfolgreich. Die 16 Nachbarzertifikate und alle Tabellenwerte für die rationalen Maxima wurden zusätzlich anhand der umgekehrten Summationsformel nachgerechnet. Die fünf tabellierten Abstiege wurden durch einzelne Anwendungen von $C$ kontrolliert.
+
+Der Push-Nachweis wird nach der Verifikation in einem separaten Dokumentationscommit ergänzt. Dessen ID ist am Abschlussstand mit `git log -1 --format=%H -- UEBERGABE_AN_CHATGPT_COLLATZ_04.md` abrufbar. Die Zugehörigkeit des Forschungscommits zur veröffentlichten Historie lässt sich nach `git fetch origin main` durch `git merge-base --is-ancestor 33b05fe98ab860aaad56807bc1b4ac2a70215b2c FETCH_HEAD` bestätigen. Der erwartete Rückgabewert ist 0.
