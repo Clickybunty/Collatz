@@ -1,0 +1,426 @@
+% Standalone pdfLaTeX source. Run three times for links and contents.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage{microtype}
+\usepackage[a4paper,left=26mm,right=26mm,top=27mm,bottom=27mm,headheight=16pt,headsep=8mm,footskip=14mm]{geometry}
+\usepackage{xcolor,tikz}
+\definecolor{ink}{HTML}{152F40}
+\definecolor{sea}{HTML}{006964}
+\definecolor{gold}{HTML}{AA5227}
+\definecolor{rulegray}{HTML}{ADC4C4}
+\usepackage[unicode,colorlinks,linkcolor=ink,urlcolor=sea,citecolor=sea,
+ pdftitle={The Paradox of One -- Why the Collatz Conjecture Stumbles over the Question of Proof},pdfauthor={Stevan Menicanin},
+ pdfsubject={A Mathematical and Philosophical Inquiry into Uniqueness, Asymmetry and the Limits of Structural Proof},bookmarksnumbered=true]{hyperref}
+\urlstyle{same}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.46em plus .06em minus .04em}
+\setlength{\emergencystretch}{2em}
+\linespread{1.055}
+\raggedbottom
+\widowpenalty=10000 \clubpenalty=10000 \displaywidowpenalty=10000
+\setcounter{tocdepth}{1}
+\numberwithin{equation}{section}
+\renewcommand{\arraystretch}{1.2}
+\makeatletter
+\renewcommand\@pnumwidth{2.1em}
+\renewcommand\@tocrmarg{3.3em}
+\newcommand{\runningline}{\color{rulegray}\hrule height .55pt}
+\def\ps@paper{%
+  \def\@oddhead{\vbox{\hbox to\textwidth{\sffamily\small\bfseries\color{ink}The Paradox of One\hfil\color{sea} COLLATZ\enspace/\enspace EN}\vskip5pt\runningline}}%
+  \def\@oddfoot{\vbox{\runningline\vskip6pt\hbox to\textwidth{\sffamily\small\color{ink}Stevan Menicanin\hfill 13 December 2026\enspace\textperiodcentered\enspace v1.0\hspace{9mm}\color{sea}\bfseries\thepage}}}%
+  \let\@evenhead\@oddhead\let\@evenfoot\@oddfoot}
+\renewcommand\section{\@startsection{section}{1}{0pt}{-2.1ex plus -.4ex minus -.2ex}{.85ex}{\sffamily\bfseries\LARGE\color{ink}\raggedright}}
+\renewcommand\subsection{\@startsection{subsection}{2}{0pt}{-1.6ex plus -.25ex minus -.1ex}{.5ex}{\sffamily\bfseries\large\color{sea}\raggedright}}
+\renewcommand\@seccntformat[1]{\textcolor{gold}{\csname the#1\endcsname}\enspace}
+\makeatother
+\newcommand{\kicker}[1]{{\sffamily\bfseries\small\color{sea}\MakeUppercase{#1}}}
+\begin{document}
+\color{ink}
+\pagestyle{paper}
+\thispagestyle{empty}
+\pdfbookmark[0]{The Paradox of One}{title}
+\noindent\kicker{Collatz\quad / \quad Mathematics and Philosophy}\hfill\kicker{EN\enspace 1.0}\par\vspace{2mm}
+{\color{sea}\hrule height 1.2pt}
+\vspace*{15mm}
+{\sffamily\bfseries\fontsize{38}{44}\selectfont\raggedright The Paradox of One\par}
+\vspace{2mm}
+{\sffamily\fontsize{21}{26}\selectfont\color{sea}\raggedright Why the Collatz Conjecture Stumbles over the Question of Proof\par}
+\vspace{7mm}
+\begin{minipage}{.88\linewidth}\raggedright\large\itshape A Mathematical and Philosophical Inquiry into Uniqueness, Asymmetry and the Limits of Structural Proof\end{minipage}
+\vfill
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,>=stealth]
+  \tikzset{term/.style={circle,minimum size=18mm,inner sep=0pt,draw=sea,line width=1.2pt,
+     text=sea,font=\sffamily\bfseries\fontsize{24}{28}\selectfont}}
+  \node[term] (four) at (0,0) {4};
+  \node[term] (two) at (5.35,0) {2};
+  \node[term,fill=sea,text=white] (one) at (10.7,0) {1};
+  \draw[->,sea,line width=1.1pt,shorten <=4pt,shorten >=4pt] (four) -- node[above=3pt] {\large$\div\,2$} (two);
+  \draw[->,sea,line width=1.1pt,shorten <=4pt,shorten >=4pt] (two) -- node[above=3pt] {\large$\div\,2$} (one);
+  \draw[->,gold,line width=1.2pt,shorten <=4pt,shorten >=4pt] (one.south) .. controls (10.7,-4.8) and (0,-4.8) .. (four.south);
+  \node[text=gold,font=\Large] at (5.35,-2.4) {$3\cdot 1+1=4$};
+\end{tikzpicture}
+\end{center}
+\vfill
+{\sffamily\bfseries\LARGE Stevan Menicanin\par}
+\vspace{3mm}
+{\color{sea}\hrule height 1pt}
+\vspace{2mm}
+{\sffamily First edition \enspace\textperiodcentered\enspace 13 December 2026\hfill\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}}
+\clearpage
+\pdfbookmark[0]{Abstract}{abstract}
+\section*{Abstract}
+Could the difficulty of the Collatz conjecture lie less in the unique structure of the known cycle than in the requirements for accepting a proof? We trace the difference $4n-(3n+1)=n-1$ over an entire period. It establishes the uniqueness of the known cycle among all positive cycles averaging at least two halvings per odd step. Whether every positive integer cycle must attain this average is a further arithmetical question. The history of a refuted distance bound illuminates the relationship between explanation, proof and acceptance by the mathematical community. We claim no complete proof of the conjecture.
+
+\vspace{6mm}
+{\color{rulegray}\hrule}
+\vspace{4mm}
+\pdfbookmark[0]{\contentsname}{contents}
+\tableofcontents
+\vfill
+{\small\kicker{Project archive}\par
+\href{https://github.com/Clickybunty/Collatz}{github.com/Clickybunty/Collatz}\quad
+\href{https://github.com/Clickybunty/Collatz/tree/9813cf9a62eb6166a0e23a2b1dec8c3ed9df8f43}{Base revision 9813cf9}\par}
+\clearpage
+\section{Introduction: Is the Problem the Conjecture or Our Understanding of Proof?}\label{ch:1}
+
+Write down the three numbers 4, 2 and 1 in that order, and the first thing you see is a pair of halvings. The real surprise comes in the next step. Take the very number that admits no further decrease within the positive integers, triple it and add a single unit, and you obtain precisely the value from which the two halvings began. One plays two roles here. It is the value to which the sequence descends and the constant that brings it back up to four.
+
+Stevan Menicanin places this coincidence at the heart of his thesis.
+
+\begin{quotation}\color{sea}\large\itshape The real problem with the Collatz conjecture is not the lack of an explanation of its dynamics, but the question of why the structural uniqueness of the known cycle is not accepted as a complete proof.\end{quotation}
+
+In this line of reasoning, the smallest number occupies a special place. The product $3n$ grows in direct proportion to the input. The added unit retains its value at every scale. At one, it makes up the difference between three times the input and four times the input. Already at the next odd number, the result falls two units short. The further one goes, the greater the absolute shortfall. How could a sequence, through repeated application of the same rule, regain the capacity for exact return that every larger input lacks in this comparison?
+
+Alongside this mathematical intuition stands an objection to a particular line of argument. Anyone who dismisses the insight by pointing to the infinitely many numbers yet to be tested would have to explain why an algebraic property of these numbers should lose its validity by virtue of their sheer number. A general law holds even where no one ever performs a calculation. If the fixed unit already determines the only possible balance, any further demand to examine every conceivable trajectory would be superfluous.
+
+This is the strongest reading of the question of recognition. It deserves an examination that initially sets aside the form of presentation. We shall therefore translate the author's idea literally into a calculation. The shortfall from a factor of four at each step must remain visible over an entire closed trajectory. We can then decide whether the uniqueness of one already tells us everything we need to know about return.
+
+The title puts the point at issue in deliberately sharp terms. Whether a valid proof exists, whether anyone has examined it and what that examination concluded are three separate questions. The following inquiry concerns chiefly the first.
+
+\clearpage
+\section{The Mathematical Uniqueness of One}\label{ch:2}
+
+On the positive integers, let
+\begin{equation}
+C(n)=
+\begin{cases}
+n/2,& n\ \text{even},\\
+3n+1,& n\ \text{odd}.
+\end{cases}
+\end{equation}
+
+The conjecture states that for every $n\ge1$ there exists a time $t\ge0$ such that $C^t(n)=1$. To study cycles, it is convenient to pass from one odd number $x$ to the next. We write
+\begin{equation}
+U(x)=\frac{3x+1}{2^{a(x)}},\qquad a(x)=v_2(3x+1).
+\end{equation}
+
+Here $v_2(m)$ is the largest integer $a\ge0$ for which $2^a$ divides $m$. It counts exactly how many consecutive halvings occur. A cycle of $C$ must contain an odd number, since halving alone decreases every positive value. A cycle with exactly one odd number thus corresponds to a fixed point of $U$. \href{https://arxiv.org/pdf/1909.03562#page=4}{Tao, § 1.2, equation (1.1)} calls this function the \emph{Syracuse map}.
+
+At an odd step, $1/(3x+1)$ measures the fraction of the result contributed by the unit. The relative increase over the product is $1/(3x)$. Both functions are strictly decreasing because their positive denominators are strictly increasing. Only at $x=1$ do they attain $1/4=25\,\%$ and $1/3=33\frac13\,\%$, respectively. The equality of the factors can be expressed even more directly.
+\begin{equation}
+4x-(3x+1)=x-1.
+\end{equation}
+
+For all positive integers $x$, the right-hand side is nonnegative. It vanishes precisely at 1. This proves the uniqueness of return with two halvings. Could another number achieve return with a different number of halvings?
+\begin{equation}
+U(x)=x\quad\Longrightarrow\quad (2^a-3)x=1.
+\end{equation}
+
+Since $x$ is positive, the product of these two integers can equal 1 only if both factors equal 1. Thus $x=1$ and $2^a=4$. Conversely, $v_2(4)=2$. Up to the choice of starting point, the cycle $4\to2\to1\to4$ is therefore the only positive cycle with exactly one odd value.
+
+At this point, the author's explanation itself forms part of a complete proof. A single equation settles the question for \emph{all} possible numbers of halvings. Neither the infinity of the positive integers nor the brevity of the argument diminishes the force of this conclusion.
+
+\clearpage
+\begingroup\linespread{1.00}\selectfont\setlength{\parskip}{.26em}\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\section{The +1 as a Fixed Additive Constant}\label{ch:3}
+
+One remains one. This simple observation has two mathematically distinct consequences. As far as magnitude is concerned, the difference between $3x+1$ and $3x$ matters less and less in relative terms. For divisibility, the very same difference can have an ever greater effect as $x$ grows.
+
+For $r\ge1$, consider the odd integer
+\begin{equation}
+x_r=1+4+\cdots+4^{r-1}=\frac{4^r-1}{3}.
+\end{equation}
+
+Three times this number lies exactly one unit below $4^r$. The addition turns the odd number $3x_r$ into a number with exactly $2r$ factors of two. It takes $2r$ halvings to reach one. As the fraction $4^{-r}$ tends to zero, the number of halvings grows beyond every fixed bound.
+
+This gives precise meaning to the claim that the unit never disappears. When estimating magnitude, we can specify the relative error incurred by replacing $3x+1$ with $3x$. If we make the same substitution before computing $v_2$, we always obtain zero for odd $x$ and thereby lose the entire sequence of subsequent halvings. The quality of the approximation depends on the question we ask of the expression.
+
+The direction of time also deserves attention. The decrease in the fraction when we compare successively larger inputs tells us nothing about the order in which the inputs occur. Under $U$, a short stretch of the orbit leads from 3 through 5 to 1. The fraction of the result contributed by the unit falls from $1/10$ to $1/16$ and then rises to $1/4$. The numerical order of the values differs from the order in which the orbit visits them.
+
+\section{Scaling, Parity and Lost Symmetry}\label{ch:4}
+
+Multiplying every value in the known cycle by 25 gives the candidates 100, 50 and 25. The first two transitions work. The third leads to 76. Where exactly did the symmetry break down?
+
+Writing $F(x)=3x+1$, we have, for every positive integer scale factor $c$,
+\begin{equation}
+F(cx)-cF(x)=1-c.
+\end{equation}
+
+The linear terms cancel. To reproduce the scaled orbit, we would also have had to multiply the added unit by $c$. For $c=25$, the shortfall is 24. When $c$ and $x$ are both odd, both evaluations of $F$ are admissible odd steps. When $c$ is even, the choice of branch itself changes because $cx$ is even.
+
+Even with an odd scale factor, the subsequent course of the orbit can change immediately. From $1$ we obtain $4$, followed by two halvings. From $3$ we obtain $10$, followed by just one. In general, for $a\ge1$,
+\begin{equation}
+a(x)=a\quad\Longleftrightarrow\quad
+3x+1\equiv 2^a\pmod{2^{a+1}}.
+\end{equation}
+
+For each exponent, this condition determines exactly one residue class for $x$, since 3 is invertible modulo a power of two. Scaling can preserve the parity of the input while altering this finer condition.
+
+Here we encounter a first limit to the scope of the symmetry argument. It shows why scaling the known closed trajectory cannot produce a further one. To cover every trajectory in this way, we would need a reason why every closed trajectory must arise from such a scaling. The possible changes in residue class give us reason to examine precisely that assumption.
+
+\clearpage
+\endgroup
+\section{The Paradox: A Unique Ratio and the Search for Another}\label{ch:5}
+
+\begin{quotation}\color{sea}\large\itshape If the known ratio is unique, why does its uniqueness fail to rule out every other ratio as the basis of a closed Collatz structure?\end{quotation}
+
+The question contains an implicit conception of balance. In the cycle of one, the odd step exactly offsets the two halvings. If we take this process to be the elementary form of \emph{every} return, a longer period appears to be a mere succession of such balances. That would settle the matter. One would be the only possible building block.
+
+We can test whether the dynamics require such a decomposition by examining their own equations. Let $x_{i+1}=U(x_i)$ for $0\le i<k$, let $a_i=a(x_i)$ and let $A=\sum_{i=0}^{k-1}a_i$. Cancelling the intermediate terms in the product of the individual ratios gives
+\begin{equation}
+\frac{x_k}{x_0}
+=\prod_{i=0}^{k-1}\frac{3+1/x_i}{2^{a_i}}.
+\end{equation}
+
+Return requires this expression to equal 1. For $x_i>1$, the individual ratio is greater than 1 when $a_i=1$ and less than 1 when $a_i\ge2$. The integer transitions $3\to5\to1$ already illustrate this. The rule permits both directions within the same trajectory.
+
+There is, however, a class for which the uniqueness argument is fully conclusive. \textbf{Every cycle of positive integers with an average of at least two halvings per odd step is the known cycle.} Indeed, at return we have
+\begin{equation}
+2^A=\prod_{i=0}^{k-1}(3+1/x_i)\le4^k.
+\end{equation}
+
+When $A\ge2k$, equality must hold. A single factor below 4 would strictly reduce the product. Hence every $x_i=1$. Here the overall condition forces the individual ratio to recur at every step.
+
+Any other period would have to satisfy $3^k<2^A<4^k$. In that case the upper bound $4^k$ sets the target too high. The decisive question now is whether an integer cycle can get by with fewer than two halvings on average.
+
+\pagebreak[2]
+\subsection*{A Closed Trajectory That Reveals the Limit}
+
+The sequence studied in the project extends the very same halving rule to fractions with odd denominators. Parity is determined by the numerator in lowest terms. This gives
+\begin{equation}
+\frac{19}{5}\ \xrightarrow{\,a=1\,}\ \frac{31}{5}\
+\xrightarrow{\,a=1\,}\ \frac{49}{5}\
+\xrightarrow{\,a=3\,}\ \frac{19}{5}.
+\end{equation}
+
+The three values immediately after tripling and adding one are $62/5$, $98/5$ and $152/5$. Their numerators determine the indicated numbers of halvings. All inputs are greater than 1, and
+\begin{equation}
+\frac{62}{19}\cdot\frac{98}{31}\cdot\frac{152}{49}=32=2^5<4^3.
+\end{equation}
+
+\newpage
+This test isolates the role of the number domain. The fixed addition, the strict inequality relative to a factor of four and the exact numbers of halvings all remain intact. The requirement that inputs be integers falls away. This change alone allows us to exhibit a different balance. \href{https://people.math.ethz.ch/~halorenz/publications/pdf/collatz.pdf}{Halbeisen and Hungerbühler, §§ 1–2, Lemmas 1–2} discuss the rational variant and its affine equations.
+
+For the original question, a simple no would be just as premature as a yes. \textbf{Whether every cycle of positive integers must contain one is precisely the proposition about cycles that calls for proof.} Once a cycle contains one, it can never leave one under $U$. To assume that the individual ratio is necessary would therefore be to assume the conclusion. The rational example explains why considerations of magnitude alone cannot establish that necessity.
+
+\section{The Natural Bound and Its Refutation}\label{ch:6}
+
+\subsection*{The Documented Course of the Research}
+
+The number one already figures in the earliest history of the project. In the \href{https://github.com/Clickybunty/Collatz/blob/cdd8c425a842adf273bb06ae5950e4956ac91315/27JanuarCollatzSchrankeDe.TeX#L63-L91}{version of 29 January 2025, lines 63–91}, Menicanin identifies the asymmetry, the decreasing relative magnitude of the added term and its enduring significance for divisibility. At that stage he already credits the asymmetry with excluding further cycles. The subsequent search for a natural bound gave this conviction a measurable form.
+
+For a starting value $n$, consider the minimum distance from the orbit to twice the starting value and the result of normalising this distance by the starting value,
+\begin{equation}
+d(n)=\min_{t\ge0}|C^t(n)-2n|,\qquad g(n)=\frac{d(n)}{n}.
+\end{equation}
+
+Why twice the starting value? The only possible predecessor of an odd $n$ under $C$ is $2n$. The other branch always produces an even number. Conversely, a visit to $2n$ leads immediately to $n$. For every odd starting value, the choice of target therefore captures exact periodicity.
+\begin{equation}
+d(n)=0\quad\Longleftrightarrow\quad
+\text{there exists }t>0\text{ such that }C^t(n)=n
+\qquad(n\ \text{odd}).
+\end{equation}
+
+The minimum exists even without a prior proof of boundedness, since the nonempty set of absolute distances consists of nonnegative integers. In this precise form, the idea of using distance remains useful for the study of cycles.
+
+\href{https://github.com/Clickybunty/Collatz/blob/ab09225dc8529a09e8ad669812952dc0d28cef92/27JanuarCollatzSchrankeDe.TeX#L85-L129}{Version 3.0 of 11 February, lines 85–129} still states a bound relative to $2n$. The \href{https://github.com/Clickybunty/Collatz/blob/6c470fda48f860fbd48ab7459feefb5e7aca7ad7/27JanuarCollatzSchrankeDe.TeX#L549-L565}{correction in version 3.1, lines 549–565} takes $0.00418$ relative to $n$. The \href{https://github.com/Clickybunty/Collatz/blob/9813cf9a62eb6166a0e23a2b1dec8c3ed9df8f43/27JanuarCollatzSchrankeDe.TeX#L329-L378}{table of measurements, lines 329–378} explicitly lists seven smaller values as exclusions. The claim that the remaining pattern holds concerns large numbers in particular.
+
+On 13 February, the \href{https://github.com/Clickybunty/Collatz/blob/2a927f86d65ef34af45621988844f0f09e5bfec9/README.md#L8-L14}{first reassessment} notes possible rounding and methodological errors. \href{https://github.com/Clickybunty/Collatz/blob/29a6af241a3598972f9163a3098bf85fe3d7f8bf/README.md#L7-L12}{A further revision that same day} declares the universal bound refuted. The \href{https://github.com/Clickybunty/Collatz/blob/5ee6b6884f77d0a63987547cbe5da3fa9431df67/README.md#L112-L128}{commit of 14 February} records the large starting value $N$ and the rate $g(N)\approx0.00204343364695592555$. The early note mentions 145 digits, whereas the value subsequently printed has 146. The calculation uses the number actually published.
+
+\newpage
+This very orbit explains why the initial finding could be so persuasive. After 136 steps it stands at approximately $2.004180628\,N$. The earlier figure is recognisable. Only after 790 steps does it stand at approximately $1.997956566\,N$, closer to twice the starting value, this time from below. The next step halves this value. Finally, the orbit reaches one after 3,604 steps. \textbf{A single orbit displays the original pattern, falls below the conjectured bound and satisfies the Collatz conjecture for its starting value.}
+
+The \href{https://github.com/Clickybunty/Collatz/blob/9813cf9a62eb6166a0e23a2b1dec8c3ed9df8f43/PRUEFBERICHT_PLUS_EINS.md#L186-L234}{exact recalculation} explains the clustering. For 29,788 of the 29,806 recorded starting values, the closest approach occurs after 53 odd steps and 83 halvings. The linear factor $3^{53}/2^{83}$ is approximately $2.004180628$. The contributions from the additions come on top of that. The filtered sample documents a frequently recurring combination of step counts. Its frequency in the file gives no measure of its frequency among all positive integers. The calculation can be reproduced with \href{https://github.com/Clickybunty/Collatz/blob/9813cf9a62eb6166a0e23a2b1dec8c3ed9df8f43/pruefe_plus_eins.py#L44-L108}{the existing verification program, lines 44–108} by running \texttt{python pruefe\_plus\_eins.py}.
+
+\subsection*{What the Refutation Changes}
+
+A single measurement settles the claim that the bound holds at the starting value in question. It leaves open whether the bound might hold beyond some higher threshold. The \href{https://github.com/Clickybunty/Collatz/blob/9813cf9a62eb6166a0e23a2b1dec8c3ed9df8f43/PRUEFBERICHT_PLUS_EINS.md#L236-L304}{verification report, § 6} goes further. It constructs arbitrarily large odd starting values $n$ divisible by 3 for which $U^k(n)/n$, with varying $k$, comes arbitrarily close to 1 from below. The predecessor of $U^k(n)$ is twice that value. Accordingly, $g(n)$ becomes arbitrarily small. Yet after the first step, the orbit leaves the multiples of 3 for good. We can therefore rule out exact return to these starting values.
+
+Here lies the decisive shift in the question. To rule out further cycles, it suffices to establish $g(n)>0$ for every odd $n>1$. The proposed bound required \textbf{one and the same} positive number to serve as a minimum distance for all sufficiently large such $n$. The limit inferior of zero refutes this stronger requirement. Even within a single example, how close an orbit can come and whether it hits the target follow from different properties. The proximity follows from the magnitudes of two powers, the failure to hit the target from a residue class.
+
+This account of the research is a retrospective interpretation. Historically, the asymmetry was present from the outset. What shifts is the task it is expected to perform. The hope now is that it will explain why exact equality is impossible even where the relative distance becomes arbitrarily small.
+
+\section{Infinity as a Mathematical Concept and a Philosophical Objection}\label{ch:7}
+
+There is a sound point at the heart of Menicanin's objection to appeals to infinity. The fact that we have yet to exclude a possibility gives us no instance in which it is realised. Anyone claiming that a divergent or otherwise exceptional orbit exists owes us a proof. What obligation, then, remains for someone who wishes to prove the conjecture?
+
+It helps to distinguish six statements.
+
+\begin{enumerate}
+\item \textbf{The domain is infinite.} No finite list contains all positive integers.
+\newpage
+\item \textbf{There are arbitrarily large finite starting values.} For any given bound $H$, one may take, for example, the number $H+1$ when $H\ge1$ is an integer. This is a statement about the choice of starting value. For subsets of the natural numbers, infinity and unboundedness are closely related because every bounded initial segment is finite.
+\item \textbf{There are arbitrarily long finite stretches of growth.} This can be proved explicitly for the odd terms of the sequence. Under $C$ itself, every increase is immediately followed by a halving.
+\item \textbf{A single orbit is unbounded.} This would mean that there exists a fixed $n$ for which, given any bound $H$, there is a time $t$ such that $C^t(n)>H$. Whether such an $n$ exists remains open here.
+\item \textbf{A further cycle exists.} A finite list of its values would suffice to verify it by direct calculation. Every such cycle is bounded.
+\item \textbf{A proposition is unprovable in an axiomatic system.} This is a claim about possible derivations, for instance in Peano arithmetic. To establish independence, one would also have to show that the negation is unprovable in that system. Neither conclusion follows from the size of the domain.
+
+\end{enumerate}
+The third statement merits a proof precisely because it sounds so much like the fourth. For any length $L\ge1$, choose $x_0=2^{L+1}-1$. Then
+\begin{equation}
+x_j=U^j(x_0)=3^j2^{L+1-j}-1\qquad(0\le j\le L).
+\end{equation}
+
+For $j<L$, the value $(3x_j+1)/2=3^{j+1}2^{L-j}-1$ is odd and greater than $x_j$. This proves the formula by induction and gives $L$ consecutive increases. No single positive starting value can sustain this particular pattern of exactly one halving per step indefinitely. For then $x_0+1$ would, for every length $L$, have to be divisible by $2^{L+1}$, as follows from $x_L+1=3^L(x_0+1)/2^L$ and the fact that $x_L+1$ is even. No fixed positive value can meet that condition. The question remains open for unbounded growth \emph{interspersed with decreases}.
+
+At this point we can determine the burden of proof without speculation. A bounded orbit has only finitely many possible values. The same value must occur at two different times. Since $C$ is deterministic, all subsequent values then agree in turn. The orbit becomes periodic. Conversely, every eventually periodic orbit has a finite initial segment and a finite cycle and is therefore bounded. An orbit that never reaches 1 would consequently have exactly two possibilities. It would eventually enter another cycle or it would be unbounded.
+
+This division into cases asserts the existence of neither case. It spells out what the negation of the universal statement would mean. A proof of the conjecture may dispose of both possibilities with a single idea. No one need work through infinitely many cases individually.
+
+Even a strong result for very many starting values has a different logical scope. In \href{https://arxiv.org/pdf/1909.03562#page=3}{Theorem 1.3, p. 3}, Tao shows that for every function $f$ tending to infinity, almost all starting values $N$ in the sense of logarithmic density have an orbit minimum below $f(N)$. The theorem allows an exceptional set of logarithmic density zero. The concept of density alone cannot decide whether, for a particular choice of $f$, that set contains any relevant individual exceptions. The distinction between a statement about almost all and a statement about all lies in the quantifier.
+
+\clearpage
+\section{Explanation, Proof and Scientific Recognition}\label{ch:8}
+
+\subsection*{Which Proposition Does the Number One Explain?}
+
+The question of whether we understand the Collatz dynamics sounds less ambiguous than it is. Why does the path from 4 through 2 and 1 close? Why does every scaled copy fail? Why should every starting value eventually lead to this path? The fixed unit offers a common answer to the first two questions. The third reveals how readily an understanding of a mechanism can become a conviction that we have grasped the full extent of its operation.
+
+The strongest objection to a narrow conception of proof is therefore that a mathematical insight may lose something in the writing. An experienced reader often supplies, without comment, the reason why a geometric symmetry, an invariant or an inequality covers every case. A ban on supplying any such step would leave no place in mathematics for the reader's ability to follow an argument. Even a very short proof may expect its readers to think along with the author.
+
+Where, then, does a permissible omission end and a substantive gap begin? We can try to supply the missing step ourselves. In Chapter~\ref{ch:5} this works for the case $A\ge2k$. The explanation is complete once we observe that a product of positive factors can attain the product of their upper bounds only if every factor attains its own bound. For arbitrary $A$, the reader would also have to explain why every closed integer trajectory must attain this maximum. As Chapter~\ref{ch:9} shows, doing so would already settle the entire question of further cycles. Leaving this step to the reader would mean handing over the main work of the proof.
+
+\subsection*{Three Perspectives on Mathematical Practice}
+
+In \href{https://doi.org/10.1007/BF01809605}{\emph{Some Pedagogical Aspects of Proof} (1990), pp. 6–7}, Gila Hanna distinguishes between proofs that establish a proposition and those that also make clear why it holds. Both meet the standard of validity. Applied to Menicanin's argument, this distinction brings out the particular merit of the equation $4x-(3x+1)=x-1$. It explains why a factor of exactly four occurs only once. An explanation can convey more understanding than a bare statement of the result. Each further mathematical inference, however, requires adequate grounds of its own.
+
+In \href{https://doi.org/10.1093/bjps/XIV.53.1}{\emph{Proofs and Refutations (I)} (1963), § 3}, Imre Lakatos introduces a distinction that precisely captures the finding for the large number. A counterexample may refute an auxiliary lemma even as the main conjecture holds in that very instance. His term \emph{local counterexample} refers to the location of the error within an argument. The word \emph{local} thus has a different sense here from the one we use in speaking of a single Collatz step. What we learn from the refutation is how much stronger a uniform lower bound on distance is than the requirement that each individual orbit miss its target.
+
+In \href{https://arxiv.org/pdf/math/9404236#page=8}{\emph{On Proof and Progress in Mathematics} (1994), § 4, pp. 8–9 of the manuscript}, William P. Thurston examines how mathematical communities assess the reliability of arguments. Understanding an argument, communicating it and critically retracing its steps are all part of this practice. Thurston also explicitly upholds the requirement of careful scrutiny. On this view, an author is entitled to a substantive response, and that sets a demanding standard. Critics should be able to identify \emph{which} inference they dispute and \emph{why} it requires a substantive argument. Merely invoking the reputation of a problem or the absence of agreement among others falls short of that standard.
+
+\subsection*{Truth, Conviction and the Burden of Proof}
+
+Mathematical truth here means that a proposition holds in the ordinary positive integers. A proof establishes it from stated premises by inferences open to scrutiny. A formal derivation makes these steps explicit in the language and according to the rules of a particular system. A published mathematical argument can communicate the necessary inferences in ordinary language and formulae without spelling out a formal derivation in full.
+
+A necessary condition must hold whenever the proposition in question holds. A sufficient condition guarantees the proposition. Reaching one suffices for entry into the known cycle. The disputed direction is whether a visit to one is necessary for \emph{every} positive cycle. Philosophical conviction can offer good reasons to look for precisely this necessity. Scientific recognition, in turn, is a human judgement about an argument that has been presented. It may be delayed, mistaken or subsequently revised while the numbers under study remain the same.
+
+An objection to the conventions of recognition would carry weight if a complete, verifiable derivation were available, the disputed inference had been reconstructed from it, and rejection still rested, for example, on an unfamiliar mode of presentation. Assessing such a claim would require comparing the version submitted with the actual reasons for rejection. The project records examined here document an argument, its revision and a mathematical cross-check. They provide no evidence of such a rejection by a community of specialists.
+
+\section{The Strongest Provable Form of the Thesis}\label{ch:9}
+
+\subsection*{The Shortfall over an Entire Period}
+
+We can develop the central idea further without neglecting a single shortfall $x_i-1$. Let $k\ge1$, $S_0=0$, $S_j=\sum_{i=0}^{j-1}a_i$ and $A=S_k$. Multiply each odd value by the power of two divided out up to that point and write $Y_i=2^{S_i}x_i$. We can now place the two readings of the same step side by side.
+\begin{equation}
+Y_{i+1}=3Y_i+2^{S_i}
+=4Y_i-2^{S_i}(x_i-1).
+\end{equation}
+
+The second representation tracks exactly how much the result falls short of four times the input. Each subsequent application multiplies every earlier shortfall by a further factor of four. After $k$ steps, with $x_k=x_0$, we obtain
+\begin{equation}
+\boxed{(4^k-2^A)x_0
+=\sum_{i=0}^{k-1}4^{k-1-i}2^{S_i}(x_i-1).}
+\end{equation}
+
+\textbf{Proved.} Every individual shortfall retains its effect. All the weights are positive. No later step can cancel an earlier shortfall in this sum. This confirms an essential part of the author's intuition for arbitrarily many steps.
+
+Why does this still fall short of a proof? A return requires the left-hand side to vanish only when $A=2k$. With fewer halvings, the left-hand side is itself a positive difference. The balance that another cycle would have to achieve would thus consist in the total shortfall relative to $4^k$ exactly matching the reduction in the number of halvings required. The author's conjecture now takes a form that we can test.
+
+\newpage
+\textbf{Open additional claim.} Every positive integer cycle has an average of at least two halvings per odd step.
+
+\textbf{Conditional conclusion.} Under this assumption the left-hand side is nonpositive and the right-hand side nonnegative. Both vanish, and every $x_i$ equals 1. Conversely, if the known orbit were the only orbit with periodic return, we would always have $A=2k$. The additional claim is therefore equivalent to the exclusion of all further positive cycles. It identifies the entire missing step. To use it as an independent justification would be circular.
+
+\subsection*{What Integrality Would Have to Establish}
+
+The first representation of the recurrence tracks the units added. At index $j$ we introduce the quantity $2^{S_j}$, which is tripled a further $k-1-j$ times. Thus every return satisfies
+\begin{equation}
+D x_0=B,\qquad
+D=2^A-3^k,\qquad
+B=\sum_{j=0}^{k-1}3^{k-1-j}2^{S_j}.
+\end{equation}
+
+The strict positivity of $B$ forces $D>0$. The lack of homogeneity has a strong consequence for any fixed sequence of halving counts. The affine map $x\mapsto(3^kx+B)/2^A$ has at most one fixed point because $2^A\ne3^k$. This rules out a family of proportionally scaled solutions for the same pattern. We thus have uniqueness \textbf{for each prescribed pattern}. How many patterns admit an integer solution remains undecided.
+
+For $D>0$, the condition $D\mid B$ is even sufficient. Let $B_i$ be the sum for the cyclic shift of the exponent sequence beginning at $a_i$, with $B_k=B_0=B$. Each $B_i$ is odd because its first summand alone is odd. Shifting the sum yields
+\begin{equation}
+3B_i+D=2^{a_i}B_{i+1}.
+\end{equation}
+
+The term $-3^k$ in $D$ cancels the first summand of $3B_i$. The term $2^A$ supplies the new final summand once we factor out $2^{a_i}$. Since $D$ is odd, $D\mid B_i$ implies $D\mid B_{i+1}$. The quotients $B_i/D$ are then positive odd integers and satisfy the step equations with precisely the required halving counts. The necessity of divisibility already follows from $Dx_0=B$.
+
+The open lemma can thus be stated for every length $k\ge1$ and every sequence of positive integer exponents with $D>0$ as follows.
+\begin{equation}
+D\mid B\quad\Longrightarrow\quad a_0=a_1=\cdots=a_{k-1}=2.
+\end{equation}
+
+Three arrangements of the same four ones and two threes illustrate the subtlety of the divisibility question. In each case $k=6$, $A=10$ and $D=295=5\cdot59$.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}\toprule
+Halving counts in order & $B$ & $\gcd(B,D)$ & Reduced starting value $B/D$ \\
+\midrule
+$(1,1,1,1,3,3)$ & 761 & 1 & $761/295$ \\
+$(1,1,1,3,1,3)$ & 905 & 5 & $181/59$ \\
+$(1,1,3,1,1,3)$ & 1121 & 59 & $19/5$ \\
+
+\bottomrule\end{tabular}
+\end{center}
+\newpage
+In the second arrangement the factor 5 cancels, in the third the factor 59. The last row runs through the rational period of Chapter~\ref{ch:5} twice. All three candidates close over the rationals, and none is an integer. The different cancellations show what information is lost when we restrict attention to averages. In every row the additions are positive and the rule is the same. Which common divisors arise depends on the order.
+
+The \href{https://github.com/Clickybunty/Collatz/blob/9813cf9a62eb6166a0e23a2b1dec8c3ed9df8f43/PRUEFBERICHT_PLUS_EINS.md#L256-L273}{verification report, § 6, Step 2} documents a first general result. With $k-1$ ones and a final exponent $A-k+1$, we have $B=3^k-2^k$. For $k\equiv3$ and $A\equiv1$ modulo 4, $D$ is divisible by 5 while $B$ leaves remainder 4. This excludes the entire family. A corresponding argument for all other arrangements is still lacking.
+
+\subsection*{A Single Proof Could Settle Both Global Questions}
+
+The two open possibilities for orbit behaviour impose no obligation to give two separate proofs. For every odd $x_0>1$, it would suffice to find a finite segment for which
+\begin{equation}
+\sum_{i=0}^{k-1}\left(a_i-\log_2(3+1/x_i)\right)>0
+\end{equation}
+
+holds. By the product equation the sum is exactly $\log_2(x_0/x_k)$. Its positivity therefore means $x_k<x_0$. Every even number greater than 1 decreases immediately. Strong induction on the starting value would then bring every orbit to one. Conversely, every orbit reaching one from an odd starting value greater than 1 supplies such a segment.
+
+The philosophical demand for a unified explanation now takes concrete mathematical form. We seek a reason why the residue classes actually encountered by each orbit eventually force enough halvings. The formula specifies the goal exactly. It does not yet guarantee a time at which the goal is reached.
+
+\clearpage
+\section{Conclusion: What Does the Number One Explain, and What Remains to Be Shown?}\label{ch:10}
+
+\subsection*{A. Mathematical Assessment}
+
+One is the only positive integer at which the odd step achieves a factor of four. It yields the only cycle with exactly one odd value and the only cycle with an average of at least two halvings per odd step. The difference $x-1$ can be tracked without loss over any finite sequence of steps. It is precisely this complete calculation that reveals which term remains when the number of halvings changes.
+
+To exclude all further cycles, one would have to prove that this term always vanishes upon return in the positive integers. Equivalently, one could show that $D$ divides the weighted sum $B$ only when every exponent equals two, provided $D>0$. The full conjecture also requires dealing with the possibility of unbounded orbits. The descent statement formulated in Chapter~\ref{ch:9} would settle both questions.
+
+\subsection*{B. Mathematical and Philosophical Assessment}
+
+The author's question touches on a delicate point in mathematical communication. Anyone who considers an explanation inadequate should be able to say where its explanatory power ends. Here we can identify that point. The identity $3\cdot1+1=4$ fully answers the question of why the path through one closes. To explain why every closed path would have to pass through one requires a theorem covering all possible halving patterns.
+
+The phrase \textbf{“an unrecognised proof”} would suggest that validity has already been established and recognition is still pending. On the evidence before us, \textbf{“a proposed proof judged incomplete”} describes the situation more accurately. This assessment leaves the philosophical challenge intact. It obliges critics to give a substantive reason for their judgement and proponents to determine the scope of their explanation.
+
+The number one explains why the greatest possible ratio closes the known cycle. The paradox dissolves once we ask why a cycle should require the greatest possible ratio in the first place. A question about recognition has become a precise question for arithmetic.
+\clearpage
+\phantomsection
+\addcontentsline{toc}{section}{References and Project Sources}
+\section*{References and Project Sources}
+\raggedright
+\noindent\hangindent=2.2em\hangafter=1\makebox[2.2em][l]{\textsf{\textcolor{gold}{[1]}}}Lorenz Halbeisen and Norbert Hungerbühler (1997). \href{https://www.math.ch/norbert.hungerbuehler/publications/Optimal_bounds_for_the_length_of_rational_Collatz_cycles.pdf}{Optimal bounds for the length of rational Collatz cycles}. \emph{Acta Arithmetica} 78 (3), especially pp. 227–229, Lemmas 1–2. Their odd branch includes one halving. A block with $a_i$ halvings takes $a_i$ steps in their notation, one step of $U$ or $a_i+1$ steps of $C$ here.\par
+\medskip
+\noindent\hangindent=2.2em\hangafter=1\makebox[2.2em][l]{\textsf{\textcolor{gold}{[2]}}}Gila Hanna (1990). \href{https://doi.org/10.1007/BF01809605}{Some Pedagogical Aspects of Proof}. \emph{Interchange} 21 (1), pp. 6–13.\par
+\medskip
+\noindent\hangindent=2.2em\hangafter=1\makebox[2.2em][l]{\textsf{\textcolor{gold}{[3]}}}Imre Lakatos (1963). \href{https://doi.org/10.1093/bjps/XIV.53.1}{Proofs and Refutations (I)}. \emph{The British Journal for the Philosophy of Science} 14 (53), pp. 1–25, especially § 3.\par
+\medskip
+\noindent\hangindent=2.2em\hangafter=1\makebox[2.2em][l]{\textsf{\textcolor{gold}{[4]}}}Terence Tao (2019). \href{https://arxiv.org/abs/1909.03562}{Almost all orbits of the Collatz map attain almost bounded values}. arXiv:1909.03562, Theorem 1.3 and § 1.2.\par
+\medskip
+\noindent\hangindent=2.2em\hangafter=1\makebox[2.2em][l]{\textsf{\textcolor{gold}{[5]}}}William P. Thurston (1994). \href{https://arxiv.org/abs/math/9404236}{On Proof and Progress in Mathematics}. arXiv:math/9404236, especially § 4.\par
+\medskip
+\noindent\hangindent=2.2em\hangafter=1\makebox[2.2em][l]{\textsf{\textcolor{gold}{[6]}}}Stevan Menicanin. \href{https://github.com/Clickybunty/Collatz/blob/9813cf9a62eb6166a0e23a2b1dec8c3ed9df8f43/27JanuarCollatzSchrankeDe.pdf}{Collatz-Vermutung – Mathematische Struktur und universelle Konvergenz}. Historical version 3.1, February 2025. This paper examines the earlier claim of proof. The revisions linked in Chapter~\ref{ch:6} document the development since the \href{https://github.com/Clickybunty/Collatz/tree/cdd8c425a842adf273bb06ae5950e4956ac91315}{first version}.\par
+\medskip
+\noindent\hangindent=2.2em\hangafter=1\makebox[2.2em][l]{\textsf{\textcolor{gold}{[7]}}}\emph{Collatz} project archive. \href{https://github.com/Clickybunty/Collatz/blob/9813cf9a62eb6166a0e23a2b1dec8c3ed9df8f43/PRUEFBERICHT_PLUS_EINS.md}{Was das +1 über positive Collatz-Zyklen verrät}, \href{https://github.com/Clickybunty/Collatz/blob/9813cf9a62eb6166a0e23a2b1dec8c3ed9df8f43/pruefe_plus_eins.py}{verification program} and \href{https://github.com/Clickybunty/Collatz/blob/9813cf9a62eb6166a0e23a2b1dec8c3ed9df8f43/filtered_collatz_results.csv}{filtered data}, revision \href{https://github.com/Clickybunty/Collatz/tree/9813cf9a62eb6166a0e23a2b1dec8c3ed9df8f43}{9813cf9}.\par
+\medskip
+
+\end{document}

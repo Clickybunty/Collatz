@@ -1,179 +1,154 @@
-# 📘 The Collatz Bound – Analysis of Central Dynamics and Convergence
+# The Paradox of One | Das Paradoxon der Eins
 
-_A mathematical paper on the Collatz Conjecture by Stevan Menicanin_
+*Mathematical and Philosophical Investigation of the Collatz Conjecture*
 
-[🔗 Deutsche Version unten](#-die-collatz-schranke--untersuchung-der-zentralen-dynamik-und-konvergenz)
+**Stevan Menicanin** · Version 1.0 · 13 December 2026 / 13. Dezember 2026
 
-# Current Status of the Investigation (February 13, 2025)
+**[English PDF](The_Paradox_of_One_EN.pdf)** · [LaTeX source](The_Paradox_of_One_EN.tex)
 
-## The Problem:
-The old bound assumed that d(n) could not fall below 0.00418.
-**However, due to a strong dominance of n/2-steps, d(n) drops to 0.002.**
-**This contradicts the old theory** and proves that the initial bound is **not universally valid**.
+**[Deutsches PDF](Das_Paradoxon_der_Eins_DE.pdf)** · [LaTeX-Quelle](Das_Paradoxon_der_Eins_DE.tex) · [Online lesen](DAS_PARADOXON_DER_EINS.md)
 
-n  = 
+**The Collatz conjecture remains open.** This paper claims no complete proof.
+
+**Die Collatz-Vermutung bleibt offen.** Die Arbeit beansprucht keinen vollständigen Beweis.
+
+## Why +1 matters | Warum das +1 zählt
+
+> **4 → 2 → 1 → 4**<br>
+> 3 · 1 + 1 = 4<br>
+> 4n − (3n + 1) = n − 1
+
+**English** · Start with any positive integer. Halve it if it is even,
+or triple it and add one if it is odd. Will you always reach 1?
+
+Only at 1 does the extra unit bring the result to exactly four times the input.
+It accounts for **25%** of the result and increases the product by **33⅓%**.
+Both percentages shrink as the input grows. Even a tiny relative change can
+determine how many times the result can be halved.
+
+**Deutsch** · Beginne mit einer positiven ganzen Zahl. Ist sie gerade, halbiere
+sie. Ist sie ungerade, verdreifache sie und addiere eins. Erreichst du immer die 1?
+
+Nur bei 1 ergänzt die Einheit das Dreifache zum Vierfachen.
+Sie macht **25 %** des Ergebnisses aus und erhöht das Produkt um **33⅓ %**.
+Beide Anteile sinken mit wachsender Eingabe. Selbst eine relativ winzige
+Änderung kann bestimmen, wie oft sich das Ergebnis halbieren lässt.
+
+## Results and thesis | Ergebnisse und These
+
+**Proved** · Only the known cycle contains a single odd value. It is also the only positive integer cycle averaging at least two halvings per odd step.<br>
+**Bewiesen** · Nur der bekannte Zyklus hat genau einen ungeraden Wert. Er ist auch der einzige positive ganzzahlige Zyklus mit durchschnittlich mindestens zwei Halbierungen je ungeradem Schritt.
+
+**Open** · Could a cycle close with fewer halvings on average? Can an orbit be unbounded?<br>
+**Offen** · Kann sich ein Zyklus mit weniger Halbierungen im Mittel schließen?
+Kann eine Bahn unbeschränkt sein?
+
+**Philosophical thesis** · Menicanin sees the special role of 1 as the key
+to the conjecture. When does such a structural explanation count as a proof?
+
+**Philosophische These** · Menicanin sieht in der Sonderstellung der Eins
+den Schlüssel zur Vermutung. Wann gilt eine solche strukturelle Erklärung
+als Beweis?
+
+## Evidence and history | Nachweise und Geschichte
+
+[Technical report · Prüfbericht](PRUEFBERICHT_PLUS_EINS.md)
+· [Python](pruefe_plus_eins.py)
+· [Data · Daten (CSV)](filtered_collatz_results.csv)
+
+The [first paper][first] appeared on 29 January 2025. Version 3.1 of
+12 February 2025 proposed a lower bound of 0.00418 for the smallest distance
+to $2n$ divided by the start $n$. [Sections 5–6 of the report][bound] show
+that this ratio can be arbitrarily small without an exact return.
+
+Die [erste Arbeit][first] erschien am 29. Januar 2025. Version 3.1 vom
+12. Februar 2025 schlug 0,00418 als natürliche Untergrenze für den kleinsten
+Abstand zu $2n$ geteilt durch den Startwert $n$ vor. [Abschnitte 5–6 des Prüfberichts][bound]
+zeigen, dass dieser Quotient ohne exakte Rückkehr beliebig klein werden kann.
+
+**Historical papers · Historische Fassungen (3.1)**
+
+- The Collatz Bound · [PDF](27JanuarCollatzSchrankeEn.pdf) · [LaTeX](27JanuarCollatzSchrankeEn.TeX)
+- Die Collatz-Schranke · [PDF](27JanuarCollatzSchrankeDe.pdf) · [LaTeX](27JanuarCollatzSchrankeDe.TeX)
+
+<details>
+<summary>Reproduce the results and build the PDFs · Ergebnisse prüfen und PDFs erstellen</summary>
+
+Run these commands from the repository root. The checks use Python 3.13
+and its standard library. The script tests the example below and all 29,806
+rows in the filtered CSV.
+
+Führe die Befehle im Projektstamm aus. Das Programm nutzt Python 3.13
+und dessen Standardbibliothek. Es prüft das Beispiel unten und alle 29.806
+Zeilen der gefilterten CSV.
+
+```sh
+python pruefe_plus_eins.py
+```
+
+With MiKTeX or TeX Live, run pdfLaTeX three times for each language
+to resolve the references.
+
+Mit MiKTeX oder TeX Live jedes Dokument für korrekte Verweise
+dreimal mit pdfLaTeX übersetzen.
+
+```sh
+pdflatex The_Paradox_of_One_EN.tex
+pdflatex The_Paradox_of_One_EN.tex
+pdflatex The_Paradox_of_One_EN.tex
+pdflatex Das_Paradoxon_der_Eins_DE.tex
+pdflatex Das_Paradoxon_der_Eins_DE.tex
+pdflatex Das_Paradoxon_der_Eins_DE.tex
+```
+
+</details>
+
+<details>
+<summary>Historical test case · Historisches Rechenbeispiel</summary>
+
+**13–14 February 2025 · 13.–14. Februar 2025**
+
+The project [withdrew the universal bound][correction] on 13 February.
+The [archived README][archive] gives the 146-digit starting value published
+on 14 February.
+
+Am 13. Februar [verwarf das Projekt die allgemeine Schranke][correction].
+Am 14. Februar erschien in der [README][archive] der folgende 146-stellige Start.
+
+```text
+n  =
 43045749691519391662234871502175203525367331558768944682108381055353238270094588347601511591952251440777223207432030508159293304623794342789536763
 
-2n = 
+2n =
 86091499383038783324469743004350407050734663117537889364216762110706476540189176695203023183904502881554446414864061016318586609247588685579073526
 
 closest_value = 86003538249760689946722862766177585044545149542931578918802111142788731229001367707983513921922704035507783219652064879004836428627681981666156114
 
-growth = 
+growth =
 0.002043433646955925550320348222048043390260034632581369821679007207949020041491836522183881807635519538
-
-## ✭ Version Note (Version 3.1)
-
-**Current Version:** 3.1 – _Refined Asymmetry Analysis, Structural Constraint of \( d(n) \), and Multiplication-Division Ratio_  
-This version strengthens the deterministic approach by eliminating probabilistic assumptions. The distance function \( d(n) \) proves that \( 2n \) never appears in the Collatz sequence of \( n \), making alternative cycles structurally impossible.
-
-## 📜 Abstract
-
-The **Collatz Conjecture** (also known as the (3n+1) problem) is one of the most intriguing open problems in mathematics.  
-This paper presents a new structural analysis of the **Collatz transformation**, proving that universal convergence is inevitable.
-
-### Key mathematical conclusions:
-
-- Every natural number \( n \) enters the cycle \( \{4,2,1\} \) after a finite number of steps.
-- No alternative stable cycles exist outside \( \{4,2,1\} \).
-- The number of reduction steps follows \( O(\log_2 n) \), confirming logarithmic rather than exponential reduction.
-- The distance function \( d(n) \) grows strictly monotonically and ensures that \( 2n \) never appears in the Collatz sequence.
-- Structural asymmetry in multiplication and division fundamentally prevents alternative cycles.
-
----
-
-## 📂 Table of Contents
-
-- [📜 Abstract](#-abstract)
-- [📥 Download PDFs](#-download-pdfs)
-- [⚙️ Usage and LaTeX Compatibility](#️-usage-and-latex-compatibility)
-- [🛠️ LaTeX Compilation](#️-latex-compilation)
-- [🔏 License & Copyright](#-license--copyright)
-
----
-
-## 📥 **Download PDFs**
-
-Download the full paper as a PDF:
-
-📄 **English Version**  
-➡️ [Download (Collatz_Bound_EN.pdf)](https://github.com/Clickybunty/Collatz/blob/main/27JanuarCollatzSchrankeEn.pdf)
-
-📄 **German Version**  
-➡️ [Download (Collatz_Bound_DE.pdf)](https://github.com/Clickybunty/Collatz/blob/main/27JanuarCollatzSchrankeDe.pdf)
-
-📊 **Filtered Collatz Results Data**  
-➡️ [Download (filtered_collatz_results.csv)](https://github.com/Clickybunty/Collatz/blob/main/filtered_collatz_results.csv)
-
----
-
-## ⚙️ **Usage and LaTeX Compatibility**
-
-If you wish to edit or analyze this work, you can access the **LaTeX source code**.
-
-📜 **English LaTeX Source**:  
-➡️ [Collatz_Bound_EN.TeX](https://github.com/Clickybunty/Collatz/blob/main/27JanuarCollatzSchrankeEn.TeX)
-
-📜 **German LaTeX Source**:  
-➡️ [Collatz_Bound_DE.TeX](https://github.com/Clickybunty/Collatz/blob/main/27JanuarCollatzSchrankeDe.TeX)
-
-**Required Packages:**
-
-- `amsmath`, `amssymb`, `hyperref`, `geometry`, `pgfplots`, `tikz`
-
----
-
-## 🛠️ **LaTeX Compilation**
-
-To compile the PDF yourself, use the following commands:
-
-```sh
-pdflatex Collatz_Bound_EN.TeX
-pdflatex Collatz_Bound_DE.TeX
 ```
 
----
+Here `closest_value` is the orbit value closest to $2n$.
+The relative distance `growth` is $d(n)/n$, with $d(n)$ the absolute distance.
+The minimum occurs after 790 steps. The orbit reaches 1 after 3,604 steps.
 
-## 🔏 License & Copyright
+Hier ist `closest_value` der Bahnpunkt mit dem kleinsten Abstand zu $2n$.
+Der relative Abstand `growth` ist $d(n)/n$ mit dem absoluten Abstand $d(n)$.
+Das Minimum tritt nach 790 Schritten auf, die 1 nach 3.604 Schritten.
 
-This work is licensed under the **Creative Commons Attribution 4.0 International (CC BY 4.0)**.  
-This means you are free to share and build upon this work, as long as you credit me as the author.
+The archived text still includes the conclusions of version 3.1.
+Its claims of universal convergence and exclusion of all other cycles remain unproved.
 
-📜 [View License](https://creativecommons.org/licenses/by/4.0/)
+Im Archiv stehen auch die Schlussfolgerungen der Version 3.1.
+Die dort behauptete allgemeine Konvergenz und der Ausschluss aller
+weiteren Zyklen bleiben unbewiesen.
 
----
+</details>
 
-# 📘 Die Collatz-Schranke – Untersuchung der zentralen Dynamik und Konvergenz
+© Stevan Menicanin · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+· Contact / Kontakt · [GitHub @Clickybunty](https://github.com/Clickybunty)
 
-_Ein mathematisches Paper zur Collatz-Vermutung von Stevan Menicanin_
-
-[English Version below](#-the-collatz-bound--analysis-of-central-dynamics-and-convergence)
-
-# Aktueller Stand der Untersuchung (13. Februar 2025)
-
-## Das Problem:
-Die alte Schranke nahm an, dass d(n) nicht kleiner als 0.00418 werden kann.
-**Doch durch eine starke Dominanz von n/2-Schritten sinkt d(n) auf 0.002.**
-**Das widerlegt die alte Theorie** und zeigt, dass die ursprüngliche Schranke **nicht universell gültig** ist.
-
-n  = 
-43045749691519391662234871502175203525367331558768944682108381055353238270094588347601511591952251440777223207432030508159293304623794342789536763
-
-2n = 
-86091499383038783324469743004350407050734663117537889364216762110706476540189176695203023183904502881554446414864061016318586609247588685579073526
-
-closest_value = 86003538249760689946722862766177585044545149542931578918802111142788731229001367707983513921922704035507783219652064879004836428627681981666156114
-
-growth = 
-0.002043433646955925550320348222048043390260034632581369821679007207949020041491836522183881807635519538
-
-## ✭ Versionshinweis (Version 3.1)
-
-**Aktuelle Version:** 3.1 – _Präzisierte Asymmetrieanalyse, strukturelle Schranke von \( d(n) \) und Multiplikations-Divisions-Verhältnis_  
-Diese Version stärkt den deterministischen Ansatz, indem sie probabilistische Annahmen eliminiert. Die Distanzfunktion \( d(n) \) zeigt, dass \( 2n \) niemals in der Collatz-Folge von \( n \) auftritt, wodurch alternative stabile Zyklen strukturell ausgeschlossen sind.
-
-## 📜 Abstract
-
-Die **Collatz-Vermutung** (auch bekannt als das (3n+1)-Problem) gehört zu den faszinierendsten offenen Problemen der Mathematik.  
-Diese Arbeit präsentiert eine neue strukturelle Analyse der **Collatz-Transformation** und zeigt, dass die universelle Konvergenz unausweichlich ist.
-
-### Zentrale mathematische Schlussfolgerungen:
-
-- Jede natürliche Zahl \( n \) erreicht nach einer endlichen Anzahl von Schritten den Zyklus \( \{4,2,1\} \).
-- Keine alternativen stabilen Zyklen existieren außerhalb von \( \{4,2,1\} \).
-- Die Anzahl der Reduktionsschritte folgt \( O(\log_2 n) \), was eine logarithmische statt einer exponentiellen Reduktion belegt.
-- Die Distanzfunktion \( d(n) \) wächst streng monoton und stellt sicher, dass \( 2n \) niemals in der Collatz-Folge erscheint.
-- Die strukturelle Asymmetrie der Multiplikation und Division verhindert alternative stabile Zyklen.
-
----
-
-## 📂 Inhaltsverzeichnis
-
-- [📜 Abstract](#-abstract)
-- [📥 Download der PDFs](#-download-der-pdfs)
-- [⚙️ Nutzung und LaTeX-Kompatibilität](#️-nutzung-und-latex-kompatibilität)
-- [🛠️ LaTeX-Kompilierung](#️-latex-kompilierung)
-- [🔏 Lizenz & Urheberrecht](#-lizenz--urheberrecht)
-
----
-
-## 📥 **Download der PDFs**
-
-Die vollständige Arbeit kann hier als PDF heruntergeladen werden:
-
-📄 **Englische Version**  
-➡️ [Download (Collatz_Bound_EN.pdf)](https://github.com/Clickybunty/Collatz/blob/main/27JanuarCollatzSchrankeEn.pdf)
-
-📄 **Deutsche Version**  
-➡️ [Download (Collatz_Bound_DE.pdf)](https://github.com/Clickybunty/Collatz/blob/main/27JanuarCollatzSchrankeDe.pdf)
-
----
-
-## 🛠️ **LaTeX-Kompilierung**
-
-Falls du die PDF selbst kompilieren möchtest, kannst du folgende Befehle nutzen:
-
-```sh
-pdflatex Collatz_Bound_EN.TeX
-pdflatex Collatz_Bound_DE.TeX
-```
+[first]: https://github.com/Clickybunty/Collatz/tree/cdd8c425a842adf273bb06ae5950e4956ac91315
+[bound]: PRUEFBERICHT_PLUS_EINS.md#5-abgleich-mit-den-projektdaten
+[correction]: https://github.com/Clickybunty/Collatz/blob/29a6af241a3598972f9163a3098bf85fe3d7f8bf/README.md#L7-L12
+[archive]: https://github.com/Clickybunty/Collatz/blob/5ee6b6884f77d0a63987547cbe5da3fa9431df67/README.md#L112-L146
