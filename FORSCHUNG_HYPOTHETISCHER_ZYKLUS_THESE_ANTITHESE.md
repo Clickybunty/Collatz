@@ -167,3 +167,61 @@ Bei $d=0$ ist das Wort extremal. Für $g>1$ ist es nicht primitiv. Für $g=1$ un
 **Status – BEWIESEN.** Eine von Primfaktorlisten unabhängige Mindestzahl abweichender Präfixe für jede Parameterwahl, bei der die angegebene Ungleichung kleine $d$ ausschließt. Es wird keine historische Priorität beansprucht. **OFFEN** ist eine ergänzende obere Grenze für $d$, die immer unter der notwendigen Untergrenze liegt.
 
 **Austausch und nächster Schritt.** Die Konstruktion darf nun viele Abweichungen zulassen und soll dennoch systematisch kürzbare Nenner erzeugen. Zu prüfen ist, ob der Verlust an Minimum die erreichte Kürzung erzwingend überwiegt.
+
+## Runde 6 – Beliebig hohes Minimum und beliebig starke Kürzung zugleich
+
+**Behauptung.** Lassen sich $N$ und der Kürzungsfaktor $\gcd(D,B)$ gemeinsam unbegrenzt steigern? Wird dabei der verbleibende Nenner klein?
+
+**These und Konstruktion.** Wähle die beiden Wörter $X=(1,2)$ und $Y=(1,1,2)$. Ihre affinen Vorschriften lauten
+
+$$
+F_X(x)=(9x+5)/8,\qquad F_Y(x)=(27x+19)/16.
+$$
+
+Bilde $X^rY^s$ und erhöhe ausschließlich den allerletzten Exponenten um $b>0$. Das bedeutet innerhalb des letzten tatsächlichen Blocks genau $2+b$ Halbierungen. Die zusätzliche Division des affinen Ausdrucks ist Rechenbuchhaltung. Ob sie auf ganzen Zahlen erlaubt ist, wird durch die exakte Startklasse geprüft. Das Wort hat $k=2r+3s$, $A=3r+4s+b$, $R=2^A/3^k$. Die letzte Änderung lässt $B$ unverändert. Aus den beiden geometrischen Summen folgt
+
+$$
+B=5(9^r-8^r)27^s+8^r\,19(27^s-16^s)/11.
+$$
+
+**Parameterwahl und Kürzung.** Für jede ganze Zahl $n\ge2$ setze $L=9^n-8^n$. Diese Zahl ist teilerfremd zu 6. Wähle $r$ als Vielfaches von $n$, $s=L\varphi(L)$ und $b$ als Vielfaches von $f=\varphi(L)$, wobei $\varphi$ die eulersche Funktion ist. Dann gelten $9^r\equiv8^r$, $27^s\equiv16^s\equiv1$ und $2^b\equiv1\bmod L$. Also $L\mid D$. Auch $L\mid B$. Denn der zweite geometrische Quotient ist eine Summe von $s$ Produkten. Die Terme $27^{s-1-i}16^i$ wiederholen sich modulo $L$ nach $f$ Stellen und bilden $L$ gleiche Summen. So ist kein Kürzen durch 11 modulo $L$ nötig.
+
+Wir können $r$ beliebig groß, insbesondere $r\ge n$, so wählen, dass
+
+$$
+1+\frac1{2n}<R<1+\frac1n.
+$$
+
+Tatsächlich ist $\log_2 R=b-r\log_2(9/8)-s\log_2(27/16)$. Für $r=nj$ ist $n\log_2(9/8)/f$ irrational durch eindeutige Primfaktorzerlegung. Die Bruchteile der Vielfachen dieser Zahl plus der festen Verschiebung $s\log_2(27/16)/f$ treffen jedes offene Teilintervall des Einheitsintervalls für unbeschränkt große $j$. Elementarer Beweis: Unter den $m+1$ Bruchteilen zu den Indizes $0,\ldots,m$ liegen zwei im selben von $m$ gleich langen Intervallen. Die positive Indexdifferenz liefert einen Schritt $\pm\eta$ modulo 1 mit $0<\eta<1/m$. Vom beliebig spät gewählten Anfang aus decken die ersten $\lfloor1/\eta\rfloor+1$ Punkte in dieser Schrittrichtung den Kreis mit Lücken höchstens $\eta$ ab. Wähle $m$ groß genug. Aufrunden auf das nächste Vielfache von $f$ für $b$ liefert so den gewünschten Logarithmus zwischen $\log_2(1+1/(2n))$ und $\log_2(1+1/n)$. Die Existenzargumentation verwendet keine statistische Annahme.
+
+**Minimum und Realisierbarkeit.** Jeder echte nichtleere Präfix vor dem Schluss expandiert bereits im homogenen Anteil. Beide ganzen Grundblöcke und ihre nichtleeren echten Präfixe haben Faktor über 1. Somit sind alle inneren Zustände größer als der Start. Der letzte Exponent ist eindeutig, also ist das Wort primitiv. Das rationale Minimum erfüllt
+
+$$
+N=B/D\ge1/(3(R-1))>n/3,\qquad q/D=1/\gcd(D,B)\le1/L.
+$$
+
+Es gibt beliebig große ganzzahlige Starts mit exakt diesem Wort nach Runde 3. Bei einem solchen Start über $B/D$ ist der Endpunkt wegen $2^A(x_k-x_0)=B-Dx_0$ strikt kleiner als der Start. Für die rationale Schleife sind alle Bewertungen über die Rotationen exakt. Tatsächliche Ganzzahligkeit bleibt zu prüfen.
+
+**Antithese – Satz über expandierende Blöcke.** Für einen expandierenden Block $V$ schreibe $P=2^{A(V)}$, $J=3^{|V|}>P$, $c=B(V)/(J-P)>0$. Dann ist $F_V(x)+c=(J/P)(x+c)$. Sei ein Wort vor Erhöhung des letzten Exponenten aus solchen Blöcken zusammengesetzt, alle mit $c\le C$. Weil $F_V(x)+C\le(J/P)(x+C)$, folgt durch Iteration am Fixpunkt
+
+$$
+N+C/2^b\le(N+C)/R,\qquad N<C/(R-1).
+$$
+
+Für $X,Y$ ist $C=5$, da $c_X=5$, $c_Y=19/11$. Nach den ersten $r$ Kopien von $X$ gilt exakt
+
+$$
+8^r(qx_{2r}+5q)=9^r(qN+5q).
+$$
+
+Die Klammern sind positive gerade ganze Zahlen. Damit ist $2\cdot8^r\mid qN+5q$. Kombiniert mit der oberen Schranke ergibt sich
+
+$$
+\boxed{q>\frac{2\cdot8^r(R-1)}{5R}>\frac{2\cdot8^r}{5(2n+1)}.}
+$$
+
+Schon für $r\ge n\ge2$ liegt diese Grenze über 1 und wächst mit $n$ unbegrenzt. Der Ausschluss benutzt weder die Primfaktoren von $D$ noch die Berechnung des Gesamtzählers. Er gilt in der ersten Ungleichung auch für andere anschließende expandierende Blöcke mit $c\le5$, sofern der letzte erhöhte Exponent außerhalb der ersten $r$ Kopien von $X$ liegt.
+
+**Gegenbeispiel und Status.** **BEWIESEN** ist eine gemeinsame Konstruktion mit $N\to\infty$, $q/D\to0$ und trotzdem $q\to\infty$. **WIDERLEGT** ist die Annahme, starke relative Kürzung bei hohem Minimum müsse zu kleinen absoluten Nennern führen. Ein erneuter Fixpunkt auf ganzen Zahlen entsteht in dieser Familie nie.
+
+**Austausch und nächster Schritt.** Die Konstruktion müsste lange Anfangswiederholungen vermeiden. Für eine allgemeine Richtung bleibt zu klären, wie viele kurze, verschiedene expandierende Blöcke noch dieselbe Zweierbedingung in einer geeigneten verschobenen Koordinate erzwingen. Eine einheitliche Verschiebung für beliebige Blocktypen wird hier nicht behauptet.

@@ -64,6 +64,31 @@ for k in range(2,11):
  print(k,lo,total,prim,over,whole,best,top)
 ```
 
+## Runde 6 – Gemischte Konstruktion mit 188 Schritten
+
+Setze $r=70,s=16,b=24$ im Aufbau des Hauptberichts. Dieses kleine Kontrollbeispiel benutzt direkt geprüfte Teilbarkeiten statt der hinreichenden Parameterregel. Hier ist $L=17$, $9^2\equiv8^2\bmod17$, $27^{16}\equiv16^{16}\equiv2^{24}\equiv1\bmod17$. Außerdem ist 11 invertierbar modulo 17.
+
+Es ergeben sich $k=188,A=298$, $264<N<265$, $\gcd(D,B)=17$. Der gekürzte Nenner hat 87 Dezimalstellen. Bereits die Blockschranke beweist $q>10^{61}$. Alle 187 echten Präfixe expandieren. Kein einziger ungerader Zustand ist ganzzahlig.
+
+```python
+from math import gcd
+r,s,b=70,16,24
+w=[1,2]*r+[1,1,2]*s
+w[-1]+=b
+A=B=0
+for i,h in enumerate(w):
+    B,A=3*B+2**A,A+h
+    if i+1<len(w):
+        assert 2**A<3**(i+1)
+D=2**A-3**len(w)
+g=gcd(B,D)
+assert (len(w),A,g)==(188,298,17)
+assert 264*D<B<265*D
+assert B==5*(9**r-8**r)*27**s+8**r*19*((27**s-16**s)//11)
+assert len(str(D//g))==87 and 2*8**r*D>10**61*5*2**A
+assert (B//g+5*(D//g))%(2*8**r)==0
+```
+
 ## Runde 2 – Maximum gegen Wiederholung
 
 Berechne für die Bodenfolge $k=41,A=65$ den Abstand der Rotation um $t$ mit $65t\equiv1\bmod41$. Ihre Präfixsummen unterscheiden sich von der Grundfolge nur einmal um 1, da die Reste $65j\bmod41$ alle Klassen durchlaufen. Die Wörter unterscheiden sich daher nur an zwei benachbarten Stellen. Der gemeinsame zyklische Abschnitt umfasst 39 Exponenten mit Summe 62, weil die beiden anderen 1 und 2 sind. Somit ist $q(M-N)\ge2^{63}$. Die Breite ist $W=40/41<1$. Direktes Einsetzen liefert $M<2\cdot41\cdot2^{65}/(3D)<2400$. Schon daraus folgt $q>2^{63}/2400$.

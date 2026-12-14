@@ -31,3 +31,9 @@ Runde 4 wurde unter [69aff76ea9f558c3132ddbbadefdfd33afcc9437](https://github.co
 ## Runde 5
 
 **BEWIESEN.** Wenige Abweichungen von den maximalen Präfixsummen erzwingen lange übereinstimmende Abschnitte an zwei Stellen mit kontrolliertem Abstand. Die gemeinsame Untergrenze für den gekürzten Nenner ist in Runde 5 des Hauptberichts formuliert. Für $(k,A)=(1000,1585)$ und $(1001,1587)$ wären mindestens 24 abweichende Präfixpositionen nötig, für $(10000,15850)$ und $(10001,15852)$ mindestens 82. Die Zahlen sind keine allgemeinen Längengrenzen.
+
+Runde 5 wurde unter [8ef1ab520c0935f5fa08830f3440638399c9f238](https://github.com/Clickybunty/Collatz/commit/8ef1ab520c0935f5fa08830f3440638399c9f238) auf origin/main verifiziert.
+
+## Runde 6
+
+**BEWIESEN.** Die Familie aus $X=(1,2)$ und $Y=(1,1,2)$ mit geändertem letzten Exponenten erreicht gleichzeitig beliebig hohes rationales Minimum, beliebig großen gemeinsamen Teiler und beliebig kleinen relativen Nenner $q/D$. Der absolute Nenner wächst zwingend unbegrenzt. Die Verschiebung um 5 im Beweis ist nur eine algebraische Identität für den aus zwei ursprünglichen Schritten zusammengesetzten Block $X$. Alle Schritte verwenden ausschließlich die ursprüngliche Regel.
