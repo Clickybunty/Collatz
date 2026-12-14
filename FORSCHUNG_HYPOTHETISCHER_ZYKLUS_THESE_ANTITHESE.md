@@ -72,3 +72,49 @@ Damit erzwingt $2(c-1)\max(2^H,3^l)\ge2^W k2^A/(3D)$ den Ausschluss eines ganzza
 **Status – WIDERLEGT** ist die Vollständigkeit der globalen Packung allein. **BEWIESEN** ist eine gemeinsame Realisierung von Primitivität, exakten Bewertungen, striktem innerem Minimum und bestandener globaler Packungsprüfung.
 
 **Austausch und nächster Schritt.** Der Ausschluss erhält statt der gesamten Spannweite die konkreten Startstellen 6 und 11 mit identischem Folgeabschnitt. Die Konstruktion verlangt eine Widerlegung ohne Berechnung des Gesamtzählers.
+
+## Runde 4 – Der Abstand an den tatsächlich passenden Stellen
+
+**Behauptung.** Zwei Stellen mit fast ausgeglichener Verbindungsstrecke können keine beliebig langen übereinstimmenden Umgebungen haben.
+
+**These der Konstruktion.** Die Spannweite aus Runde 3 erlaubt die geforderte Distanz. Bei sehr großem rationalem Minimum könnte die Höhe jede Abstandsforderung erfüllen.
+
+**Antithese und Beweis.** Indizes seien zyklisch. Zwischen $i$ und $i+t$ mit $0<t<k$ habe das Teilwort $h$ Halbierungen und Zähler $b$. Die nächsten $l$ Exponenten stimmen an beiden Stellen überein, mit Summe $H$. Auch die jeweils vorangehenden $u$ Exponenten stimmen in gleicher Reihenfolge überein. Leere Vergleiche sind mit $H=0$ bzw. $u=0$ erlaubt. Dann erzwingt die Differenzrechnung aus Runde 2 gleichzeitig
+
+$$
+2^{H+1}3^u\mid q(x_{i+t}-x_i).
+$$
+
+Die Ausdrücke $q x_i$ sind ungerade ganze Zahlen. Die zukünftige Übereinstimmung liefert den Zweieranteil, die vergangene den Dreieranteil. Primitivität schließt die Differenz null aus. Der verbindende Abschnitt liefert dagegen
+
+$$
+x_{i+t}-x_i=(3^t/2^h-1)x_i+b/2^h.
+$$
+
+Mit $U=2^W k2^A/(3D)$ aus Runde 2 und $2^h>3^t$ erhält man
+
+$$
+\boxed{2^{H+1}3^u\le q|x_{i+t}-x_i|\le q\max\{(1-3^t/2^h)U,\ b/2^h\}.}
+$$
+
+Beide Summanden der Differenz haben verschiedene Vorzeichen. Dies nutzt einen lokalen Abstand statt der Gesamtspanne. Die zugrunde liegende Teilbarkeit am Minimum ist mit Satz C5 im früheren Konstruktionsbericht verwandt.
+
+**Verstärkung ohne Höhe des Fixpunkts.** Gelte sogar $1\le 2^h/3^t\le R$. Jeder Suffix der Verbindungsstrecke mit Länge $r$ hat Summe mindestens $r\rho-W$. Entsprechend ist
+
+$$
+b/2^h\le\frac{2^W}{3}\sum_{r=1}^t R^{-r/k}<2^W k/3.
+$$
+
+Außerdem ist $(1-3^t/2^h)x_i<(1-1/R)U=2^W k/3$. Die Differenz zweier nichtnegativer Größen unter dieser Grenze liegt im Betrag ebenfalls darunter. Somit ist notwendig
+
+$$
+\boxed{2^{H+1}3^u<q\,2^W k/3.}
+$$
+
+Der kleine Nenner $R-1$ der Höhenabschätzung ist verschwunden. Diese Prüfung gilt an jeder solchen Stelle, auch wenn sie kein lokales Minimum ist.
+
+**Gegenprobe und Konstruktion.** Im 17er-Wort ist $2^8/3^5>R$. Die stärkere Formel darf dort nicht angewendet werden. Schon die erste Formel ergibt jedoch den Widerspruch aus dem Rechenprotokoll. Umgekehrt garantiert die zweite Formel allein keine Rückkehr, etwa bei leeren Umgebungen und großer Breite.
+
+**Status – BEWIESEN.** Ein lokaler Ausschluss bei beliebiger Periodenlänge. **OFFEN** ist eine hinreichend große Umgebung in allen übrigen Wörtern.
+
+**Austausch und nächster Schritt.** Die Konstruktion kann einzelne exakte Wiederholungen durch verteilte Positionsänderungen aufbrechen. Der Ausschluss soll deshalb die nötige Anzahl solcher Änderungen für ein ganzes Wort bestimmen.

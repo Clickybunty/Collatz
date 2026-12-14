@@ -19,3 +19,9 @@ Runde 2 wurde unter [1384e933fbd86377a11f3595de9e426e38553ca5](https://github.co
 ## Runde 3
 
 **WIDERLEGT.** Die globale Packung allein entscheidet nicht alle Wörter. Die zweite Zeile der 17er-Konstruktionen besteht sämtliche zugehörigen Spannweitentests und bleibt trotzdem rational. Ein wirklicher ganzzahliger Lauf realisiert dieselben Schritte bis zum ersten Abstieg.
+
+Runde 3 wurde unter [dfb96308f98a252c05618047e7ed03363494f7d7](https://github.com/Clickybunty/Collatz/commit/dfb96308f98a252c05618047e7ed03363494f7d7) auf origin/main verifiziert.
+
+## Runde 4
+
+**BEWIESEN.** Der direkte Vergleich zweier konkreter Stellen schließt den Überlebenden aus Runde 3 aus. Bei einer Verbindungsstrecke mit Verhältnis zwischen 1 und dem Gesamtverhältnis entfällt sogar die Abhängigkeit von der kleinen Differenz $2^A-3^k$ in der Abstandsschranke. Die zusätzliche Voraussetzung gilt nicht für den 17er-Vergleich. Dort wurde die allgemeinere Schranke benutzt.

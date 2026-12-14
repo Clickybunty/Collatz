@@ -87,3 +87,14 @@ Setze $k=17,A=27$, also $D=5077565$. Wir verteilen zehn Zweien auf 17 Positionen
 Bei der zweiten Auswahl wird die globale Packung mit der **tatsächlichen rationalen** Spannweite geprüft, indem man testweise $q=1$ auf der linken Seite der notwendigen Ungleichung einsetzt. Das ist strenger als die grobe Höhenprüfung. Für die Längen 1 bis 4 sind die jeweils stärksten geforderten Spannweiten 72, 160, 256, 256. Ab Länge 5 kommen keine Teilwörter doppelt vor. Tatsächlich ist $M-N=305145490/1015513>300$. Das erste Wort verlangt bereits bei Länge 8 mindestens 32768 und scheitert daran.
 
 Zum zweiten Wort gehören $B=370486115$ und ein echter ganzzahliger Start $264025631$. Wähle den positiven Vertreter der Kongruenz $3^{17}x+B\equiv2^{27}\bmod 2^{28}$ und kontrolliere ihn durch direkte Iteration. Alle 17 Bewertungen und alle 16 strikten inneren Ungleichungen stimmen. Erst der letzte Schritt landet bei $254037331$. Der ganzzahlige Start ist kein gerundeter rationaler Fixpunkt. Für die rationale Schleife beträgt der Abstand der Stellen 6 und 11 bei Indexbeginn 0 nur $8645888/1015513$.
+
+## Runde 4 – Angriff auf den zweiten Kandidaten
+
+Im Wort $11112222121221222$ beginnen an den Positionen 6 und 11 die gleichen vier Exponenten $(2,2,1,2)$ mit Summe 7. Der verbindende Abschnitt $(2,2,1,2,1)$ besitzt $t=5,h=8,b=557$. Die Spannweite der ganzzahligen Phasen $17S_i-27i$ ist 40. Damit
+
+$$
+U=2^{40/17}\frac{17\cdot2^{27}}{3\cdot5077565}
+<\frac{8\cdot17\cdot2^{27}}{3\cdot5077565}<1200.
+$$
+
+Die Startdifferenz müsste bei Ganzzahligkeit ein nicht verschwindendes Vielfaches von 256 sein. Ihr Betrag ist aber höchstens $\max(13\cdot1200,557)/256<61$. Dies widerlegt die Konstruktion ohne den Gesamtzähler. Der rationale Abstand $8645888/1015513$ liegt wie gefordert unter 61. Sein Zähler ist $256\cdot33773$. Der gemeinsame Nenner ist daher wesentlich.
