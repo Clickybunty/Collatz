@@ -85,3 +85,55 @@ Diese Trennungen belegen nur die jeweils angegebene fehlende Implikation. Beispi
 | J Weitere | Austausch an jedem Rang, Teilmengenprodukt, Rangtrennungen | Gemeinsame Realisierung von Rängen, Abständen und Bewertungen |
 
 **OFFEN** bleibt eine vollständige Basis voneinander unabhängiger Gesetze. Ein endliches Kriterium wie G03 entscheidet einen gegebenen Datensatz. Es liefert weder eine Liste aller interessanten Konsequenzen noch eine Schranke für die zu betrachtenden Wortlängen.
+
+## Runde 9 – Mehrstufige Verbindungen
+
+[Katalog K01–M05](COLLATZ_BEDINGUNGSKATALOG.md) · [Synergieketten](COLLATZ_SYNERGIEN_RUNDE_9.md) · [Beweise](COLLATZ_NEUE_VORAUSSETZUNGEN_RUNDE_9.md)
+
+Ein Knoten mit Pluszeichen bündelt gemeinsam verwendete Voraussetzungen. Treffen mehrere durchgezogene Pfeile an einem Knoten ein, werden ihre Quellen **gemeinsam** benutzt. Die Pfeile bezeichnen Beweisbeiträge unter Z, keine eigenständige Hinreichendheit jedes Eingangs. Für die Familienfolgen gelten zusätzlich H01 und H02 sowie die jeweils angegebenen Grenzannahmen. Gestrichelte Verbindungen markieren offene Forschungsfragen.
+
+```mermaid
+flowchart TD
+  A["01 + A01 + A04 + A05 + C01"] --> K1["K01 Anfang und letzter Eingang"]
+  K1 --> K2["K02 δ mindestens 15"]
+  B["J06 + A02 + B01 + B03 + C01"] --> K2
+  R["01 + D01 bis D03 + B03"] --> K3["K03 Hin- und Rückzeiten"]
+  T["A02 + B02 + D03 bis D05"] --> K4["K04 Gipfel und Täler"]
+  K4 --> K5["K05 gepackte Produkte"]
+  K5 --> K6["K06 Höhe und Phasenzahl"]
+  D["D02 + V7"] --> K6
+  K5 --> M3["M03 zusätzlicher Verlust"]
+  E["D04 + F07"] --> M3
+  H["J02 + J09 + D01 + D05"] --> L1["L01 Verlauf der Schwellen"]
+  L1 --> L2["L02 Eingangsbilanz"]
+  J["V4 + G01"] --> L2
+  K4 --> L3["L03 gewichtete Abstände"]
+  W["V2 + G06 + J02"] --> L3
+  L2 --> L4["L04 gemeinsame Momentengrenze"]
+  L3 --> L4
+  I["J04 + J05"] --> L4
+  L1 --> L5["L05 Extremzonen"]
+  K4 --> L5
+  Y["01 + D01"] --> L5
+  X["02 + 03 + C01 + F03"] --> M1["M01 Rückwärts- und Vorwärtsklassen"]
+  M1 --> M2["M02 Dichte der Kontexte"]
+  Z["01 + J06 + B03 + A04 + B01 + C01"] --> M4["M04 Rückwärtstiefe und Dreierbewertung"]
+  L5 --> M4
+  K2 --> F["Kombinierte additive Untergrenze"]
+  M4 --> F
+  K4 --> M5["M05 schmale Perioden"]
+  S["D02 + D03 + B03 + C01 + enge Höhe"] --> M5
+  M4 -.-> O["Offen – feste relative Lücke"]
+  M5 -.-> O
+  M2 -.-> P["Offen – gemeinsame lokale Packung"]
+  L4 -.-> P
+```
+
+### Lesebeispiele und Reichweite
+
+- **K04 → K05 → K06 und M03.** Die Verluste durch verschiedene Gipfel und durch die Lage der Zusatzhalbierungen wirken im selben Produkt. Der Zusatzterm M03 verschärft die linke Seite der K06-Bilanz. Mit K03 lassen sich außerdem die Zeitbudgets beider Wege getrennt prüfen.
+- **L01 → L02 → L04.** Die Zählgleichung in L01 ist eine Identität. Erst die untere Austauschschranke aus V4 macht daraus mit den Lücken eine quantitative Forderung. V2 und K04 liefern über L03 die zweite Seite dieser Kombination.
+- **M01 ↔ offene Abschnittsrealisierung.** Die Äquivalenz gilt nur einschließlich aller Intervallbedingungen, eines Zentrums im Intervall und des dreierfreien ältesten Starts. M02 folgt als notwendige Bedingung für mehrere Treffer. G03 bleibt die globale Wortäquivalenz.
+- **K02 und M04.** Beide verwenden J06. Die wachsende Grenze aus M04 verwendet den festen Zuschlag 15 erst beim Bilden des Maximums beider Schranken. Keine der beiden Grenzen wird zur Herleitung der anderen vorausgesetzt.
+
+Die neuen Zweige erweitern die Abdeckung von A–J um Extremwege und Phasenprodukte (K), Rangprofile und lokale Abstände (L) sowie beidseitige Kontexte und Grenzlagen (M). Offen bleiben eine vollständige Klassifikation realisierbarer Profile und eine unabhängige Basis.

@@ -162,3 +162,28 @@ Diese Folgerungen werden nach der Erfassung der Grundbedingungen abgeleitet. Aus
 | O04 · F · V | Es existiert eine Familie echter Perioden mit $M/N\to\infty$. **OFFEN.** | H03, H05 liefern Implikationen, keine Existenz | Stärker als bloße Existenz eines weiteren Zyklus | Uniforme obere Schranke unabhängig von $k$? |
 
 **Erweiterungsregel.** IDs werden nicht umnummeriert. Neue Aussagen erhalten Bereich, Art, Status, Beweisstelle, direkte Voraussetzungen, Folgerung und eine prüfbare Folgefrage. Eine behauptete Unabhängigkeit verlangt ein genanntes Vergleichsmodell und einen Trennbeweis. Die [Abdeckungsübersicht](COLLATZ_ABHAENGIGKEITSGRAPH.md) unterscheidet ein vollständiges Kriterium von einer vollständigen Liste unabhängiger Gesetze.
+
+## Runde 9 – K bis M
+
+[Beweise unter gleicher ID](COLLATZ_NEUE_VORAUSSETZUNGEN_RUNDE_9.md) · [Synergien und Gegenprüfung](COLLATZ_SYNERGIEN_RUNDE_9.md) · [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_9.md)
+
+**Status jeder Zeile K01–M05 ist BEWIESEN.** Z und F gelten wie bisher. Die ID ist zugleich der Beweisverweis. Jede Zeile benennt eine notwendige Folge, außer ausdrücklich gekennzeichneten Identitäten und lokalen Kriterien. „Synergie“ benennt die kombinierte Herleitung, ohne Unabhängigkeitsbehauptung. Setze $\delta=M-2N$, $L=M/N$, $\gamma=\log_{4/3}2$. Die Hilfsgrößen sind in den gleichnamigen Beweisabschnitten definiert.
+
+| ID · Bereich · Art | Aussage | Direkte Voraussetzungen | Einordnung und Folgerung | Folgefrage |
+|---|---|---|---|---|
+| K01 · Z · N | $N\not\equiv11\bmod64$. Bei $N\equiv11\bmod12$ gilt $N\ge23$ und $3M+1\ge8N$. | 01, A01, A04, A05, C01 | Präfixspezialfall plus Rückweg, liefert K02 | Welche Endklassen schärfen den Anfang? |
+| K02 · Z · N | $\delta\ge15$, bei $N\equiv11\bmod12$ sogar $\delta\ge19$ | J06, A02, B01, B03, C01, K01 | Synergie, verschärft J06 und ergänzt M04 | Ist die untere Grenze erreichbar? |
+| K03 · Z · N | $(M+1)/(N+1)\le(3/2)^{r_+}\lambda^{d_+}2^{-E_+}$ und $L<(4/3)^{d_-}2^{E_-}(3/2)^{-r_-}$ mit $\lambda=3(N+1)/(4N)$ | 01, D01–D03, B03 | Synergie, separate Mindestzeiten für Hinweg und Rückweg | Wo erzwingt die Zeitordnung weitere Umwege? |
+| K04 · Z · N | $m$ Gipfel brauchen Spanne $P(m)$, $m$ Täler $V(m)$ mindestens. $M\ge(3N+1)/2+P(s)$, $(2M-1)/3\ge N+V(s)$. | A02, B02, D03–D05 | Synergie, auch für Phasen über einer Mindestlänge | Welche Längen teilen dieselben Restklassen? |
+| K05 · Z · N | $r\le\sum U_j$, $d+\gamma E\le\sum D_j$ mit den gepackten Höhen aus K05 | K04, D05 | Synergie, schärfer als D06 bei $s>1$ | Welche Zuordnungen gehen beim Sortieren verloren? |
+| K06 · Z/F · N | $s(c\log L+b_0)\ge k+\gamma E$, $18s\le M-(3N+1)/2+24$ | K04, K05, D02, H01, V7 | Synergie, verstärkt die Höhenforderung für $E>0$ | Wie eng sind beide Grenzen zugleich? |
+| L01 · Z · I/N | $c_j-c_{j-1}=\mathbf1_{\alpha_j=1}-\mathbf1_{\beta_j=1}$, Variation $2s$, in jedem unteren echten Präfix mehr Täler als Gipfel | J02, J09, D01, D05 | Zählidentität und strikte Folge, schärft J09 | Welche Profile erlauben die Kongruenzen? |
+| L02 · Z · N | $2h-z_h+c_h+e_h>hA/k+3T_h/((3M+1)\log 2)$ für $0<h<k$ | L01, V4, J02, G01 | Synergie, quantifiziert J03 mit Nachbarlücken | Wann springt die ganzzahlige Grenze? |
+| L03 · Z · N | $\sum c_i w_i\le s(M-N)-\sum_{j=1}^s(P(j)+V(j))$ sowie rekursive Rundung der Abstände auf ungerade Vielfache für jede Teilmenge | V2, G06, K04, J02 | Synergie, gewichtet gemeinsame Fenster nach Durchquerungen | Welche Teilmenge bindet am stärksten? |
+| L04 · Z · N | $\sum(A/k-\beta_j)y_j>3\sum c_h w_h^2/((3M+1)\log 2)$ und $P_1-\sum(2^{\beta_j}-3)y_j^2\ge3\sum c_h w_h^2$ | L02, L03, J04, J05 | Synergie, gemeinsame quadratische Untergrenze nach Normierung | Welche gemischten Momente sind stärker? |
+| L05 · Z · N | Unter $(4N-1)/3$ liegen nur Täler, über $(3M+1)/4$ nur Gipfel. Dort steigen bzw. fallen die Schnittzahlen je Rang um eins. | 01, D01, L01, K04 | Synergie, Einzelrangtest und Dichtegrenzen | Wie weit reichen diese Zonen? |
+| M01 · P/Z · Ä | Bei $m$ Vorgängerschritten und $G$ künftigen Halbierungen bleiben zwei Kongruenzklassen modulo $2^{G+1}3^{m+1}$. Zusammen mit den Intervallen exakter offener Test für dreierfreien ältesten Start | 02, 03, C01, F03 | Lokales Kriterium, liefert M02 | Wie erzwingt man die Identifikation am Periodenrand? |
+| M02 · Z · N | $c$ gleiche beidseitige Kontexte verlangen Spanne mindestens $2^{G+1}3^m(3\lfloor(c-1)/2\rfloor+((c-1)\bmod2))$ | M01, D03 für Gipfel | Synergie, strikter als einfache Klassenpackung für $c\ge3$ | Wie viele Treffer liegen in engen Rangintervallen? |
+| M03 · Z · N | Die zweite Grenze K05 trägt links zusätzlich mindestens $s\log_{4/3}((M-1)/(M-1-4(2^{E/s}-1)/3))$ | D04, F07, K04, K05 | Synergie, positiver Verlust bei $E>0$ | Welche Lagen der Zusatzhalbierungen sind erzwungen? |
+| M04 · Z/F · N | $N\le4\delta\,3^{v_3(\delta)}\le4\delta^2$. Bei $0<\delta<N/2$ erste abweichende Eingangstiefe nach dem ersten Schritt bei $j=v_3(\delta)$, gezählt ab den Extrema. | J06, B03, A04, B01, C01, L05, 01, K02 für kombinierte Grenze | Synergie, bei $L\to2$ wächst die Dreierbewertung unbeschränkt | Welche Einschränkungen hat der erste rückwärtige Unterschied? |
+| M05 · Z/F · N | Falls $4M<9N+5$, dann $s=2k-A$, $M\ge(3N+1)/2+36(s-1)$. Bei $L\to2$ gilt $\limsup k/N\le1/(72(2-\log_2 3))$. | D02, D03, B03, C01, K04, H01, H02 | Synergie, schärft die Gipfelpackung in schmalen Perioden | Gemeinsame Wirkung mit M04 und M02? |
