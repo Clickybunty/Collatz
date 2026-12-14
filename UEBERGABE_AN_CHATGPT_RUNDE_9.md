@@ -50,3 +50,5 @@ Bestätigter Ausgangsstand auf main war 38d0c1bff695b9924da1fee2cdd3753aaacfce44
 - FORSCHUNG_GESCHLOSSENE_KOMPONENTEN_3X_PLUS_C.md
 - FORSCHUNG_PRODUKT_ANSTIEGE_UND_ABSTIEGE.md
 - FORSCHUNG_SYNTHESE_EINS_UND_HALBIERUNGEN.md
+
+**Verifizierter Forschungsstand.** [Commit 3b8d5409a1842be546be136a9e3e984e60d6f0f7](https://github.com/Clickybunty/Collatz/commit/3b8d5409a1842be546be136a9e3e984e60d6f0f7) wurde nach `origin/main` übertragen. Der direkte Abruf von `refs/heads/main` ergab denselben Hash wie der lokale HEAD. Die Differenz zur Ausgangsversion umfasst genau fünf Dateien mit ausschließlich hinzugefügten Zeilen. Alle 16 neuen Katalogkennungen stimmen mit den Beweisüberschriften überein. `git diff --check` meldete keine Fehler. Git wies auf die lokale Zeilenendenkonvertierung von LF nach CRLF hin. Es blieben keine offenen Änderungen an versionierten Dateien. Die drei oben genannten unversionierten Dateien bestanden weiterhin. Dieser Prüfvermerk folgt in einem separaten Dokumentationscommit.
