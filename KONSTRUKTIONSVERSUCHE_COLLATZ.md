@@ -74,3 +74,16 @@ Berechne für die Bodenfolge $k=41,A=65$ den Abstand der Rotation um $t$ mit $65
 | $(1,1,2,2,1,1,3,3)$ | 9823 | 11 | 13 | 79 |
 
 Für die zweite Zeile sind $W=20/8$ und der stärkste rechte Ausdruck der Packungsbedingung bei Länge 2 gleich 18. Die grobe Höhenschranke übersteigt 18. Dieser Teilausschluss ist also kein vollständiges Verfahren. Für die erste Zeile liefert die Differenz der Rotationszähler sogar direkt $q=D$, da die einzige abweichende Präfixposition eine Differenz der Form $2^h3^j$ erzeugt. Diese letzte Beobachtung ist bereits aus Satz D6 des Operationsrhythmus bekannt.
+
+## Runde 3 – Zwei konkurrierende Kandidaten bei 17 Schritten
+
+Setze $k=17,A=27$, also $D=5077565$. Wir verteilen zehn Zweien auf 17 Positionen, der Rest sind Einsen. Wegen der Primzahllänge ist jede nichtkonstante Anordnung primitiv. Bis auf Rotation bleiben $\binom{17}{10}/17=1144$ Möglichkeiten.
+
+| Wahl | Wort, Ziffer je Exponent | $\gcd(D,B)$ | $q$ | $qN$ | $qM$ |
+|---|---|---:|---:|---:|---:|
+| Kleinster Nenner in dieser Suche | 12111212221222122 | 355 | 14303 | 1144325 | 4972639 |
+| Kleinster Nenner unter den Überlebenden der globalen Packung | 11112222121221222 | 5 | 1015513 | 74097223 | 379242713 |
+
+Bei der zweiten Auswahl wird die globale Packung mit der **tatsächlichen rationalen** Spannweite geprüft, indem man testweise $q=1$ auf der linken Seite der notwendigen Ungleichung einsetzt. Das ist strenger als die grobe Höhenprüfung. Für die Längen 1 bis 4 sind die jeweils stärksten geforderten Spannweiten 72, 160, 256, 256. Ab Länge 5 kommen keine Teilwörter doppelt vor. Tatsächlich ist $M-N=305145490/1015513>300$. Das erste Wort verlangt bereits bei Länge 8 mindestens 32768 und scheitert daran.
+
+Zum zweiten Wort gehören $B=370486115$ und ein echter ganzzahliger Start $264025631$. Wähle den positiven Vertreter der Kongruenz $3^{17}x+B\equiv2^{27}\bmod 2^{28}$ und kontrolliere ihn durch direkte Iteration. Alle 17 Bewertungen und alle 16 strikten inneren Ungleichungen stimmen. Erst der letzte Schritt landet bei $254037331$. Der ganzzahlige Start ist kein gerundeter rationaler Fixpunkt. Für die rationale Schleife beträgt der Abstand der Stellen 6 und 11 bei Indexbeginn 0 nur $8645888/1015513$.

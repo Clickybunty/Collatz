@@ -60,3 +60,15 @@ Damit erzwingt $2(c-1)\max(2^H,3^l)\ge2^W k2^A/(3D)$ den Ausschluss eines ganzza
 **Status – BEWIESEN.** Die obere Schranke und die Packungsbedingung gelten für beliebige Längen. **OFFEN** ist eine hinreichend starke Wiederholung in jedem Wort.
 
 **Austausch und nächster Schritt.** Die Konstruktion soll nun absichtlich unregelmäßig werden und die langen Übereinstimmungen verkürzen. Der Ausschluss muss auch bei kurzen Treffern ansetzen.
+
+## Runde 3 – Kann eine ungleichmäßige Anordnung die Packung umgehen?
+
+**Behauptung und These.** Wenn ein Muster ausreichend viele verschiedene kurze Teilwörter besitzt, können sämtliche globalen Abstandsprüfungen aus Runde 2 gleichzeitig bestanden werden.
+
+**Konstruktion.** Das Wort $11112222121221222$ in der Ziffernschreibweise der Konstruktionsdatei hat $k=17$, $A=27$. Seine rationale Minimumsrotation beginnt mit vier Anstiegen. Für alle $0<j<17$ gilt $2^{S_j}<3^j$, also liegen alle inneren Zustände sogar für jede echte Realisierung über dem Start. Die Rotationsrechnung ergibt die Spannweite $305145490/1015513$. Die größte erforderliche Packung beträgt 256. Damit ist die Behauptung durch einen exakten Gegenfall zur Vollständigkeit des Tests bewiesen.
+
+**Antithese und Beweis.** Die Periodengleichung teilt sich nur durch 5. Der gekürzte Nenner ist $1015513$. Die vorgegebene Folge ist auf positiven ganzen Zahlen exakt ausführbar, aber nur als offener Abschnitt. Die zugehörige Startklasse modulo $2^{A+1}$ folgt aus der Ungeradheit von $x_k$. Umgekehrt überträgt $3Z_i=Z_{i+1}-2^{S_i}$ für $Z_i=3^ix_0+B_i$ die Bewertung $v_2(Z_{i+1})=S_{i+1}$ rückwärts exakt auf $v_2(Z_i)=S_i$.
+
+**Status – WIDERLEGT** ist die Vollständigkeit der globalen Packung allein. **BEWIESEN** ist eine gemeinsame Realisierung von Primitivität, exakten Bewertungen, striktem innerem Minimum und bestandener globaler Packungsprüfung.
+
+**Austausch und nächster Schritt.** Der Ausschluss erhält statt der gesamten Spannweite die konkreten Startstellen 6 und 11 mit identischem Folgeabschnitt. Die Konstruktion verlangt eine Widerlegung ohne Berechnung des Gesamtzählers.

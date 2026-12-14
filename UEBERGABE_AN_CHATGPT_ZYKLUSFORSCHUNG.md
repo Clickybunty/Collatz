@@ -13,3 +13,9 @@ Runde 1 wurde unter [2e8d257e42da9771f506aae8f36e8fef3d04c9dc](https://github.co
 ## Runde 2
 
 **BEWIESEN.** Wiederholte Abschnitte erzwingen gleichzeitig einen Mindestabstand der Startwerte und der Endwerte. Die dazugehörige Höhenprüfung schließt ganze Klassen vor Berechnung des Rückkehrzählers aus. Die Bodenfolge $(41,65)$ erreicht ein rationales Minimum über 800, scheitert aber zwingend an den Abständen. Der kleine Nenner 11 aus Runde 1 zeigt die Grenze der groben Abschätzung.
+
+Runde 2 wurde unter [1384e933fbd86377a11f3595de9e426e38553ca5](https://github.com/Clickybunty/Collatz/commit/1384e933fbd86377a11f3595de9e426e38553ca5) auf origin/main verifiziert.
+
+## Runde 3
+
+**WIDERLEGT.** Die globale Packung allein entscheidet nicht alle Wörter. Die zweite Zeile der 17er-Konstruktionen besteht sämtliche zugehörigen Spannweitentests und bleibt trotzdem rational. Ein wirklicher ganzzahliger Lauf realisiert dieselben Schritte bis zum ersten Abstieg.
