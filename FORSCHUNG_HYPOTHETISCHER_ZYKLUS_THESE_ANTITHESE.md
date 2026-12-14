@@ -225,3 +225,22 @@ Schon für $r\ge n\ge2$ liegt diese Grenze über 1 und wächst mit $n$ unbegrenz
 **Gegenbeispiel und Status.** **BEWIESEN** ist eine gemeinsame Konstruktion mit $N\to\infty$, $q/D\to0$ und trotzdem $q\to\infty$. **WIDERLEGT** ist die Annahme, starke relative Kürzung bei hohem Minimum müsse zu kleinen absoluten Nennern führen. Ein erneuter Fixpunkt auf ganzen Zahlen entsteht in dieser Familie nie.
 
 **Austausch und nächster Schritt.** Die Konstruktion müsste lange Anfangswiederholungen vermeiden. Für eine allgemeine Richtung bleibt zu klären, wie viele kurze, verschiedene expandierende Blöcke noch dieselbe Zweierbedingung in einer geeigneten verschobenen Koordinate erzwingen. Eine einheitliche Verschiebung für beliebige Blocktypen wird hier nicht behauptet.
+
+## Kritische Zusammenführung der acht Vorarbeiten
+
+Geprüft werden jeweils die für diese Untersuchung benutzten Aussagen. Die Prüfung umfasst keine externe Begutachtung sämtlicher historischen Behauptungen. Drei Vorarbeiten liegen lokal unverfolgt vor. Ihre relevanten Rechnungen sind hier direkt enthalten.
+
+| Vorarbeit | Algebraische Gegenprüfung | Abhängigkeit |
+|---|---|---|
+| [Bruchrekonstruktion](FORSCHUNG_BRUCHREKONSTRUKTION_COLLATZ.md) | Aus $1-f_i=3x_i/(2^{a_i}x_{i+1})$ folgt das Produkt $3^kN/(2^Ax_k)$. | Gleichwertig zur Endpunktprüfung, keine zweite unabhängige Nullbedingung. |
+| [Nichtrekonstruierbarkeit](FORSCHUNG_NICHTREKONSTRUIERBARKEIT_AUSGANGSBRUCH.md) | $3(N-x_k)/(3N+1)$ ist wegen ungerader Endpunkte ein Vielfaches von $6/(3N+1)$. | Die Null bleibt enthalten. Die Fehlerstufen allein beweisen keinen Ausschluss. |
+| [Strukturelle Bruchasymmetrie](FORSCHUNG_STRUKTURELLE_BRUCHASYMMETRIE.md) | Im Produkt der späteren Komplemente ist die Nennerbewertung $A-a_0$. Im zyklischen Quotienten hebt sie sich bis auf $a_0$ weg. | Die direkte Zusammensetzung und der zyklische Sollwert sind verschiedene Fragen. |
+| Geschlossene Komponenten | Eine surjektive Selbstabbildung einer endlichen Menge ist bijektiv. Für einen Zyklus teilt der gemeinsame Teiler $(3x+1)-3x=1$. | Jede Periode hat ggT 1. Dies vergleicht verschiedene Perioden nicht. Hier werden nur die ursprünglichen Regeln benutzt. |
+| Die Eins und die Halbierungen | Auf $z=x+1$ wirkt der erste Halbierungsschritt nach $3x+1$ als $3z/2$. Weitere Halbierungen wirken als $(z+1)/2$. Die Gesamttranslation im ungekürzten Zähler ist damit $B+D$, wie Einsetzen von $x=z-1$ zeigt. | Koordinatenwechsel. Die Größenabschätzung mit den geraden Werten mindestens $2N$ benutzt zusätzlich das Minimum. |
+| Produkt aus Anstiegen und Abstiegen | Bei einem Anstieg $x\to y$ ist $1+1/(3x)=(x+1)y/[x(y+1)]$. Beim Abstieg ist es $(x-1)y/[x(y-2^{2-a})]$. Der zusätzliche Faktor $(y-1)/(y-2^{2-a})$ ist bei $a>2$ kleiner als 1. | Teleskopieren ist eine Identität. Die Abstände verschiedener lokaler Minima sind eine eigene ganzzahlige Einschränkung. |
+| [Erzwungene Bruchrekonstruktion](FORSCHUNG_ERZWUNGENE_BRUCHREKONSTRUKTION.md) | $B_k=3B_{k-1}+2^{S_{k-1}}$. Ein gemeinsamer Teiler größer als 1 von $D$ und $B_{k-1}$ teilt den letzten Summanden nicht. | Echter hinreichender Ausschluss. Dass der benötigte Teiler immer vorhanden sei, folgt nicht. |
+| [Wiederherstellbarkeit](FORSCHUNG_WIEDERHERSTELLBARKEIT_TEILBARKEIT.md) | Bei vorherigem Nullrest modulo 65 verlangt ein Zweischrittschluss $2^a\equiv-3$. Modulo 5 ist $a\equiv1\bmod4$, modulo 13 dagegen $a\equiv10\bmod12$. Nach drei Schritten kann $9+8(3+4)=65$ den Rest wiederherstellen. | Widerspruch bei festem Schnitt. Er verschwindet bei geänderter Restlänge. |
+
+**Fehlende Skalierbarkeit.** Für dasselbe formale Wort ist $F_w(mx)-mF_w(x)=(1-m)B/2^A<0$ bei $m>1$. Somit kann keine noch so lange Wiederholung derselben Vorschrift die fehlende Skalensymmetrie kompensieren. Bei einer tatsächlich skalierten Eingabe können zudem die Bewertungen wechseln. Das Argument entscheidet nichts über andere Wörter mit anderem Fixpunkt.
+
+**Endergebnis – OFFEN.** Weder wurde ein zweiter positiver ganzzahliger Zyklus konstruiert noch dessen Existenz allgemein widerlegt. Die stärkste wortübergreifende Einschränkung dieser Untersuchung ist der Präfixsatz aus Runde 5, die stärkste unbeschränkte Gegenkonstruktion steht in Runde 6. Für ein beliebiges verbleibendes Wort fehlt eine Schranke, die entweder $q>1$ oder eine Unvereinbarkeit der erforderlichen lokalen Abstände beweist. Ein Ausschluss positiver Zyklen würde für sich auch keine unbeschränkte Bahn ausschließen.

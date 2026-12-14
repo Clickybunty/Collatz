@@ -37,3 +37,17 @@ Runde 5 wurde unter [8ef1ab520c0935f5fa08830f3440638399c9f238](https://github.co
 ## Runde 6
 
 **BEWIESEN.** Die Familie aus $X=(1,2)$ und $Y=(1,1,2)$ mit geändertem letzten Exponenten erreicht gleichzeitig beliebig hohes rationales Minimum, beliebig großen gemeinsamen Teiler und beliebig kleinen relativen Nenner $q/D$. Der absolute Nenner wächst zwingend unbegrenzt. Die Verschiebung um 5 im Beweis ist nur eine algebraische Identität für den aus zwei ursprünglichen Schritten zusammengesetzten Block $X$. Alle Schritte verwenden ausschließlich die ursprüngliche Regel.
+
+Runde 6 wurde unter [e658f93676350f4ca496d3195636e7d7650bf90d](https://github.com/Clickybunty/Collatz/commit/e658f93676350f4ca496d3195636e7d7650bf90d) auf origin/main verifiziert.
+
+## Schlussstand und weitere Prüfung
+
+1. **Konstruktion.** Rational sind Primitivität, exakte Zweierbewertungen, strikte Minimalität und beliebig hohes Minimum gleichzeitig erreichbar. Auf echten ganzzahligen Abschnitten lassen sich die Wörter mit größerem Start und erstem Abstieg am Schluss realisieren. Ganzzahlige periodische Zwischenwerte bei gebrochenem Minimum sind unmöglich.
+2. **Widerlegt.** Eine bestandene globale Abstandsschranke genügt nicht. Große Kürzungsfaktoren erzwingen selbst bei hohem Minimum keinen kleinen absoluten Nenner.
+3. **Bewiesen.** Runden 2 und 4 verbinden gemeinsame Vergangenheiten und Fortsetzungen mit der örtlichen Differenz. Runde 5 wandelt dies in eine Mindestzahl abweichender Präfixsummen um. Runde 6 zeigt zugleich relative Kürzung und absolutes Nennerwachstum. Die Resultate sind hier hergeleitet, ohne Anspruch auf weltweite Erstveröffentlichung.
+4. **Stärkste Kandidaten.** Es gibt keinen unentschiedenen Einzelkandidaten aus der Tabelle. Für reine Nennernähe bleibt dort $q=5$ bei Länge 3. Für das Umgehen der globalen Abstandsprüfung ist das zweite 17er-Wort am aufschlussreichsten. Für unbeschränkt große Minima ist die Familie aus Runde 6 entscheidend.
+5. **Hindernis.** Beim 17er-Wort sind gleichzeitig ein Abstand unter 61 und mindestens 256 erforderlich. In Runde 6 wächst eine durch die ersten $r$ Wiederholungen erzwungene Zweierpotenz schneller als der zulässige verschobene Startwert.
+6. **Offen.** Keine Entscheidung zwischen einem weiteren Zyklus und der Einzigartigkeit der bekannten Periode. Die endlichen Rechnungen haben keine unbeschränkte Beweiskraft.
+7. **Nächster Versuch.** Für jede Verschiebung $t$ die guten Fenster $1\le 2^{H_i}/3^t\le R$ bestimmen. Ihre Läufe erzwingen gemeinsame Abschnitte, wenn die Summen innerhalb eines Laufs gleich bleiben. Die Überschneidungen der Verbote über mehrere Verschiebungen sind aussichtsreicher als eine weitere feste Primzahlliste. Entscheidend wäre ein Nachweis, dass selbst bei vielen Abweichungen irgendwo ein für Runde 4 zu langer konstanter Lauf auftreten muss.
+
+**Prüfprotokoll.** Alle sechs Forschungscommits wurden jeweils direkt mit refs/heads/main bei GitHub verglichen. Die lokale Zeilenendenumstellung LF auf CRLF erzeugte Warnungen. Es gab keine fehlgeschlagenen Git-Schritte. Die drei bereits anfangs unverfolgten Dokumente blieben außerhalb der Commits. Die abschließende Zusammenführung und der ergänzte Prüfcode werden separat versioniert.
