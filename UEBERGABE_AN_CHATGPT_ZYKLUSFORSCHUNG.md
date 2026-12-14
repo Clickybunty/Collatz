@@ -7,3 +7,9 @@
 Ausgangsstand auf main war `265c042c1d4b8237a9510eefec20b0c1eca630f8`. Drei unverfolgte Vorarbeiten zu geschlossenen Komponenten, zur Synthese und zum Produkt aus Anstiegen und Abstiegen bleiben lokal unverändert. Die neuen Dokumente sind ohne diese Dateien verständlich.
 
 **BEWIESEN.** Alle zulässigen Summen und primitiven Wortklassen bis einschließlich zehn ungerader Schritte wurden geprüft. Kein positiver ganzzahliger Treffer über 1. Die Rotationsgleichung widerlegt die Hoffnung, eine rationale Periode mit einigen ganzzahligen Zwischenwerten konstruieren zu können. Alle Glieder haben denselben gekürzten Nenner.
+
+Runde 1 wurde unter [2e8d257e42da9771f506aae8f36e8fef3d04c9dc](https://github.com/Clickybunty/Collatz/commit/2e8d257e42da9771f506aae8f36e8fef3d04c9dc) auf origin/main verifiziert.
+
+## Runde 2
+
+**BEWIESEN.** Wiederholte Abschnitte erzwingen gleichzeitig einen Mindestabstand der Startwerte und der Endwerte. Die dazugehörige Höhenprüfung schließt ganze Klassen vor Berechnung des Rückkehrzählers aus. Die Bodenfolge $(41,65)$ erreicht ein rationales Minimum über 800, scheitert aber zwingend an den Abständen. Der kleine Nenner 11 aus Runde 1 zeigt die Grenze der groben Abschätzung.

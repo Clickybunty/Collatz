@@ -27,3 +27,36 @@ Da $D$ teilerfremd zu 6 ist, bleibt $g=\gcd(D,B^{(i)})$ konstant. Alle Zähler s
 **Status – BEWIESEN** für jede vorgegebene endliche Länge als Entscheidungsverfahren und für den geprüften Bereich als Ausschluss. **OFFEN** bleibt die unbeschränkte Länge.
 
 **Austausch und nächster Schritt.** Die Konstruktion erreicht starke Kürzung bei $13/11$ und ein höheres Minimum bei $319/13$. Der Ausschluss verlangt nun eine gemeinsame Grenze für Nähe zur Ganzzahligkeit, Höhe und Wiederholungen im Wort.
+
+## Runde 2 – Wie eng dürfen gleiche Abschnitte gepackt sein?
+
+**These.** Ein sehr gleichmäßig verteiltes Wort kann ein hohes rationales Minimum mit geringer Schwankung erzielen. Für $k,A$ verwende die Bodenfolge $a_i=\lfloor(i+1)A/k\rfloor-\lfloor iA/k\rfloor$. Ihre Rotation ab 0 hat minimale Präfixsummen, denn $\lfloor u+v\rfloor-\lfloor u\rfloor\ge\lfloor v\rfloor$. Sie besitzt daher den kleinsten Rotationszähler. Umgekehrt starte bei einem Maximum von $S_i-iA/k$. Dort sind sämtliche Präfixsummen höchstens $\lfloor jA/k\rfloor$. Damit maximiert die Bodenfolge das rationale Minimum, wie im früheren Bericht zum Operationsrhythmus.
+
+**Antithese – Satz über gleiche Teilwörter.** Betrachte die rationalen Rotationswerte $x_i$ eines primitiven Wortes mit $D>0$, setze $M=\max_i x_i$, $N=\min_i x_i$. Kommt ein zyklisches Teilwort der Länge $l$ und Summe $H$ an $c\ge2$ verschiedenen Stellen vor, dann
+
+$$
+\boxed{q(M-N)\ \ge\ 2(c-1)\max(2^H,3^l).}
+$$
+
+**Beweis.** Schreibe $z_i=qx_i$, also verschiedene ungerade ganze Zahlen. Zwischen zwei Vorkommen mit Starts $i,j$ ergibt Subtraktion der beiden Blockgleichungen
+
+$$
+2^H(z_{i+l}-z_{j+l})=3^l(z_i-z_j).
+$$
+
+Die Startdifferenzen sind durch $2^{H+1}$ teilbar, die Enddifferenzen durch $2\cdot3^l$. Beide Gruppen enthalten je $c$ verschiedene Zahlen im selben Intervall der Länge $q(M-N)$. Sortieren und Summieren der Mindestabstände beweist die Behauptung, auch bei überlappenden Teilwörtern. Die Argumentation verwendet den gemeinsamen Nenner nur zum Messen von Abständen, alle dynamischen Gleichungen stammen aus der ursprünglichen Abbildung.
+
+**Vorab prüfbarer Ausschluss.** Sei $\rho=A/k$, $W$ die Spannweite der periodischen Werte $S_i-i\rho$ und $R=2^A/3^k$. Jeder rotierte Präfix der Länge $j$ hat Summe höchstens $j\rho+W$. Daher
+
+$$
+M\le\frac{2^W3^{k-1}}D\sum_{j=0}^{k-1}R^{j/k}
+<2^W\frac{k2^A}{3D}.
+$$
+
+Damit erzwingt $2(c-1)\max(2^H,3^l)\ge2^W k2^A/(3D)$ den Ausschluss eines ganzzahligen Zyklus. Durch Erheben zur $k$-ten Potenz ist der Vergleich rein ganzzahlig. Dieser Test benötigt weder Primfaktorzerlegung noch den Zähler $B$.
+
+**Konstruktion und Gegenprobe.** Die Bodenfolge $(k,A)=(41,65)$ besitzt wiederholte Teilwörter der Länge 39. Trotz hohen Minimums erzwingen deren Abstände einen großen Nenner. Bei $13/11$ ist der Test mit $l=2$ zu schwach. Die echte Teilbarkeit ist dort trotzdem verletzt.
+
+**Status – BEWIESEN.** Die obere Schranke und die Packungsbedingung gelten für beliebige Längen. **OFFEN** ist eine hinreichend starke Wiederholung in jedem Wort.
+
+**Austausch und nächster Schritt.** Die Konstruktion soll nun absichtlich unregelmäßig werden und die langen Übereinstimmungen verkürzen. Der Ausschluss muss auch bei kurzen Treffern ansetzen.

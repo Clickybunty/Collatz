@@ -63,3 +63,14 @@ for k in range(2,11):
    if top is None or b*top[1]>top[0]*D:top=(b,D,w)
  print(k,lo,total,prim,over,whole,best,top)
 ```
+
+## Runde 2 – Maximum gegen Wiederholung
+
+Berechne für die Bodenfolge $k=41,A=65$ den Abstand der Rotation um $t$ mit $65t\equiv1\bmod41$. Ihre Präfixsummen unterscheiden sich von der Grundfolge nur einmal um 1, da die Reste $65j\bmod41$ alle Klassen durchlaufen. Die Wörter unterscheiden sich daher nur an zwei benachbarten Stellen. Der gemeinsame zyklische Abschnitt umfasst 39 Exponenten mit Summe 62, weil die beiden anderen 1 und 2 sind. Somit ist $q(M-N)\ge2^{63}$. Die Breite ist $W=40/41<1$. Direktes Einsetzen liefert $M<2\cdot41\cdot2^{65}/(3D)<2400$. Schon daraus folgt $q>2^{63}/2400$.
+
+| Wort | $D$ | $q$ | $qN$ | $qM$ |
+|---|---:|---:|---:|---:|
+| Bodenfolge $(41,65)$ | 420491770248316829 | 420491770248316829 | 364625035073295549935 | 717092404687534171069 |
+| $(1,1,2,2,1,1,3,3)$ | 9823 | 11 | 13 | 79 |
+
+Für die zweite Zeile sind $W=20/8$ und der stärkste rechte Ausdruck der Packungsbedingung bei Länge 2 gleich 18. Die grobe Höhenschranke übersteigt 18. Dieser Teilausschluss ist also kein vollständiges Verfahren. Für die erste Zeile liefert die Differenz der Rotationszähler sogar direkt $q=D$, da die einzige abweichende Präfixposition eine Differenz der Form $2^h3^j$ erzeugt. Diese letzte Beobachtung ist bereits aus Satz D6 des Operationsrhythmus bekannt.
