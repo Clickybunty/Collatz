@@ -27,3 +27,5 @@ Die erfolgreichen Ausschlussklassen decken nicht nachweislich alle primitiven W�
 ## Git und Ausgangsstand
 
 Branch main mit origin/main, Ausgangsstand `8a552088cf87f124bd8cfd8a9ff04d6a8119bb96`. Drei unverfolgte Berichte zu geschlossenen Komponenten, Anstiegen und Abstiegen sowie der Synthese waren bereits vorhanden. Sie bleiben unverändert außerhalb des Commits.
+
+**Verifizierter Forschungsstand.** [814da4feb3feb45b33b725e58a85af5de84eb1a0](https://github.com/Clickybunty/Collatz/commit/814da4feb3feb45b33b725e58a85af5de84eb1a0) wurde erfolgreich nach origin/main gepusht. HEAD und die direkte GitHub-Abfrage von refs/heads/main ergaben denselben Hash. Die Differenz zum Ausgangsstand bestand ausschließlich aus den beiden hinzugefügten Dateien. Die Prüfungen der Links, Formelbegrenzungen und Git-Differenzen waren fehlerfrei. Git meldete die lokale LF/CRLF-Umstellung in der Übergabe. Es bestanden keine offenen Änderungen an verfolgten Dateien und weiterhin die drei zuvor genannten unverfolgten Berichte. Dieser Nachweis folgt in einem separaten Übergabecommit.
