@@ -1,0 +1,164 @@
+# Collatz – Bedingungskatalog für zusätzliche positive Zyklen
+
+[Abhängigkeitsgraph](COLLATZ_ABHAENGIGKEITSGRAPH.md) · [Vertiefungen und Gegenprüfung](COLLATZ_NEUE_HYPOTHETISCHE_BEDINGUNGEN.md) · [Übergabe](UEBERGABE_AN_CHATGPT_BEDINGUNGSFORSCHUNG.md)
+
+## Leseschlüssel und Modell
+
+Die Arbeitsannahme Z ist eine primitive Periode aus $k>1$ verschiedenen positiven ungeraden ganzen Zuständen unter der ursprünglichen beschleunigten Abbildung. Indizes laufen zyklisch. $N=x_0$ ist das Minimum, $M$ das Maximum der **ungeraden** Zustände. Die gewöhnliche Periode enthält zusätzlich die geraden Zwischenwerte. Ihre Schrittzahl ist $k+A$. Alle Herleitungen sind theoretisch und setzen keine Rechengrenze voraus.
+
+In jeder Tabellenzeile stehen links ID, Geltungsbereich und logische Art. **Z** bedeutet die Arbeitsannahme, **W** ein formales Wort positiver Exponenten, **P** ein echter Abschnitt, **R** eine rationale Fixpunktschleife zur algebraischen Prüfung, **F** eine gedachte Familie verschiedener Zyklen. **I** ist eine Identität, **N** eine notwendige Bedingung, **H** eine hinreichende Bedingung für die jeweils ausdrücklich benannte Aussage, **Ä** eine Äquivalenz und **V** eine zu prüfende Vermutung. Status für alle Zeilen in A bis J mit Beweis ist **BEWIESEN**, soweit nicht ausdrücklich **OFFEN** oder **WIDERLEGT** eingetragen. Status bezieht sich bei Z auf die Implikation aus der Annahme.
+
+In der Spalte zur Eigenständigkeit bedeutet „Form“ eine Umformulierung, „Folge“ eine hergeleitete Einschränkung und „Kriterium“ eine Entscheidung im angegebenen Teilproblem. Diese Bezeichnungen beanspruchen keine logische Unabhängigkeit von sämtlichen übrigen Zeilen. Die letzte Spalte benennt den Forschungsbedarf. Verweise auf V1 bis V8 führen zu den nummerierten Beweisen in den [Vertiefungen](COLLATZ_NEUE_HYPOTHETISCHE_BEDINGUNGEN.md).
+
+| ID · Bereich · Art | Aussage | Herleitung und Abhängigkeiten | Eigenständigkeit und Folgerung | Folgefrage |
+|---|---|---|---|---|
+| 00 · W · I | $S_j=\sum_{i<j}a_i$, $S_0=0$, $A=S_k$, $D=2^A-3^k$, $B_0=0$, $B_{j+1}=3B_j+2^{S_j}$ | Definitionen. $B=B_k=\sum_{i<k}3^{k-1-i}2^{S_i}$ durch Iteration. | Basis für alle Wortdaten | Welche Daten genügen ohne vollständiges Wort? |
+| 01 · P · Ä | $2^{a_i}x_{i+1}=3x_i+1$ mit positivem ungeradem Nachfolger genau bei $a_i=v_2(3x_i+1)$ | Eindeutige Abspaltung der Zweierpotenz | Kriterium für einen Block, keine Wahl am festen Zustand | Rückwärtige Mehrdeutigkeit siehe C04 |
+| 02 · P · I | $2^{S_j}x_j=3^jx_0+B_j$ | 00, 01. Multiplikation der Blockgleichung mit $2^{S_i}$ und Induktion | Form, liefert alle Präfixtests | Welche Präfixe sind eng? |
+| 03 · W · Ä | Vorgegebenes Wort ab ungeradem $n$ echt genau bei $3^kn+B\equiv2^A\bmod 2^{A+1}$ | 02 vorwärts. Rückwärts hat $Z_k=3^kn+B$ Bewertung $A$. Aus $3Z_i=Z_{i+1}-2^{S_i}$ folgt $v_2(Z_i)=S_i$. | Kriterium, genau eine ungerade Startklasse, beliebig große offene Starts | Wo liegt sie im Minimumsintervall? |
+| 04 · Z · N | $N>1$, alle $x_i$ verschieden, jeder hat genau einen internen Vorgänger und Nachfolger | Erster Rücklauf, Determinismus und $U(1)=1$ | Folge, interne Abbildung ist eine einzige zyklische Permutation | Welche Permutationen sind möglich? |
+
+## A – Minimum
+
+| ID · Bereich · Art | Aussage | Herleitung und Abhängigkeiten | Eigenständigkeit und Folgerung | Folgefrage |
+|---|---|---|---|---|
+| A01 · Z · N | $a_0=1$, $N\equiv3\bmod4$, $x_1=(3N+1)/2$ | 01, 04. Bereits $(3N+1)/4<N$ | Folge, erster Abstand $(N+1)/2$ | Wie lange hält der Anstieg an? |
+| A02 · Z · N | $N\equiv7,11\bmod12$, also $N\ge7$ | A01, C01 und chinesischer Restsatz | Folge, gilt für jedes lokale Minimum | Welche Präfixe schärfen die Klassen? |
+| A03 · Z · N | $a_1\le2$, $N\not\equiv3\bmod16$ | A01. Sonst $x_2\le(9N+5)/16<N$. Bei $N\equiv3\bmod16$ wäre $x_1\equiv5\bmod8$. | Folge aus zwei Schritten, auch wenn $x_2=N$ gefordert wäre | Höhere Zweierklassen über 03 |
+| A04 · Z · N | Letzter ungerader Vorgänger $y=(2^bN-1)/3>N$, $b=a_{k-1}\ge2$, unmittelbar zuvor im gewöhnlichen Lauf $2N$ | 01, 04. Eine Halbierung ergäbe Anstieg. Der letzte Schritt in eine ungerade Zahl ist eine Halbierung. | Folge, Vorgängerklassen aus C04 | Wie bindet sich $b$ an den Anfang? |
+| A05 · P · Ä | Striktes inneres Minimum genau bei $(2^{S_j}-3^j)N<B_j$ für $0<j<k$ | 02 durch Subtraktion. Ist der Koeffizient positiv, ergibt sich eine strikte obere Grenze. | Kriterium, mit 03 exakter offener Minimumstest | Wie viele Vertreter der Startklasse bleiben? |
+| A06 · Z · N | Für jeden echten Suffix zum Minimum mit Länge $t$ und Summe $H$ gilt $2^H>3^t$ | 02 am Suffix. $2^HN=3^tx_{k-t}+B_{\rm suf}>3^tN$ | Folge für jede Suffixlänge | Zusammen mit B04 |
+| A07 · Z · N | $v_2(N+1)=r+1$ bei genau $r$ anfänglichen Einsen. Enden $s$ Zweien am Minimum, gilt $3^s\mid N-1$. | D03 und D04 | Folge für die beiden Nachbarn desselben Minimums | Gemeinsame Klasse mit A05 |
+
+## B – Maximum
+
+| ID · Bereich · Art | Aussage | Herleitung und Abhängigkeiten | Eigenständigkeit und Folgerung | Folgefrage |
+|---|---|---|---|---|
+| B01 · Z · N | Vor $M$ liegt $p=(2M-1)/3$ mit Exponent 1. Nach $M$ liegt $y=(3M+1)/2^b$ mit $b\ge2$. | D01, strikte Extremalität | Folge, $M\equiv1\bmod4$ und $M\equiv2\bmod3$ | Wie eng sind beide Nachbarn? |
+| B02 · Z · N | $M\equiv17,29\bmod36$ | B01, C01. $3\nmid p$ verbietet $2M\equiv1\bmod9$. Kombination mit $M\equiv1\bmod4$. | Folge, gilt an jedem lokalen Hochpunkt | Weitere Einschränkungen aus längerem Zulauf |
+| B03 · Z · N | $2^bN\le3M+1$ für den Abstieg ab $M$. Für alle $i$ gilt $2^{a_i}\le(3M+1)/N$. | 01, $N\le x_{i+1}$ und $x_i\le M$ | Folge, $M/N\ge(2^{\max a_i}-1/N)/3$ | Große Exponenten ohne große Spitzen? |
+| B04 · Z · N | Jedes echte Stück ab $M$ hat $2^H>3^t$. Jeder echte bei $M$ endende Abschnitt hat $2^H<(3+1/N)^t$. | 02 für den Ausgang. Für den Eingang $2^H=\frac{x_{\rm Start}}M\prod(3+1/x_i)$ und $x_{\rm Start}<M$. | Folge, beidseitige Schranken für Fenster | Fenster zwischen $N$ und $M$ koppeln |
+| B05 · Z · N | Zwei Schritte vor $M$ steht ein Exponent höchstens 2 | B01. Bei $a\ge3$ wäre $M=(9x+3+2^a)/2^{a+1}\le(9M+3)/16+1/2<M$ für $M\ge7$. | Folge, schränkt die Art des Zulaufs ein | Gilt eine schärfere lokale Klassenfolge? |
+| B06 · Z · I | Maximum der gewöhnlichen Periode ist $3M+1$, Minimum ist $N$. | 01. Gerade Blöcke beginnen bei $3x_i+1$ und fallen bis zum nächsten ungeraden Wert. | Form, vermeidet Verwechslung der beiden Maxima | Welche Summen gelten für alle Schritte? |
+| B07 · Z · N | $M+1\le(3/2)^r(N+1)$ für insgesamt $r$ Anstiege. $M<2^W k2^A/(3D)$ bei der Phasenbreite $W$ aus E06. | D01, D03 entlang des Weges zu $M$, Abstiege verkleinern. Zweite Grenze in V1. | Zwei Folgen aus verschiedenen Abschätzungen | Welche ist in extremen Lagen stärker? |
+
+## C – Zustandsmenge und Zeitordnung
+
+Schreibe $y_1<\cdots<y_k$ für die sortierten ungeraden Werte. Sie sind von der zeitlichen Liste $x_i$ zu unterscheiden.
+
+| ID · Bereich · Art | Aussage | Herleitung und Abhängigkeiten | Eigenständigkeit und Folgerung | Folgefrage |
+|---|---|---|---|---|
+| C01 · Z · N | $x_i\equiv1,5\bmod6$ und $x_{i+1}\equiv(-1)^{a_i}\bmod3$ | 01 modulo 3 und Ungeradheit | Folge, Zahl der $2\bmod3$-Zustände gleich Zahl ungerader Exponenten | Höhere Dreierklassen aus C04 |
+| C02 · Z · N | $\gcd(x_i,x_{i+1})=1$, daher Gesamt-ggT 1 | Ein gemeinsamer Teiler teilt $2^{a_i}x_{i+1}-3x_i=1$ | Folge. Für Abstand $t$ gilt sogar $\gcd(x_i,x_{i+t})=\gcd(x_i,B_{\rm Teil})$ nach 02 und Ungeradheit | Welche mehrfachen Teiler sind zeitlich möglich? |
+| C03 · Z · N | $y_{j+1}-y_j\ge2$, $y_{j+2}-y_j\ge6$ und $y_j\ge N+3(j-1)-1$ | C01. Zwei erlaubte Stellen je Sechsergruppe, dann Paarbildung | Folge, lineare Mindestspanne | Lokale Verdichtung siehe I01 |
+| C04 · P · Ä | Ungerader Vorgänger von $x$ mit Exponent $a$ ist $(2^ax-1)/3$ genau wenn $2^ax\equiv1\bmod3$. Für einen Vorgänger ohne Faktor 3 muss zusätzlich $2^ax\not\equiv1\bmod9$ gelten. | 01 rückwärts. Der Quotient ist positiv ungerade. Für $3\nmid x$ bleiben zwei Klassen modulo 6, da 2 modulo 9 Ordnung 6 hat. | Kriterium für eine Kante, keine ganze Periode | Wie weit reicht Rückwärtsverträglichkeit? |
+| C05 · Z · N | $u$ und $4u+1$ können für ungerades $u$ nicht beide vorkommen. Allgemeiner sind mehrere Urbilder desselben Nachfolgers ausgeschlossen. | $3(4u+1)+1=4(3u+1)$, dann 04. Alle weiteren Vorgänger desselben $x$ entstehen bei $a\mapsto a+2$ durch diese Vorschrift. | Folge, begrenzt die Dichte sortierter Werte | Wie viele solcher Familien überlappen ein Intervall? |
+| C06 · Z · N | Bei gleichem Exponenten bleibt die Reihenfolge zweier Werte erhalten. Bei verschiedenen Exponenten entscheidet $(3x_i+1)2^{a_j}<(3x_j+1)2^{a_i}$ über $x_{i+1}<x_{j+1}$. | 01, Kreuzmultiplikation | Form, verbindet Ränge und Exponenten | Wie viele Rangwechsel sind nötig? |
+| C07 · Z · N | Die Nachfolgerpermutation der Ränge ist ein $k$-Zyklus. Ihre Inversionszahl ist kongruent zu $k-1\bmod2$. | 04. Ein $k$-Zyklus ist Produkt von $k-1$ Transpositionen. | Folge, die Mengenabbildung allein könnte mehrere Zyklen tragen | Welche stärkeren Rangbedingungen gelten? |
+| C08 · P · I | $x_{i+1}/x_i=(3+1/x_i)/2^{a_i}$. Über $t$ Schritte multiplizieren sich diese Faktoren. | 01, Kürzen | Form, liefert Extremaltests und G01 | Wie eng sind Teilprodukte? |
+
+## D – Anstiege und Abstiege
+
+Seien $r=\#\{i:a_i=1\}$, $d=k-r$, $E=\sum_i\max(a_i-2,0)$ und $s$ die Zahl maximaler zyklischer Anstiegsphasen.
+
+| ID · Bereich · Art | Aussage | Herleitung und Abhängigkeiten | Eigenständigkeit und Folgerung | Folgefrage |
+|---|---|---|---|---|
+| D01 · P · Ä | Für $x>1$ gilt Anstieg genau bei $a=1$, Abstieg genau bei $a\ge2$. | 01, $x' -x=((3-2^a)x+1)/2^a$ | Kriterium, zugleich $x\equiv3$ bzw. $1\bmod4$ | Welche Vorzeichenfolgen schließen? |
+| D02 · Z · N | $r,d\ge1$, $A=2k-r+E$, $r-E=2k-A>0$, $d+E=A-k$ | D01, geschlossene nichtkonstante Bahn, Zählen und G01 | Identität mit strikter Folge. Insbesondere $r\ge2k-A$, $d\le A-k$. | Wie groß kann $E$ relativ zu $r$ sein? |
+| D03 · P · Ä | Genau $l$ anfängliche Anstiege vor dem nächsten Abstieg ab $x>1$ genau bei $v_2(x+1)=l+1$. Am Ende gilt $x'+1=(3/2)^l(x+1)$. | Ein Anstieg erfüllt $2(y+1)=3(x+1)$ und senkt die Bewertung um eins bis zum Wert 1. | Kriterium, $x\ge2^{l+1}-1$, $3^l\mid x'+1$ | Wie viele solche Starts passen nebeneinander? |
+| D04 · P · N | Über $h$ Abstiege gilt $x'-1\le(3/4)^h(x-1)$. Gleichheit genau bei durchgehend $a=2$. | $2^a(y-1)=3(x-1)+4-2^a$. Bei Gleichheit $4^h(x'-1)=3^h(x-1)$. | Folge, $4^h\mid x-1$ und $3^h\mid x'-1$ im Gleichheitsfall | Welche Höhen erzwingen stärkere Abstiege? |
+| D05 · Z · N | $1\le s\le\min(r,d)$, genau $s$ lokale Maxima und $s$ lokale Minima. Beide Phasentypen wechseln ab. | Zyklisches Gruppieren von D01. Jede Grenze wechselt das Vorzeichen. | Folge. Längste Phasen mindestens $r/s$ bzw. $d/s$. | Können sehr wenige Phasen ausreichen? |
+| D06 · Z · N | $r\le s\log_{3/2}((M+1)/(N+1))$, $d\le s\log_{4/3}((M-1)/(N-1))$ | D03–D05 auf jede Phase, dann summieren | Folge, bindet Phasenzahl an beide Extrema | Asymptotik H03 |
+| D07 · Z · N | $\max a_i=b\ge2$ erzwingt $d\ge\lceil(A-k)/(b-1)\rceil$ | D02, jeder Abstieg trägt höchstens $b-1$ zur Extrasumme bei | Folge, viele oder starke Abstiege | Zusammen mit B03 |
+
+## E – Exponentenwort und Fenster
+
+| ID · Bereich · Art | Aussage | Herleitung und Abhängigkeiten | Eigenständigkeit und Folgerung | Folgefrage |
+|---|---|---|---|---|
+| E01 · Z · N | $\min a_i=1$, $2\le\max a_i\le A-k+1$. Für $b\ge2$ kommen höchstens $(A-k)/(b-1)$ Exponenten mindestens $b$ vor. | D02 und Verteilung der $A-k$ Extraschritte | Folge, keine konstante Einzelobergrenze aus dem Mittel allein | Optimale Restbudgets |
+| E02 · Z · N | Für $v$ verschiedene Exponenten gilt $v\ge2$, $v(v-1)/2\le A-k$. | D01, zusätzlich mindestens $0+1+\cdots+(v-1)$ | Folge, Alphabetgröße höchstens von Ordnung $\sqrt k$ | Wann erzwingt die Häufigkeitsverteilung mehr? |
+| E03 · Z · N | Das Wort ist primitiv. Keine nichttriviale Rotation erhält alle Exponenten. | Eine echte Wortpotenz wäre Wiederholung derselben streng wachsenden affinen Blockabbildung. Nach einer ersten Verschiebung in eine Richtung folgt immer dieselbe Richtung. | Folge, verbietet jede echte Teilperiode | Nahe Symmetrien siehe E07 |
+| E04 · W · I | Für Länge $l$ haben die $k$ zyklischen Fenstersummen $H_i$ die Summe $lA$ und $H_{i+1}-H_i=a_{i+l}-a_i$. | Doppelte Zählung und Subtraktion | Form, konstante Summen für $0<l<k$ verletzen E03 | Wie lange sind konstante Läufe? |
+| E05 · W · N | Die größte Vielfachheit $c_l$ erfüllt $c_l\ge k2^{-lA/k}$. Für $k\ge4,A<2k$ gibt es ein doppeltes Fenster der Länge $\lfloor\log_4 k\rfloor$. | E04. AM-GM für $2^{-H_i}$, während die Summe der Gewichte verschiedener Wörter höchstens $(\sum_{a\ge1}2^{-a})^l=1$ ist. | Folge, keine Suche. Keine Annahme eines festen Alphabets. | Ort statt nur Menge der Wiederholungen |
+| E06 · W · I | $W=\max(S_i-iA/k)-\min(S_i-iA/k)$ begrenzt den Betrag jeder Abweichung $H_i-lA/k$. Ab einem Phasenmaximum gilt $S_j\le\lfloor jA/k\rfloor$. | Periodische Fortsetzung der Phase, dann Differenz zweier Phasen | Form mit Extremalfolge, liefert B07 und I04 | Wie weit muss man vom Extremum weg? |
+| E07 · Z · N | Für zwei Stellen mit $u$ gleichen früheren und $l$ gleichen folgenden Exponenten der Folgesumme $H$ ist die Differenz durch $2^{H+1}3^u$ teilbar. | 02 subtrahiert auf beiden Seiten des Schnitts, Ungeradheit. V2 schärft den Zweieranteil. | Folge, verknüpft beide Zeitrichtungen | Lokale Überfüllung |
+| E08 · Z · N | Es gibt eine Länge, bei der zwei Fenstersummen um mindestens 2 differieren. | E03, E04 und V6 | Echte Wortbeschränkung, kein bloßes Umsortieren | Wie viele unausgeglichene Längen sind notwendig? |
+
+## F – Feste Einheit und Halbierungen
+
+| ID · Bereich · Art | Aussage | Herleitung und Abhängigkeiten | Eigenständigkeit und Folgerung | Folgefrage |
+|---|---|---|---|---|
+| F01 · P · I | Beitrag relativ zum Eingang $1/x$, relativ zum Ergebnis $f=1/(3x+1)$, beide streng fallend | Division, beide Nenner wachsen | Form. Am Minimum sind beide maximal, bei 1 sind sie 1 und $1/4$. | Wie koppeln sich Größen und Zeit? |
+| F02 · P · Ä | Für positive ungerade ganze $x$ gilt $U(x)=x$ genau für $x=1,a=2$ | $(2^a-3)x=1$ | Kriterium für Einzelfixpunkte, keine Aussage für gemischte Wörter | Welche längeren Wörter eliminieren ihren Nenner? |
+| F03 · W · I | $B(uv)=3^{\lvert v\rvert}B(u)+2^{A(u)}B(v)$. $B_j/3^j$ wächst um $2^{S_j}/3^{j+1}$. | 00, Trennen der Summe | Form, Reihenfolge bleibt in den Gewichten | Wann entscheidet bereits ein Schnitt? |
+| F04 · P · I | $T_j=1-\prod_{i<j}(1-f_i)=B_j/(2^{S_j}x_j)$ wächst strikt. Alte relative Beiträge sinken durch Multiplikation mit $1-f_j$. | 01, 02 und $1-f_i=3x_i/(2^{a_i}x_{i+1})$ | Form, das Rückkehrziel $1-3^j/2^{S_j}$ bewegt sich ebenfalls | Schnitt mit dem beweglichen Ziel |
+| F05 · P · Ä | $\widehat f_0^{(j)}-f_0=3(N-x_j)/(3N+1)$ ist null genau bei $x_j=N$. | F04, Auflösen von $(1-\widehat f_0^{(j)})\prod_{1\le i<j}(1-f_i)=3^j/2^{S_j}$ | Äquivalenz, Fehlergitter enthält null | Kein unabhängiger Test |
+| F06 · P · N | Für $x_i>1$ nach Anstieg gilt $f_{i+1}<f_i<f_{i+1}\oplus f_{i+2}$, wobei $u\oplus v=u+v-uv$. Bei Abstieg schon $f_{i+1}>f_i$. | D01. Für $z=x_{i+1}\ge5$ ergibt $x_{i+2}\le(3z+1)/2$ das Verhältnis zur rechten Seite $(f_{i+1}\oplus f_{i+2})/f_i\ge10z/(9z+5)$. Bei $z=5$ ist die Abschätzung strikt wegen $v_2(16)=4$. | Direkte Verknüpfung ist ein anderes Problem als F05 | Keine Identifikation der beiden Tests |
+| F07 · W · I | Eine Halbierung vom späteren Exponenten $a_v>1$ zum früheren $a_u$ zu verlegen erhöht $B$ um $\sum_{u<j\le v}3^{k-1-j}2^{S_j}$. | 00, genau diese Präfixsummen steigen um 1 | Form mit Ordnungsfolge. Der Start bleibt dabei im Allgemeinen nicht zulässig. | Welche Änderungen erhalten die Startklasse? |
+| F08 · P · I | Auf $z=x+1$ wirkt $(3x+1)/2$ als $3z/2$, jede zusätzliche Halbierung als $(z+1)/2$. | Direktes Einsetzen | Form, alternative Zählung der $A-k$ Zusatzeinheiten | Produktgrenze G08 |
+
+## G – Gesamtbilanz
+
+| ID · Bereich · Art | Aussage | Herleitung und Abhängigkeiten | Eigenständigkeit und Folgerung | Folgefrage |
+|---|---|---|---|---|
+| G01 · Z · I/N | $R=2^A/3^k=\prod_i(1+1/(3x_i))$, $(1+1/(3M))^k<R<(1+1/(3N))^k$. Insbesondere $3^k<2^A<4^k$. | C08 über die Periode und Verschiedenheit | Produktform äquivalent zur Rückkehr auf echten Wegen, Extremalschranken schwächer | H01 |
+| G02 · P · Ä | $x_k=N$ genau bei $DN=B$. | 02 mit $j=k$ | Kriterium für echte Strecke, gleichwertig mit F05 | Welche Nenner bleiben? |
+| G03 · W · Ä | Für primitives $k>1$ erzeugt das Wort einen neuen positiven Zyklus bis auf Rotation genau bei $D>0$ und $D\mid B$. | V1, Rotationsformel. Exakte Bewertung und Minimum folgen dann automatisch. | Vollständiges Wortkriterium. Für eine vorgegebene Anfangslage bleibt die Wahl der Minimumsrotation zu prüfen. | Allgemeiner Teilbarkeitsnachweis oder Ausschluss |
+| G04 · Z · I | Für alle ganzen $h\ge1$ gilt $\sum_i 2^{ha_i}x_{i+1}^h=\sum_{j=0}^h\binom hj3^j P_j$ mit $P_j=\sum_i x_i^j$, $P_0=k$. | 01 und Binomialsatz | Allgemeine Momentenform, $h=1$ gibt $\sum_i(2^{a_i}-3)x_{i+1}=k$. | Welche gemischten Momente beschränken die Ränge? |
+| G05 · Z · I | Für die gewöhnliche Periode ist die Summe aller Werte $5P_1+2k$, ihr Produkt $2^{\sum a_i(a_i+1)/2}\prod_i x_{i+1}^{a_i+1}$. | V3, disjunkte Blockzerlegung | Form, Mittelwerte durch Division durch $k+A$ bzw. entsprechende Wurzel | Beziehung zu Extremabständen |
+| G06 · Z · I | $\sum_i(x_{i+1}-x_i)=0$, $\sum_i\lvert x_{i+1}-x_i\rvert=\sum_{a_i=1}(x_i+1)$. | Teleskopieren, positive Änderungen sind nach D01 $(x_i+1)/2$ | Form, mindestens $2(M-N)$ und höchstens $2s(M-N)$ | I03 |
+| G07 · Z · I | $\sum_{i<j}(x_i-x_j)^2=kP_2-P_1^2$. $\sum_i(x_{i+t}-x_i)=0$ für jede Verschiebung. | Ausmultiplizieren und zyklisches Umordnen | Form, Produkt der Differenzen siehe V2 | Lokale Varianzgrenzen |
+| G08 · Z · N | $R\le(1+1/(2N+1))^{A-k-E}(1+1/(4N+1))^E$ | F08. Vor jeder der $A-k$ Zusatzhalbierungen steht $w\ge2N$, bei $E$ davon $w\ge4N$. Teleskopieren gibt $R=\prod(1+1/(w+1))$. | Folge, nutzt tatsächliche gerade Werte | Vergleich mit G01 |
+| G09 · Z · N | $R\le1+k/(3N)$, also $N\le k/(3(R-1))$ | C03, G01. Sortiert ist $y_{i+1}\ge N+2i$. Faktoren höchstens $(3N+i+1)/(3N+i)$ für $0\le i<k$. | Folge, teleskopierende Längengrenze | H02 |
+| G10 · Z · Ä | Die volle Zustandsmenge ist endlich, unter $U$ invariant und besteht aus genau einer Bahn. Umgekehrt ergibt jede solche Menge mit mehr als einem Element eine primitive Periode. | Surjektivität auf der endlichen Menge bedeutet Permutation. Die Einbahnbedingung sichert Transitivität. | Mengenkriterium, nicht bloß Invarianz | Rangdarstellung J01 |
+
+## H – Asymptotik und extreme Verteilungen
+
+Hier sind Grenzaussagen bedingte Sätze über eine gedachte Folge paarweise verschiedener primitiver Perioden. Sie behaupten keine Existenz.
+
+| ID · Bereich · Art | Aussage | Herleitung und Abhängigkeiten | Eigenständigkeit und Folgerung | Folgefrage |
+|---|---|---|---|---|
+| H01 · F · N | $0<A/k-\log_2 3<1/(3N\log 2)$, also $A/k\to\log_2 3$ bei $N\to\infty$ | G01 und $\log(1+t)<t$, natürliche Logarithmen | Folge. $(r-E)/k\to2-\log_2 3$. Keine entsprechende Gleichheit für $r/k$ allein. | Wie groß bleibt $E/k$? |
+| H02 · F · N | Sowohl $k$ als auch $N$ tendieren gegen unendlich. $N\le k3^{k-1}$, $M\le2^{A-k}(3^k-2^k)$. | Verschiedene Zyklen haben disjunkte Minima. Bei beschränktem $k$ gibt es nach G01 nur endlich viele Wörter. G09 mit $D\ge1$. Für $M$ gilt in jeder Rotation $S_j\le j+A-k$, dann 00 und G03. | Folge ohne Obergrenze für die ganze Familie, $k$ wächst mindestens logarithmisch in $N$. | Kann die Längengrenze verschärft werden? |
+| H03 · F · N | Bei beschränktem $M/N$ sind $\max a_i$ und beide maximalen Phasenlängen beschränkt. Dann wachsen $s,r,d$ mindestens linear in $k$. | B03, D06 mit $N\ge7$, $k=r+d$, $s\le r,d$ | Folge. Umgekehrt erzwingt $s=o(k)$ ein unbeschränkt wachsendes Verhältnis. | V7 präzisiert die Rate |
+| H04 · F · N | Falls $k/N\to0$, gilt $R\to1$ und $A-k\log_2 3\to0$ von oben. | G09 und $R>1$ | Folge, $A$ dann schließlich die kleinste ganze Zahl über $k\log_2 3$ | Welche Fenster bleiben dabei möglich? |
+| H05 · F · N | Bei $\max a_i\to\infty$ gilt $M/N\to\infty$. Bei beschränktem $\max a_i$ kann die Budgetrechnung allein die Höhe nicht kontrollieren. | B03. Für den zweiten Teil V8, Grenzwerte nur im rationalen Modell. | Einseitige Folge | Ist $M/N$ bei echten neuen Perioden universal beschränkt? |
+| H06 · F · N | $A-k\log_2 3=\sum_i 1/(3x_i\log 2)$ bis auf einen nichtpositiven Fehler vom Betrag höchstens $\sum_i 1/(18x_i^2\log 2)$. | G01 und $t-t^2/2\le\log(1+t)\le t$ durch Integration | Folge mit kontrolliertem Rest, relative Abweichung vom linearen Hauptterm höchstens $1/(6N)$ | Welche Momentenschranken verschärfen das? |
+
+## I – Kopplungen und Teilbarkeitsprädikate
+
+| ID · Bereich · Art | Aussage | Herleitung und Abhängigkeiten | Eigenständigkeit und Folgerung | Folgefrage |
+|---|---|---|---|---|
+| I01 · Z · N | Bei $c$ gleichen Fenstern der Länge $l$ und Summe $H$ ist $M-N\ge2(c-1)\max(2^H,3^l)$. | E07 an Starts und Enden, je $c$ verschiedene Werte in einer Klasse | Folge, kombiniert mit E05 und B07 | Auf welche lokale Teilmenge konzentrieren sich die Treffer? |
+| I02 · W · H | Für $D>1$ genügt $\gcd(D,B_{k-1})>1$ zum Ausschluss. Allgemeiner verhindert bei $w=uv$ jeder Teiler $m>1$ von $D$ mit $m\mid B(u)$ und $m\nmid B(v)$ den Schluss. | F03, $D$ ungerade, für einen Schlussblock $B(v)=1$ | Hinreichend für Ausschluss, nicht als notwendiger Konflikt vorausgesetzt | Welcher Schnitt trägt einen fehlenden Faktor? |
+| I03 · Z · N | $r(N+1)\le2s(M-N)$ und $2(M-N)\le r(M+1)$ | G06 und $N\le x_i\le M$ | Folge, verknüpft Häufigkeiten und Höhe | Stärkere gewichtete Version nach Rängen |
+| I04 · Z · N | $DN<\sum_{j<k}3^{k-1-j}2^{\lfloor jA/k\rfloor}$ | E06 in der Rotation am Phasenmaximum, G03, $N$ ist kleinster Rotationswert, strikte Form in V6 | Folge, die Phasenrotation braucht nicht die Minimumsrotation zu sein | Gleichheit und Verluste siehe V6 |
+| I05 · Z · N | Gleiche Wortstücke der Vergangenheit und Zukunft verlangen $2^{H+1}3^u\le \lvert x_{i+t}-x_i\rvert$. Bei $1\le 2^h/3^t\le R$ für die Verbindung ist der Abstand zudem $<2^W k/3$. | E07, V1 | Gemeinsamer lokaler Test ohne Rechengrenze | Wie viele derartige Verbindungen müssen auftreten? |
+| I06 · W · Ä | Bei Präfix $u$, Rest $(a,b)$ und $m\mid D$, $m>1$, gilt $m\mid B$ genau bei $2^a\equiv-3-9\cdot2^{-A(u)}B(u)\bmod m$. | F03 zweimal. Bei Primzahlpotenzen müssen die Exponentenklassen modulo ihren Ordnungen zusammenpassen und das Restbudget einhalten. | Modulares Kriterium, nur für $m=D$ volle Teilbarkeit | Welche Konflikte bestehen bei längeren Resten? |
+
+## J – Ordnung, Schwellen und globale Messgrößen
+
+Diese Folgerungen werden nach der Erfassung der Grundbedingungen abgeleitet. Ausführliche Beweise und Gegenprüfungen stehen in den Vertiefungen.
+
+| ID · Bereich · Art | Aussage | Herleitung und Abhängigkeiten | Eigenständigkeit und Folgerung | Folgefrage |
+|---|---|---|---|---|
+| J01 · Z · Ä | Auf den sortierten Werten ist die Nachfolgerpermutation eindeutig. Die Abbildung in die Menge zusammen mit genau einem Permutationszyklus genügt. | 01, C06, G10, V4 | Kriterium, Zeitordnung ist durch die komplette Menge festgelegt | Was ist aus bloßen Teilinformationen bestimmbar? |
+| J02 · Z · I/N | Jeder echte Rangschwellenwert wird gleich oft aufwärts und abwärts und jeweils mindestens einmal überquert. Für $h$ kleinste Zustände und $c_h$ Übergänge je Richtung gilt die scharfe Austauschabschätzung in V4. | 04, C03, V4 | Quantitative Folge über alle Schnitte | Wie schränken sich benachbarte Schnitte ein? |
+| J03 · Z · N | Für die eingehenden Exponenten $\beta_j$ an $y_j$ gilt $\sum_{j=1}^h\beta_j>hA/k$ für jedes $1\le h<k$. | G01, J02, V4 | Echte Rangbedingung. Obere Rangenden haben kleineren Mittelwert. | Gemeinsame Realisierbarkeit mit den ausgehenden Exponenten |
+| J04 · Z · N | Für jede streng wachsende Funktion $f$ gilt $\sum_j(\beta_j-A/k)f(y_j)<0$. | J03 und Summation nach Teilen in V4 | Folge, in der Gesamtheit verwandt mit den Rangungleichungen | Strikte Schranken für einzelne Funktionen |
+| J05 · Z · I/N | $\sum_i(2^{a_i}-3)x_{i+1}^2=P_1-\frac32\sum_i(x_{i+1}-x_i)^2$. | G04, G07, V3 | Identität mit strikten Folgerungen für die Änderungsquadrate | Weitere Gewichtungen über V4 |
+| J06 · Z · N | $M>2N$, sogar $M\ge2N+3$. | A01, B01, B03, C06, E08 und V5 | Kombination von Extremum, Rangordnung und Ganzzahligkeit | Welche zusätzlichen Rangwechsel erzwingen größere Breite? |
+| J07 · Z · N | Bei ausschließlich 1 und 2 muss mindestens eine der beiden Rangtrennungen aus V5 scheitern. | E03, E08, V5 | Strukturelle Folge selbst ohne Vorgabe des Verhältnisses | Wie viele Ausnahmen sind nötig? |
+| J08 · Z · N | Das Produkt aller Paarabstände erfüllt die gemeinsame Schranke in V2. Sie gilt auch für jede Teilmenge mit ihrer eigenen Spannweite. | E07, C03, V2 | Folge, enthält überlappende Fenster ohne Mehrfachzählung | Gibt es immer eine zu enge Teilmenge? |
+| J09 · Z · N/I | Mit $c_0=c_k=0$ gilt $\lvert c_{h+1}-c_h\rvert\le1$. Die Summe aller $c_h$ ist der gesamte positive Ranggewinn. | J02, Kantenzählung im Abhängigkeitsgraphen, Abschnitt zum Zusammenwirken, Punkt 3 | Folge, koppelt benachbarte Schwellen | Welche Profile erlauben die lokalen Bewertungen? |
+
+## Gesonderte Fragen und widerlegte Übertragungen
+
+| ID · Bereich · Art | Aussage und Status | Herleitung und Abhängigkeiten | Eigenständigkeit und Folgerung | Folgefrage |
+|---|---|---|---|---|
+| O01 · W · V | Das Summenbudget beschränkt jeden Exponenten durch eine absolute Konstante. **WIDERLEGT.** | E01. $k-1$ Einsen und der Rest am Ende, $A=\lceil k\log_2 3\rceil$ bei hinreichend großem $k$. | Betrifft nur formale Wörter | Welche Zusatzbedingungen könnten eine Konstante liefern? |
+| O02 · R · V | Beschränkte Einzelbewertungen begrenzen bereits $M/N$. **WIDERLEGT** für rationale Schleifen. | V8 | Keine Widerlegung im ganzzahligen Modell | Lassen sich die nötigen Nenner vermeiden? |
+| O03 · Z · V | Die Bedingungen schließen jedes neue primitive Wort aus. **OFFEN.** | G03 ist das äquivalente Entscheidungsproblem | Keine zusätzliche bewiesene Restriktion | Vollständigkeit des Ausschlusses |
+| O04 · F · V | Es existiert eine Familie echter Perioden mit $M/N\to\infty$. **OFFEN.** | H03, H05 liefern Implikationen, keine Existenz | Stärker als bloße Existenz eines weiteren Zyklus | Uniforme obere Schranke unabhängig von $k$? |
+
+**Erweiterungsregel.** IDs werden nicht umnummeriert. Neue Aussagen erhalten Bereich, Art, Status, Beweisstelle, direkte Voraussetzungen, Folgerung und eine prüfbare Folgefrage. Eine behauptete Unabhängigkeit verlangt ein genanntes Vergleichsmodell und einen Trennbeweis. Die [Abdeckungsübersicht](COLLATZ_ABHAENGIGKEITSGRAPH.md) unterscheidet ein vollständiges Kriterium von einer vollständigen Liste unabhängiger Gesetze.
