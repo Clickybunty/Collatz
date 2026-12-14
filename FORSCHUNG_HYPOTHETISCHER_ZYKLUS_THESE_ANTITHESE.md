@@ -118,3 +118,52 @@ Der kleine Nenner $R-1$ der Höhenabschätzung ist verschwunden. Diese Prüfung 
 **Status – BEWIESEN.** Ein lokaler Ausschluss bei beliebiger Periodenlänge. **OFFEN** ist eine hinreichend große Umgebung in allen übrigen Wörtern.
 
 **Austausch und nächster Schritt.** Die Konstruktion kann einzelne exakte Wiederholungen durch verteilte Positionsänderungen aufbrechen. Der Ausschluss soll deshalb die nötige Anzahl solcher Änderungen für ein ganzes Wort bestimmen.
+
+## Runde 5 – Wie viele Präfixpositionen müssen vom Extremum abweichen?
+
+**These und Konstruktion.** Man verteile die Halbierungen möglichst gleichmäßig und ändere nur wenige Stellen der Präfixsummen. So könnte man ein hohes Minimum bewahren und die exakte Symmetrie des Extremalworts brechen.
+
+**Antithese – Satz über die Zahl der Abweichungen.** Sei $k>1$, $3^k<2^A<4^k$ und $w$ primitiv. Rotiere wie in Runde 2 an ein Maximum der Phase $S_i-iA/k$. Für diese Orientierung setze
+
+$$
+e_i=\lfloor iA/k\rfloor-S_i\ge0,\quad
+d=\#\{0\le i<k:e_i>0\},\quad g=\gcd(k,A).
+$$
+
+Die $e_i$ werden periodisch fortgesetzt. Gezählt werden abweichende Präfixpositionen, nicht einzelne Exponenten oder die Summe der Abweichungen. Definiere
+
+* für $g>1$ die Verschiebung $t=k/g$ und $\epsilon=0$,
+* für $g=1$ das eindeutige $1\le t<k$ mit $tA\equiv1\bmod k$ und $\epsilon=1$.
+
+Schreibe $h=\lfloor tA/k\rfloor$, $b=2d+\epsilon$. Für $0<b<k$ setze $l=\lfloor(k-1)/b\rfloor-1$. Dann gilt für den **gekürzten Nenner** jeder solchen rationalen Schleife
+
+$$
+\boxed{3^{l+1}<q\,2^d k\,C,\qquad
+C=\begin{cases}
+1 & 2^h\ge3^t,\\
+2^A/D & 2^h<3^t.
+\end{cases}}
+$$
+
+Bei Ganzzahligkeit ist zwingend $q=1$. Für $g>1$ gilt immer der erste Fall. Ein Wert $b\ge k$ bedeutet bereits viele Änderungen. $b=0$ ergäbe ein wiederholtes Grundwort.
+
+**Beweis.**
+
+1. Es gilt $W<d+1$. Die Phase lautet $-e_i-\{iA/k\}$, ihr Maximum ist 0. Weil $1<A/k<2$ und $a_i\ge1$, kann $e_i$ in einem Schritt höchstens um 1 wachsen. Von $e_0=0$ zum größten Wert werden daher mindestens so viele positive Positionen benötigt wie dessen Höhe.
+2. Betrachte alle $k$ zyklischen Fenster $H_i=S_{i+t}-S_i$. Für die Bodenfolge haben alle Summe $h$ bis auf genau $\epsilon$ Ausnahmen. Bei $g>1$ ist $tA/k$ ganz. Bei $g=1$ wird der Bruchteil $1/k$ genau einmal über die nächste ganze Zahl getragen. Durch die Abweichungen ändert sich jedes Fenster um $e_i-e_{i+t}$. Höchstens $2d$ Fenster sind davon betroffen.
+3. Damit gibt es höchstens $b$ schlechte Fenster mit $H_i\ne h$ und mindestens eines. Sonst ergäbe $H_{i+1}-H_i=a_{i+t}-a_i=0$ eine echte Wiederholung. Bei $b<k$ hat ein zyklischer Lauf guter Fenster Länge mindestens $\lceil(k-b)/b\rceil=\lfloor(k-1)/b\rfloor$. Je zwei aufeinanderfolgende gute Fenster erzwingen gleiche Exponenten an den um $t$ versetzten Stellen. Am letzten guten Fenster des Laufs stimmen somit mindestens $l$ **vorhergehende** Exponenten überein.
+4. Die zugehörigen Zustände haben daher nach Runde 2 Abstand mindestens $2\cdot3^l/q$. Wenn $2^h\ge3^t$, ist zugleich $2^h/3^t\le R^{t/k}<R$, und Runde 4 liefert den oberen Abstand $2^W k/3$. Im anderen Fall genügt die globale Höhe $2^W k2^A/(3D)$. Einsetzen von $W<d+1$ beweist beide Fälle.
+
+**Folge für das Minimum.** Setze $F=\sum_{i<k}3^{k-1-i}2^{\lfloor iA/k\rfloor}$. Jeder abweichende Summand verliert mindestens die Hälfte des entsprechenden Bodenwerts, also mehr als $3^{k-1}/4$, denn $2^{\lfloor iA/k\rfloor}>3^i/2$ für $i>0$. Der kleinste Rotationszähler ist höchstens der Zähler der gewählten Orientierung. Für $d>0$ folgt
+
+$$
+\boxed{DN<F-d\,3^{k-1}/4.}
+$$
+
+Bei $d=0$ ist das Wort extremal. Für $g>1$ ist es nicht primitiv. Für $g=1$ unterscheidet sich die Rotation um $t$ in genau einer inneren Präfixsumme um 1. Somit teilt $\gcd(D,F)$ eine reine Zweier-Dreier-Potenz und ist 1. Das schließt $q=1$ wegen $D>1$ aus. Die ältere Ein-Stellen-Schranke $DN\le F-3^{k-2}-1$ aus D6 bleibt nutzbar. Die neue Summenabschätzung bringt bei vielen erzwungenen Abweichungen eine stärkere Lücke.
+
+**Gegenprobe.** Die Voraussetzung $2^h\ge3^t$ versagt etwa für $(41,65)$ mit $(t,h)=(12,19)$. Der zweite Fall ist dort maßgeblich. Eine Wortfolge mit großem $d$ kann der Schranke entgehen, wie die Konstruktion aus Runde 3 zeigt. Sie wird erst durch den gezielten lokalen Vergleich entschieden.
+
+**Status – BEWIESEN.** Eine von Primfaktorlisten unabhängige Mindestzahl abweichender Präfixe für jede Parameterwahl, bei der die angegebene Ungleichung kleine $d$ ausschließt. Es wird keine historische Priorität beansprucht. **OFFEN** ist eine ergänzende obere Grenze für $d$, die immer unter der notwendigen Untergrenze liegt.
+
+**Austausch und nächster Schritt.** Die Konstruktion darf nun viele Abweichungen zulassen und soll dennoch systematisch kürzbare Nenner erzeugen. Zu prüfen ist, ob der Verlust an Minimum die erreichte Kürzung erzwingend überwiegt.

@@ -98,3 +98,26 @@ U=2^{40/17}\frac{17\cdot2^{27}}{3\cdot5077565}
 $$
 
 Die Startdifferenz müsste bei Ganzzahligkeit ein nicht verschwindendes Vielfaches von 256 sein. Ihr Betrag ist aber höchstens $\max(13\cdot1200,557)/256<61$. Dies widerlegt die Konstruktion ohne den Gesamtzähler. Der rationale Abstand $8645888/1015513$ liegt wie gefordert unter 61. Sein Zähler ist $256\cdot33773$. Der gemeinsame Nenner ist daher wesentlich.
+
+## Runde 5 – Exakte Kontrollen des Präfixsatzes
+
+| $k$ | $A$ | $g$ | $t$ | $h$ | geprüftes $d$ | $l$ | erforderliches $d$ mindestens |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+|1000|1585|5|200|317|23|20|24|
+|1001|1587|1|521|826|23|20|24|
+|10000|15850|50|200|317|81|60|82|
+|10001|15852|1|8196|12991|81|60|82|
+
+In allen Zeilen ist $3^t<2^h$. Bei den ersten beiden ist $3^{21}=10460353203>1001\cdot2^{23}=8396996608$. Bei den beiden übrigen gilt $3^{61}>10001\cdot2^{81}$. Kleinere $d$ vergrößern die linke Seite schwach und verkleinern die rechte strikt. Die Tabelle gibt notwendige Untergrenzen, keine tatsächlichen Perioden an.
+
+```python
+from math import gcd
+for k, d in [(1000,23),(1001,23),(10000,81),(10001,81)]:
+    A = (3**k).bit_length()
+    g = gcd(k,A)
+    t = k//g if g>1 else pow(A,-1,k)
+    h = t*A//k
+    l = (k-1)//(2*d+int(g==1))-1
+    assert 3**t < 2**h and 3**(l+1) > k*2**d
+    print(k,A,g,t,h,d,l)
+```

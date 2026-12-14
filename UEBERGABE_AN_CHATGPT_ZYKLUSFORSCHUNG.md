@@ -25,3 +25,9 @@ Runde 3 wurde unter [dfb96308f98a252c05618047e7ed03363494f7d7](https://github.co
 ## Runde 4
 
 **BEWIESEN.** Der direkte Vergleich zweier konkreter Stellen schließt den Überlebenden aus Runde 3 aus. Bei einer Verbindungsstrecke mit Verhältnis zwischen 1 und dem Gesamtverhältnis entfällt sogar die Abhängigkeit von der kleinen Differenz $2^A-3^k$ in der Abstandsschranke. Die zusätzliche Voraussetzung gilt nicht für den 17er-Vergleich. Dort wurde die allgemeinere Schranke benutzt.
+
+Runde 4 wurde unter [69aff76ea9f558c3132ddbbadefdfd33afcc9437](https://github.com/Clickybunty/Collatz/commit/69aff76ea9f558c3132ddbbadefdfd33afcc9437) auf origin/main verifiziert.
+
+## Runde 5
+
+**BEWIESEN.** Wenige Abweichungen von den maximalen Präfixsummen erzwingen lange übereinstimmende Abschnitte an zwei Stellen mit kontrolliertem Abstand. Die gemeinsame Untergrenze für den gekürzten Nenner ist in Runde 5 des Hauptberichts formuliert. Für $(k,A)=(1000,1585)$ und $(1001,1587)$ wären mindestens 24 abweichende Präfixpositionen nötig, für $(10000,15850)$ und $(10001,15852)$ mindestens 82. Die Zahlen sind keine allgemeinen Längengrenzen.
