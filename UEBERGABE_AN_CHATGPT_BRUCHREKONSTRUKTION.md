@@ -30,3 +30,7 @@ Nur Paare mit beiden Gliedern im Kandidatenbereich zählen. Ein pauschaler Aussc
 Ausgangsstand auf main und origin/main war `918d8d27353491b404ad4244f844cc1776d706a3`, der Arbeitsbaum war sauber. Nur die beiden neuen Markdown-Dateien gehören zu diesem Durchlauf. Die Beispiele ab 7 und 31 wurden durch ganzzahlige Iteration und rationale Produktrechnung nachgerechnet.
 
 Die erste Remote-Abfrage scheiterte am Netzwerkzugriff der Sandbox. Die freigegebene Wiederholung bestätigte den Ausgangsstand. MiKTeX konnte innerhalb der Sandbox sein Protokoll nicht schreiben. Der PDF-Text einschließlich der geprüften Gleichungen war lesbar.
+
+Der erste Schreibversuch auf den Git-Index scheiterte an den Sandbox-Rechten für index.lock. Die freigegebene Wiederholung gelang. Git meldete die vorgesehene lokale Zeilenendenumstellung von LF auf CRLF. `git diff --cached --check` und der Vergleich mit dem Ausgangsstand blieben ohne Befund.
+
+**Verifizierter Forschungsstand.** [2713fb34fd81398c54b64409efce77aa75ea2e2a](https://github.com/Clickybunty/Collatz/commit/2713fb34fd81398c54b64409efce77aa75ea2e2a) wurde erfolgreich nach origin/main gepusht. `git rev-parse HEAD` und `git ls-remote origin refs/heads/main` ergaben denselben Hash. `git status -sb` zeigte ausschließlich `## main...origin/main`. Dieser Prüfvermerk folgt als separater Dokumentationscommit.
