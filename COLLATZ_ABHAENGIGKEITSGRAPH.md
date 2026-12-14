@@ -137,3 +137,51 @@ flowchart TD
 - **K02 und M04.** Beide verwenden J06. Die wachsende Grenze aus M04 verwendet den festen Zuschlag 15 erst beim Bilden des Maximums beider Schranken. Keine der beiden Grenzen wird zur Herleitung der anderen vorausgesetzt.
 
 Die neuen Zweige erweitern die Abdeckung von A–J um Extremwege und Phasenprodukte (K), Rangprofile und lokale Abstände (L) sowie beidseitige Kontexte und Grenzlagen (M). Offen bleiben eine vollständige Klassifikation realisierbarer Profile und eine unabhängige Basis.
+
+## Runde 10 – Gegebenheiten und Rückrichtungen
+
+[Einzelregister](COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md) · [Gegebenheiten](COLLATZ_GEGEBENHEITEN_REGISTER.md) · [Herleitungen](COLLATZ_SYNERGIEN_ABHAENGIGKEITEN_RUNDE_10.md)
+
+Die Pfeile zeigen Verwendungen in Beweisen unter den jeweiligen Modellannahmen. Ein Pluszeichen bündelt gemeinsam benötigte Daten. Mehrere Eingänge sind gemeinsam zu lesen. Für N03 sind die Anwendungen auf die Extremdifferenz und auf die Periodenlänge getrennt eingezeichnet. Nur diese beiden Knoten verwenden Matveev.
+
+```mermaid
+flowchart TD
+  Z["A01 + B01 + B03 + J06 + V2 + enge Höhe"] --> A["N01 Vorwärtsbudget"]
+  A --> B["N02 gekoppelte Bewertungen"]
+  C["02 + C08 + L05 + M04"] --> B
+  B --> D["N04 Phasen auf beiden Wegen"]
+  E["M05 + zweite Höhenannahme"] --> D
+  F["M04 + Matveev"] --> G["N03 additive Lücke"]
+  H["G01 + G09 + Matveev"] --> I["N03 Längenbindung"]
+  J["J02 + L01 + V4"] --> K["N05 Schwellenmatrix"]
+  K --> L["N06 Teilmengen und Momente"]
+  M["J05 + L03 + G10"] --> L
+  N["K03 bis K06 + M03"] --> O["N07 Phasenkapazitäten"]
+  P["01 + B06 + G05 + J02"] --> Q["N08 gewöhnliche Schichten"]
+  Q --> R["N10 geordnetes Produkt"]
+  S["F08 + G08 + C03"] --> R
+  T["G01 + G09 + beschränkte Höhe"] --> U["N10 bedingte Umkehr H04"]
+  V["M01 + M02 + C03 + C06 + E07"] --> W["N09 gemeinsame Bildintervalle"]
+  W --> X["Gemeinsam überquerte Ränge in N06"]
+  L --> X
+  D -.-> Y["Offen – feste relative Lücke"]
+  G -.-> Y
+  O -.-> AA["Offen – gemeinsame Realisierung"]
+  X -.-> AA
+```
+
+### Rückrichtungen mit präziser Zusatzannahme
+
+| Ausgang | Rückschluss | Erforderliche Information |
+|---|---|---|
+| J03 → J04 | J04 → J03 bei teilerfremden $A,k$ | Sonst können einzelne Präfixüberschüsse null sein. Siehe Einzelregister. |
+| M04 und N01 | Aus Tiefe bzw. gemeinsamer Summe folgt die Bewertung und umgekehrt | Binäre Exponenten, erster unterschiedlicher Eingang bzw. bekanntes gemeinsames Ausgangspräfix |
+| Rangpermutation → N05 | Gemischte Differenzen rekonstruieren die Permutation | Ganze Matrix, die Diagonale genügt nicht |
+| G10 → N06 | Durch jeden echten Teilmengenschnitt führt eine Kante genau bei Transitivität | Vorher muss eine Permutation der Menge feststehen. Nur Rangintervalle genügen nicht. |
+| Phasendaten → N07 | Die abstrakte Verteilung existiert bei ausreichender Gesamtkapazität | Keine Aussage über die Lage der Zusatzhalbierungen auf einem echten Weg |
+| N08 | Schichtzahlen und Exponentenhäufigkeiten bestimmen sich gegenseitig | Für die Rangzuordnung braucht man zusätzlich die Kerne. |
+| H04 → Grenzwert von $R$ | N10 gewinnt $k/N\to0$ zurück | Beschränktes $M/N$ genügt. Die Notwendigkeit dieser Zusatzannahme ist offen. |
+
+### Abdeckung der Ausgangsbereiche
+
+A und B liefern die Extremnachbarn für N01. C und D bestimmen Lage und Richtung der in N05–N09 gezählten Kanten. E und I liefern Wort- und Abstandstests, insbesondere E07 und I01 für N09. F und G tragen die verschobenen Produkte und die Momentengleichungen. H trennt Einzelgrenzen von Familienfolgen in N03, N04 und N10. J und L gehen in die mehrdimensionale Schwellenrechnung ein. K und M beschränken die möglichen Phasen und beide Zeitrichtungen. Der Beweisplan verknüpft damit alle Bereiche. Eine erschöpfende Aufzählung aller denkbaren Kombinationen oder eine unabhängige Basis folgt daraus nicht.
