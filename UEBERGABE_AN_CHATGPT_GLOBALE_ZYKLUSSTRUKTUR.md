@@ -29,3 +29,5 @@ Der nächste mathematische Schritt wäre eine von der speziellen Konstruktion un
 ## Repository
 
 Ausgangsstand auf main war `a4254cd6fb54234d146f73d0abb1bf607e1987a4`. Die drei bereits unverfolgten Vorarbeiten zu geschlossenen Komponenten, Anstiegen und Abstiegen sowie der Synthese bleiben lokal unverändert. Nur die drei Dokumente zu Runde 7 gehören zum Forschungscommit.
+
+**Verifizierter Forschungsstand.** [d0e4bcf948752e31f20874ab2b7fa931f702a64c](https://github.com/Clickybunty/Collatz/commit/d0e4bcf948752e31f20874ab2b7fa931f702a64c) wurde erfolgreich nach origin/main gepusht. HEAD und die direkte Abfrage von refs/heads/main bei GitHub waren identisch. Git zeigte keine offenen Änderungen an verfolgten Dateien. Die drei oben genannten unverfolgten Berichte blieben erhalten. Der Vergleich mit dem Ausgangsstand enthielt ausschließlich die drei neuen Rundendokumente. Die Git-Prüfungen waren fehlerfrei. Git meldete die lokale LF/CRLF-Umstellung. Dieser Nachweis wird separat committed.
