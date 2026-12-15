@@ -1,0 +1,67 @@
+Collatz.Word.defect (w : Collatz.Word) (hd : 0 < w.d) :
+  1 < w.q ↔ ∃ i < w.k, 2 ^ w.a i * w.base (i + 1) < 3 * w.base i + 1
+Collatz.Word.residueJump (w : Collatz.Word) (hd : 0 < w.d) :
+  1 < w.q ↔ ∃ i < w.k, w.d + 3 * (w.top i % w.d) ≤ 2 ^ w.a i * (w.top (i + 1) % w.d)
+Collatz.Cycle.adjacentBarrier {w : Collatz.Word} (c : Collatz.Cycle w) (u i : ℕ) (mn : ∀ (j : ℕ), c.x u ≤ c.x j) :
+  4 * c.x u ≤ 3 * max (c.x i) (c.x (i + 1)) + 1
+Collatz.Cycle.suffixResidual {w : Collatz.Word} (c : Collatz.Cycle w) (u i h : ℕ) (mn : ∀ (j : ℕ), c.x u ≤ c.x j)
+  (e : c.x (i + h) = c.x u) :
+  2 ^ Collatz.S (fun j => w.a (i + j)) h * c.x u - (3 ^ h * c.x u + Collatz.B (fun j => w.a (i + j)) h) =
+    3 ^ h * (c.x i - c.x u)
+Collatz.Cycle.fourFromMax {w : Collatz.Word} (c : Collatz.Cycle w) (u m : ℕ)
+  (b : ∀ (i : ℕ), c.x u ≤ c.x i ∧ c.x i ≤ c.x m) (low : 27 * c.x m + 37 < 64 * c.x u) :
+  128 * c.x (m + 4) = 81 * c.x m + 143
+Collatz.Cycle.sixFromMin {w : Collatz.Word} (c : Collatz.Cycle w) (u m : ℕ)
+  (b : ∀ (i : ℕ), c.x u ≤ c.x i ∧ c.x i ≤ c.x m) (tight : 4 * c.x m < 9 * c.x u + 5) :
+  512 * c.x (u + 6) = 729 * c.x u + 1085
+Collatz.Cycle.extendedClasses {w : Collatz.Word} (c : Collatz.Cycle w) (u m : ℕ)
+  (b : ∀ (i : ℕ), c.x u ≤ c.x i ∧ c.x i ≤ c.x m) (tight : 4 * c.x m < 9 * c.x u + 5) :
+  c.x u % 82944 = 61435 ∧ c.x m % 20736 = 3233 ∧ (c.x m - 2 * c.x u) % 20736 = 4779
+Collatz.Cycle.innerTight {w : Collatz.Word} (c : Collatz.Cycle w) (u m : ℕ) (inner : 243 * c.x m + 557 < 512 * c.x u) :
+  4 * c.x m < 9 * c.x u + 5
+Collatz.Cycle.fifthSources {w : Collatz.Word} (c : Collatz.Cycle w) (u m : ℕ)
+  (b : ∀ (i : ℕ), c.x u ≤ c.x i ∧ c.x i ≤ c.x m) (inner : 243 * c.x m + 557 < 512 * c.x u) :
+  (∃ i, 256 * c.x u = 243 * c.x i + 319) ∧ ∃ i, 128 * c.x m = 243 * c.x i + 319
+Collatz.Cycle.sixFromMax {w : Collatz.Word} (c : Collatz.Cycle w) (u m : ℕ)
+  (b : ∀ (i : ℕ), c.x u ≤ c.x i ∧ c.x i ≤ c.x m) (inner : 243 * c.x m + 557 < 512 * c.x u) :
+  1024 * c.x (m + 6) = 729 * c.x m + 1927
+Collatz.Cycle.innerClass {w : Collatz.Word} (c : Collatz.Cycle w) (u m : ℕ)
+  (b : ∀ (i : ℕ), c.x u ≤ c.x i ∧ c.x i ≤ c.x m) (inner : 243 * c.x m + 557 < 512 * c.x u) :
+  (c.x m - 2 * c.x u) % 497664 = 336555 ∧ 3145517 ≤ c.x u
+Collatz.cutoffScale : 336555 * ↑Collatz.J < Collatz.cutoff
+Collatz.scaleBound : 336555 * Collatz.gap ≤ 1 / ↑Collatz.J
+Collatz.strongerGap {w : Collatz.Word} (c : Collatz.Cycle w) (u m : ℕ) (b : ∀ (i : ℕ), c.x u ≤ c.x i ∧ c.x i ≤ c.x m) :
+  (2 + 336555 * Collatz.gap) * ↑(c.x u) < ↑(c.x m)
+Collatz.firstReturnStrongerGap {n k : ℕ} (hk : 1 < k) (odd : Odd n) (ret : Collatz.U^[k] n = n)
+  (first : ∀ (j : ℕ), 0 < j → j < k → Collatz.U^[j] n ≠ n) :
+  ∃ u v,
+    (∀ (i : ℕ), Collatz.U^[u] n ≤ Collatz.U^[i] n ∧ Collatz.U^[i] n ≤ Collatz.U^[v] n) ∧
+      (2 + 336555 * Collatz.gap) * ↑(Collatz.U^[u] n) < ↑(Collatz.U^[v] n)
+Collatz.Word.denominatorBase (w : Collatz.Word) (hd : 0 < w.d) : 1 < w.d
+Collatz.Word.transfer (w v : Collatz.Word) (n : ℕ) (len : w.k = n + 2) (len' : v.k = w.k)
+  (sameB : Collatz.B v.a (n + 1) = Collatz.B w.a (n + 1))
+  (changed : Collatz.S v.a (n + 1) = Collatz.S w.a (n + 1) + 1) :
+  Collatz.B v.a v.k = Collatz.B w.a w.k + 2 ^ Collatz.S w.a (n + 1)
+Collatz.Word.cover (w v : Collatz.Word) (hd : 0 < w.d) (same : v.d = w.d) (s : ℕ)
+  (shifted : Collatz.B v.a v.k = Collatz.B w.a w.k + 2 ^ s) : w.d ∣ w.q * v.q
+Collatz.Word.neighborObstruction (w v : Collatz.Word) (hd : 0 < w.d) (same : v.d = w.d) (s : ℕ)
+  (shifted : Collatz.B v.a v.k = Collatz.B w.a w.k + 2 ^ s) (cancel : v.q < w.d) : 1 < w.q
+'Collatz.Word.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.residueJump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Cycle.adjacentBarrier' depends on axioms: [propext, Quot.sound]
+'Collatz.Cycle.suffixResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Cycle.fourFromMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Cycle.sixFromMin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Cycle.extendedClasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Cycle.innerTight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Cycle.fifthSources' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Cycle.sixFromMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Cycle.innerClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.cutoffScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.scaleBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.strongerGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.firstReturnStrongerGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.denominatorBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.neighborObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

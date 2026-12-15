@@ -1,6 +1,9 @@
 import CollatzFormal.Families
 import CollatzFormal.Balances
 import CollatzFormal.Return
+import CollatzFormal.Deviation
+import CollatzFormal.Stronger
+import CollatzFormal.Longer
 
 namespace Collatz
 /-- End-to-end statement for the very first return of an odd integer.
