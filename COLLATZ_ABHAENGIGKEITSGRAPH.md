@@ -185,3 +185,39 @@ flowchart TD
 ### Abdeckung der Ausgangsbereiche
 
 A und B liefern die Extremnachbarn für N01. C und D bestimmen Lage und Richtung der in N05–N09 gezählten Kanten. E und I liefern Wort- und Abstandstests, insbesondere E07 und I01 für N09. F und G tragen die verschobenen Produkte und die Momentengleichungen. H trennt Einzelgrenzen von Familienfolgen in N03, N04 und N10. J und L gehen in die mehrdimensionale Schwellenrechnung ein. K und M beschränken die möglichen Phasen und beide Zeitrichtungen. Der Beweisplan verknüpft damit alle Bereiche. Eine erschöpfende Aufzählung aller denkbaren Kombinationen oder eine unabhängige Basis folgt daraus nicht.
+
+## Runde 11 – Gemeinsamer Zeuge und bedingte Konflikte
+
+[Gesamtsystem](COLLATZ_GESAMTSYSTEM_RUNDE_11.md) · [Erfüllbarkeit T1–T3](COLLATZ_GEMEINSAME_ERFUELLBARKEIT_RUNDE_11.md) · [Beweise P01–P10](COLLATZ_SYNERGIEN_GESAMTSYSTEM_RUNDE_11.md)
+
+Jeder Knoten bündelt die genannten Voraussetzungen unter dem Modell der Zielaussage. Zusammenlaufende Pfeile bezeichnen gemeinsame Verwendung. T1–T3 sind Teilmodelle. Die gestrichelten Pfeile markieren offene Fragen und keine bewiesenen Implikationen.
+
+```mermaid
+flowchart TD
+  K["01 + 04 + Schluss und Minimum"] --> Z["Gemeinsamer Zeuge Z"]
+  G["G03 primitives Wort mit D positiv und D teilt B"] --> Z
+  Z --> E["J06 + B03 + enge Zusatzannahme"]
+  E --> A["M04 + N01 ergeben P01"]
+  A --> B["P02 mit den Extremalgrenzen aus N02 und M04"]
+  A --> C["P03 Überlappung und gleiche Wege"]
+  B --> D["P05 eindeutige Innenwörter unter Zusatzgrenzen"]
+  C --> D
+  A --> H["P04 Rangabstiege mit J07"]
+  H --> F["F – schließlich höchstens ein überlappender Weg"]
+  M["Matveev + G01 + G09 über N03 oder eigene Wachstumsannahme"] --> F
+  I["04 + N05 + N06"] --> J["P06 überlappende Teilmengen"]
+  I --> U["P07 globale Verschiebungsbilanz mit G07"]
+  A --> V["P07 Beitrag des Extremversatzes"]
+  U --> V
+  P["K04 + M03 + N07 + D02"] --> Q["P08 Gipfel und Folgetäler"]
+  R["F08 + G01 + A01 + C03 + D02"] --> S["P09 erzwungener Sortierverlust"]
+  T["00 + V1 + V2"] --> W["P10 normierter Differenzenteiler"]
+  D -.-> O["Offen – gemeinsame Hebung zum echten Zyklus"]
+  J -.-> O
+  Q -.-> O
+  S -.-> O
+```
+
+**Äquivalenz und Richtung.** Die beiden ersten Eingänge zu Z sind ausnahmsweise alternative äquivalente Darstellungen, wie im Gesamtsystem bewiesen. Gleiches gilt im binären Wortmodell für P10 mit der Bedingung, dass der ggT der Rotationsdifferenzen genau $2D$ ist. F05, G02 und G01 zählen denselben Schluss auf einer echten Strecke. P07 und P09 enthalten je eine Identität und daraus abgeleitete Ungleichungen. Die Identität alleine liefert keinen zweiten Schlussbeweis.
+
+**Grenze der Projektionen.** T3 erfüllt die dort benannten Teile von P01–P03 auf dem Rang- und Summenniveau. Die zusätzliche Kante zum Maximum widerspricht 02. Diese gerichtete Trennung begründet, weshalb eine lokale Passung keine genügende Bedingung für Z ist.
