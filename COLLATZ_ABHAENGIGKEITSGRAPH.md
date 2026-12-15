@@ -312,3 +312,29 @@ flowchart TD
 ```
 
 Durchgezogene Eingänge gelten gemeinsam. S01 und S04 können den vollständigen Nenner sichtbar machen. Der Nachweis eines Nenners größer als eins bleibt eine eigene Frage.
+
+## Runde 16 · Feste relative Lücke und Nennertests
+
+[Höhenbeweise](COLLATZ_SYNERGIEN_RUNDE_16.md) · [Teilbarkeit](COLLATZ_GANZZAHLIGE_SCHLIESSBARKEIT_RUNDE_16.md) · [Fehlende Aussagen](COLLATZ_FEHLENDER_BAUSTEIN_RUNDE_16.md)
+
+```mermaid
+flowchart TD
+  A["02 + E04 + G01 + R06"] --> B["T01 Phasen und Fenster unter Breitenannahme"]
+  B --> C["T02 Limes inferior"]
+  D["J06 + R07 + Wachstum + Matveev wie N03"] --> C
+  B --> E["T03 feste relative Lücke für jeden Z"]
+  F["J06 + R06 + G01 + Matveev wie N03"] --> E
+  C --> G["M/N gegen 2 in Z ausgeschlossen"]
+  B --> J["T09 erforderliche Nennergröße bei k größer J"]
+  M["01 + C08 + E04 + G01"] --> N["T04 lokale Mittel"]
+  N --> O["T05 gemeinsame Paargruppe und lokale Spanne"]
+  P["B03 + Q01 + Q02 + Q05 + Q10 + S06"] --> O
+  R["N05 + N06 + R02 + S01 + J02"] --> S["T06 jede Anstiegskante"]
+  U["02 + G03 + R02"] --> V["T07 Extrempaar"]
+  W["R02 + R04 + S04 + G01"] --> Y["T08 bedingte Dichte höherer Exponenten"]
+  S -.-> Z["Offen – strikter Teilerverlust"]
+  V -.-> Z
+  O -.-> Z
+```
+
+Mehrere Eingänge sind gemeinsam zu verwenden. T02 und T03 sind zwei getrennte Anwendungen von T01. Die endliche Konstante wird eigens bewiesen. T09 ist eine Umstellung von T01. T06 und T07 messen dieselbe Ganzzahligkeit wie G03 an verschiedenen Stellen. T08 prüft, wann Paarstarts den Nenner sehen. Die gestrichelten Kanten sind offene Verbindungen. Die Grenzfolgen M05, N02 und N04 unter der Annahme eines gegen zwei gehenden Höhenverhältnisses haben nach T02 keine Anwendung auf eine solche Familie von Z.
