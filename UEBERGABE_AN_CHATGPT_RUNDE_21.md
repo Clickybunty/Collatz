@@ -37,3 +37,7 @@ Für einen einzelnen ungeraden Start gilt sogar $n\in\mathcal R\iff\exists k:\ A
 ## Nächster mathematischer Ansatz
 
 Zu untersuchen ist die Kopplung der kleinsten positiven Vertreter verschachtelter Zweierklassen mit den laufenden Summen. Für ein unendliches positives Exponentenwort sind diese Vertreter monoton nicht fallend, weil jede Hebung den alten Vertreter beibehält oder ein positives Vielfaches des alten Moduls addiert. Ein positiver ganzzahliger Start existiert genau bei schließlicher Konstanz. Ein gemeinsames Ausschlussziel ist daher der Beweis unendlich vieler echter Hebungen für jedes Wort mit $A_k\le\beta k$ für alle k. Das ist eine äquivalente offene Aufgabe. Die Anzahl der Klassen kontrolliert die Stabilisierung eines einzelnen Vertreters bisher nicht.
+
+## Git-Nachweis
+
+Der [Forschungscommit 2b3d0c2c2e49d58ff1721b0bbf0a724b29d71f50](https://github.com/Clickybunty/Collatz/commit/2b3d0c2c2e49d58ff1721b0bbf0a724b29d71f50) umfasst 16 Dateien. `git diff --check` und `git diff --cached --check` bestanden. Nach dem Push auf `origin/main` gaben `git rev-parse HEAD` und `git ls-remote origin refs/heads/main` denselben vollständigen Hash aus. Die drei unversionierten historischen Forschungsdateien blieben außerhalb des Commits. Dieser Nachweis folgt in einem separaten Dokumentationscommit.
