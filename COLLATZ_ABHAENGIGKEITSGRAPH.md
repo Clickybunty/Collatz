@@ -12,7 +12,7 @@ flowchart TD
   B --> C["C01–C07 Restklassen und Ordnung"]
   B --> P["D01–D05 Phasen"]
   B --> X["02 affine Präfixe"]
-  X --> Q["G02 und G03 Schluss und Rotation"]
+  X --> Q["G02 und G03 Schluss und Rotation mit V1 und primitivem Wort"]
   X --> F["F03–F05 relative Beiträge"]
   B --> R["C08 und G01 Produkt"]
   R --> H["G09 und H01–H06 Größenordnungen"]
@@ -22,7 +22,9 @@ flowchart TD
   C --> J["J01–J02 Rangschnitte"]
   J --> K["J03–J04 eingehende Exponenten"]
   R --> K
-  Q --> E["E03, E04, V6 unausgeglichene Fenster"]
+  B --> W0["E03 Primitivität durch eindeutigen affinen Fixpunkt mit 02"]
+  W0 --> E["E08 unausgeglichene Fenster mit E04 und V6"]
+  Q --> E
   E --> U["J07 Verbot beider Rangtrennungen"]
   C --> U
   U --> M["J06 Maximum mindestens 2N+3"]
@@ -196,10 +198,12 @@ Jeder Knoten bündelt die genannten Voraussetzungen unter dem Modell der Zielaus
 flowchart TD
   K["01 + 04 + Schluss und Minimum"] --> Z["Gemeinsamer Zeuge Z"]
   G["G03 primitives Wort mit D positiv und D teilt B"] --> Z
-  Z --> E["J06 + B03 + enge Zusatzannahme"]
+  Z --> E["J06 + B03"]
+  Eng["Zusatzannahme δ kleiner N/2"] --> A
   E --> A["M04 + N01 ergeben P01"]
   A --> B["P02 mit den Extremalgrenzen aus N02 und M04"]
   A --> C["P03 Überlappung und gleiche Wege"]
+  Grenze["Zusatzgrenzen der Größe aus P05"] --> D
   B --> D["P05 eindeutige Innenwörter unter Zusatzgrenzen"]
   C --> D
   A --> H["P04 Rangabstiege mit J07"]
@@ -221,3 +225,36 @@ flowchart TD
 **Äquivalenz und Richtung.** Die beiden ersten Eingänge zu Z sind ausnahmsweise alternative äquivalente Darstellungen, wie im Gesamtsystem bewiesen. Gleiches gilt im binären Wortmodell für P10 mit der Bedingung, dass der ggT der Rotationsdifferenzen genau $2D$ ist. F05, G02 und G01 zählen denselben Schluss auf einer echten Strecke. P07 und P09 enthalten je eine Identität und daraus abgeleitete Ungleichungen. Die Identität alleine liefert keinen zweiten Schlussbeweis.
 
 **Grenze der Projektionen.** T3 erfüllt die dort benannten Teile von P01–P03 auf dem Rang- und Summenniveau. Die zusätzliche Kante zum Maximum widerspricht 02. Diese gerichtete Trennung begründet, weshalb eine lokale Passung keine genügende Bedingung für Z ist.
+
+## Runde 13 · Aktivierung im selben Zeugen
+
+[Einzelkanten und offene Rückrichtungen](COLLATZ_REANALYSE_121_BEDINGUNGEN_RUNDE_13.md) · [Aktivierung aller 26 B-Einträge](COLLATZ_SYNERGIEN_ABHAENGIGKEITEN_RUNDE_13.md)
+
+```mermaid
+flowchart TD
+  A["00 + A02 + G01 + E04 + G02/G03"] --> B["Q01 Paarwiederholung"]
+  B --> C["Q02 drei Spannen mit 02 + C01 + C06 + E07"]
+  C --> D["I01 + M02 + N09 am selben Paar"]
+  D -.-> I["I05 obere Grenze nur mit Resonanz"]
+  B --> E["Q04 mit D02 + D03 + D05"]
+  E --> F["P10 ergibt T gleich 2 bei kleiner Höhe"]
+  H["8M kleiner 27N+19"] --> F
+  B --> T["Q09 mit P10 + D02 + D03 + D05"]
+  B --> J["Q08 beide Abstiegsphasentypen"]
+  K["4M kleiner 9N+5 plus K02 + B03 + D03 + D04"] --> J
+  J --> L["N04 mit M04 und N01 sowie P01 im engen Bereich"]
+  J --> U["J07 im binären Fall"]
+  R["J02 + D01 + D04 + F08 + L01"] --> S["Q05 gemeinsame Schwelle"]
+  V["A01 + B01 + C01 + D01 + G06 + J02 + K04 + L03"] --> W["Q03 Packung und Variation"]
+  W --> X["Q10 Ranglage mit C03 und J02"]
+  S --> X
+  S --> Y["L04 und P07 mit maximaler Belegung"]
+  Z["G01 + D01 + D04 + D05"] --> AA["Q06 Talmasse"]
+  AA --> AB["Mit G05 und N08 gewöhnliche Kehrwertsumme"]
+  B --> AC["Q07 Häufigkeit komplementärer Schnitte"]
+  AD["00 + 04 + F03 + G02 + D02 + A01"] --> AC
+```
+
+**Prüfung der vier älteren Diagramme.** Im Hauptgraphen sind E03 und E04 Eingänge für den Fensterbeweis. G03 fordert als Wortkriterium Primitivität bereits im Definitionsbereich. Der getrennte Weg zu E03 verhindert einen Zirkelschluss. Für Runde 9 bleiben die Eingänge zu M05 bedingt. Für Runde 10 ist der zweite Höhenvergleich vor N04 über Q08 ableitbar. N03 bleibt ein externer Beweiszweig außerhalb der Q-Beweise. Im Diagramm der Runde 11 waren die enge Höhe und die Größenprüfung P05 im Zieltext zusammengefasst. Sie sind jetzt eigene Eingänge. Keine der beiden folgt durch den eingezeichneten Pfeil aus der Zyklusannahme allein. Bei P10 entfällt die vermeintliche Umkehrung aus dem Audit. Der Sonderfall mit beiden Exponenten bleibt gültig.
+
+Die durchgezogenen Eingänge des neuen Diagramms werden gemeinsam gelesen. Die gestrichelte Kante nennt einen fehlenden Auslöser. Die transitiven Wege sind Beweiswege, keine zusätzlichen unabhängigen Bedingungen. Für die vollständigen lokalen Voraussetzungen und die Abgrenzung von Identitäten gelten die einzelnen Registerzeilen.

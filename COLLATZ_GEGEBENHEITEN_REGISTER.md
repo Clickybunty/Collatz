@@ -219,3 +219,22 @@ Jede Kennung nennt die Voraussetzungen und verweist zugleich auf den Beweis unte
 | G-P10 · W · I/Ä/N | Für primitives Wort mit $D>0,k>1$ teilt der normierte Differenzen-ggT $T$ die Zahl $2^{a_{\min}}(2^b-1)$ mit $b=\gcd_i(a_i-a_{\min})$. Bei Exponenten 1 und 2 im Wort ist $T=2$. | 00, V1, V2, G03 → P10 | Alle normierten Zähler haben einen gemeinsamen invertierbaren Rest modulo T. | Im binären Fall ist die ggT-Prüfung mit $2D$ äquivalent zur Ganzzahligkeit. |
 
 **Revisionsvermerk zu Runde 12.** [Audit der 121 Einträge](COLLATZ_KATALOG_AUDIT_RUNDE_12.md). Bei H06 ist die endliche Restschranke bereits für einen Einzelzyklus gültig. N04 nennt nun beide Höhenannahmen ausdrücklich, P03 den engen Bereich aus P01. Die Formeln und die Zahl der IDs blieben erhalten. [J06 wurde vollständig nachgeprüft](FALSIFIKATION_EXTREMWERTSATZ_RUNDE_12.md). Die [T3-Gleichung](FALSIFIKATION_T3_RUNDE_12.md) ist eine Aussage über den affinen Hinweg.
+
+## Runde 13 · Erzwungene Gegebenheiten
+
+[Beweise und Gegenprüfungen](COLLATZ_NEUE_NOTWENDIGKEITEN_RUNDE_13.md) · [Reanalyse des Altbestands](COLLATZ_REANALYSE_121_BEDINGUNGEN_RUNDE_13.md) · [Anwendungen](COLLATZ_SYNERGIEN_ABHAENGIGKEITEN_RUNDE_13.md)
+
+**BEWIESEN** im angegebenen Bereich. $p(c)=3\lfloor(c-1)/2\rfloor+((c-1)\bmod2)$, $V=4p$, $P=12p$, $C=\max c_h$, $g_h=y_{h+1}-y_h$. Alle Summen über Ränge beginnen bei 1. Die Zuordnung zu den alten IDs bleibt erhalten. Bei P10 war im Audit die Rückrichtung für $T=2$ zu stark, siehe Q09. Q08 reduziert die Zusatzannahmen von N04. Q07 enthält eine Zusammenfassung von I02 und eine Häufigkeitsfolge. Die 131 Katalogzeilen bilden keine Unabhängigkeitsbasis.
+
+| ID | Aussage | Herleitung | Direkt | Mittelbar |
+|---|---|---|---|---|
+| G-Q01 · Z · N | Bei $t$ Paartypen gilt $k-t\ge\max(1,\lceil(2k-A-2)/2\rceil)$. | 00, A02, E04, G01–G03 → Q01 | Ein geordnetes Paar wiederholt sich.  | Q02 aktiviert M02 und N09. |
+| G-Q02 · Z · N | Bei $c\ge2$ Treffern eines Paares $(a,b)$ sind die drei Spannen $2n(2^{a+b},3\cdot2^b,9)$ mit demselben ganzen $n\ge p(c)$. | Q01, 02, C01, C06, E07 → Q02 | Die Randzeugen bleiben gleich.  | Drei Rangintervalle hängen an einer Skala. |
+| G-Q03 · Z · N | $M\ge(3N+1)/2+6p(r)$ und $r(N+1)+\sum_{j\le r}V(j)\le2s(M-N)-2\sum_{j\le s}(P(j)+V(j))$. | A01, B01, C01, D01, G06, J02, K04, L03 → Q03 | Alle Anstiegsstarts benötigen Gitterplätze.  | Q10 lokalisiert die Belegung. |
+| G-Q04 · Z · N | Für Dreieranstiegsstarts und Zweien gilt $t_3\ge k-3d\ge k-3(A-k+n_2)/2$. | D02, D03, D05, Q01, P10 → Q04 | Ohne Dreieranstieg muss eine 2 auftreten.  | Bei $8M<27N+19$ gilt $T=2$. |
+| G-Q05 · Z · N | $s\ge C\ge\max(r\ln(3/2)/\ln((M+1)/(N+1)),(d\ln(4/3)+E\ln2)/\ln((M-1)/(N-1)))$. | J02, D01, D04, F08, L01 → Q05 | Viele Phasen müssen denselben Schnitt queren.  | L04 und Q10 binden Moment und Ort. |
+| G-Q06 · Z/F · N | $U=\sum_{\rm Tal}1/x$ erfüllt $U/4\le\ln R<2NU/(N-1)$. | G01, D01, D04, D05 → Q06 | Talmasse kontrolliert den absoluten Logarithmusfehler.  | In F gilt $R\to1$ genau bei $U\to0$. |
+| G-Q07 · Z · N | $\gcd(D,B(u))=\gcd(D,B(v))$ bei jedem Schnitt. Mindestens $r$ Zweierrest-Schnitte liefern $\gcd(D,5)$. | 00, 04, A01, D02, F03, G02, Q01 → Q07 | Komplementäre Teiler stimmen mit Vielfachheiten überein.  | I02 wirkt an allen Rotationen. |
+| G-Q08 · Z bedingt · N | $4M<9N+5$ genügt für beide N04-Grenzen und genau $2A-3k>0$ doppelte sowie $5k-3A>0$ einfache Abstiegsphasen. | K02, B03, D03, D04, Q01, P10 → Q08 | Beide Phasenlängen treten auf.  | N04 und der enge Zweig P01 greifen. |
+| G-Q09 · Z · N | Für $b=\gcd_i(a_i-1)$ gilt $(M+1)/(N+1)\ge(3/2)^{\lfloor3b/2\rfloor}$. | D02, D03, D05, Q01, P10 → Q09 | Der Exponententeiler erzwingt lange Anstiegsphasen.  | Auch die Ordnung modulo $T/2>1$ begrenzt die Höhe von unten. |
+| G-Q10 · Z · N | $3V(c_h)+2g_h\le y_h+1$ und $y_{h+1}+3V(c_h)/2\le M$ an jeder inneren Schwelle. | J02, C03, D01, Q03, Q05 → Q10 | Die Schnittzahl beschränkt Lücke und Ranglage gemeinsam.  | $M\ge9V(C)/2+5$. |
