@@ -9,6 +9,9 @@ import CollatzFormal.Mask
 import CollatzFormal.LengthTest
 import CollatzFormal.LocalJump
 import CollatzFormal.InnerMask
+import CollatzFormal.Distribution
+import CollatzFormal.BalanceTest
+import CollatzFormal.OrbitDrift
 
 namespace Collatz
 /-- End-to-end statement for the very first return of an odd integer.

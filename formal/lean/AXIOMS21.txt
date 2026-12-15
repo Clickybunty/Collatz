@@ -1,0 +1,60 @@
+Collatz.halfParity (n : ℕ) (o : Odd n) : ((3 * n + 1) / 2 % 2 = 0 ↔ n % 4 = 1) ∧ ((3 * n + 1) / 2 % 2 = 1 ↔ n % 4 = 3)
+Collatz.patternClass (a : ℕ → ℕ) (k : ℕ) (p : ∀ i < k, 0 < a i) :
+  ∃ r < 2 ^ Collatz.S a k, ∀ (j : ℕ), Collatz.pattern a k (2 * j + 1) ↔ j % 2 ^ Collatz.S a k = r
+Collatz.classCount (P : ℕ → Prop) {m r : ℕ} (hr : r < m) (e : ∀ (j : ℕ), P (2 * j + 1) ↔ j % m = r) (n : ℕ) :
+  m * Collatz.oddCount P n + n % m = n + if r < n % m then m else 0
+Collatz.classDensity (P : ℕ → Prop) {m r : ℕ} (hr : r < m) (e : ∀ (j : ℕ), P (2 * j + 1) ↔ j % m = r) :
+  Collatz.OddDensity P (1 / ↑m)
+Collatz.patternDensity (a : ℕ → ℕ) (k : ℕ) (p : ∀ i < k, 0 < a i) :
+  Collatz.OddDensity (Collatz.pattern a k) (1 / 2 ^ Collatz.S a k)
+Collatz.depthDensity (r : ℕ) (p : 0 < r) : Collatz.OddDensity (fun n => Collatz.v n = r) (1 / 2 ^ r)
+Collatz.depthMean : HasSum (fun r => ↑r * (1 / 2) ^ r) 2
+Collatz.depthSecond : HasSum (fun r => ↑r ^ 2 * (1 / 2) ^ r) 6
+Collatz.nextBudget (n k : ℕ) : Collatz.budgetAt n (k + 1) = Collatz.budgetAt n k + Collatz.v (Collatz.U^[k] n)
+Collatz.pullback {n x : ℕ} (h : Collatz.reachesOne n) {t : ℕ} (e : Collatz.C^[t] x = n) : Collatz.reachesOne x
+Collatz.doubles {n : ℕ} (h : Collatz.reachesOne n) (r : ℕ) : Collatz.reachesOne (2 ^ r * n)
+Collatz.oddParent {x n : ℕ} (h : Collatz.reachesOne n) (o : Odd x) (e : 3 * x + 1 = n) : Collatz.reachesOne x
+Collatz.oddAt {n : ℕ} (o : Odd n) (i : ℕ) : Odd (Collatz.U^[i] n)
+Collatz.oddReach {n : ℕ} (o : Odd n) : Collatz.reachesOne n ↔ ∃ k, Collatz.U^[k] n = 1
+Collatz.noHitBudget {n : ℕ} (o : Odd n) (k : ℕ) (miss : ∀ i < k, Collatz.U^[i] n ≠ 1) :
+  3 ^ k * 2 ^ Collatz.budgetAt n k * Collatz.U^[k] n ≤ 10 ^ k * n
+Collatz.prefixTest {n : ℕ} (o : Odd n) (k : ℕ) (heavy : 10 ^ k * n < 3 ^ k * 2 ^ Collatz.budgetAt n k) :
+  ∃ i < k, Collatz.U^[i] n = 1
+Collatz.reachTest {n : ℕ} (o : Odd n) : Collatz.reachesOne n ↔ ∃ k, 10 ^ k * n < 3 ^ k * 2 ^ Collatz.budgetAt n k
+Collatz.escape {x : ℕ → ℕ} (h : Function.Injective x) : Filter.Tendsto x Filter.atTop Filter.atTop
+Collatz.logBudget {n : ℕ} (o : Odd n) (k : ℕ) :
+  Real.log ↑(Collatz.U^[k] n) - Real.log ↑n =
+    ↑k * Real.log 3 - ↑(Collatz.budgetAt n k) * Real.log 2 + ∑ i ∈ Finset.range k, Collatz.correction (Collatz.U^[i] n)
+Collatz.meanCorrection {x : ℕ → ℕ} (h : Filter.Tendsto x Filter.atTop Filter.atTop) :
+  Filter.Tendsto (fun k => (↑k)⁻¹ * ∑ i ∈ Finset.range k, Collatz.correction (x i)) Filter.atTop (nhds 0)
+Collatz.divergentBudget {n : ℕ} (o : Odd n) (h : Filter.Tendsto (fun i => Collatz.U^[i] n) Filter.atTop Filter.atTop)
+  {ε : ℝ} (p : 0 < ε) : ∀ᶠ (k : ℕ) in Filter.atTop, ↑(Collatz.budgetAt n k) / ↑k < Collatz.alpha + ε
+Collatz.Cycle.narrowBarrier {w : Collatz.Word} (c : Collatz.Cycle w) (u m : ℕ)
+  (b : ∀ (i : ℕ), c.x u ≤ c.x i ∧ c.x i ≤ c.x m) (tight : 4 * c.x m < 9 * c.x u + 5)
+  (lower : 1 ≤ (2 * ↑w.k) ^ 8 * (↑(Collatz.S w.a w.k) * Real.log 2 - ↑w.k * Real.log 3)) :
+  ↑(c.x u) < Collatz.cut 4096 ∨ Real.log ↑(c.x u) < 36000
+Collatz.universalBalance :
+  (∀ (n : ℕ), 0 < n → Collatz.reachesOne n) ↔ ∀ (n : ℕ), Odd n → 1 < n → ∃ k, 10 ^ k < 3 ^ k * 2 ^ Collatz.budgetAt n k
+'Collatz.halfParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.patternClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.classCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.classDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.patternDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.depthDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.depthMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.depthSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.nextBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.pullback' does not depend on any axioms
+'Collatz.doubles' depends on axioms: [propext]
+'Collatz.oddParent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.oddAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.oddReach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.noHitBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.prefixTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.reachTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.logBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.meanCorrection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.divergentBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Cycle.narrowBarrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.universalBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
