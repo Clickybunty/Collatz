@@ -1,0 +1,8 @@
+.lake/
+elan.zip
+elan-init.exe
+*.log
+Scratch.lean
+lean-*.zip
+lean-*.tar.zst
+.tmp/

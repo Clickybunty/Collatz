@@ -1,0 +1,16 @@
+name = "collatzFormal"
+version = "0.1.0"
+defaultTargets = ["CollatzFormal"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[require]]
+name = "Matveev"
+git = "https://github.com/jcobosmeta/lean-matveev-theorem.git"
+rev = "4ecdc9f1dc6bac40a7f61ca41f620b176704e550"
+
+[[lean_lib]]
+name = "CollatzFormal"

@@ -1,0 +1,59 @@
+import CollatzFormal.Families
+import CollatzFormal.Balances
+
+namespace Collatz
+/-- End-to-end statement for the very first return of an odd integer.
+No word, extremal witnesses or exponent bounds are supplied by the caller. -/
+theorem firstReturnGap {n k : ℕ} (hk : 1 < k) (odd : Odd n)
+    (ret : U^[k] n = n) (first : ∀ j, 0 < j → j < k → U^[j] n ≠ n) :
+    ∃ u v : ℕ, (∀ i, U^[u] n ≤ U^[i] n ∧ U^[i] n ≤ U^[v] n) ∧
+      (2+gap)*(U^[u] n : ℝ) < U^[v] n := by
+  obtain ⟨w,c,_,e⟩ := (firstReturn hk odd).mp ⟨ret,first⟩
+  have orbit (i) : U^[i] n = c.x i := by
+    induction i with
+    | zero => exact e.symm
+    | succ i ih =>
+      rw [Function.iterate_succ_apply',ih]
+      exact (uniqueStep (c.odd _) (c.step i)).2.symm
+  obtain ⟨u,v,b⟩ := c.limits
+  exact ⟨u,v,by simpa only [orbit] using b,by simpa only [orbit] using T03 c u v b⟩
+
+namespace Cycle
+variable {w : Word} (c : Cycle w)
+
+theorem ordinaryReturn : C^[w.k+S w.a w.k] (c.x 0) = c.x 0 := by
+  have aux (i : ℕ) : C^[i+S w.a i] (c.x 0) = c.x i := by
+    induction i with
+    | zero => simp [S]
+    | succ i ih =>
+      have d := uniqueStep (c.odd _) (c.step i)
+      have e : i+1+S w.a (i+1) = v (c.x i)+1+(i+S w.a i) := by
+        rw [show S w.a (i+1) = S w.a i+w.a i from Finset.sum_range_succ _ _,d.1]
+        omega
+      rw [e,Function.iterate_add_apply,ih,ordinary (c.odd i),d.2]
+  rw [aux]
+  simpa using c.per 0
+
+theorem atMod (i : ℕ) : c.x i = c.x (i%w.k) := by
+  have aux (j : ℕ) : c.x (i%w.k+w.k*j) = c.x (i%w.k) := by
+    induction j with
+    | zero => simp
+    | succ j ih => rw [Nat.mul_succ,← Nat.add_assoc,c.per,ih]
+  simpa only [Nat.mod_add_div] using aux (i/w.k)
+
+theorem uniquePred (i : ℕ) : ∃! y, (∃ j, c.x j = y) ∧ U y = c.x i := by
+  obtain ⟨t,ht⟩ := c.pred i
+  have e (j) := (uniqueStep (c.odd _) (c.step j)).2
+  refine ⟨c.x t,⟨⟨t,rfl⟩,(e t).symm.trans ht⟩,?_⟩
+  rintro y ⟨⟨j,rfl⟩,eq⟩
+  have h : c.x (j+1) = c.x (t+1) := (e j).trans (eq.trans ht.symm)
+  have p := w.len
+  rw [c.atMod (j+1),c.atMod (t+1)] at h
+  have m := c.inj _ _ (Nat.mod_lt _ (by omega)) (Nat.mod_lt _ (by omega)) h
+  have g : j%w.k = t%w.k := by
+    have d := congrArg (fun x => (x+(w.k-1))%w.k) m
+    simp only [Nat.mod_add_mod, Nat.add_assoc,show 1+(w.k-1) = w.k by omega,Nat.add_mod_right] at d
+    exact d
+  rw [c.atMod j,c.atMod t,g]
+end Cycle
+end Collatz

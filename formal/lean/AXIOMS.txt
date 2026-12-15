@@ -1,0 +1,213 @@
+structure Collatz.Word : Type
+number of parameters: 0
+fields:
+  Collatz.Word.k : ℕ
+  Collatz.Word.a : ℕ → ℕ
+  Collatz.Word.len : 1 < self.k
+  Collatz.Word.pos : ∀ (i : ℕ), 0 < self.a i
+  Collatz.Word.per : ∀ (i : ℕ), self.a (i + self.k) = self.a i
+constructor:
+  Collatz.Word.mk (k : ℕ) (a : ℕ → ℕ) (len : 1 < k) (pos : ∀ (i : ℕ), 0 < a i) (per : ∀ (i : ℕ), a (i + k) = a i) :
+    Collatz.Word
+structure Collatz.Cycle (w : Collatz.Word) : Type
+number of parameters: 1
+fields:
+  Collatz.Cycle.x : ℕ → ℕ
+  Collatz.Cycle.large : ∀ (i : ℕ), 1 < self.x i
+  Collatz.Cycle.odd : ∀ (i : ℕ), Odd (self.x i)
+  Collatz.Cycle.step : ∀ (i : ℕ), 2 ^ w.a i * self.x (i + 1) = 3 * self.x i + 1
+  Collatz.Cycle.per : ∀ (i : ℕ), self.x (i + w.k) = self.x i
+  Collatz.Cycle.inj : ∀ (i j : ℕ), i < w.k → j < w.k → self.x i = self.x j → i = j
+constructor:
+  Collatz.Cycle.mk {w : Collatz.Word} (x : ℕ → ℕ) (large : ∀ (i : ℕ), 1 < x i) (odd : ∀ (i : ℕ), Odd (x i))
+    (step : ∀ (i : ℕ), 2 ^ w.a i * x (i + 1) = 3 * x i + 1) (per : ∀ (i : ℕ), x (i + w.k) = x i)
+    (inj : ∀ (i j : ℕ), i < w.k → j < w.k → x i = x j → i = j) : Collatz.Cycle w
+structure Collatz.Loop (w : Collatz.Word) : Type
+number of parameters: 1
+fields:
+  Collatz.Loop.x : ℕ → ℚ
+  Collatz.Loop.pos : ∀ (i : ℕ), 0 < self.x i
+  Collatz.Loop.step : ∀ (i : ℕ), 2 ^ w.a i * self.x (i + 1) = 3 * self.x i + 1
+  Collatz.Loop.per : ∀ (i : ℕ), self.x (i + w.k) = self.x i
+constructor:
+  Collatz.Loop.mk {w : Collatz.Word} (x : ℕ → ℚ) (pos : ∀ (i : ℕ), 0 < x i)
+    (step : ∀ (i : ℕ), 2 ^ w.a i * x (i + 1) = 3 * x i + 1) (per : ∀ (i : ℕ), x (i + w.k) = x i) : Collatz.Loop w
+def Collatz.Primitive : Collatz.Word → Prop :=
+fun w => ∀ (i j : ℕ), i < w.k → j < w.k → (∀ (n : ℕ), w.a (i + n) = w.a (j + n)) → i = j
+def Collatz.gap : ℝ :=
+min (1 / Collatz.cutoff) (2 ^ (1 + 1 / ↑Collatz.J) - 2)
+def Collatz.cutoff : ℝ :=
+max 2 (max (Collatz.cut Collatz.J) (((2 * Real.exp 1) ^ Collatz.kappa * (4 * ↑Collatz.J) ^ Collatz.K) ^ 2))
+def Collatz.K : ℝ :=
+1 + Collatz.kappa
+def Collatz.kappa : ℝ :=
+Matveev.CReal 2 * Real.log 2 * Real.log 3
+def Matveev.CReal : ℕ → ℝ :=
+fun n => 1.4 * 30 ^ (n + 3) * ↑n ^ 4.5
+def Collatz.target : ℝ :=
+2 * 3 ^ (1 / Collatz.K)
+def Collatz.J : ℕ :=
+⌈16 * Collatz.K⌉₊
+def Collatz.cut : ℕ → ℝ :=
+fun j => max (1 / (2 ^ (8 / 5) - 3)) ((3 ^ j * 3 ^ Collatz.θ) ^ (1 / (1 - Collatz.θ)))
+def Collatz.theta : ℝ → ℝ :=
+fun r => Real.log (Collatz.F r) / Real.log 3
+def Collatz.lengthL : Collatz.Word → ℕ → ℕ → ℕ :=
+fun w u v => Nat.log 3 ((w.z v - w.z u) / 2) + 1
+def Collatz.widthLog : {w : Collatz.Word} → Collatz.Loop w → ℕ → ℕ → ℝ :=
+fun {w} r u v => Collatz.height r v - Collatz.height r u
+def Collatz.excess : Collatz.Word → ℝ :=
+fun w => ↑(Collatz.S w.a w.k) - ↑w.k * Collatz.alpha
+def Collatz.periodT : Collatz.Word → ℕ :=
+fun w => w.k / (Collatz.S w.a w.k).gcd w.k
+def Collatz.v : ℕ → ℕ :=
+fun n => multiplicity 2 (3 * n + 1)
+def Collatz.U : ℕ → ℕ :=
+fun n => (3 * n + 1) / 2 ^ Collatz.v n
+def Collatz.C : ℕ → ℕ :=
+fun n => if n % 2 = 0 then n / 2 else 3 * n + 1
+Collatz.Cycle.ordinaryReturn {w : Collatz.Word} (c : Collatz.Cycle w) :
+  Collatz.C^[w.k + Collatz.S w.a w.k] (c.x 0) = c.x 0
+Collatz.firstReturn {k n : ℕ} (hk : 1 < k) (odd : Odd n) :
+  (Collatz.U^[k] n = n ∧ ∀ (j : ℕ), 0 < j → j < k → Collatz.U^[j] n ≠ n) ↔ ∃ w c, w.k = k ∧ c.x 0 = n
+Collatz.wordRealization (w : Collatz.Word) (pr : Collatz.Primitive w) :
+  0 < Collatz.D w.a w.k ∧ Collatz.D w.a w.k ∣ ↑(Collatz.B w.a w.k) ↔
+    ∃ n,
+      Odd n ∧
+        1 < n ∧
+          Collatz.U^[w.k] n = n ∧
+            (∀ (j : ℕ), 0 < j → j < w.k → Collatz.U^[j] n ≠ n) ∧ ∀ (i : ℕ), Collatz.v (Collatz.U^[i] n) = w.a i
+Collatz.Cycle.J06 {w : Collatz.Word} (c : Collatz.Cycle w) (u v : ℕ) (b : ∀ (n : ℕ), c.x u ≤ c.x n ∧ c.x n ≤ c.x v) :
+  2 * c.x u + 3 ≤ c.x v
+Collatz.R06 {w : Collatz.Word} (r : Collatz.Loop w) (pr : Collatz.Primitive w) (u v : ℕ)
+  (b : ∀ (i : ℕ), r.x u ≤ r.x i ∧ r.x i ≤ r.x v) :
+  2 / 3 * ↑w.k ^ (1 / Collatz.theta w.avg) ≤ ↑w.q * (↑(r.x v) - ↑(r.x u))
+Collatz.T01 {w : Collatz.Word} (r : Collatz.Loop w) (pr : Collatz.Primitive w) (u v : ℕ)
+  (b : ∀ (i : ℕ), r.x u ≤ r.x i ∧ r.x i ≤ r.x v) (J : ℕ) (hj : 0 < J)
+  (low : 1 ≤ Collatz.widthLog r u v + 1 / ↑J + Collatz.excess w)
+  (high : Collatz.widthLog r u v + 1 / ↑J + Collatz.excess w < 2) :
+  Real.log (↑w.k / ↑J) / Real.log 2 ≤
+    (↑(Collatz.lengthL w u v) + 1) * (Collatz.widthLog r u v - 1 + 2 / ↑J + Collatz.excess w + 1 / ↑(Collatz.periodT w))
+Collatz.T02 (z : ℕ → Collatz.Sample)
+  (h :
+    Filter.Tendsto (fun n => (z n).N) Filter.atTop Filter.atTop ∨
+      Filter.Tendsto (fun n => (z n).w.k) Filter.atTop Filter.atTop) :
+  2 < Collatz.target ∧ ↑Collatz.target ≤ Filter.liminf (fun n => ↑(z n).ratio) Filter.atTop
+Collatz.T03 {w : Collatz.Word} (c : Collatz.Cycle w) (u v : ℕ) (b : ∀ (i : ℕ), c.x u ≤ c.x i ∧ c.x i ≤ c.x v) :
+  (2 + Collatz.gap) * ↑(c.x u) < ↑(c.x v)
+Collatz.firstReturnGap {n k : ℕ} (hk : 1 < k) (odd : Odd n) (ret : Collatz.U^[k] n = n)
+  (first : ∀ (j : ℕ), 0 < j → j < k → Collatz.U^[j] n ≠ n) :
+  ∃ u v,
+    (∀ (i : ℕ), Collatz.U^[u] n ≤ Collatz.U^[i] n ∧ Collatz.U^[i] n ≤ Collatz.U^[v] n) ∧
+      (2 + Collatz.gap) * ↑(Collatz.U^[u] n) < ↑(Collatz.U^[v] n)
+Collatz.universalGap :
+  ∃ ε,
+    0 < ε ∧
+      ∀ (w : Collatz.Word) (c : Collatz.Cycle w) (u v : ℕ),
+        (∀ (i : ℕ), c.x u ≤ c.x i ∧ c.x i ≤ c.x v) → (2 + ε) * ↑(c.x u) < ↑(c.x v)
+Collatz.matveev23 (A k : ℕ) (upper : A ≤ 2 * k) (diff : 3 ^ k < 2 ^ A) :
+  -(Collatz.kappa * (1 + Real.log (2 * ↑k))) < Real.log (2 ^ A / 3 ^ k - 1)
+Matveev.matveev_real.{u_1} {K : Type u_1} [Field K] [NumberField K] (σ : K →+* ℝ) {n : ℕ} (hn : 0 < n) (α : Fin n → K)
+  (hα : ∀ (i : Fin n), 0 < σ (α i)) (b : Fin n → ℤ) (A : Fin n → ℝ)
+  (hA : ∀ (i : Fin n), Height.logHeight₁ (α i) ≤ A i ∧ |Real.log (σ (α i))| ≤ A i ∧ 0.16 ≤ A i) (B : ℝ)
+  (hB : ∀ (i : Fin n), |↑(b i)| ≤ B) (hΛ : ∏ i, α i ^ b i ≠ 1) :
+  have D := ↑(Module.finrank ℚ K);
+  -(Matveev.CReal n * D ^ 2 * (1 + Real.log D) * (1 + Real.log B) * ∏ i, A i) < Real.log |σ (∏ i, α i ^ b i) - 1|
+'Matveev.matveev_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.exactStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.oddU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.posV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.uniqueStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.extrema' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.openPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.headS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.rotS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.headB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.oddTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.perTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.top_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.oddD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.gp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.gz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.gq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.q_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.oddZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.G03' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.qp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.zp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.zper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.zInj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Cycle.pred' depends on axioms: [propext, Quot.sound]
+'Collatz.Cycle.limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Cycle.J06' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.meanBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.T01_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.twoChoices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.prefixEnvelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.codeMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.codeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.avg_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.log_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.logF_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.R06' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.groupCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.driftBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.T01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.lowerLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.matveev23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.logF_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.theta_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Cycle.clearDen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Cycle.zEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Cycle.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Cycle.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Cycle.smallE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.logGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.bigK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.lengthBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.cut_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Cycle.H_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Cycle.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.J_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Jpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.gap_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.height_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.crush' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.T03' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.universalGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Sample.np' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Sample.minGrows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.target_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.eventual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.T02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.v_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.U_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.posU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.firstReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Cycle.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Cycle.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Cycle.maxPower' depends on axioms: [propext, Quot.sound]
+'Collatz.wordRealization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.windowBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Cycle.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Cycle.G01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.firstReturnGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Cycle.ordinaryReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Cycle.atMod' depends on axioms: [propext]
+'Collatz.Cycle.uniquePred' depends on axioms: [propext, Classical.choice, Quot.sound]
