@@ -18,6 +18,7 @@ import CollatzFormal.MinimumBudget
 import CollatzFormal.EscapeTest
 import CollatzFormal.VisitCover
 import CollatzFormal.GrowthMasks
+import CollatzFormal.Blocks
 
 namespace Collatz
 /-- End-to-end statement for the very first return of an odd integer.

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Collatz · Geometrie und Blockgrenzen</title>
+<style>
+body{font:16px/1.5 system-ui;color:#173044;background:#f2f6f7;margin:auto;max-width:1180px;padding:3vw}
+h1,h2{line-height:1.15}h1{font-size:clamp(1.7rem,4vw,3rem);margin:.3em 0}
+h2{margin-top:2em}small,a{color:#006655}main,section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:14px}
+figure{background:white;margin:0;padding:14px;border-radius:12px}figcaption{font-weight:600}
+img{display:block;width:100%;height:auto}select{font:inherit;padding:.45em}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center}
+p{max-width:85ch}.key{display:flex;gap:1em;flex-wrap:wrap}strong{color:#bf4938}
+</style>
+<small>FORSCHUNGSRUNDE 24 &nbsp; / &nbsp; ZAHLEN UND BAHNEN</small>
+<header><h1>Spiralen im Vergleich</h1>
+<label>Obergrenze <select id="limit"><option>1000</option><option selected>10000</option><option>100000</option></select></label></header>
+<div class="key"><strong>◆ Fibonacci</strong><b style="color:#276ba0">● Primzahl</b><b style="color:#986600">★ Fibonacci-Primzahl</b><b style="color:#007867">━ Bahn ab 27</b></div>
+<p>Graue Punkte zeigen den ganzen Bereich. Linien verbinden Start und Ziel innerhalb des Fensters. C zählt jede Halbierung einzeln. U führt direkt zum nächsten ungeraden Wert. Ein Klick öffnet das Einzelbild.</p>
+<main id="atlas"></main>
+<h2>Vom Winkel zur Restklasse</h2>
+<p>Für die beiden Wörter sind bis 100 000 alle Abstände zur positiven horizontalen Achse aufgetragen. Die roten Dreiecke bleiben durch die affine Gleichung leer.</p>
+<figure><img src="angles.png" alt="Winkelpaare der Masken 1 und 12"></figure>
+<h2>Die Bahn ab 27</h2>
+<p>Grün bedeutet Anstieg, Rot Abstieg. Kreise markieren Minima bis Schritt 32. Die Fortsetzung bis 1 zeigt, warum diese Stellen nur für das gewählte Fenster gelten.</p>
+<figure><img src="growth.png" alt="Logarithmische Radien, Gesamtgewinn, Exponentensumme und Korrektur"></figure>
+<section><figure><img src="scale.png" alt="Vergleich der Wachstumsfaktoren"></figure><figure><img src="tree.png" alt="Rückwärtsbaum bis Tiefe vier"></figure></section>
+<h2>Geometrische Referenzen</h2>
+<figure><img src="curves.png" alt="Archimedische, logarithmische und Fibonacci-Spirale"></figure>
+<p><a href="metrics.csv">Bahndaten</a> · <a href="geometry.csv">Histogramme</a> · <a href="blocks.csv">Blockkatalog</a> · <a href="orbit.csv">Start 27</a> · <a href="transitions.csv">Übergänge</a> · <a href="chains.csv">Primketten</a> · <a href="fib.csv">Pisano-Perioden</a></p>
+<script>
+const titles={G01:'Fibonacci',G02:'Primzahlen',G03:'Fibonacci-Primzahlen',G04C:'Gewöhnliche Schritte C',G04U:'Ungerade Schritte U',V06:'U × Fibonacci × Primzahlen',V01:'U × Fibonacci',V02:'U × Primzahlen',V03:'U × Fibonacci-Primzahlen',Sacks:'Primzahlen auf Sacks',V04:'U × Sacks',Ulam:'Primzahlen auf Ulam',V05:'U × Ulam'};
+const limit=document.getElementById('limit');
+function draw(){
+ document.getElementById('atlas').innerHTML=Object.entries(titles).map(([id,t])=>{
+ const file=id+'-'+limit.value+'.png';
+ return `<figure><figcaption>${id} · ${t}</figcaption><a href="${file}"><img alt="${t} bis ${limit.value}" src="${file}"></a></figure>`;
+ }).join('');
+}
+limit.onchange=draw;
+draw();
+</script>
+</html>

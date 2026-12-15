@@ -1,0 +1,36 @@
+Collatz.fibSix (k : ℕ) : Nat.fib (6 * k) % 4 = 0 ∧ Nat.fib (6 * k + 1) % 4 = 1
+Collatz.fibFive (k : ℕ) : Nat.fib (6 * k + 5) % 4 = 1
+Collatz.firstMask (x : ℕ) : Collatz.v x = 1 ↔ x % 4 = 3
+Collatz.primeFirst {p : ℕ} (_hp : Nat.Prime p) : Collatz.v p = 1 ↔ p % 4 = 3
+Collatz.fibBarrier (k : ℕ) : Collatz.v (Nat.fib (6 * k + 1)) ≠ 1 ∧ Collatz.v (Nat.fib (6 * k + 5)) ≠ 1
+Collatz.criticalFirst {x : ℕ} (o : Odd x) (h : 1 < x) (c : Collatz.Critical x) : Collatz.v x = 1
+Collatz.joined12 {x : ℕ} (a : Collatz.v x = 1) (b : Collatz.v (Collatz.U x) = 2)
+  (c : Collatz.v (Collatz.U (Collatz.U x)) = 1) : x % 32 = 27
+Collatz.blockBound {l s : ℕ} (lo : 2 ^ s < 3 ^ l) (hi : 2 * 3 ^ l ≤ 3 * 2 ^ s) : 3 ^ l < 2 ^ (s + 1) ∧ l ≠ 3
+Collatz.blockStay (s : Collatz.Schedule) (k l : ℕ) :
+  s.rep (k + l) = s.rep k ↔ ∀ j < l, Collatz.v (Collatz.U^[k + j] (s.rep k)) = s.a (k + j)
+Collatz.blockJump (s : Collatz.Schedule) {k l j : ℕ} (hj : j < l)
+  (bad : Collatz.v (Collatz.U^[k + j] (s.rep k)) ≠ s.a (k + j)) : s.rep k + s.modulus k ≤ s.rep (k + l)
+Collatz.fibShift (i : ℕ) : Nat.fib (i + 24) % 48 = Nat.fib i % 48
+Collatz.fibGate (k : ℕ) : Nat.fib (24 * k + 10) % 48 = 7 ∧ Nat.fib (24 * k + 22) % 48 = 47
+Collatz.criticalSeven {x : ℕ} (h : x % 16 = 7) (c : Collatz.Critical x) :
+  Collatz.v x = 1 ∧ Collatz.v (Collatz.U x) = 1 ∧ Collatz.v (Collatz.U (Collatz.U x)) = 2 ∧ x % 32 = 7
+Collatz.fifteen {x : ℕ} (h : x % 16 = 15) :
+  Collatz.v x = 1 ∧ Collatz.v (Collatz.U x) = 1 ∧ Collatz.v (Collatz.U (Collatz.U x)) = 1
+Collatz.fiveCover (t : ℕ) :
+  5 ∣ 2651 + 8192 * t ∨ 5 ∣ 3977 + 12288 * t ∨ 5 ∣ 4475 + 13824 * t ∨ 5 ∣ 7553 + 23328 * t ∨ 5 ∣ 4249 + 13122 * t
+'Collatz.fibSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.fibFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.firstMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.primeFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.fibBarrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.criticalFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.joined12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.blockBound' depends on axioms: [propext, Quot.sound]
+'Collatz.blockStay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.blockJump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.fibShift' depends on axioms: [propext, Quot.sound]
+'Collatz.fibGate' depends on axioms: [propext, Quot.sound]
+'Collatz.criticalSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.fifteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.fiveCover' depends on axioms: [propext, Quot.sound]
