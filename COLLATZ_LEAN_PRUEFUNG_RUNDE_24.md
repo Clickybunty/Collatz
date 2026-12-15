@@ -1,6 +1,6 @@
 # Lean 4.36.0 · Prüfbericht
 
-Ausgang auf main und origin/main war `021f7d5202951435ae61d088b82808c8fb2dcf62c`. In `formal/lean` lief zuerst der vorhandene Gesamtbuild mit 8151 Jobs, dann Audit und 18 bis 23. Alle sieben Ausgaben stimmten nach Normalisierung der Leerzeichen mit den archivierten Protokollen überein. Nach Einbindung von [Blocks.lean](formal/lean/CollatzFormal/Blocks.lean) bestand der Gesamtbuild mit 8157 Jobs. Alle acht Audits endeten erfolgreich.
+Ausgang auf main und origin/main war `21f7d5202951435ae61d088b82808c8fb2dcf62c`. In `formal/lean` lief zuerst der vorhandene Gesamtbuild mit 8151 Jobs, dann Audit und 18 bis 23. Alle sieben Ausgaben stimmten nach Normalisierung der Leerzeichen mit den archivierten Protokollen überein. Nach Einbindung von [Blocks.lean](formal/lean/CollatzFormal/Blocks.lean) bestand der Gesamtbuild mit 8157 Jobs. Alle acht Audits endeten erfolgreich.
 
 ```powershell
 Set-Location formal/lean

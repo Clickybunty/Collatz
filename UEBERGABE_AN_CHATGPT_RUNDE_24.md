@@ -24,3 +24,7 @@
 16. **Experimentell.** Unterschiede bei Rekordhöhen, Laufzeiten, lokalen Punktdichten und Übergangsanteilen bleiben Stichprobenbefunde. Eine gemeinsame selbstähnliche Wachstumsdynamik ist nicht belegt.
 17. **Ansatz.** Die Verbindung von gewichteten Blockhöhen mit den kleinsten ungeraden Dreierresten erlaubt zwei komplementäre Prüfungen. Es fehlt ein Nachweis, dass jede verbleibende Folge unendlich oft eine Hebung benötigt.
 18. **Runde 25.** Untersuche das Alphabet aus 1 und 12. Beweise oder widerlege, dass für jedes feste K nur endlich viele korrigierte Dreierreste $D_j$ zwischen 1 und K liegen. Beide Blöcke besitzen gleichmäßig positiven Gewinn. Damit trennt der Modellfall die Hebungsfrage von zu langsamem Wachstum.
+
+## Git-Nachweis
+
+Der [Forschungscommit ea995d425cf8072ccda60433537c68770f94ddba](https://github.com/Clickybunty/Collatz/commit/ea995d425cf8072ccda60433537c68770f94ddba) umfasst 73 Dateien. Der Gesamtbuild, alle acht Audits, der doppelte Reproduktionslauf und beide Diff-Prüfungen waren erfolgreich. Nach dem Push auf origin/main ergaben git rev-parse HEAD und git ls-remote origin refs/heads/main denselben vollständigen Hash. Die drei historischen unversionierten Forschungsdateien blieben unverändert. Dieser Nachweis und die Korrektur einer überzähligen führenden Null beim Ausgangshash im Lean-Bericht folgen als Dokumentationscommit.
