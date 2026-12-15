@@ -276,10 +276,39 @@ flowchart TD
   I --> J["R07 mit H01 + H02 und wachsender Länge in Z"]
   J --> K["H04 und Q06"]
   L["Beschränktes Höhenverhältnis"] --> K
-  H --> M["R08 Talintervalle"]
-  N["Z + C01 + Q08 + 02"] --> M
-  M --> O["R09 präfixfreie Talvergangenheiten"]
+  H --> Tal["R08 gemeinsame Talstruktur"]
+  N["Z + C01 + Q08 + 02"] --> Tal
+  Tal --> M["R08 Einzelgitter und Intervalle"]
+  Tal --> O["R09 präfixfreie Talvergangenheiten"]
   G -.-> P["Offen für beliebige Höhe"]
 ```
 
 Mehrere Eingänge sind gemeinsam zu lesen. R01 unterscheidet die Quantoren über Start und Wiederholungszahl. R02–R05 messen die Teilbarkeit aus G03 an jeweils belegten Stellen. Die Rangverknüpfung von Q01, Q02, Q05 und Q10 wird in R05 unter einer Zusatzgrenze durch direkte Wahl der beiden Starts erreicht. Q01 allein legt deren Ort nicht fest. R06 begrenzt die normierte Breite unabhängig von der engen Höhenannahme. R07 braucht keine externen Potenzabstände. Die stärkere Aussage R09 darf ausschließlich im engen ganzzahligen Zweig benutzt werden.
+
+## Runde 15 · Revidierte Beweiswege
+
+[Prüfbericht](COLLATZ_FALSIFIKATION_R06_R09_RUNDE_15.md) · [S01–S04](COLLATZ_GANZZAHLIGE_SCHLIESSBARKEIT_RUNDE_15.md) · [S05–S07](COLLATZ_SYNERGIEN_RUNDE_15.md)
+
+Im Diagramm der Runde 14 wurde R08 aufgeteilt. Die beiden Einzelgitter sind kein Eingang von R09. Der neue Beweis der gemeinsamen Talstruktur benötigt weder J06 noch K02. Er ist eine Alternative zum früheren Weg über Q08. R06 und R07 bleiben unverändert.
+
+```mermaid
+flowchart TD
+  A["02 + G03 + R02"] --> B["S01 Zeit- und Budgetminoren"]
+  A --> C["S02 mit D01 und gemeinsamem Zentrum"]
+  C --> D["S03 Testpfade und gemeinsame Querungen"]
+  E["B01 + R03 + J02"] --> D
+  A --> F["S04 mit gleichen Paarstarts und Laufgrenzen"]
+  G["R06 + P10 + E04"] --> H["S05 globale Breite"]
+  H --> I["S06 lokale Fenster"]
+  I --> J["Gleichzeitige Packung am Schnitt"]
+  K["J02 + Q03 + Q05 + Q10 in Z"] --> J
+  L["Z eng + 01 + 02 + C01 + G01"] --> M["Talstruktur R08"]
+  M --> N["S07 endliche Phasengrenze"]
+  O["R06 eindeutige Fenster"] --> N
+  N --> P["S07 strikter Exponentenvergleich"]
+  Q["R07 in wachsender Familie + Exponent aus R09"] --> P
+  D -.-> U["Offen – gemeinsame Extremstelle"]
+  J -.-> U
+```
+
+Durchgezogene Eingänge gelten gemeinsam. S01 und S04 können den vollständigen Nenner sichtbar machen. Der Nachweis eines Nenners größer als eins bleibt eine eigene Frage.
