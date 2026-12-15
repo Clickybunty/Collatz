@@ -17,3 +17,5 @@ Der [Katalog](COLLATZ_BEDINGUNGSKATALOG.md), das [Gegebenheitenregister](COLLATZ
 ## Reproduzierbarkeit
 
 Branch main, Ausgangscommit 0171b00db939a0093a5a80eabca516fa65c91254. Ausschließlich symbolische Herleitungen und gezielte Gegenprüfung. Keine Simulation, keine Suche über Wörter oder Startwerte, keine empirische Verifikationsgrenze. Die drei bereits unversionierten Dateien zu geschlossenen Komponenten, Anstiegen und Halbierungen bleiben unverändert außerhalb des Commits.
+
+**Prüfprotokoll.** Forschungscommit [ee05d59cb76faaa9299c5248cf9d3b8996b15c98](https://github.com/Clickybunty/Collatz/commit/ee05d59cb76faaa9299c5248cf9d3b8996b15c98) nach origin/main übertragen. HEAD und die mit git ls-remote abgerufene Referenz stimmten überein. Je 140 eindeutige IDs in Katalog und Gegebenheitenregister. Git diff --check war fehlerfrei. Git meldete nur die lokale Zeilenendenkonvertierung LF nach CRLF. Nach dem Push blieben ausschließlich die drei vorher unversionierten Dateien offen. Dieser Nachweis folgt im Dokumentationscommit.
