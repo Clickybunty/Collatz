@@ -1,0 +1,75 @@
+Collatz.initialFour (n : ℕ) : Collatz.fourMiss n 0 = ↑n - 1
+'Collatz.initialFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.initialRate (n : ℕ) : ↑(Collatz.fourMiss n 0) / (4 * ↑n) = (↑n - 1) / (4 * ↑n)
+'Collatz.initialRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.burstPath (n k : ℕ) :
+  2 ^ Collatz.budgetAt n k * Collatz.burst n k =
+    3 ^ (k + 1) * n + 3 * Collatz.orbitOffset n k + 2 ^ Collatz.budgetAt n k
+'Collatz.burstPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.missScaled (n k a : ℕ) :
+  2 ^ Collatz.budgetAt n k * Collatz.miss n k a =
+    (2 ^ a * ↑n - 1) * 2 ^ Collatz.budgetAt n k - 3 ^ (k + 1) * ↑n - 3 * ↑(Collatz.orbitOffset n k)
+'Collatz.missScaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.fourFormula (n k : ℕ) :
+  ↑(Collatz.fourMiss n k) =
+    ((4 * ↑n - 1) * 2 ^ Collatz.budgetAt n k - 3 ^ (k + 1) * ↑n - 3 * ↑(Collatz.orbitOffset n k)) /
+      2 ^ Collatz.budgetAt n k
+'Collatz.fourFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.markHit {n : ℕ} (o : Odd n) (k a : ℕ) :
+  Collatz.miss n k a = 0 ↔ Collatz.v (Collatz.U^[k] n) = a ∧ Collatz.U^[k + 1] n = n
+'Collatz.markHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.markChain (n k r s : ℕ) (h : Collatz.v (Collatz.U^[k] n) = r + s) :
+  Collatz.C^[r] (Collatz.burst n k) = 2 ^ s * Collatz.U^[k + 1] n
+'Collatz.markChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.logFour {n : ℕ} (o : Odd n) (k : ℕ) :
+  Real.log (↑(Collatz.burst n k) / (4 * ↑n)) =
+    (↑k + 1) * Real.log 3 - (↑(Collatz.budgetAt n k) + 2) * Real.log 2 +
+      ∑ i ∈ Finset.range (k + 1), Collatz.correction (Collatz.U^[i] n)
+'Collatz.logFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.twoRises {n : ℕ} (a : Collatz.v n = 1) (b : Collatz.v (Collatz.U n) = 1) :
+  n % 8 = 7 ∧ 4 * Collatz.U (Collatz.U n) = 9 * n + 5 ∧ 4 * Collatz.fourMiss n 2 = -(11 * ↑n + 19)
+'Collatz.twoRises' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.runMark {n : ℕ} (r : ℕ) (h : ∀ i < r, Collatz.v (Collatz.U^[i] n) = 1) :
+  2 ^ r * (Collatz.burst n r + 2) = 3 ^ (r + 1) * (n + 1)
+'Collatz.runMark' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.markResidue {n : ℕ} (o : Odd n) (k : ℕ) : Collatz.fourMiss n k % 6 = (4 * ↑n - 4) % 6
+'Collatz.markResidue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.markNine (n k : ℕ) : Collatz.burst n (k + 1) % 18 = 4 ∨ Collatz.burst n (k + 1) % 18 = 16
+'Collatz.markNine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.markGap {n : ℕ} (o : Odd n) (k : ℕ) (h : Collatz.fourMiss n k ≠ 0) :
+  2 ≤ |Collatz.fourMiss n k| ∧ (n % 3 = 1 → 6 ≤ |Collatz.fourMiss n k|)
+'Collatz.markGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.nearBack {n m x p q r t : ℕ} (big : 19963 ≤ n) (tight : 4 * m < 9 * n + 5) (lo : 4 * n < 3 * x + 1 + 810)
+  (hi : 3 * x + 1 < 4 * n + 4374) (a : n ≤ p) (b : q ≤ m) (d : n ≤ r) (i : 2 * x = 3 * p + 1 ∨ 4 * x = 3 * p + 1)
+  (j : 2 * p = 3 * q + 1 ∨ 4 * p = 3 * q + 1) (l : 2 * q = 3 * r + 1 ∨ 4 * q = 3 * r + 1)
+  (src : 128 * n = 81 * t + 119) : ∃ h, 4 * ↑n - (3 * ↑x + 1) = 81 * h
+'Collatz.nearBack' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.nearFront {n m x z v s : ℕ} (big : 19963 ≤ n) (tight : 4 * m < 9 * n + 5) (cl : n % 2592 = 1819)
+  (lo : 4 * n < 3 * x + 1 + 810) (hi : 3 * x + 1 < 4 * n + 4374) (a : n ≤ z) (b : n ≤ v ∧ v ≤ m) (d : s ≤ m)
+  (i : 2 * z = 3 * x + 1 ∨ 4 * z = 3 * x + 1) (j : 2 * v = 3 * z + 1 ∨ 4 * v = 3 * z + 1)
+  (l : 2 * s = 3 * v + 1 ∨ 4 * s = 3 * v + 1) (o : v % 2 = 1) (u : s % 2 = 1) :
+  have D := 4 * ↑n - (3 * ↑x + 1);
+  0 < D ∧ D % 16 = 10 ∨ D ≤ 0 ∧ (D % 64 = 42 ∨ D % 64 = 0)
+'Collatz.nearFront' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.nearCRT (D h : ℤ) (e : D = 81 * h) (lo : D < 810) (hi : -4374 < D)
+  (r : 0 < D ∧ D % 16 = 10 ∨ D ≤ 0 ∧ (D % 64 = 42 ∨ D % 64 = 0)) : D = 0
+'Collatz.nearCRT' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Cycle.tightGap {w : Collatz.Word} (c : Collatz.Cycle w) (u m i : ℕ)
+  (b : ∀ (j : ℕ), c.x u ≤ c.x j ∧ c.x j ≤ c.x m) (tight : 4 * c.x m < 9 * c.x u + 5) :
+  3 * c.x i + 1 + 810 ≤ 4 * c.x u ∨ 3 * c.x i + 1 = 4 * c.x u ∨ 4 * c.x u + 4374 ≤ 3 * c.x i + 1
+'Collatz.Cycle.tightGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.offsetBounds {n : ℕ} (o : Odd n) (k : ℕ) :
+  k ≤ Collatz.budgetAt n k ∧
+    3 ^ k ≤ Collatz.orbitOffset n k + 2 ^ k ∧
+      2 ^ k * (Collatz.orbitOffset n k + 2 ^ Collatz.budgetAt n k) ≤ 3 ^ k * 2 ^ Collatz.budgetAt n k
+'Collatz.offsetBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.splitForecast (n k T S₀ h : ℕ)
+  (below : ∀ (s : ℕ), k ≤ s → s < S₀ → (T + h) * 2 ^ s + 3 * 2 ^ k ≤ 2 ^ s + 3 ^ (k + 1) * n + 3 * 3 ^ k)
+  (above :
+    ∀ (s : ℕ), k ≤ s → S₀ ≤ s → 2 ^ k * (3 ^ (k + 1) * n + h * 2 ^ s) + 3 * 3 ^ k * 2 ^ s ≤ 2 ^ k * ((T + 2) * 2 ^ s))
+  (o : Odd n) : T + h ≤ Collatz.burst n k ∨ Collatz.burst n k + h ≤ T
+'Collatz.splitForecast' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.twoPointForecast (n k T j h : ℕ) (o : Odd n) (left : (T + h) * 2 ^ j ≤ 3 ^ (k + 1) * n)
+  (right : 2 ^ k * (3 ^ (k + 1) * n + h * 2 ^ (j + 1)) + 3 * 3 ^ k * 2 ^ (j + 1) ≤ 2 ^ k * ((T + 2) * 2 ^ (j + 1))) :
+  T + h ≤ Collatz.burst n k ∨ Collatz.burst n k + h ≤ T
+'Collatz.twoPointForecast' depends on axioms: [propext, Classical.choice, Quot.sound]
