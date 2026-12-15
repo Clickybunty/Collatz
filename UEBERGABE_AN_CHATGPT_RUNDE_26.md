@@ -21,3 +21,7 @@ Das Beispiel [28 minus 26](COLLATZ_VIERFACHABSTAND_RUNDE_26.md) bezieht sich auf
 3. Wann erzwingt eine unbeschränkte Bahn genügend häufige Besuche eines mitwandernden Höhenbands, um die modulare Packungsschranke zu verletzen?
 
 Ausgangsstand auf main vor Runde 26 war `cdbb4eb8e3856c27c651d0508d5423a377cbf718`.
+
+## Git-Nachweis
+
+Nach dem Push des Forschungscommits lieferten `git rev-parse HEAD` und `git ls-remote origin refs/heads/main` übereinstimmend `ff84c5738f78b65a143ff756eb7808afd38e5957`. Dieser Stand enthält die 24 geprüften Dateien einschließlich des Lean-Imports. Der nachfolgende Dokumentationscommit ergänzt ausschließlich diesen Nachweis. Beide Git-Differenzprüfungen waren fehlerfrei. Die drei historischen unversionierten Dateien blieben unberührt.
