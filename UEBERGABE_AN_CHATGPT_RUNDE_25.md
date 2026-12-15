@@ -39,3 +39,7 @@ Für die Wörter mit **positivem Hauptgewinn in jedem Präfix** geht die Startma
 * [Lean-Prüfbericht](COLLATZ_LEAN_PRUEFUNG_RUNDE_25.md) enthält den Umfang der 28 neuen Teilsätze. [Audit](formal/lean/AXIOMS25.txt) · [Reproduktion](research/visualizations/round25/study.py) · [Exakte Zählwerte](research/visualizations/round25/survival.csv)
 
 Ausgangsstand auf main und origin/main war `3315acd5bbb9919f3d05e7b92126f0257a18fb46`. Die drei unversionierten historischen Forschungsdateien blieben außerhalb der Untersuchung.
+
+## Git-Nachweis
+
+Der [Forschungscommit aa702aee86b8c48d962664768a1f609e8ec55a49](https://github.com/Clickybunty/Collatz/commit/aa702aee86b8c48d962664768a1f609e8ec55a49) enthält 25 Dateien. Gesamtbuild, neun Audits, doppelte Reproduktion und beide Diff-Prüfungen waren erfolgreich. Nach dem Push lieferten `git rev-parse HEAD` und `git ls-remote origin refs/heads/main` denselben vollständigen Hash. Dieser Vermerk folgt als separater Dokumentationscommit.
