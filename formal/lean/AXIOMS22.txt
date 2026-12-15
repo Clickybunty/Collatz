@@ -1,0 +1,66 @@
+Collatz.Schedule.size (s : Collatz.Schedule) (k : ℕ) : k ≤ Collatz.S s.a k
+Collatz.Schedule.repSpec (s : Collatz.Schedule) (k : ℕ) :
+  Odd (s.rep k) ∧ s.rep k < s.modulus k ∧ Collatz.pattern s.a k (s.rep k)
+Collatz.Schedule.classIff (s : Collatz.Schedule) (n k : ℕ) (o : Odd n) :
+  Collatz.pattern s.a k n ↔ ∃ t, n = s.rep k + s.modulus k * t
+Collatz.Schedule.leastRep (s : Collatz.Schedule) {n k : ℕ} (o : Odd n) (p : Collatz.pattern s.a k n) : s.rep k ≤ n
+Collatz.Schedule.nested (s : Collatz.Schedule) {k l : ℕ} (h : k ≤ l) : ∃ t, s.rep l = s.rep k + s.modulus k * t
+Collatz.Schedule.increasing (s : Collatz.Schedule) : Monotone s.rep
+Collatz.Schedule.digit (s : Collatz.Schedule) (k : ℕ) : ∃ t < 2 ^ s.a k, s.rep (k + 1) = s.rep k + s.modulus k * t
+Collatz.Schedule.stay (s : Collatz.Schedule) (k : ℕ) :
+  s.rep (k + 1) = s.rep k ↔ Collatz.v (Collatz.U^[k] (s.rep k)) = s.a k
+Collatz.Schedule.eventualRep (s : Collatz.Schedule) {n : ℕ} (o : Odd n)
+  (p : ∀ (i : ℕ), Collatz.v (Collatz.U^[i] n) = s.a i) (k : ℕ) (b : n < s.modulus k) : s.rep k = n
+Collatz.Schedule.stableIff (s : Collatz.Schedule) :
+  s.Stable ↔ ∃ n, Odd n ∧ ∀ (i : ℕ), Collatz.v (Collatz.U^[i] n) = s.a i
+Collatz.Schedule.jumpsIff (s : Collatz.Schedule) : s.Jumps ↔ ¬s.Stable
+Collatz.emptyExceptional : (∀ (n : ℕ), 0 < n → Collatz.reachesOne n) ↔ ∀ (n : ℕ), ¬Collatz.Exceptional n
+Collatz.lowJumps : (∀ (n : ℕ), 0 < n → Collatz.reachesOne n) ↔ ∀ (s : Collatz.Schedule), s.Low → s.Jumps
+Collatz.Schedule.boundB (s : Collatz.Schedule) (k : ℕ) : Collatz.B s.a k < 2 ^ Collatz.S s.a k * 2 ^ Collatz.S s.a k
+Collatz.Word.blockClose (w : Collatz.Word) (hd : 0 < w.d) (j : ℕ) (hj : w.k ≤ j)
+  (flat : w.sched.rep (j + w.k) = w.sched.rep j) : Collatz.U^[w.k] (w.sched.rep j) = w.sched.rep j ∧ w.q = 1
+Collatz.Word.flatIff (w : Collatz.Word) (pr : Collatz.Primitive w) (hd : 0 < w.d) (j : ℕ) (hj : w.k + w.k ≤ j) :
+  w.sched.rep (j + w.k) = w.sched.rep j ↔ w.q = 1
+Collatz.Word.flatHit (w : Collatz.Word) (hd : 0 < w.d) (j : ℕ) (hj : w.k ≤ j)
+  (flat : w.sched.rep (j + w.k) = w.sched.rep j) :
+  Collatz.C^[Collatz.clockAt w.a w.k - 1] (w.sched.rep j) = 2 * w.sched.rep j
+Collatz.affineGround (n k : ℕ) :
+  n ≤ Collatz.U^[k] n ↔ 2 ^ Collatz.budgetAt n k * n ≤ 3 ^ k * n + Collatz.B (fun i => Collatz.v (Collatz.U^[i] n)) k
+Collatz.groundProduct {n : ℕ} (h : Collatz.Ground n) (k : ℕ) :
+  n ^ k * 2 ^ Collatz.budgetAt n k * Collatz.U^[k] n ≤ (3 * n + 1) ^ k * n
+Collatz.groundBudget {n : ℕ} (p : 0 < n) (h : Collatz.Ground n) (k : ℕ) :
+  n ^ k * 2 ^ Collatz.budgetAt n k ≤ (3 * n + 1) ^ k
+Collatz.globalToLocal {n k : ℕ} (p : 3 ≤ n) (hi : 10 ^ k < 3 ^ k * 2 ^ Collatz.budgetAt n k) :
+  (3 * n + 1) ^ k < n ^ k * 2 ^ Collatz.budgetAt n k
+Collatz.groundExceptional {n : ℕ} (o : Odd n) (p : 1 < n) (h : Collatz.Ground n) : Collatz.Exceptional n
+Collatz.localBalance :
+  (∀ (n : ℕ), 0 < n → Collatz.reachesOne n) ↔
+    ∀ (n : ℕ), Odd n → 1 < n → ∃ k, (3 * n + 1) ^ k < n ^ k * 2 ^ Collatz.budgetAt n k
+Collatz.Cycle.atMinimum {w : Collatz.Word} (c : Collatz.Cycle w) (u : ℕ) (h : ∀ (i : ℕ), c.x u ≤ c.x i) :
+  Collatz.Exceptional (c.x u) ∧ ∀ (k : ℕ), c.x u ^ k * 2 ^ Collatz.S (w.rot u) k ≤ (3 * c.x u + 1) ^ k
+Collatz.exceptionalFirst {n : ℕ} (e : Collatz.Exceptional n) : Collatz.v n = 1 ∧ n % 4 = 3
+'Collatz.Schedule.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Schedule.repSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Schedule.classIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Schedule.leastRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Schedule.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Schedule.increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Schedule.digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Schedule.stay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Schedule.eventualRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Schedule.stableIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Schedule.jumpsIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.emptyExceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.lowJumps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Schedule.boundB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.blockClose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.flatIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Word.flatHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.affineGround' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.groundProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.groundBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.globalToLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.groundExceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.localBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Cycle.atMinimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.exceptionalFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
