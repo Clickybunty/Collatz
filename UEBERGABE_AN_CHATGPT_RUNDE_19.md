@@ -26,3 +26,5 @@ Er gilt bereits für jede erste U-Rückkehr der Länge größer eins. Der starke
 ## Versionierung
 
 Ausgangspunkt war `4c302b8f6b60e95cdbba851da74521a71e8e38f1` auf main. Die drei bereits unversionierten historischen Forschungsdateien sind von Runde 19 ausgenommen.
+
+Der [Forschungscommit 5dbe63ba949b14e50589e939e2519ad4b5ae35b0](https://github.com/Clickybunty/Collatz/commit/5dbe63ba949b14e50589e939e2519ad4b5ae35b0) umfasst 13 Dateien. Am 15. Dezember 2026 waren der Gesamtbuild, beide Audits und die beiden Git-Differenzprüfungen erfolgreich. Der erneute Vergleich der Audit-Ausgaben 18 und 19 mit den gespeicherten Dateien ergab jeweils Übereinstimmung nach Bereinigung der Zeilenenden. Nach dem Push lieferten `git rev-parse HEAD` und `git ls-remote origin refs/heads/main` denselben vollständigen Forschungscommit. Dieser Vermerk folgt separat.
