@@ -23,3 +23,5 @@
 ## Git-Protokoll
 
 Ausgangspunkt war `main` bei `f7138c61394d730d56d4662614cd393ad02e60af`. Unverändert außerhalb der Versionierung bleiben `FORSCHUNG_GESCHLOSSENE_KOMPONENTEN_3X_PLUS_C.md`, `FORSCHUNG_PRODUKT_ANSTIEGE_UND_ABSTIEGE.md` und `FORSCHUNG_SYNTHESE_EINS_UND_HALBIERUNGEN.md`. Buildverzeichnisse, Elan-Installationsdateien, Rohlogs und die lokale Scratch-Datei sind vom Commit ausgenommen.
+
+Der [Forschungscommit e7ad8dd](https://github.com/Clickybunty/Collatz/commit/e7ad8dd4f33b2effffd6ff5d63e9ce80406e3fd7) umfasst 33 neue Dateien. Nach dem Push stimmten `git rev-parse HEAD` und `git ls-remote origin refs/heads/main` auf `e7ad8dd4f33b2effffd6ff5d63e9ce80406e3fd7` überein. `git diff --check` und die Indexprüfung meldeten keine Fehler. Git wies beim Vormerken auf die lokale Zeilenendenkonvertierung hin. Es blieben nur die drei oben genannten unversionierten Dateien. Der anschließende Protokollcommit ergänzt ausschließlich diesen Absatz.
