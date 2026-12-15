@@ -246,3 +246,21 @@ Diese Folgerungen werden nach der Erfassung der Grundbedingungen abgeleitet. Aus
 | Q08 · Z bedingt · N | $4M<9N+5$ genügt für beide N04-Grenzen und genau $2A-3k>0$ doppelte sowie $5k-3A>0$ einfache Abstiegsphasen. | K02, B03, D03, D04, Q01, P10 → Q08 | Beide Phasenlängen treten auf. N04 und der enge Zweig P01 greifen. | Welche Überlappungen bleiben? |
 | Q09 · Z · N | Für $b=\gcd_i(a_i-1)$ gilt $(M+1)/(N+1)\ge(3/2)^{\lfloor3b/2\rfloor}$. | D02, D03, D05, Q01, P10 → Q09 | Der Exponententeiler erzwingt lange Anstiegsphasen. Auch die Ordnung modulo $T/2>1$ begrenzt die Höhe von unten. | Wie scharf ist die Ordnungsschranke? |
 | Q10 · Z · N | $3V(c_h)+2g_h\le y_h+1$ und $y_{h+1}+3V(c_h)/2\le M$ an jeder inneren Schwelle. | J02, C03, D01, Q03, Q05 → Q10 | Die Schnittzahl beschränkt Lücke und Ranglage gemeinsam. $M\ge9V(C)/2+5$. | Welche gemeinsamen Fenster treffen diesen Schnitt? |
+
+## Runde 14 · Ganzzahlige Schließbarkeit
+
+[Beweise R01–R05](COLLATZ_GANZZAHLIGE_SCHLIESSBARKEIT_RUNDE_14.md) · [Beweise R06–R09](COLLATZ_SYNERGIEN_RUNDE_14.md)
+
+**BEWIESEN** unter den angegebenen Voraussetzungen. R bezeichnet hier die positive rationale Schleife eines primitiven Wortes mit $k>1,D>0$, $q=D/\gcd(D,B)$, $z_i=qx_i$. Für $\rho=A/k$ ist $\theta(\rho)=\ln(\rho^\rho/(\rho-1)^{\rho-1})/\ln3$. Eng bedeutet $4M<9N+5$, $L=(2M-1)/3$, $u=2A-3k$, $v=5k-3A$. Die sechste Dimension fragt nach der Rolle jeder Aussage für $q=1$. Äquivalenzen sind keine unabhängigen Ausschlüsse.
+
+| ID | Aussage | Beweisgrundlage | Folgen | Offen |
+|---|---|---|---|---|
+| R01 · P/R · Ä | $m$ Kopien ab n genau bei $2^{mA+1}\mid qn-z_0$. | 02, 03, G03 → R01 | Jede endliche Wiederholung hat offene Starts. Ein fester Start für alle m ist äquivalent zur Rückkehr. | Welche offenen Starts halten zusätzlich die Rangfolge? |
+| R02 · R · I/Ä | Ein Abstand über l Schritte mit Summe H hat Nenner $q/\gcd(q,2^H-3^l)$. | 02, G03, Rotationen → R02 | Ein teilerfremder Verbindungsfaktor lässt q vollständig sichtbar. R03–R05 testen ausgewählte Abstände. | Welche Ranglücken sehen q? |
+| R03 · R mit $N\ge7$ · N | Mindestens $\lceil(5k-3A)/2\rceil$ Verbindungen aufeinanderfolgender Anstiegsstarts tragen q. | D01, G01, R02 → R03 | Einzelanstieg und Block (1,2) genügen für die Messung. R05 bindet die Messung an Schnitte. | Welche Starts sind Extremstellen? |
+| R04 · R binär, $k>4$ · Ä | Das kgV der Abstandnenner zwischen Starts gleicher Exponentenpaare ist q. | E03, C06, R02 → R04 | Höchstens zwei ausgewählte Abstände genügen. Ganzzahligkeit aller dieser Abstände entscheidet den Schluss. | Welche weiteren Alphabete erlauben dies? |
+| R05 · R mit $N\ge7$ · N/Ä | Mindestens $(5k-3A-3(r-s)-E-2(r-c_h))_+$ Verbindungen wie in R05 an Schnitt h. | R03, D02, J02, B01, Q08 nur in Z → R05 | Unter $4M<9N+5$ queren alle Anstiege denselben maximalen Schnitt. Dort hat ein Abstand zweier (1,2)-Starts Nenner q. | Was folgt bei nichtpositiver Zählgrenze? |
+| R06 · R · N | $q(M-N)\ge(2/3)k^{1/\theta(A/k)}$. | E04, E05, I01, G03 → R06 | Das Vorfenstergewicht begrenzt die Länge. Zu kleine rationale Spanne schließt ganze Werte aus. | Wie stark wirkt eine eingeschränkte Symbolmenge? |
+| R07 · F · N | Bei $k\to\infty$ gilt $(M-N)/k\to\infty$. | R06, H01, H02, G01 → R07 | Beschränkte relative Höhe erzwingt $k/N\to0$. Dann H04, Q06 und schließlich Aufrundung von $k\log_2 3$. | Welche hohen Familien bleiben möglich? |
+| R08 · Z eng · N | $N+384(v-1)\le(8L-5)/9$, $(32N-23)/27+1536(u-1)\le L$. | Q08, A01, B01, C01, 02 → R08 | Zwei Startgitter binden Phasen an zulässige Intervalle. R09 liest die Vorgeschichte jeder Talstelle. | Wie überlagern sich beide Teilintervalle? |
+| R09 · Z eng · N | $s\le(27(L-N)/48)^\sigma$ bei $9^{-\sigma}+27^{-\sigma}=1$. | R08, Q08, E07, D02 → R09 | Gestoppte Talvergangenheiten sind präfixfrei. Im engen Bereich gilt $k=O(N^\sigma)$ mit $\sigma<1/3$. | Wie wirken die beiden tatsächlichen Phasenhäufigkeiten? |

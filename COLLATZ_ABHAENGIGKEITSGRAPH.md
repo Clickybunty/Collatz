@@ -258,3 +258,28 @@ flowchart TD
 **Prüfung der vier älteren Diagramme.** Im Hauptgraphen sind E03 und E04 Eingänge für den Fensterbeweis. G03 fordert als Wortkriterium Primitivität bereits im Definitionsbereich. Der getrennte Weg zu E03 verhindert einen Zirkelschluss. Für Runde 9 bleiben die Eingänge zu M05 bedingt. Für Runde 10 ist der zweite Höhenvergleich vor N04 über Q08 ableitbar. N03 bleibt ein externer Beweiszweig außerhalb der Q-Beweise. Im Diagramm der Runde 11 waren die enge Höhe und die Größenprüfung P05 im Zieltext zusammengefasst. Sie sind jetzt eigene Eingänge. Keine der beiden folgt durch den eingezeichneten Pfeil aus der Zyklusannahme allein. Bei P10 entfällt die vermeintliche Umkehrung aus dem Audit. Der Sonderfall mit beiden Exponenten bleibt gültig.
 
 Die durchgezogenen Eingänge des neuen Diagramms werden gemeinsam gelesen. Die gestrichelte Kante nennt einen fehlenden Auslöser. Die transitiven Wege sind Beweiswege, keine zusätzlichen unabhängigen Bedingungen. Für die vollständigen lokalen Voraussetzungen und die Abgrenzung von Identitäten gelten die einzelnen Registerzeilen.
+
+## Runde 14 · Übergang zur ganzzahligen Schließung
+
+[Schließungstests](COLLATZ_GANZZAHLIGE_SCHLIESSBARKEIT_RUNDE_14.md) · [Spannweiten und Phasen](COLLATZ_SYNERGIEN_RUNDE_14.md)
+
+```mermaid
+flowchart TD
+  A["02 + G03 und rationale Rotation"] --> B["R01 mit 03 und festem Start"]
+  A --> C["R02 Nenner jeder Differenz"]
+  C --> D["R03 mit D01 + G01 und Minimum ab sieben"]
+  C --> E["R04 mit binärem primitivem Wort und k über vier"]
+  D --> F["R05 mit J02 + Phasenzählung"]
+  F --> G["Test am maximalen Schnitt"]
+  H["Enge Höhe"] --> G
+  A --> I["R06 mit E04 + E05 + I01"]
+  I --> J["R07 mit H01 + H02 und wachsender Länge in Z"]
+  J --> K["H04 und Q06"]
+  L["Beschränktes Höhenverhältnis"] --> K
+  H --> M["R08 Talintervalle"]
+  N["Z + C01 + Q08 + 02"] --> M
+  M --> O["R09 präfixfreie Talvergangenheiten"]
+  G -.-> P["Offen für beliebige Höhe"]
+```
+
+Mehrere Eingänge sind gemeinsam zu lesen. R01 unterscheidet die Quantoren über Start und Wiederholungszahl. R02–R05 messen die Teilbarkeit aus G03 an jeweils belegten Stellen. Die Rangverknüpfung von Q01, Q02, Q05 und Q10 wird in R05 unter einer Zusatzgrenze durch direkte Wahl der beiden Starts erreicht. Q01 allein legt deren Ort nicht fest. R06 begrenzt die normierte Breite unabhängig von der engen Höhenannahme. R07 braucht keine externen Potenzabstände. Die stärkere Aussage R09 darf ausschließlich im engen ganzzahligen Zweig benutzt werden.
