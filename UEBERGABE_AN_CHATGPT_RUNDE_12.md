@@ -39,3 +39,5 @@ Drei bereits vorhandene unversionierte Dateien blieben außerhalb des Commits.
 - FORSCHUNG_GESCHLOSSENE_KOMPONENTEN_3X_PLUS_C.md
 - FORSCHUNG_PRODUKT_ANSTIEGE_UND_ABSTIEGE.md
 - FORSCHUNG_SYNTHESE_EINS_UND_HALBIERUNGEN.md
+
+**Verifiziert.** [Revisionscommit 2d7f7b88dd1329f9462627ba17bc659898394091](https://github.com/Clickybunty/Collatz/commit/2d7f7b88dd1329f9462627ba17bc659898394091) wurde auf `origin/main` übertragen. Lokaler HEAD und direkt abgerufener `refs/heads/main` stimmten überein. Die Differenz zur Basis enthält die fünf Prüfberichte und die beiden präzisierten Register. `git diff --check` meldete keine Fehler. Git wies beim Vormerken auf die lokale LF/CRLF-Konvertierung hin. Es blieben keine offenen versionierten Änderungen. Die drei bereits unversionierten Dateien bestanden weiterhin. Der Prüfvermerk folgt in einem separaten Dokumentationscommit.
