@@ -20,3 +20,5 @@
 ## Git und Methodik
 
 Ausgangsbranch main bei efbc8ef24b87cf5b3d31345da66f53508e368cf0. Keine numerischen Verifikationsgrenzen, Simulationen oder Kandidatensuchen. Die drei bereits unversionierten Dateien FORSCHUNG_GESCHLOSSENE_KOMPONENTEN_3X_PLUS_C.md, FORSCHUNG_PRODUKT_ANSTIEGE_UND_ABSTIEGE.md und FORSCHUNG_SYNTHESE_EINS_UND_HALBIERUNGEN.md bleiben außerhalb dieser Runde.
+
+**Prüfprotokoll.** Der [Forschungscommit f796ba8dcc7fdf936df7f00226f85153a1f8af28](https://github.com/Clickybunty/Collatz/commit/f796ba8dcc7fdf936df7f00226f85153a1f8af28) wurde auf origin/main veröffentlicht. Der anschließende Abruf mit git ls-remote lieferte denselben Hash wie HEAD. Der Vergleich erfasste acht beauftragte Dateien. Alle 147 alten IDs sind den Hauptrollen zugeordnet, beide Register enthalten je 156 verschiedene IDs. Git diff --check war vor und nach dem Commit fehlerfrei. Git meldete die lokale Zeilenendenkonvertierung von LF nach CRLF. Nach dem Push gab es keine offenen Änderungen an versionierten Dateien, nur die drei oben genannten unversionierten Dateien. Dieser Vermerk folgt als separater Dokumentationscommit.
