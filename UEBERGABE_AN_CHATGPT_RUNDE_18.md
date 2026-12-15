@@ -23,3 +23,5 @@ wobei beide Folgerungen die angegebene Höhenannahme benötigen. Auch die Klasse
 ## Versionsstand
 
 Ausgang war `edd6233d3384a7bde1ecb8c6ff29c3860ad26f3d` auf main. Die drei bereits unversionierten historischen Forschungsdateien blieben außerhalb des Commits.
+
+Der [Forschungscommit 2e10a187d8c972c23e7c7f0741d8364c69cdd1a3](https://github.com/Clickybunty/Collatz/commit/2e10a187d8c972c23e7c7f0741d8364c69cdd1a3) enthält die fünf Berichte und vier Lean- bzw. Prüfdateien. Build und Audit waren erfolgreich. `git diff --check` und `git diff --cached --check` blieben ohne Befund. Nach dem Push am 15. Dezember 2026 lieferten `git rev-parse HEAD` und `git ls-remote origin refs/heads/main` denselben vollständigen Hash. Dieser Vermerk folgt im Dokumentationscommit.
