@@ -4,6 +4,11 @@ import CollatzFormal.Return
 import CollatzFormal.Deviation
 import CollatzFormal.Stronger
 import CollatzFormal.Longer
+import CollatzFormal.Hit
+import CollatzFormal.Mask
+import CollatzFormal.LengthTest
+import CollatzFormal.LocalJump
+import CollatzFormal.InnerMask
 
 namespace Collatz
 /-- End-to-end statement for the very first return of an odd integer.
