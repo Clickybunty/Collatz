@@ -39,3 +39,7 @@ Es seien $\alpha=\log_2 3$, $\beta=\log_2(10/3)$, $S_i$ die vorgegebene und $A_i
 ## Nächster gezielter Ansatz
 
 Für periodische Wörter ist der noch nötige Schritt endlich formuliert. Leite $m_{3k}>m_{2k}$ aus Bedingungen her, die keine Nichtteilbarkeit voraussetzen. Für nichtperiodische Wörter ist eine andere Größenkontrolle nötig. Die häufigen Besuche der dünnen Menge lassen sich nur dann zum Widerspruch verstärken, wenn genügend dieser Besuche bei nachweislich kleinen Zuständen stattfinden. Beide Ziele bleiben Forschungsfragen.
+
+## Git-Nachweis
+
+Der [Forschungscommit 1ab0ec30d922566367b6f66ebed961711adab1f7](https://github.com/Clickybunty/Collatz/commit/1ab0ec30d922566367b6f66ebed961711adab1f7) umfasst 17 Dateien. Die erste Prüfung der vorgemerkten Änderungen fand ein nachgestelltes Leerzeichen in der Formel zur Hebungshypothese. Nach Korrektur bestanden `git diff --check` und `git diff --cached --check`. Nach dem Push auf `origin/main` ergaben `git rev-parse HEAD` und `git ls-remote origin refs/heads/main` denselben vollständigen Hash. Die drei historischen Forschungsdateien blieben unverändert und unversioniert. Dieser Nachweis folgt in einem separaten Dokumentationscommit.
