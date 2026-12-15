@@ -51,3 +51,5 @@ Ausgangspunkt auf main war ceeb1846596d81cd1c6bf4cef3665060c549aacf. Technische 
 - FORSCHUNG_GESCHLOSSENE_KOMPONENTEN_3X_PLUS_C.md
 - FORSCHUNG_PRODUKT_ANSTIEGE_UND_ABSTIEGE.md
 - FORSCHUNG_SYNTHESE_EINS_UND_HALBIERUNGEN.md
+
+**Verifiziert.** Der [Forschungscommit a048c00723f08df77c652f5c5c14893cf03daee9](https://github.com/Clickybunty/Collatz/commit/a048c00723f08df77c652f5c5c14893cf03daee9) wurde nach `origin/main` übertragen. Der direkte Abruf von `refs/heads/main` und der lokale HEAD ergaben denselben Hash. Die Differenz zur Basis enthielt genau drei erweiterte und vier neue Dateien, ausschließlich hinzugefügte Zeilen. `git diff --check` meldete keine Fehler. Beim Vormerken wies Git auf die lokale LF/CRLF-Konvertierung hin. Es blieben keine offenen versionierten Änderungen. Die drei zuvor unversionierten Dateien bestanden weiterhin. Der Prüfvermerk folgt in einem separaten Dokumentationscommit.
