@@ -31,3 +31,5 @@ Die identifizierten Konflikte sind Ausschlusskriterien für Wörter mit den jewe
 ## Git
 
 Ausgangspunkt war main bei 807920e9d3f4a70df02aee0a823eb2e9d1f744cd. Die drei bereits unversionierten Dateien FORSCHUNG_GESCHLOSSENE_KOMPONENTEN_3X_PLUS_C.md, FORSCHUNG_PRODUKT_ANSTIEGE_UND_ABSTIEGE.md und FORSCHUNG_SYNTHESE_EINS_UND_HALBIERUNGEN.md bleiben außerhalb dieser Runde.
+
+**Prüfprotokoll.** Der [Forschungscommit 666260853d7c0bfdd5ab5128ee97fd92074dd1e0](https://github.com/Clickybunty/Collatz/commit/666260853d7c0bfdd5ab5128ee97fd92074dd1e0) wurde nach origin/main übertragen. HEAD und die mit git ls-remote abgerufene Referenz waren identisch. Der ID-Abgleich der Bereichstabelle erfasste die 140 bisherigen Einträge. Beide Register enthalten je 147 eindeutige IDs. Git diff --check war vor und nach dem Commit fehlerfrei. Git meldete nur die lokale Zeilenendenkonvertierung von LF nach CRLF. Nach dem Push blieben die drei oben genannten unversionierten Dateien und keine offenen Änderungen an versionierten Dateien. Dieser Vermerk folgt als separater Dokumentationscommit.
