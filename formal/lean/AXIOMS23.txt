@@ -1,0 +1,75 @@
+Collatz.gainAdd (n i j : ℕ) : Collatz.gain n (i + j) = Collatz.gain n i + Collatz.gain (Collatz.U^[i] n) j
+Collatz.rising (n k : ℕ) (h : 0 ≤ Collatz.gain n k) : n ≤ Collatz.U^[k] n
+Collatz.returnLoss {x d : ℕ} (o : Odd x) (p : 0 < d) (r : Collatz.U^[d] x = x) : Collatz.gain x d < 0
+Collatz.repeatedLoss {n i d : ℕ} (r : Collatz.U^[d] (Collatz.U^[i] n) = Collatz.U^[i] n) (l : ℕ) :
+  Collatz.gain n (i + l * d) = Collatz.gain n i + ↑l * Collatz.gain (Collatz.U^[i] n) d
+Collatz.boundedFree {n : ℕ} (o : Odd n) {b : ℝ} (g : ∀ (i : ℕ), b ≤ Collatz.gain n i) : Collatz.Free n
+Collatz.criticalEscape {n : ℕ} (o : Odd n) (h : Collatz.Critical n) :
+  Collatz.Ground n ∧ Collatz.Free n ∧ Filter.Tendsto (fun i => Collatz.U^[i] n) Filter.atTop Filter.atTop
+Collatz.tailGround {n : ℕ} (f : Collatz.Free n) (K : ℕ) :
+  ∃ i ≥ K, Collatz.Ground (Collatz.U^[i] n) ∧ ∀ (l : ℕ), 0 < l → Collatz.U^[i] n < Collatz.U^[i + l] n
+Collatz.gainEscape {n : ℕ} (o : Odd n) (f : Collatz.Free n) (b : ℝ)
+  (cap : ∀ (k : ℕ), ∑ i ∈ Finset.range k, Collatz.correction (Collatz.U^[i] n) ≤ b) :
+  Filter.Tendsto (Collatz.gain n) Filter.atTop Filter.atTop
+Collatz.tailCritical {n : ℕ} (t : Filter.Tendsto (Collatz.gain n) Filter.atTop Filter.atTop) (K : ℕ) :
+  ∃ i ≥ K, Collatz.Critical (Collatz.U^[i] n)
+Collatz.shortHalf (r z : ℕ) : Collatz.shortStep^[r] (2 ^ r * z) = z
+Collatz.shortOdd {x : ℕ} (o : Odd x) : Collatz.shortStep^[Collatz.v x] x = Collatz.U x
+Collatz.shortClock {n : ℕ} (o : Odd n) (k : ℕ) : Collatz.shortStep^[Collatz.budgetAt n k] n = Collatz.U^[k] n
+Collatz.shortExact (x : ℕ) : 2 * Collatz.shortStep x = 3 ^ (x % 2) * x + x % 2
+Collatz.shortBound (n b L : ℕ) (h : ∀ i < b, L ≤ Collatz.shortStep^[i] n) :
+  2 ^ b * L ^ b * Collatz.shortStep^[b] n ≤ 3 ^ Collatz.massBits n b * (L + 1) ^ b * n
+Collatz.shortClass (x y b : ℕ) (h : ∀ i < b, Collatz.shortStep^[i] x % 2 = Collatz.shortStep^[i] y % 2) :
+  x ≡ y [MOD 2 ^ b]
+Collatz.freeShort {n : ℕ} (o : Odd n) (inj : Function.Injective fun i => Collatz.U^[i] n) :
+  Function.Injective fun i => Collatz.shortStep^[i] n
+Collatz.visitCover (V : Finset ℕ) (f : ℕ → ℕ) (b : ℕ) (cut : ℕ → ℕ) (inj : ∀ j ≤ b, Set.InjOn f^[j] ↑V)
+  (W : ℕ → Finset ℕ) (target : ∀ j ≤ b, ∀ x ∈ V, f^[j] x ≤ cut j → f^[j] x ∈ W j) :
+  V.card ≤ {x ∈ V | ∀ j ≤ b, cut j < f^[j] x}.card + ∑ j ∈ Finset.range (b + 1), (W j).card
+Collatz.lightIff {s : Collatz.Schedule} {n : ℕ} (p : ∀ (i : ℕ), Collatz.v (Collatz.U^[i] n) = s.a i) :
+  s.Light ↔ Collatz.Critical n
+Collatz.lightStable {s : Collatz.Schedule} (h : s.Light) (st : s.Stable) :
+  ∃ n, Odd n ∧ Collatz.Critical n ∧ Collatz.Ground n ∧ Collatz.Free n
+Collatz.criticalTails {n : ℕ} (o : Odd n) (inj : Collatz.Free n) (cap : Collatz.Cap n) (K : ℕ) :
+  ∃ i ≥ K, Collatz.Critical (Collatz.U^[i] n)
+Collatz.growthJumps (cap : ∀ (n : ℕ), Odd n → Collatz.Free n → Collatz.Cap n) :
+  (∀ (n : ℕ), Odd n → ¬Collatz.Free n) ↔ ∀ (s : Collatz.Schedule), s.Light → s.Jumps
+Collatz.repeatGap (s : Collatz.Schedule) {x y k : ℕ} (ox : Odd x) (oy : Odd y) (px : Collatz.pattern s.a k x)
+  (py : Collatz.pattern s.a k y) (lt : x < y) : x + s.modulus k ≤ y ∧ Collatz.U^[k] x + 2 * 3 ^ k ≤ Collatz.U^[k] y
+Collatz.longRise {n : ℕ} (l : ℕ) (ones : ∀ i < l, Collatz.v (Collatz.U^[i] n) = 1) :
+  2 ^ l * (Collatz.U^[l] n + 1) = 3 ^ l * (n + 1)
+Collatz.riseClass {n : ℕ} (o : Odd n) (l : ℕ) (ones : ∀ i < l, Collatz.v (Collatz.U^[i] n) = 1) :
+  2 ^ (l + 1) ∣ n + 1 ∧ 3 ^ l ∣ Collatz.U^[l] n + 1
+Collatz.depthLedger {n : ℕ} (o : Odd n) (k : ℕ) :
+  (Collatz.budgetAt n k + ∑ i ∈ Finset.range k, if Collatz.v (Collatz.U^[i] n) = 1 then 1 else 0) =
+    2 * k + ∑ i ∈ Finset.range k, (Collatz.v (Collatz.U^[i] n) - 2)
+Collatz.heightWindow {n : ℕ} (o : Odd n) (k : ℕ) (b : ℝ)
+  (cap : ∑ i ∈ Finset.range k, Collatz.correction (Collatz.U^[i] n) ≤ b) :
+  Collatz.gain n k ≤ Real.log ↑(Collatz.U^[k] n) - Real.log ↑n ∧
+    Real.log ↑(Collatz.U^[k] n) - Real.log ↑n ≤ Collatz.gain n k + b
+'Collatz.gainAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.rising' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.returnLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.repeatedLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.boundedFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.criticalEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.tailGround' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.gainEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.tailCritical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.shortHalf' depends on axioms: [propext]
+'Collatz.shortOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.shortClock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.shortExact' depends on axioms: [propext, Quot.sound]
+'Collatz.shortBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.shortClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.freeShort' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.visitCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.lightIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.lightStable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.criticalTails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.growthJumps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.repeatGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.longRise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.riseClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.depthLedger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.heightWindow' depends on axioms: [propext, Classical.choice, Quot.sound]

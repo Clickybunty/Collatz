@@ -15,6 +15,9 @@ import CollatzFormal.OrbitDrift
 import CollatzFormal.Lifts
 import CollatzFormal.PeriodicLift
 import CollatzFormal.MinimumBudget
+import CollatzFormal.EscapeTest
+import CollatzFormal.VisitCover
+import CollatzFormal.GrowthMasks
 
 namespace Collatz
 /-- End-to-end statement for the very first return of an odd integer.
