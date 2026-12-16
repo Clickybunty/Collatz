@@ -1,0 +1,15 @@
+# Runde 28 · Protokoll der mathematischen Rückkopplungen
+
+Die Ausgangsfrage und die früheren Vermutungen stehen in der [Beratung](FORSCHUNGSBERATUNG_RUNDE_28.md). Die Reihenfolge unten betrifft die mathematischen Entscheidungen. Die Formalisierung wurde nach den Rückprüfungen um direkte Zyklussätze ergänzt.
+
+| Wechsel | Auslöser und Konsequenz | Ergebnis und Ende der Rückprüfung |
+|---|---|---|
+| P1 intern, A → C → B | Die endliche Offsetrekursion lässt nach Abzug der längsten Blöcke eine Reserve. Für kürzere Blöcke ist der Hauptfaktor höchstens 1/3. | [P1](COLLATZ_RUNDE28_P1_BLOCKMUSTER.md) · LEAN-VERIFIZIERT. Die Zahl der Längen ist frei. Das Beispiel 11,2,2,2,2 verhindert die automatische Übernahme lokaler Kontraktion. |
+| P1 → P2 | Gleiche Summen sind keine universelle Zerlegung. Es wird ein Test ohne diese Voraussetzung benötigt. | [P2](COLLATZ_RUNDE28_P2_E08.md) · Der Beitrag des Nullindex erzwingt zusammen mit der ersten großen Differenz und dem Mindestrest zwei Treffer. LEAN-VERIFIZIERT. |
+| P2 → P1 → P2 | Bei synchronen Blöcken gleicher korrespondierender Summe ist die Differenz an allen Schnitten null. | [P2, Rückkehr zu P1](COLLATZ_RUNDE28_P2_E08.md) · BEDINGT BEWIESEN. Zwei innere Stellen sind notwendig, bei höchstens einem Treffer je Abschnitt zwei Abschnitte. Ohne Ausrichtung an den Extrema folgt dies nicht. Fortsetzung mit Lage und Gewichten der Treffer. |
+| P2 → P3 | Der rationale Umlauf 113 erfüllt bereits die reine Trefferzahl. Die diskrete Einheit des Abstands hängt vom Nenner ab. | [P3](COLLATZ_RUNDE28_P3_TEILBARKEIT.md) · LEAN-VERIFIZIERT ist der Verbindungsfaktor für einen Abstand. |
+| P3 → P1 → P2 → P3 | Der ggT des Nenners mit der Potenzdifferenz eines Verbindungsabschnitts erhöht den Abstand zwischen zwei gleichen Blockstarts. | [P3, Abstand gleicher Blöcke](COLLATZ_RUNDE28_P3_TEILBARKEIT.md) · BEDINGT BEWIESEN. In C bleibt mindestens ein Quotient von 5 nach der Kürzung. Bei E08 erhält man eine rationale Ranggrenze, für Nenner 1 keinen weiteren Faktor. Fortsetzung mit der Primzahlbewertung. |
+| P3 → P4 | Der gemeinsame Nenner allein trennt keine neuen Restklassen ganzer Zustände. | [P4](COLLATZ_RUNDE28_P4_HOEHENVERTEILUNG.md) · LEAN-VERIFIZIERT sind der allgemeine Fenstersatz und die lokale Rangrechnung modulo 12. |
+| P4 → P1 → P2 → P3 → P4 | Die niedrigen Zustände sind dünner verteilt. Ihre Ranggrenzen beschränken den maximalen Beitrag ansteigender Blöcke. | [P4, gerichtete Kosten](COLLATZ_RUNDE28_P4_HOEHENVERTEILUNG.md) · BEDINGT BEWIESEN ist ein Test auch bei Expansion. MATHEMATISCH BEWIESEN sind die Folgerungen für E08 und die sortierten Rotationszähler. Die obere Höhe kann den Kalkül bei Expansion unwirksam machen. |
+
+**Abbruchgrund.** Keine der Rückprüfungen erzwingt für ein beliebiges primitives Wort eine geeignete Wiederholung. Die beiden Extremtreffer allein liefern auch keinen fehlenden Primfaktor. Eine neue Schleife benötigt eine zusätzliche Aussage über die Lage der Treffer, die Zerlegbarkeit oder eine engere Kontrolle der expandierenden Abschnitte.

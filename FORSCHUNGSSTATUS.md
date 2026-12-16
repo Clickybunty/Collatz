@@ -1,5 +1,7 @@
 # Forschungsstatus · Collatz
 
+**Runde 28 · 16. Dezember 2026** · [Ergebnisse](COLLATZ_RUNDE28_ABSCHLUSS.md). Bei gleicher Halbierungssumme und lokaler Kontraktion aller Blöcke müssen die Blockwörter verschieden sein. E08 verlangt mindestens zwei Längen mit Vorsprung von zwei oder mehr. Eine allgemeine Rückkehrsperre bleibt offen.
+
 **Nachtrag vom 16. Dezember 2026** · [Runde 27](COLLATZ_ABSCHLUSS_RUNDE_27.md) verschärft die Produktgrenze über benachbarte Zustände und längere Fenster. [E08](COLLATZ_TEILBARKEIT_RUNDE_27.md) erhält eine quantitative notwendige Bedingung. Die universelle Rückkehrsperre bleibt offen. Der frühere Stand folgt unverändert.
 
 **13. Dezember 2026 · Stevan Menicanin, Ausgangshypothese · GPT-6, algebraische Ausarbeitung**

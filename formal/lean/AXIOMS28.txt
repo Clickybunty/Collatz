@@ -1,0 +1,121 @@
+Collatz.R28.memW (w : List ℕ) (l h : ℕ) : w ∈ Collatz.R28.W l h ↔ w.length = l + 1 ∧ w.sum = h + 1 ∧ ∀ a ∈ w, 0 < a
+'Collatz.R28.memW' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.recMass (l h : ℕ) :
+  Collatz.R28.mass (l + 1) (h + 1) =
+      Collatz.R28.mass (l + 1) h + 3 * Collatz.R28.mass l h + (Collatz.R28.W l h).card * 2 ^ (h + 1) ∧
+    (Collatz.R28.W (l + 1) (h + 1)).card = (Collatz.R28.W (l + 1) h).card + (Collatz.R28.W l h).card
+'Collatz.R28.recMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.tailDiff (l h : ℕ) : Collatz.R28.tail l h = Collatz.R28.tail (l + 1) h + (Collatz.R28.W l h).card
+'Collatz.R28.tailDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.reserve (l h : ℕ) : Collatz.R28.mass l h + 2 ^ (h + 1) * Collatz.R28.tail l h ≤ 3 * 4 ^ h
+'Collatz.R28.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.lemmaA (l h : ℕ) : ∑ w ∈ Collatz.R28.W l h, Collatz.R28.b w < 4 ^ (h + 1)
+'Collatz.R28.lemmaA' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.packing {α : Type} [DecidableEq α] (D : Finset α) (cost : α → ℕ) (w : ℕ → α) (x : ℕ → ℕ)
+  (m gap scale base : ℕ) (ps : 0 < scale) (inside : ∀ i < m, w i ∈ D) (low : ∀ i < m, x 0 ≤ x i)
+  (step : ∀ i < m, scale * x (i + 1) ≤ max (scale * x i) (scale * x 0 + base) + cost (w i))
+  (sep : ∀ (i j : ℕ), i < j → j < m → w i = w j → x i + gap ≤ x j ∨ x j + gap ≤ x i)
+  (small : base + ∑ a ∈ D, cost a < scale * gap) : Set.InjOn w ↑(Finset.range m)
+'Collatz.R28.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.separation {x y u v p a z : ℕ} (cp : (2 * p).Coprime a) (ou : Odd u) (ov : Odd v) (e : p * u = a * x + z)
+  (f : p * v = a * y + z) (ne : x ≠ y) : x + 2 * p ≤ y ∨ y + 2 * p ≤ x
+'Collatz.R28.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.lemmaC (D : Finset (List ℕ)) (w : ℕ → List ℕ) (x : ℕ → ℕ) (m H q : ℕ) (inside : ∀ i < m, w i ∈ D)
+  (charge : ∀ i < m, 0 < q * Collatz.R28.b (w i)) (low : ∀ i < m, x 0 ≤ x i) (pos : 0 < x 0) (odd : ∀ i ≤ m, Odd (x i))
+  (inj : Set.InjOn x ↑(Finset.range m)) (contract : ∀ i < m, 3 ^ (w i).length < 2 ^ H)
+  (step : ∀ i < m, 2 ^ H * x (i + 1) = 3 ^ (w i).length * x i + q * Collatz.R28.b (w i))
+  (repeatW : ¬Set.InjOn w ↑(Finset.range m)) : 2 * (2 ^ H) ^ 2 < q * ∑ a ∈ D, Collatz.R28.b a
+'Collatz.R28.lemmaC' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.bSmall (w : List ℕ) (pos : ∀ a ∈ w, 0 < a) : 2 * Collatz.R28.b w < 3 ^ w.length * 2 ^ w.sum
+'Collatz.R28.bSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.shortCap {P Q X Y B : ℕ} (e : P * Y = Q * X + B) (s : 3 * Q ≤ P) (t : 2 * B < Q * P) :
+  4 * P * Y ≤ max (4 * P * X) (P ^ 2)
+'Collatz.R28.shortCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.lemmaB (w : ℕ → List ℕ) (x : ℕ → ℕ) (m h l : ℕ) (words : ∀ i < m, (w i).sum = h + 1 ∧ ∀ a ∈ w i, 0 < a)
+  (low : ∀ i < m, x 0 ≤ x i) (odd : ∀ i ≤ m, Odd (x i)) (inj : Set.InjOn x ↑(Finset.range m))
+  (lengths : ∀ i < m, (w i).length ≤ l + 1) (contract : 3 ^ (l + 1) < 2 ^ (h + 1))
+  (step : ∀ i < m, 2 ^ (h + 1) * x (i + 1) = 3 ^ (w i).length * x i + Collatz.R28.b (w i)) :
+  Set.InjOn w ↑(Finset.range m)
+'Collatz.R28.lemmaB' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.readSpec (a : ℕ → ℕ) (n : ℕ) :
+  (Collatz.R28.readWord a n).length = n ∧
+    (Collatz.R28.readWord a n).sum = Collatz.S a n ∧ Collatz.R28.b (Collatz.R28.readWord a n) = Collatz.B a n
+'Collatz.R28.readSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.blockPath (a y : ℕ → ℕ) (n q : ℕ) (e : ∀ i < n, 2 ^ a i * y (i + 1) = 3 * y i + q) :
+  2 ^ Collatz.S a n * y n = 3 ^ n * y 0 + q * Collatz.R28.b (Collatz.R28.readWord a n)
+'Collatz.R28.blockPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.countW (l h : ℕ) : (Collatz.R28.W l h).card = h.choose l
+'Collatz.R28.countW' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.prefixRatio (a d : ℕ → ℕ) (j N M x y : ℕ) (pa : 2 ^ Collatz.S a j * x = 3 ^ j * N + Collatz.B a j)
+  (pd : 2 ^ Collatz.S d j * y = 3 ^ j * M + Collatz.B d j) (mn : N ≤ y) (mx : x ≤ M) (wide : 2 * N ≤ M)
+  (early : ∀ i < j, Collatz.S d i ≤ Collatz.S a i + 1) (jump : Collatz.S a j + 3 ≤ Collatz.S d j) : 8 * N ^ 2 ≤ M ^ 2
+'Collatz.R28.prefixRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.tailMass (a x : ℕ → ℕ) (n M : ℕ) (top : ∀ i ≤ n, x i ≤ M)
+  (e : ∀ i ≤ n, 2 ^ Collatz.S a i * x i = 3 ^ i * x 0 + Collatz.B a i) :
+  3 ^ n ≤ Collatz.B a (n + 1) ∧ n * (3 * x 0 + 1) * 3 ^ n + 3 * M * 3 ^ n ≤ 3 * M * Collatz.B a (n + 1)
+'Collatz.R28.tailMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.suffixCap (a x : ℕ → ℕ) (j n N : ℕ) (low : N ≤ x j) (step : ∀ (i : ℕ), 2 ^ a i * x (i + 1) = 3 * x i + 1) :
+  (3 * N + 1) * (3 ^ n * 2 ^ Collatz.S a j) ≤ 2 ^ Collatz.S a (j + 1 + n) * x (j + 1 + n)
+'Collatz.R28.suffixCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.noSingle (N M δ G c T : ℕ) (size : 7 ≤ N) (gap : 3 ≤ δ) (mm : M = 2 * N + δ) (pc : 0 < c)
+  (rest : 4 * (3 * N + 1) * c + 3 * M * c ≤ 3 * M * (G * N)) (cap : (3 * N + 1) * T ≤ (G + 3 * c) * M)
+  (casesH : 2 * (G * δ + c) ≤ T ∨ G * δ + c ≤ T ∧ 8 * N ^ 2 ≤ M ^ 2) : False
+'Collatz.R28.noSingle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.oneLead (a d : ℕ → ℕ) (k j r : ℕ) (hj : j < k) (other : ∀ i < k, i ≠ j → Collatz.S d i ≤ Collatz.S a i + 1)
+  (coef : r = 1 ∨ r = 2 ∧ Collatz.S d j ≤ Collatz.S a j + 2) :
+  r * (Collatz.B d k + 3 ^ (k - 1)) ≤ 2 * r * Collatz.B a k + 3 ^ (k - 1 - j) * 2 ^ Collatz.S d j
+'Collatz.R28.oneLead' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.twoLeads (a d x y : ℕ → ℕ) (n G : ℕ) (lo : ∀ (i : ℕ), x 0 ≤ y i) (hi : ∀ (i : ℕ), x i ≤ y 0)
+  (size : 7 ≤ x 0) (wide : 2 * x 0 + 3 ≤ y 0) (ex : ∀ (i : ℕ), 2 ^ a i * x (i + 1) = 3 * x i + 1)
+  (ey : ∀ (i : ℕ), 2 ^ d i * y (i + 1) = 3 * y i + 1) (bx : Collatz.B a (n + 1) = G * x 0)
+  (by' : Collatz.B d (n + 1) = G * y 0) (ret : y (n + 1) = y 0) (pow : 2 ^ Collatz.S d (n + 1) = G + 3 ^ (n + 1))
+  (len : 4 ≤ n) :
+  ∃ i < n + 1, ∃ j < n + 1, i ≠ j ∧ Collatz.S a i + 2 ≤ Collatz.S d i ∧ Collatz.S a j + 2 ≤ Collatz.S d j
+'Collatz.R28.twoLeads' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.cycleTwo {w : Collatz.Word} (c : Collatz.Cycle w) (u v : ℕ)
+  (bounds : ∀ (i : ℕ), c.x u ≤ c.x i ∧ c.x i ≤ c.x v) :
+  ∃ i < w.k,
+    ∃ j < w.k,
+      i ≠ j ∧ Collatz.S (w.rot u) i + 2 ≤ Collatz.S (w.rot v) i ∧ Collatz.S (w.rot u) j + 2 ≤ Collatz.S (w.rot v) j
+'Collatz.R28.cycleTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.segmentDiv {x y u v p a z q b' F R S : ℕ} (lt : x < y) (cp : (2 * p).Coprime a) (ou : Odd u) (ov : Odd v)
+  (e : p * u = a * x + z) (f : p * v = a * y + z) (seg : R * y = S * x + q * b') (unit : F.Coprime R)
+  (unit' : F.Coprime (2 * p)) (d : F ∣ q) (eq : R ≡ S [MOD F]) : 2 * p * F ∣ y - x
+'Collatz.R28.segmentDiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.gridPerm (q : ℕ) (p z : ℤ) (hq : 0 < q) (cp : (↑q).gcd p = 1) :
+  Set.InjOn (Collatz.R28.rank q p z) ↑(Finset.range q) ∧
+    Finset.image (Collatz.R28.rank q p z) (Finset.range q) = Finset.range q
+'Collatz.R28.gridPerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.gridHeight (q : ℕ) (p : ℤ) (hq : 0 < q) (y : ℕ → ℝ) (A : ℕ → ℕ) (b : ℝ) (hb : 0 ≤ b)
+  (low : ∀ i < q, 0 ≤ y i) (step : ∀ (i : ℕ), i + 1 < q → |y (i + 1) + ↑(A (i + 1)) - (y i + ↑(A i)) - ↑p / ↑q| ≤ b) :
+  ∃ z, ∀ i < q, max 0 (↑(Collatz.R28.rank q p z i) / ↑q - (↑q - 1) * b) ≤ y i
+'Collatz.R28.gridHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.corrAnti {x y : ℝ} (p : 0 < x) (le : x ≤ y) : Collatz.R28.corr y ≤ Collatz.R28.corr x
+'Collatz.R28.corrAnti' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.window (x : ℕ → ℝ) (a : ℕ → ℕ) (N : ℝ) (p : ℤ) (q : ℕ) (n : 1 < N) (hq : 0 < q) (cp : (↑q).gcd p = 1)
+  (low : ∀ i < q, N ≤ x i) (step : ∀ (i : ℕ), i + 1 < q → 2 ^ a i * x (i + 1) = 3 * x i + 1) :
+  (∑ i ∈ Finset.range q, Collatz.R28.corr (x i)) / ↑q ≤
+    (∑ j ∈ Finset.range q,
+        Collatz.R28.corr (N * Real.exp (max 0 (↑j / ↑q - (↑q - 1) * Collatz.R28.radius p q N) * Real.log 2))) /
+      ↑q
+'Collatz.R28.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.lowClass {x y N a : ℕ} (minY : N ≤ y) (pa : 0 < a) (step : 2 ^ a * y = 3 * x + 1) (odd : Odd y)
+  (low : 3 * x + 1 < 4 * N) (unit : x % 3 ≠ 0) : a = 1 ∧ x % 4 = 3 ∧ (x % 12 = 7 ∨ x % 12 = 11)
+'Collatz.R28.lowClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.lowRank (x : ℕ → ℕ) (s : ℕ) (inc : ∀ i < s, x i < x (i + 1)) (cl : ∀ i ≤ s, x i % 12 = 7 ∨ x i % 12 = 11) :
+  x 0 + 4 * s + 4 * (s / 2) ≤ x s
+'Collatz.R28.lowRank' depends on axioms: [propext, Quot.sound]
+Collatz.R28.cycleBlocks {w : Collatz.Word} (c : Collatz.Cycle w) (site len : ℕ → ℕ) (m H d : ℕ)
+  (bounds : ∀ i < m, site i < w.k) (distinct : Set.InjOn site ↑(Finset.range m))
+  (least : ∀ i < m, c.x (site 0) ≤ c.x (site i)) (joins : ∀ i < m, c.x (site i + len i) = c.x (site (i + 1)))
+  (budget : ∀ i < m, Collatz.S (w.rot (site i)) (len i) = H + 1) (sizes : ∀ i < m, len i ≤ d + 1)
+  (small : 3 ^ (d + 1) < 2 ^ (H + 1)) :
+  Set.InjOn (fun i => Collatz.R28.readWord (w.rot (site i)) (len i)) ↑(Finset.range m)
+'Collatz.R28.cycleBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R28.betaMass (a d : ℕ → ℕ) (k r : ℕ) (pk : 0 < k) (pr : 2 ≤ r)
+  (lead : ∀ i < k, Collatz.S d i ≤ Collatz.S a i + r) :
+  2 ^ r * (Collatz.B d k + 3 ^ (k - 1)) ≤
+    2 * 2 ^ r * Collatz.B a k +
+      (2 ^ r - 2) *
+        ∑ i ∈ Finset.range k, if Collatz.S a i + 2 ≤ Collatz.S d i then 3 ^ (k - 1 - i) * 2 ^ Collatz.S d i else 0
+'Collatz.R28.betaMass' depends on axioms: [propext, Classical.choice, Quot.sound]
