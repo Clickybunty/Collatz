@@ -125,3 +125,7 @@ Die Rangfolge bewertet den nächsten konkreten Forschungsgewinn. Die Nennerrechn
 **Zur ursprünglichen Symmetrie.** Die Marke $4n$ erklärt besonders gut den Fixpunkt 1. Nach Verkettung ist der Überschuss exakt $B_k-GN$. Der Umlauf $19/5\to31/5\to49/5\to19/5$ hat positive lokale Verluste und dennoch Überschuss null. Die Symmetrie bleibt eine brauchbare Motivation. Als eigenständige Quelle weiterer arithmetischer Information halte ich sie in der bisherigen Form für ausgeschöpft. Die zusätzliche Information in C kommt aus diskreten Abständen und der Summe über verschiedene Wörter.
 
 **Entscheidung für den Start.** Zuerst A durch eine unabhängige endliche Faltungsrechnung prüfen, danach C mit expliziter Primitivitätsannahme und B als Korollar. Erst bei erfolgreicher Gegenprüfung lohnt die Frage, welche anderen Zerlegungen dieselbe Summenschranke erfüllen. Dieser Auftrag endet vor der Umsetzung dieser Schritte.
+
+## Git-Nachweis
+
+Der [Beratungscommit 290d78d64f730c31199f7c42f57aece09e2619c8](https://github.com/Clickybunty/Collatz/commit/290d78d64f730c31199f7c42f57aece09e2619c8) enthält ausschließlich diesen Bericht. Der Push von main an origin (Clickybunty/Collatz) auf main war erfolgreich. Der lokale Stand und die direkte Abfrage von refs/heads/main ergaben übereinstimmend diese SHA. Ein Folgecommit ergänzt allein diesen Nachweis. Die drei bereits unversionierten Dateien blieben unangetastet.
