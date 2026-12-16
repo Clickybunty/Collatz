@@ -85,3 +85,7 @@ Eine eigenständige Alternative ist die Verteilung der Abstiege über die Kompon
 4. **Verallgemeinerung.** Zuerst eine nachvollziehbare Trennung für ein Wort, dann eine Familie mit unbeschränktem $h$ und möglichst wachsendem $m$. Werden die alten Tests nur teilweise geprüft, ist die Reichweite ausdrücklich auf die geprüften Tests zu beschränken.
 
 **OFFEN bleibt der entscheidende Schritt.** Für jedes primitive Kandidatenwort müsste man aus unabhängig kontrollierten Höhen und Kongruenzen erzwingen, dass jede zulässige gemeinsame ganzzahlige Belegung die verfügbare Breite überschreitet oder eine andere notwendige Bedingung verletzt. Das skalierte rationale Modell erklärt, warum zusätzliche homogene Gleichungen allein diesen Schritt nicht liefern. Selbst ein universeller Ausschluss zusätzlicher positiver Zyklen ließe die Frage unbeschränkter nichtperiodischer Bahnen offen.
+
+## Git-Nachweis
+
+Am 17. Dezember 2026 wurde der [Beratungscommit 192db05a605f1a1078a1092b907305afd07d3297](https://github.com/Clickybunty/Collatz/commit/192db05a605f1a1078a1092b907305afd07d3297) mit beiden Berichten von main auf origin/main gepusht. Der direkte Abruf von refs/heads/main ergab dieselbe SHA wie der lokale HEAD. Die drei bereits unversionierten Forschungsdateien blieben unangetastet. Dieser Nachweis folgt im separaten Dokumentationscommit.
