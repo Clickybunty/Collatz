@@ -1,0 +1,46 @@
+Collatz.R29.orbit {w : Collatz.Word} (c : Collatz.Cycle w) (i j : ℕ) : Collatz.U^[j] (c.x i) = c.x (i + j)
+'Collatz.R29.orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R29.neutralGap {w : Collatz.Word} (c : Collatz.Cycle w) (u v : ℕ) {t b : ℕ} (limit : t + b < w.k)
+  (bounds : ∀ (i : ℕ), c.x u ≤ c.x i ∧ c.x i ≤ c.x v)
+  (run : ∀ i ≤ b, Collatz.S (w.rot v) (t + i) = Collatz.S (w.rot u) (t + i) + 1) : 2 * 3 ^ b ≤ c.x v - c.x u
+'Collatz.R29.neutralGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R29.lengthL {w : Collatz.Word} (c : Collatz.Cycle w) (u v b : ℕ)
+  (bounds : ∀ (i : ℕ), c.x u ≤ c.x i ∧ c.x i ≤ c.x v) (wide : c.x v - c.x u < 2 * 3 ^ b) :
+  w.k ≤ ((Collatz.R29.hits w u v).card + (Collatz.R29.losses w u v).card) * (b + 1)
+'Collatz.R29.lengthL' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R29.signed (w : Collatz.Word) (u v : ℕ) :
+  Collatz.B (w.rot v) w.k + ∑ j ∈ Collatz.R29.losses w u v, Collatz.R29.T w u j ≤
+    2 * Collatz.B (w.rot u) w.k + ∑ j ∈ Collatz.R29.hits w u v, Collatz.R29.T w v j
+'Collatz.R29.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R29.path {w : Collatz.Word} (c : Collatz.Cycle w) (i j : ℕ) :
+  2 ^ Collatz.S (w.rot i) j * c.x (i + j) = 3 ^ j * c.x i + Collatz.B (w.rot i) j
+'Collatz.R29.path' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R29.close {w : Collatz.Word} (c : Collatz.Cycle w) (i : ℕ) : Collatz.B (w.rot i) w.k = w.d * c.x i
+'Collatz.R29.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R29.weightL {w : Collatz.Word} (c : Collatz.Cycle w) (u v : ℕ)
+  (bounds : ∀ (i : ℕ), c.x u ≤ c.x i ∧ c.x i ≤ c.x v) :
+  (3 * c.x u + 1) * (c.x v * (w.d * (c.x v - 2 * c.x u)) + (Collatz.R29.losses w u v).card * (3 ^ (w.k - 1) * c.x u)) ≤
+    (Collatz.R29.hits w u v).card * (2 ^ Collatz.S w.a w.k * c.x v * c.x v)
+'Collatz.R29.weightL' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R29.rotProduct {w : Collatz.Word} (c : Collatz.Cycle w) (s : ℕ) :
+  ∏ i ∈ Finset.range w.k, c.x (s + i) = ∏ i ∈ Finset.range w.k, c.x i
+'Collatz.R29.rotProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R29.prefixCap {w : Collatz.Word} (c : Collatz.Cycle w) (i j : ℕ) (hj : j ≤ w.k) :
+  3 ^ (w.k - j) * (2 ^ Collatz.S (w.rot i) j * c.x (i + j)) ≤ 2 ^ Collatz.S w.a w.k * c.x i
+'Collatz.R29.prefixCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R29.shiftCompare {w : Collatz.Word} (c : Collatz.Cycle w) (u v j : ℕ) (hj : j < w.k)
+  (miss : Collatz.S (w.rot v) j ≤ Collatz.S (w.rot u) j + 1) :
+  3 ^ w.k * c.x v * c.x (u + j) ≤ 2 * 2 ^ Collatz.S w.a w.k * c.x u * c.x (v + j)
+'Collatz.R29.shiftCompare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R29.cyclicProduct {w : Collatz.Word} (c : Collatz.Cycle w) (u v : ℕ)
+  (bounds : ∀ (i : ℕ), c.x u ≤ c.x i ∧ c.x i ≤ c.x v) :
+  have h := (Collatz.R29.hits w u v).card;
+  (3 ^ w.k * c.x v) ^ (w.k - h) * c.x u ^ h ≤ (2 * 2 ^ Collatz.S w.a w.k * c.x u) ^ (w.k - h) * c.x v ^ h
+'Collatz.R29.cyclicProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R29.density {w : Collatz.Word} (c : Collatz.Cycle w) (u v : ℕ)
+  (bounds : ∀ (i : ℕ), c.x u ≤ c.x i ∧ c.x i ≤ c.x v) :
+  w.k * (c.x v - 2 * c.x u) * (3 * c.x u + 1) ≤ (Collatz.R29.hits w u v).card * c.x v * (3 * c.x v + w.k)
+'Collatz.R29.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R29.segmentWidth {x y i j p a F W : ℕ} (lt : x < y) (pp : 0 < p) (div : 2 * p * F ∣ y - x)
+  (step : p * j + a * x = p * i + a * y) (start : y ≤ x + W) (finish : j ≤ i + W) : 2 * max p a * F ≤ W
+'Collatz.R29.segmentWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
