@@ -1,0 +1,66 @@
+Collatz.R30.terminal {x y X Y : ℤ} {a b : ℕ} (lt : a < b) (sx : 2 ^ a * X = 3 * x + 1) (sy : 2 ^ b * Y = 3 * y + 1)
+  (ox : Odd X) : ∃ n, Odd n ∧ y - x = 2 ^ a * n
+'Collatz.R30.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R30.runFactor (D : ℕ → ℤ) (a : ℕ → ℕ) (L m : ℕ) (step : ∀ i < L, 2 ^ a i * D (i + 1) = 3 * D i)
+  (last : ∃ n, Odd n ∧ D L = 2 ^ m * n) :
+  ∃ n, Odd n ∧ ∀ i ≤ L, D i = 2 ^ (m + Collatz.S a L - Collatz.S a i) * 3 ^ i * n
+'Collatz.R30.runFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R30.orbitZero (x : ℕ → ℤ) (b t l : ℕ) (closed : x (b + l * t) = x b) :
+  ∑ i ∈ Finset.range l, (x (b + i * t + t) - x (b + i * t)) = 0
+'Collatz.R30.orbitZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R30.cycleRun {w : Collatz.Word} (c : Collatz.Cycle w) (b t L : ℕ)
+  (same : ∀ i < L, w.a (b + i) = w.a (b + t + i)) (diff : w.a (b + L) ≠ w.a (b + t + L)) :
+  ∃ n,
+    Odd n ∧
+      ∀ i ≤ L,
+        ↑(c.x (b + t + i)) - ↑(c.x (b + i)) =
+          2 ^ (min (w.a (b + L)) (w.a (b + t + L)) + Collatz.S (w.rot b) L - Collatz.S (w.rot b) i) * 3 ^ i * n
+'Collatz.R30.cycleRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R30.coupled (x : ℕ → ℤ) (b t l r : ℕ) (A : ℕ → ℕ → ℤ) (n : ℕ → ℤ) (closed : x (b + l * t) = x b)
+  (partition : ∀ i < l, x (b + i * t + t) - x (b + i * t) = ∑ j ∈ Finset.range r, A i j * n j) :
+  ∑ j ∈ Finset.range r, (∑ i ∈ Finset.range l, A i j) * n j = 0
+'Collatz.R30.coupled' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R30.widthEight {a b d e f W : ℤ} (hb : b < 0) (hd : d < 0) (he : e < 0) (pa : 2 * a ≤ W) (pf : 2 * f ≤ W)
+  (row : 2 * a + 2 * b + 20 * d + 46 * e + 2 * f = 0) : 34 ≤ W
+'Collatz.R30.widthEight' depends on axioms: [propext, Quot.sound]
+Collatz.R30.intervalCap (x : ℕ → ℤ) (b t l : ℕ) (W : ℤ) (width : x (b + l * t) ≤ x b + W) (C : ℕ → ℤ)
+  (sign : ∀ i < l, C i ≤ x (b + i * t + t) - x (b + i * t)) : ∑ i ∈ Finset.range l, C i ≤ W
+'Collatz.R30.intervalCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R30.widthTen {a b c d e W : ℤ} (pa : 0 < a) (pb : 0 < b) (pc : 0 < c) (pd : 0 < d) (pe : 0 < e) (oa : Odd a)
+  (ob : Odd b) (oc : Odd c) (od : Odd d) (oe : Odd e) (ba : 18 * a ≤ W) (bb : 24 * b ≤ W) (bc : 4 * c ≤ W)
+  (bd : 8 * d ≤ W) (be : 2 * e ≤ W) (even : 26 * a + 24 * b = 4 * c + 6 * d) (odd : 12 * a + 34 * b + 2 * e = 8 * d) :
+  88 ≤ W
+'Collatz.R30.widthTen' depends on axioms: [propext, Quot.sound]
+Collatz.R30.descent (i : Fin 225) : Collatz.R30.down (4 * ↑i + 3) 200 (4 * ↑i + 3) = true
+'Collatz.R30.descent' does not depend on any axioms
+Collatz.R30.min900 {w : Collatz.Word} (c : Collatz.Cycle w) (u : ℕ) (mn : ∀ (i : ℕ), c.x u ≤ c.x i) : 900 ≤ c.x u
+'Collatz.R30.min900' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R30.farey {a k p q r s : ℕ} (det : r * q = p * s + 1) (len : k < q + s) (lo : p * k < q * a) : r * k ≤ s * a
+'Collatz.R30.farey' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R30.logs :
+  9881527843552324 / 6234549927241963 < Collatz.alpha ∧
+    Collatz.alpha < 157337933342942527 / 99269183511505125 - 1 / 10 ^ 35
+'Collatz.R30.logs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R30.compare {k a p q r s : ℕ} {N : ℝ} (_pos : 0 < N) (diff : 0 < ↑a - ↑k * Collatz.alpha)
+  (upper : ↑a - ↑k * Collatz.alpha < ↑k / N) (det : r * q = p * s + 1) (len : k < q + s) (lo : ↑p / ↑q < Collatz.alpha)
+  (pq : 0 < q) (ps : 0 < s) {B : ℝ} (bp : 0 < B) (hi : Collatz.alpha ≤ ↑r / ↑s - 1 / B) : N < B
+'Collatz.R30.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R30.kappaLimit : Collatz.kappa ≤ 10 ^ 10
+'Collatz.R30.kappaLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R30.powerLimit {D E N M l : ℕ} (d : 0 < D) (n : 0 < N) (len : 10 ≤ l) (hi : 4 * N ≤ M) (small : 2 * E ≤ 3 * D)
+  (p : (D * M) ^ (l + 2) * N ^ 2 ≤ (2 * E * N) ^ (l + 2) * M ^ 2) : False
+'Collatz.R30.powerLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R30.tightScalar {D E N M k : ℕ} (d : 0 < D) (n : 900 ≤ N) (len : 41 ≤ k) (de : D < E) (big : 2 * N + 3 ≤ M)
+  (wt : (3 * N + 1) * ((E - D) * (M - 2 * N)) ≤ 2 * E * M) (den : k * (M - 2 * N) * (3 * N + 1) ≤ 2 * M * (3 * M + k))
+  (p : (D * M) ^ (k - 2) * N ^ 2 ≤ (2 * E * N) ^ (k - 2) * M ^ 2) : 4 * M < 9 * N + 5
+'Collatz.R30.tightScalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R30.caps {D E N M k z : ℕ} (d : 0 < D) (n : 900 ≤ N) (_len : 41 ≤ k) (de : D < E) (big : 2 * N + 3 ≤ M)
+  (wt : (3 * N + 1) * (M * ((E - D) * (M - 2 * N)) + z * (D * N)) ≤ 6 * (E * M * M)) (tight : 4 * M < 9 * N + 5)
+  (gap : 4779 ≤ M - 2 * N) : E ≤ 2 * D ∧ z ≤ 10
+'Collatz.R30.caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R30.lengthCut {k N : ℕ} (p : 0 < k) (n : 0 < N) (l : k ≤ 12 * (Nat.log 3 N + 2))
+  (h : Real.log ↑N < Collatz.kappa * (1 + Real.log 2) + Collatz.K * Real.log ↑k) : k < 10 ^ 16
+'Collatz.R30.lengthCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R30.cycleThree {w : Collatz.Word} (c : Collatz.Cycle w) (u v : ℕ)
+  (bounds : ∀ (i : ℕ), c.x u ≤ c.x i ∧ c.x i ≤ c.x v) : 3 ≤ (Collatz.R29.hits w u v).card
+'Collatz.R30.cycleThree' depends on axioms: [propext, Classical.choice, Quot.sound]
