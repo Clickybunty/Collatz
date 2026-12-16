@@ -31,3 +31,7 @@ Der gemeinsame Faktor ist vorzeichenbehaftet und muss in allen betroffenen Bahne
 **OFFEN.** Eine von G03 unabhängige Garantie fehlt, dass für jedes verbleibende Wort mindestens eine Verschiebung keine zulässige gemeinsame Belegung besitzt. Bei vielen kurzen Läufen und großer Breite können die erlaubten Faktoren sehr zahlreich sein. Die Gleichungen verlieren insbesondere an Laufgrenzen den genauen affinen Zusammenhang. Die vollständige Wiedereinsetzung aller Schritte rekonstruiert die bekannte Teilbarkeitsfrage. Auch ein Ausschluss aller zusätzlichen Perioden würde unbeschränkte Bahnen gesondert offenlassen.
 
 [Beratung](FORSCHUNGSBERATUNG_RUNDE_30.md) · [Rückkopplungen](COLLATZ_RUNDE30_RUECKKOPPLUNGEN.md) · [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_30.md)
+
+## Git-Nachweis
+
+Der [Forschungscommit 61e641369443935991edbabf0a4c6f0bebf064b8](https://github.com/Clickybunty/Collatz/commit/61e641369443935991edbabf0a4c6f0bebf064b8) enthält alle 18 Dateien dieser Runde. Der Push von main an origin (Clickybunty/Collatz) auf main war erfolgreich. Der lokale HEAD und die direkte Abfrage von refs/heads/main ergaben dieselbe vollständige SHA. Die drei bereits vorhandenen unversionierten Forschungsdateien blieben unangetastet. Der Folgecommit ergänzt allein diesen Nachweis.
