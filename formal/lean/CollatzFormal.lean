@@ -21,6 +21,7 @@ import CollatzFormal.GrowthMasks
 import CollatzFormal.Blocks
 import CollatzFormal.Relative
 import CollatzFormal.FourMark
+import CollatzFormal.PairBound
 
 namespace Collatz
 /-- End-to-end statement for the very first return of an odd integer.

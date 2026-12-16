@@ -1,0 +1,69 @@
+Collatz.initialFour (n : ℕ) : Collatz.fourMiss n 0 = ↑n - 1
+'Collatz.initialFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.exactStep (x : ℕ) : 2 ^ Collatz.v x * Collatz.U x = 3 * x + 1
+'Collatz.exactStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.uniqueStep {x a y : ℕ} (o : Odd y) (e : 2 ^ a * y = 3 * x + 1) : a = Collatz.v x ∧ y = Collatz.U x
+'Collatz.uniqueStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.weighted (a : ℕ → ℕ) (k : ℕ) : Collatz.B a k = ∑ i ∈ Finset.range k, 3 ^ (k - 1 - i) * 2 ^ Collatz.S a i
+'Collatz.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.openPath (a x : ℕ → ℕ) (k : ℕ) (e : ∀ i < k, 2 ^ a i * x (i + 1) = 3 * x i + 1) :
+  2 ^ Collatz.S a k * x k = 3 ^ k * x 0 + Collatz.B a k
+'Collatz.openPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.closure (a x : ℕ → ℕ) (k : ℕ) (e : ∀ i < k, 2 ^ a i * x (i + 1) = 3 * x i + 1) :
+  x k = x 0 ↔ Collatz.D a k * ↑(x 0) = ↑(Collatz.B a k)
+'Collatz.closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.relPath (n k : ℕ) : 2 ^ Collatz.budgetAt n k * Collatz.U^[k] n = 3 ^ k * n + Collatz.orbitOffset n k
+'Collatz.relPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.markHit {n : ℕ} (o : Odd n) (k a : ℕ) :
+  Collatz.miss n k a = 0 ↔ Collatz.v (Collatz.U^[k] n) = a ∧ Collatz.U^[k + 1] n = n
+'Collatz.markHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Cycle.product {w : Collatz.Word} (c : Collatz.Cycle w) :
+  2 ^ Collatz.S w.a w.k / 3 ^ w.k = ∏ i ∈ Finset.range w.k, c.factor i
+'Collatz.Cycle.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Cycle.G01 {w : Collatz.Word} (c : Collatz.Cycle w) (u v : ℕ) (hu : u < w.k) (hv : v < w.k)
+  (b : ∀ i < w.k, c.x u ≤ c.x i ∧ c.x i ≤ c.x v) :
+  c.factor v ^ w.k < 2 ^ Collatz.S w.a w.k / 3 ^ w.k ∧
+    2 ^ Collatz.S w.a w.k / 3 ^ w.k < c.factor u ^ w.k ∧
+      3 ^ w.k < 2 ^ Collatz.S w.a w.k ∧ 2 ^ Collatz.S w.a w.k < 4 ^ w.k
+'Collatz.Cycle.G01' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Cycle.J06 {w : Collatz.Word} (c : Collatz.Cycle w) (u v : ℕ) (b : ∀ (n : ℕ), c.x u ≤ c.x n ∧ c.x n ≤ c.x v) :
+  2 * c.x u + 3 ≤ c.x v
+'Collatz.Cycle.J06' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Word.G03 (w : Collatz.Word) (prim : Collatz.Primitive w) :
+  Nonempty (Collatz.Cycle w) ↔ 0 < Collatz.D w.a w.k ∧ Collatz.D w.a w.k ∣ ↑(Collatz.B w.a w.k)
+'Collatz.Word.G03' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.fixed {x : ℕ} (o : Odd x) : Collatz.U x = x ↔ x = 1 ∧ Collatz.v x = 2
+'Collatz.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.firstReturn {k n : ℕ} (hk : 1 < k) (odd : Odd n) :
+  (Collatz.U^[k] n = n ∧ ∀ (j : ℕ), 0 < j → j < k → Collatz.U^[j] n ≠ n) ↔ ∃ w c, w.k = k ∧ c.x 0 = n
+'Collatz.firstReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.matveev23 (A k : ℕ) (upper : A ≤ 2 * k) (diff : 3 ^ k < 2 ^ A) :
+  -(Collatz.kappa * (1 + Real.log (2 * ↑k))) < Real.log (2 ^ A / 3 ^ k - 1)
+'Collatz.matveev23' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.lossIdentity (n k : ℕ) (p : 1 < n) (h : ∀ i < k, n ≤ Collatz.U^[i] n) :
+  2 ^ Collatz.budgetAt n k * Collatz.U^[k] n + Collatz.loss27 n k = 4 ^ k * n ∧ (0 < k → 0 < Collatz.loss27 n k)
+'Collatz.lossIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.back27 {n a m : ℕ} (o : Odd n) (p : 0 < a) (e : 2 ^ a * n = 3 * m + 1) :
+  Odd m ∧
+    a = Collatz.v m ∧
+      n = Collatz.U m ∧ 2 ^ (a + 2) * n = 3 * (4 * m + 1) + 1 ∧ (m % 3 ≠ 0 ↔ 2 ^ a * n % 9 = 4 ∨ 2 ^ a * n % 9 = 7)
+'Collatz.back27' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.pairHeight {x y a n : ℕ} (hx : n ≤ x) (hy : n ≤ y) (pa : 0 < a) (e : 2 ^ a * y = 3 * x + 1) :
+  4 * n ≤ 3 * x + 1 ∨ 4 * n ≤ 3 * y + 1
+'Collatz.pairHeight' depends on axioms: [propext, Quot.sound]
+Collatz.Cycle.pairBudget {w : Collatz.Word} (c : Collatz.Cycle w) (n : ℕ) (p : 1 < n) (mn : ∀ (i : ℕ), n ≤ c.x i) :
+  (2 ^ Collatz.S w.a w.k / 3 ^ w.k) ^ 2 ≤ ((1 + 1 / (3 * ↑n)) * (1 + 1 / (4 * ↑n - 1))) ^ w.k
+'Collatz.Cycle.pairBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Cycle.beyondFour {w : Collatz.Word} (c : Collatz.Cycle w) : 4 < w.k
+'Collatz.Cycle.beyondFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.excess27 (a b : ℕ → ℕ) (k : ℕ) :
+  Collatz.B b k ≤
+    2 * Collatz.B a k +
+      ∑ i ∈ Finset.range k, if Collatz.S a i + 2 ≤ Collatz.S b i then 3 ^ (k - 1 - i) * 2 ^ Collatz.S b i else 0
+'Collatz.excess27' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.relaxed27 :
+  have x := 19 / 5;
+  have y := 31 / 5;
+  have z := 49 / 5;
+  1 < x ∧ x < y ∧ y < z ∧ 3 * x + 1 = 2 * y ∧ 3 * y + 1 = 2 * z ∧ 3 * z + 1 = 8 * x
+'Collatz.relaxed27' depends on axioms: [propext, Classical.choice, Quot.sound]

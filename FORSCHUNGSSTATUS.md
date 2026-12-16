@@ -1,5 +1,7 @@
 # Forschungsstatus · Collatz
 
+**Nachtrag vom 16. Dezember 2026** · [Runde 27](COLLATZ_ABSCHLUSS_RUNDE_27.md) verschärft die Produktgrenze über benachbarte Zustände und längere Fenster. [E08](COLLATZ_TEILBARKEIT_RUNDE_27.md) erhält eine quantitative notwendige Bedingung. Die universelle Rückkehrsperre bleibt offen. Der frühere Stand folgt unverändert.
+
 **13. Dezember 2026 · Stevan Menicanin, Ausgangshypothese · GPT-6, algebraische Ausarbeitung**
 
 **Kein vollständiger Beweis.** Die feste Addition erklärt die Einzigartigkeit des bekannten Zyklus mit genau einem ungeraden Wert. Für beliebige Perioden bleibt eine Teilbarkeitsfrage, für unbeschränkte Bahnen eine Frage über unendliche Folgen von Restklassen. Beide lassen sich exakt formulieren.

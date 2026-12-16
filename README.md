@@ -12,6 +12,8 @@
 
 **Die Collatz-Vermutung bleibt offen.** Die Arbeit beansprucht keinen vollständigen Beweis.
 
+[Runde 27 · Symmetrie und Zyklusgrenzen](COLLATZ_ABSCHLUSS_RUNDE_27.md) · [Lean 4](COLLATZ_LEAN_PRUEFUNG_RUNDE_27.md) · [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_27.md)
+
 ## Why +1 matters | Warum das +1 zählt
 
 > **4 → 2 → 1 → 4**<br>

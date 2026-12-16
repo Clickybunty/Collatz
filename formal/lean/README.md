@@ -1,5 +1,7 @@
 # CollatzFormal · Runde 17
 
+**Runde 27** · [Paargrenze und Kurzperioden](CollatzFormal/PairBound.lean) · [Audit](Audit27.lean) · [Prüfbericht](../../COLLATZ_LEAN_PRUEFUNG_RUNDE_27.md)
+
 Ausgangspunkt ist [der Bericht](../../COLLATZ_LEAN_VERIFIKATION_RUNDE_17.md). Das Lake-Projekt liegt in diesem Verzeichnis. Ein installiertes [Elan](https://github.com/leanprover/elan) mit erreichbaren Befehlen `lean` und `lake`, Git und Internetzugang für den Erstbezug werden benötigt. Die erste Kompilierung der Matveev-Bibliothek kann erheblich länger dauern als der inkrementelle Build. Unter Windows einen kurzen Checkout-Pfad verwenden.
 
 ```sh
