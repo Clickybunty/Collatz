@@ -19,3 +19,7 @@ In einem Fenster mit q Zuständen schreibe $y_i=\log_2(n_i/N)$, zähle $A_i$ ab 
 Die [quantitative Fassung von E08](COLLATZ_TEILBARKEIT_RUNDE_27.md) verlangt ausreichend viele Längen j, für die das Fenster ab dem Maximum mindestens zwei Halbierungen mehr hat als das gleich lange Fenster ab dem Minimum. Für die rationale Grenzfamilie gibt es keine solche Länge. Zu untersuchen ist, ob der Zwang zu solchen Längen zusammen mit den diskreten Höhenrängen ein gleichmäßiges Defizit gegenüber der rationalen Grenze erzeugt. Selbst ein solches Defizit müsste anschließend die Möglichkeit $G\mid B_k$ für alle k ausschließen. Genau dieser Schritt fehlt.
 
 Ausgangsstand auf main war 174e39ee5ff649fab8505f47d67835bdd5acb75f. Die drei bereits vorhandenen unversionierten Forschungsdateien blieben außerhalb dieser Runde.
+
+## Git-Nachweis
+
+Der [Forschungscommit b818f2caa7a0626635ef68547b3a53adc48a5b13](https://github.com/Clickybunty/Collatz/commit/b818f2caa7a0626635ef68547b3a53adc48a5b13) umfasst 13 Dateien. Der Push von main an origin (https://github.com/Clickybunty/Collatz.git) auf main war erfolgreich. Sowohl `git rev-parse HEAD` als auch `git ls-remote origin refs/heads/main` ergaben unmittelbar danach die oben angegebene SHA. Der folgende Dokumentationscommit ergänzt ausschließlich diesen Nachweis.
