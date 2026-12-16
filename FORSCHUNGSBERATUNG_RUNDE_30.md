@@ -164,3 +164,7 @@ Die vorgeschlagene Differenzrechnung kommt ohne gleiche Summen, lokale Kontrakti
 4. **Zurückstellen.** Reine Verbesserungen der kleinen Wachstumskonstante, pauschale Primfaktorsuchen, die automatische kontrahierende Überdeckung und das getrennte Abarbeiten fester Trefferzahlen haben derzeit geringeren erwarteten Nutzen.
 
 **Wichtigste offene Beweislücke.** Es fehlt eine von der Schließung unabhängige Garantie, dass für jedes verbleibende primitive Wort wenigstens eine Verschiebung zu unvereinbaren ganzzahligen Abständen führt oder ein anderes zwingendes Hindernis liefert. Bei großer Breite, kurzen Läufen und freien Vorzeichen kann der vorgeschlagene Test zu viel zulassen. Würde man stattdessen alle Zustände mit ihren exakten affinen Gleichungen wieder einführen, könnte man beim bekannten Kriterium $G\mid B_k$ landen. Die nächste Runde sollte deshalb den zusätzlichen Ausschlusswert der reduzierten Bedingungen messen. Ein universeller Zyklusausschluss bleibt offen, ebenso die gesonderte Frage unbeschränkter Bahnen.
+
+## Git-Nachweis
+
+Der [Beratungscommit 227f64057b0ddd9f89f4a4c2ef8434d3d0715353](https://github.com/Clickybunty/Collatz/commit/227f64057b0ddd9f89f4a4c2ef8434d3d0715353) enthält ausschließlich diesen Bericht. Der Push von main an origin (Clickybunty/Collatz) auf main war erfolgreich. Die direkte Abfrage von refs/heads/main ergab dieselbe SHA wie der lokale HEAD. Der Folgecommit ergänzt allein diesen Nachweis. Die drei bereits vorhandenen unversionierten Dateien blieben unangetastet.
