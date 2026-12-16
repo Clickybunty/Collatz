@@ -29,3 +29,7 @@ Die Zwischenstellen können eine Verletzung aufdecken, die der reine Endtest üb
 **OFFEN.** Bei vielen Treffern und kurzen gemeinsamen Stücken ist weder eine Verletzung der Breitenbedingung noch eine vollständige kontrahierende Überdeckung mit ausreichender Kostengrenze erzwungen. Bisher fehlt eine obere Schranke für die Trefferzahl, die allgemein mit ihrer Untergrenze kollidiert. Dies lässt weitere positive Zyklen als offene Frage bestehen. Auch ein universeller Zyklusausschluss würde unbeschränkte Bahnen gesondert offenlassen.
 
 [Beratung](FORSCHUNGSBERATUNG_RUNDE_29.md) · [Rückkopplungen](COLLATZ_RUNDE29_RUECKKOPPLUNGEN.md) · [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_29.md)
+
+## Git-Nachweis
+
+Der [Forschungscommit 20093391a189a1742d43dcadf0c04e3a6889508f](https://github.com/Clickybunty/Collatz/commit/20093391a189a1742d43dcadf0c04e3a6889508f) umfasst 16 Dateien. Der Push von main an origin (Clickybunty/Collatz) auf main war erfolgreich. Die direkte Abfrage von refs/heads/main ergab dieselbe vollständige SHA wie der lokale HEAD. Die drei bereits vorhandenen unversionierten Forschungsdateien blieben unangetastet. Der Folgecommit ergänzt allein diesen Git-Nachweis.
