@@ -37,3 +37,5 @@ Die Vergleiche betreffen die genannten bisherigen Strukturtests. Es gibt keinen 
 ## Versionsstand
 
 Ausgangsstand auf main war 9224be8462dda593ac35528829542501be715e67. Die drei schon vorhandenen unversionierten Forschungsdateien gehören nicht zur Runde.
+
+Der [Forschungscommit d8741b976fd01c6d0e6188510658ed9547ad00c2](https://github.com/Clickybunty/Collatz/commit/d8741b976fd01c6d0e6188510658ed9547ad00c2) umfasst 15 Dateien. Der Push von main an origin (https://github.com/Clickybunty/Collatz.git) auf main war erfolgreich. Unmittelbar danach stimmten `git rev-parse HEAD` und `git ls-remote origin refs/heads/main` in dieser vollständigen SHA überein. Alle Forschungsänderungen sind enthalten. Der nachfolgende Dokumentationscommit ergänzt ausschließlich diesen Git-Nachweis.
