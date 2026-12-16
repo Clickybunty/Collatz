@@ -152,3 +152,7 @@ Die beiden Maximumsterme lassen sich mit der vollen Ranggrenze aus [P4](COLLATZ_
 **Entscheidende Lücke.** Auch ein erfolgreicher Ausschluss von $h=2$ und der Nachweis $h\to\infty$ wären keine universelle Rückkehrsperre. Es fehlt ein Gegenmechanismus für Wörter mit vielen großen Vorsprüngen und kurzen neutralen Läufen. Eine vollständige Collatz-Lösung müsste außerdem unbeschränkte Bahnen behandeln.
 
 Die endgültige Priorisierung bleibt der gemeinsamen Beratung vorbehalten. Diese Datei ist kein Start der Forschungsrunde 29.
+
+## Git-Nachweis
+
+Der [Beratungscommit 8e6762b058bd9b5b863f3b33b57e61f351d5238f](https://github.com/Clickybunty/Collatz/commit/8e6762b058bd9b5b863f3b33b57e61f351d5238f) enthält ausschließlich diesen Bericht. Der Push von main an origin (Clickybunty/Collatz) auf main war erfolgreich. Der lokale Commit und die direkte Abfrage von refs/heads/main ergaben dieselbe vollständige SHA. Der Folgecommit ergänzt allein diesen Nachweis. Die drei bereits vorhandenen unversionierten Dateien blieben unangetastet.
