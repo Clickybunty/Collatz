@@ -1,5 +1,28 @@
 # Welche Zyklusbedingungen voneinander abhängen
 
+## Runde 35 · Sachliche Abhängigkeiten
+
+```mermaid
+flowchart TD
+  C[Primitiver Cycle mit Minimum] --> H[Exakte Endstücke und Höhen V2]
+  C --> R[Injektivität und Rang V3]
+  C --> F[Bilanz V4 und Teilbilanzen V5]
+  C --> P[Normierter Abfall]
+  H --> X[Gemeinsame Listen]
+  R --> X
+  X --> Z[Zuordnung mit Preisen]
+  F --> Z
+  X --> L[Transport und L4]
+  X --> D[Diskrete gemeinsame Teilbilder]
+  F --> D
+  B[Alte B-Hülle und Mindestlage] --> V[Späte Nullwege V1]
+  L --> T[Lokale Ausschlusszertifikate]
+  D --> T
+  Z --> T
+```
+
+Die unteren Pfeile bezeichnen Eingaben eines Tests. Kein Pfeil setzt voraus, dass der Test jedes Wort trennt. [Direkte Lean-Referenzen](formal/lean/GRAPH35.tsv) und [transitive Theoremabhängigkeiten](research/round35/dependencies.json) sind vom sachlichen Graphen getrennt. [Audit](COLLATZ_RUNDE35_AUDIT.md).
+
 [Zum Katalog](COLLATZ_BEDINGUNGSKATALOG.md) · [Zu den Beweisen V1–V8](COLLATZ_NEUE_HYPOTHETISCHE_BEDINGUNGEN.md)
 
 ## Hauptwege

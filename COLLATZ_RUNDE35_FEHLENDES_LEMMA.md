@@ -1,0 +1,13 @@
+# Fehlendes Lemma · Zwei verträgliche Einzelprojektionen ohne gemeinsamen Schnitt
+
+**Nächste falsifizierbare Existenzfrage.** Gibt es für jedes hinreichend große h ein primitives Vergleichswort mit N größer als h+900, denselben Bilanz-, D03-, M02-, Lauf- und Modultests wie im [Transfer](COLLATZ_RUNDE35_STREIFENTRANSFER.md), exakten Reserven 4h und 2h und zwei gemischten Viererfenstern mit gemeinsamem End- bzw. Startzustand, die Folgendes erfüllen?
+
+* Beide Fenster liegen mit mindestens einer freien Kante Abstand zu den Reserven im Inneren. Jede Hälfte hat zwei verschiedene Tiefen. Profil V2 verwendet nur h. Innerhalb jedes Fensters gelten die beiden Gleichheitsbindungen der wiederholten Tiefen.
+* In jedem Fenster existieren ein exakter Weg und ein vollständig nichtnegativer Weg. Letztere sind auch gemeinsam mit demselben Schnittwert und injektiv bis auf die gemeinsame Position wählbar.
+* Für jedes Fenster W sei Z(W) die Projektion **aller** gebundenen injektiven Wege mit $D^*(W)=0$ auf den gemeinsamen Randwert, ohne Vorzeichenfilter. Beide Projektionen sind nichtleer, haben überlappende konvexe Hüllen und sind disjunkt.
+
+**Warum das genügt.** Ein echter Weg hat in beiden Projektionen denselben Wert. Die leere Schnittmenge ist damit ein Ausschluss, der an keinem Fenster einzeln durch exakte Fortsetzung innerhalb des Fensters sichtbar ist. Die Forderung nach einer gemeinsamen positiven Wahl verhindert einen bloßen Vorzeichenkonflikt. Die exakten Einzelwege implizieren bereits die nichtleeren Projektionen. Sie sind als stärkere Kontrolle beabsichtigt.
+
+**Prüfplan.** Vor dem Transfer endliche Paare im selben normierten Streifen erzeugen. Einen gemeinsamen Kontext benutzen, auch an der Naht. Beide Randprojektionen als sortierte Listen ausgeben, jeden Wert mit Zeuge und jede Lücke mit vollständiger Fallzerlegung. Zuerst klären, ob die Nullprojektionen aufgrund der Tiefenfolge stets dieselbe arithmetische Progression innerhalb ihrer Hülle füllen. Dann wäre diese Fassung bei gleicher Restphase unmöglich. Bei Erfolg eine gemeinsame Verschiebung wählen, deren Produkte mit allen acht lokalen Faktoren Vielfache der jeweiligen Gitterweiten sind. Die Phasen- und Breitenrechnung muss dafür neu geprüft werden.
+
+**Größere Lücke.** Auch ein solcher Existenzsatz wäre kein allgemeines Deckungslemma. Dazu müsste für jedes zulässige Wort ein scheiternder Schnitt oder eine andere unabhängige Verletzung erzwungen werden. Insbesondere fehlen eine Breitenkontrolle für lange offene Abschnitte und ein Argument für Wörter ohne passende Wiederholungen. Die Negation eines exakten Zyklus als Eingabe wäre zirkulär.

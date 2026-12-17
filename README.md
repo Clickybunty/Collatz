@@ -1,5 +1,7 @@
 # The Paradox of One | Das Paradoxon der Eins
 
+**[Runde 35 · Kompensation und diskrete Lücken](COLLATZ_RUNDE35_ABSCHLUSS.md)** · Beide L4-Typen bei h=14 und 20, drei zusätzliche Teilbilanzkonflikte und [wachsende exakte Endstücke](COLLATZ_RUNDE35_STREIFENTRANSFER.md). 517 benannte Lean-Theoreme, 242 Katalogeinträge. Der allgemeine Zyklusausschluss bleibt offen. [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_35.md).
+
 **[Runde 34 · Gemeinsame Positivität](COLLATZ_RUNDE34_ABSCHLUSS.md)** · Zwei gemischte Fenster trennen nach zwölf korrekten Startschritten. [Gewichtete und diskrete Zertifikate](COLLATZ_RUNDE34_L4_VORZEICHENTRENNUNG.md), [unendliche Vergleichsfamilien](COLLATZ_RUNDE34_L5_TRANSFER.md) und [26 neue Lean-Theoreme](COLLATZ_RUNDE34_LEAN_PRUEFUNG.md). Längere Präfixtests verwerfen beide Beispiele. Kein allgemeiner Zyklusausschluss. [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_34.md).
 
 **[Runde 33 · Gemeinsame innere Zustände](COLLATZ_RUNDE33_ABSCHLUSS.md)** · Die [positive relative Zunahme](COLLATZ_RUNDE33_PLUS_EINS_GITTER.md) schließt am Schnitt 77 beide verbleibenden Fehler aus. [Unendliche Testfamilien](COLLATZ_RUNDE33_UEBERDECKUNG.md) und [30 neue Lean-Theoreme](COLLATZ_RUNDE33_LEAN_PRUEFUNG.md). Kein zusätzlicher Gesamtausschluss gegenüber den Altverfahren nachgewiesen. [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_33.md).

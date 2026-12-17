@@ -1,0 +1,185 @@
+[
+ {
+  "id": "R35.01",
+  "primary": "B",
+  "claim": "Späte Nullwege im alten Profil unter homogener Mindestlage",
+  "lean": [
+   "Collatz.R35.gridPoint",
+   "Collatz.R35.late",
+   "Collatz.R35.sharpLate"
+  ]
+ },
+ {
+  "id": "R35.02",
+  "primary": "B",
+  "claim": "Ausschluss endlich vieler Kollisionen durch zusätzliche Gitterpunkte",
+  "lean": [
+   "Collatz.R35.distinctSlope"
+  ]
+ },
+ {
+  "id": "R35.03",
+  "primary": "A",
+  "claim": "Neu verankerte Produkthüllen zwischen beliebigen Stellen",
+  "lean": [
+   "Collatz.R35.anchor"
+  ]
+ },
+ {
+  "id": "R35.04",
+  "primary": "B",
+  "claim": "Gemischte Vorzeichentrennungen in beiden Typen",
+  "lean": [
+   "Collatz.R35.window20A",
+   "Collatz.R35.window20B",
+   "Collatz.R35.noWeight20B"
+  ]
+ },
+ {
+  "id": "R35.05",
+  "primary": "C",
+  "claim": "Altes und verankertes Profil an demselben Wort",
+  "lean": []
+ },
+ {
+  "id": "R35.06",
+  "primary": "B",
+  "claim": "Unbeschränkt wachsende h mit beiden Trennungsarten",
+  "lean": [
+   "Collatz.R35.commonStrip",
+   "Collatz.R35.stripStable"
+  ]
+ },
+ {
+  "id": "R35.07",
+  "primary": "D",
+  "claim": "Umrechnung der positiven Asymmetrien",
+  "lean": [
+   "Collatz.R35.dustRatio"
+  ]
+ },
+ {
+  "id": "R35.08",
+  "primary": "A",
+  "claim": "Gewichteter Rückgang auf Cycle",
+  "lean": [
+   "Collatz.R35.dust",
+   "Collatz.R35.dustSum"
+  ]
+ },
+ {
+  "id": "R35.09",
+  "primary": "B",
+  "claim": "Strikt fallendes periodisches Potential unmöglich",
+  "lean": [
+   "Collatz.R35.noCyclicPotential"
+  ]
+ },
+ {
+  "id": "R35.10",
+  "primary": "A",
+  "claim": "Rangsumme für primitive ungerade Zustände",
+  "lean": [
+   "Collatz.R35.rankSum"
+  ]
+ },
+ {
+  "id": "R35.11",
+  "primary": "A",
+  "claim": "Mindestmasse durch dreierfreie und hohe Ränge",
+  "lean": []
+ },
+ {
+  "id": "R35.12",
+  "primary": "A",
+  "claim": "Strikte Jensen-Grenze und Varianzterm",
+  "lean": []
+ },
+ {
+  "id": "R35.13",
+  "primary": "B",
+  "claim": "Injektive Zuordnung und duale Obergrenze",
+  "lean": [
+   "Collatz.R35.assignmentDual",
+   "Collatz.R35.dual79"
+  ]
+ },
+ {
+  "id": "R35.14",
+  "primary": "D",
+  "claim": "Globale erste Momentenidentität",
+  "lean": [
+   "Collatz.R35.cycleMass"
+  ]
+ },
+ {
+  "id": "R35.15",
+  "primary": "D",
+  "claim": "Gewichtete Teilbilanz mit Rand und Fehler",
+  "lean": [
+   "Collatz.R35.thread",
+   "Collatz.R35.pathBalance",
+   "Collatz.R35.asymm"
+  ]
+ },
+ {
+  "id": "R35.16",
+  "primary": "D",
+  "claim": "Nullsumme nichtnegativer Fehler erzwingt Exaktheit",
+  "lean": [
+   "Collatz.R35.zeroTrap"
+  ]
+ },
+ {
+  "id": "R35.17",
+  "primary": "B",
+  "claim": "Strikte und diskrete Kapazitätstrennung am gemeinsamen Fenster",
+  "lean": [
+   "Collatz.R35.strict35",
+   "Collatz.R35.gap35",
+   "Collatz.R35.pairGap"
+  ]
+ },
+ {
+  "id": "R35.18",
+  "primary": "C",
+  "claim": "Globales Moment und lokaler Konflikt am selben Wort",
+  "lean": []
+ },
+ {
+  "id": "R35.19",
+  "primary": "D",
+  "claim": "Skalierung und Fortpflanzung bei festem c",
+  "lean": [
+   "Collatz.R35.scaleStep",
+   "Collatz.R35.shiftOperator",
+   "Collatz.R35.cDifference"
+  ]
+ },
+ {
+  "id": "R35.20",
+  "primary": "B",
+  "claim": "Lokale Restklasse erzwingt Zuschlag mindestens fünf",
+  "lean": [
+   "Collatz.R35.localFive"
+  ]
+ },
+ {
+  "id": "R35.21",
+  "primary": "E",
+  "claim": "Globaler Momententest genügt für alle lokalen Teilbilanzen (widerlegt)",
+  "lean": []
+ },
+ {
+  "id": "R35.22",
+  "primary": "B",
+  "claim": "Für jedes genügend große h beide L4-Typen mit wachsender exakter Reserve",
+  "lean": []
+ },
+ {
+  "id": "R35.23",
+  "primary": "E",
+  "claim": "Ausschluss über alle verbleibenden Wortklassen durch gemeinsame Teilmomente (offen)",
+  "lean": []
+ }
+]

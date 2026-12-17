@@ -1,0 +1,101 @@
+﻿Collatz.R35.gridPoint (a m l u : ℚ) (hm : 0 < m) (gap : m ≤ u - l) : ∃ t, l ≤ a + m * ↑t ∧ a + m * ↑t ≤ u
+'Collatz.R35.gridPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R35.late {i r : ℕ} (a m : ℚ) (hm : 0 < m) (width : m ≤ 18 * 3 ^ r) (lateStart : 6 + 54 * 3 ^ r ≤ i)
+  (T R U : ℕ → ℚ) (ht : ∀ j ≤ r, 1 ≤ T j) (hr : ∀ j ≤ r, 0 ≤ R j ∧ R j ≤ ↑j / 3) (hu : ∀ j ≤ r, (↑i + ↑j) / 3 ≤ U j) :
+  ∃ t, ∀ j ≤ r, 2 ≤ T j * (a + m * ↑t + R j) ∧ a + m * ↑t + R j ≤ U j
+'Collatz.R35.late' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R35.anchor {w : Collatz.Word} (C : Collatz.Cycle w) (N p d : ℕ) (lo : ∀ (i : ℕ), N ≤ C.x i) :
+  3 ^ d * C.x p ≤ 2 ^ Collatz.S (fun i => w.a (p + i)) d * C.x (p + d) ∧
+    N ^ d * (2 ^ Collatz.S (fun i => w.a (p + i)) d * C.x (p + d)) ≤ (3 * N + 1) ^ d * C.x p
+'Collatz.R35.anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R35.rankSum (x : ℕ → ℤ) (N : ℤ) (k : ℕ) (h : ∀ j < k, N + 2 * ↑j ≤ x j) :
+  ↑k * (N + ↑k - 2) ≤ ∑ j ∈ Finset.range k, (x j - 1)
+'Collatz.R35.rankSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R35.assignmentDual {ι σ : Type} [DecidableEq σ] (I : Finset ι) (V : Finset σ) (f : ι → σ) (u : ι → ℚ)
+  (v : σ → ℚ) (cost : ι → σ → ℚ) (inj : Set.InjOn f ↑I) (mem : ∀ i ∈ I, f i ∈ V) (pos : ∀ s ∈ V, 0 ≤ v s)
+  (edge : ∀ i ∈ I, cost i (f i) ≤ u i + v (f i)) : ∑ i ∈ I, cost i (f i) ≤ ∑ i ∈ I, u i + ∑ s ∈ V, v s
+'Collatz.R35.assignmentDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R35.thread (x D b : ℕ → ℤ) (k : ℕ) :
+  ∑ i ∈ Finset.range k, b i * (x i - 1) =
+    ∑ i ∈ Finset.range k, b i * ((4 - D i) * x (i + 1) + (D i * x (i + 1) - 3 * x i - 1)) +
+      4 * ∑ i ∈ Finset.range k, b i * (x i - x (i + 1))
+'Collatz.R35.thread' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R35.pathBalance (x D : ℕ → ℤ) (k : ℕ) :
+  ∑ i ∈ Finset.range k, (x i - 1) =
+    ∑ i ∈ Finset.range k, (4 - D i) * x (i + 1) + 4 * (x 0 - x k) +
+      ∑ i ∈ Finset.range k, (D i * x (i + 1) - 3 * x i - 1)
+'Collatz.R35.pathBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R35.zeroTrap (x D : ℕ → ℤ) (k : ℕ)
+  (balance : ∑ i ∈ Finset.range k, (x i - 1) = ∑ i ∈ Finset.range k, (4 - D i) * x (i + 1) + 4 * (x 0 - x k))
+  (pos : ∀ i < k, 3 * x i + 1 ≤ D i * x (i + 1)) (i : ℕ) : i < k → D i * x (i + 1) = 3 * x i + 1
+'Collatz.R35.zeroTrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R35.dust {w : Collatz.Word} (C : Collatz.Cycle w) (j : ℕ) :
+  4 * (2 ^ Collatz.S w.a j * C.x j) = 2 ^ Collatz.S w.a (j + 1) * C.x (j + 1) + 2 ^ Collatz.S w.a j * (C.x j - 1)
+'Collatz.R35.dust' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R35.dustSum {w : Collatz.Word} (C : Collatz.Cycle w) (k : ℕ) :
+  4 ^ k * C.x 0 =
+    2 ^ Collatz.S w.a k * C.x k + ∑ j ∈ Finset.range k, 4 ^ (k - 1 - j) * 2 ^ Collatz.S w.a j * (C.x j - 1)
+'Collatz.R35.dustSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R35.scaleStep {x y c D t : ℤ} (h : D * y = 3 * x + c) : D * (t * y) = 3 * (t * x) + t * c
+'Collatz.R35.scaleStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R35.localFive {x y c : ℤ} (hx : x % 8 = 3) (hy : y % 8 = 7) (step : 2 * y = 3 * x + c) (p : c > 0) : 5 ≤ c
+'Collatz.R35.localFive' depends on axioms: [propext, Quot.sound]
+Collatz.R35.sharpLate {i r : ℕ} (a m : ℚ) (hm : 0 < m) (width : m ≤ 18 * 3 ^ r) (lateStart : 54 * 3 ^ r ≤ i) :
+  ∃ t, 0 < a + m * ↑t ∧ a + m * ↑t ≤ ↑i / 3
+'Collatz.R35.sharpLate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R35.dustRatio {x : ℚ} (h : 1 < x) : 0 < (x - 1) / (4 * x) ∧ (x - 1) / (3 * x) = 4 / 3 * ((x - 1) / (4 * x))
+'Collatz.R35.dustRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R35.noCyclicPotential (v : ℕ → ℚ) {k : ℕ} (hk : 0 < k) (per : v k = v 0) (dec : ∀ i < k, v (i + 1) < v i) :
+  False
+'Collatz.R35.noCyclicPotential' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R35.cDifference {x y u v c d D : ℤ} (l : D * y = 3 * x + c) (r : D * v = 3 * u + d) :
+  D * (y - v) = 3 * (x - u) + (c - d)
+'Collatz.R35.cDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R35.asymm {x y D e : ℤ} (h : D * y = 3 * x + 1 + e) : x - 1 = (4 - D) * y + 4 * (x - y) + e
+'Collatz.R35.asymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R35.window20A {a b c d f e g : ℤ} (ha : 0 ≤ a ∧ a ≤ 2) (hb : 0 ≤ b ∧ b ≤ 4) (hc : 0 ≤ c ∧ c ≤ 2)
+  (hf : 0 ≤ f ∧ f ≤ 3) (l : e = 4 * (311155 + 12 * b) - 3 * (414881 + 24 * a) - 1)
+  (m : g = 2 * (466745 + 24 * c) - 3 * (311155 + 12 * b) - 1)
+  (r : e = 4 * (350059 + 12 * d) - 3 * (466745 + 24 * c) - 1)
+  (s : g = 2 * (525089 + 24 * f) - 3 * (350059 + 12 * d) - 1) : e + g ≤ -48
+'Collatz.R35.window20A' depends on axioms: [propext, Quot.sound]
+Collatz.R35.strict35 {a b c d f e g : ℤ} (ha : 0 ≤ a ∧ a ≤ 4) (hb : 0 ≤ b ∧ b ≤ 6) (hd : 0 ≤ d ∧ d ≤ 8)
+  (hf : 0 ≤ f ∧ f ≤ 2) (l : e = 4 * (338383 + 12 * b) - 3 * (451177 + 24 * a) - 1)
+  (m : g = 2 * (507563 + 12 * c) - 3 * (338383 + 12 * b) - 1)
+  (r : g = 2 * (761345 + 24 * d) - 3 * (507563 + 12 * c) - 1)
+  (s : e = 4 * (571021 + 48 * f) - 3 * (761345 + 24 * d) - 1) : -2 * (e + g) ≤ -24
+'Collatz.R35.strict35' depends on axioms: [propext, Quot.sound]
+Collatz.R35.gap35 {a b c d f e g : ℤ} (ha : 0 ≤ a ∧ a ≤ 9) (hb : 0 ≤ b ∧ b ≤ 7) (hc : 0 ≤ c ∧ c ≤ 5)
+  (l : e = 2 * (478073 + 24 * b) - 3 * (318719 + 12 * a) - 1)
+  (m : g = 4 * (358561 + 24 * c) - 3 * (478073 + 24 * b) - 1)
+  (r : g = 4 * (268927 + 12 * d) - 3 * (358561 + 24 * c) - 1)
+  (s : e = 2 * (403385 + 24 * f) - 3 * (268927 + 12 * d) - 1) : -2 * (e + g) ≠ 0
+'Collatz.R35.gap35' depends on axioms: [propext, Quot.sound]
+Collatz.R35.window20B {a b c d f e g : ℤ} (ha : 0 ≤ a ∧ a ≤ 3) (hb : 0 ≤ b ∧ b ≤ 5) (hc : 0 ≤ c ∧ c ≤ 8)
+  (hd : 0 ≤ d ∧ d ≤ 5) (hf : 0 ≤ f ∧ f ≤ 9) (l : e = 4 * (76063 + 12 * b) - 3 * (101417 + 24 * a) - 1)
+  (m : g = 2 * (114083 + 12 * c) - 3 * (76063 + 12 * b) - 1) (r : g = 2 * (171137 + 24 * d) - 3 * (114083 + 12 * c) - 1)
+  (s : e = 4 * (128347 + 12 * f) - 3 * (171137 + 24 * d) - 1) : ¬(0 ≤ e ∧ 0 ≤ g)
+'Collatz.R35.window20B' depends on axioms: [propext, Quot.sound]
+Collatz.R35.noWeight20B (p q : ℚ) (hp : 0 ≤ p) (hq : 0 ≤ q) : ¬(p * 144 + q * -12 < 0 ∧ p * -216 + q * 72 < 0)
+'Collatz.R35.noWeight20B' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R35.cycleMass {w : Collatz.Word} (C : Collatz.Cycle w) :
+  ∑ i ∈ Finset.range w.k, (↑(C.x i) - 1) = ∑ i ∈ Finset.range w.k, (4 - 2 ^ w.a i) * ↑(C.x (i + 1))
+'Collatz.R35.cycleMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R35.shiftOperator {x y u v c d P A D : ℤ} (l : D * y = A * x + c * P) (r : D * v = A * u + d * P) :
+  D * (y - v) = A * (x - u) + (c - d) * P
+'Collatz.R35.shiftOperator' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R35.dual79 {x y z : ℤ} (a : x = 119 ∨ x = 323) (b : y = 179 ∨ y = 323) (c : z = 293 ∨ z = 389) (inj : x ≠ y) :
+  4 - 13 * 79 + x + y + z ≤ -132
+'Collatz.R35.dual79' depends on axioms: [propext, Quot.sound]
+Collatz.R35.pairGap {x y z u v e g : ℤ} (l : 2 * y = 3 * x + 1 + e) (m : 4 * z = 3 * y + 1 + g)
+  (r : 4 * u = 3 * z + 1 + g) (s : 2 * v = 3 * u + 1 + e) :
+  2 * y + 2 * v + 4 * (x - v) - (x + y + z + u - 4) = -2 * (e + g)
+'Collatz.R35.pairGap' depends on axioms: [propext, Quot.sound]
+Collatz.R35.commonStrip {a b front back oldL oldU x : ℚ} (l : oldL ≤ a) (u : b ≤ oldU) (hl : back ≤ a)
+  (hu : b ≤ front) : oldL ≤ x ∧ x ≤ oldU ∧ a ≤ x ∧ x ≤ front ∧ back ≤ x ∧ x ≤ b ↔ a ≤ x ∧ x ≤ b
+'Collatz.R35.commonStrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R35.stripStable {l u x y d z t : ℤ} (pos : 0 < d) (hx : x - d < l ∧ l ≤ x) (hy : y ≤ u ∧ u < y + d)
+  (grid : d ∣ z - x) (last : d ∣ y - x) : l + t ≤ z + t ∧ z + t ≤ u + t ↔ x ≤ z ∧ z ≤ y
+'Collatz.R35.stripStable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R35.distinctSlope {a b c d t u : ℚ} (ne : a ≠ c) (x : a * t + b = c * t + d) (y : a * u + b = c * u + d) : t = u
+'Collatz.R35.distinctSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
