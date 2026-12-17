@@ -1,0 +1,71 @@
+﻿Collatz.R31.two (z : ℕ → ℤ) (i : ℕ) : Collatz.R31.gap z i 2 = Collatz.R31.gap z i 1 + Collatz.R31.gap z (i + 1) 1
+'Collatz.R31.two' depends on axioms: [propext]
+Collatz.R31.chords (z : ℕ → ℤ) (i s : ℕ) : Collatz.R31.gap z i s = ∑ j ∈ Finset.range s, Collatz.R31.gap z (i + j) 1
+'Collatz.R31.chords' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R31.potential (d : ℕ → ℤ) (k : ℕ) (per : ∀ (i : ℕ), d (i + k) = d i) (zero : ∑ i ∈ Finset.range k, d i = 0)
+  (ev : ∀ (i : ℕ), Even (d i)) :
+  ∃! z,
+    z 0 = 0 ∧
+      (∀ (i : ℕ), Even (z i)) ∧
+        (∀ (i : ℕ), z (i + k) = z i) ∧ ∀ (i s : ℕ), Collatz.R31.gap z i s = ∑ j ∈ Finset.range s, d (i + j)
+'Collatz.R31.potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R31.project (z : ℕ → ℤ) (b t l r : ℕ) (A : ℕ → ℕ → ℤ) (n : ℕ → ℤ) (closed : z (b + l * t) = z b)
+  (part : ∀ i < l, ∑ j ∈ Finset.range t, Collatz.R31.gap z (b + i * t + j) 1 = ∑ j ∈ Finset.range r, A i j * n j) :
+  ∑ j ∈ Finset.range r, (∑ i ∈ Finset.range l, A i j) * n j = 0
+'Collatz.R31.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R31.runChords {w : Collatz.Word} (c : Collatz.Cycle w) (b t L : ℕ)
+  (same : ∀ i < L, w.a (b + i) = w.a (b + t + i)) (diff : w.a (b + L) ≠ w.a (b + t + L)) :
+  ∃ n,
+    Odd n ∧
+      ∀ i ≤ L,
+        ∑ j ∈ Finset.range t, Collatz.R31.gap (fun p => ↑(c.x p)) (b + i + j) 1 =
+          2 ^ (min (w.a (b + L)) (w.a (b + t + L)) + Collatz.S (w.rot b) L - Collatz.S (w.rot b) i) * 3 ^ i * n
+'Collatz.R31.runChords' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R31.edge {k : ℕ} (a : ZMod k → ℕ) (z : ZMod k → ℚ) (i j : ZMod k) (h : a i = a j) :
+  (Collatz.R31.defect a) z j = (Collatz.R31.defect a) z i ↔ 2 ^ a i * (z (j + 1) - z (i + 1)) = 3 * (z j - z i)
+'Collatz.R31.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R31.invertible {k : ℕ} [NeZero k] (a : ZMod k → ℕ) (G : 3 ^ k < 2 ^ Collatz.R31.total a k) :
+  Function.Bijective ⇑(Collatz.R31.defect a)
+'Collatz.R31.invertible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R31.solved {k : ℕ} [NeZero k] {C : Type} (p : ZMod k → C) (a : ZMod k → ℕ)
+  (G : 3 ^ k < 2 ^ Collatz.R31.total a k) (f : C → ℚ) :
+  (Collatz.R31.defect a) ((Collatz.R31.solve p a G) f) = (Collatz.R31.liftB p) f
+'Collatz.R31.solved' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R31.dimension {k : ℕ} [NeZero k] {C : Type} [Fintype C] (p : ZMod k → C) (α : C → ℕ)
+  (G : 3 ^ k < 2 ^ Collatz.R31.total (α ∘ p) k) :
+  Module.finrank ℚ ↥(LinearMap.proj 0 ∘ₗ Collatz.R31.solve p (α ∘ p) G).ker = Fintype.card C - 1
+'Collatz.R31.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R31.faithful {k : ℕ} [NeZero k] {C : Type} (p : ZMod k → C) (hp : Function.Surjective p) (a : ZMod k → ℕ)
+  (G : 3 ^ k < 2 ^ Collatz.R31.total a k) : Function.Injective ⇑(Collatz.R31.solve p a G)
+'Collatz.R31.faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R31.dominance {w : Collatz.Word} (c : Collatz.Cycle w) (i j : ℕ)
+  (le : ∀ t < w.k, Collatz.S (w.rot i) t ≤ Collatz.S (w.rot j) t)
+  (lt : ∃ t < w.k, Collatz.S (w.rot i) t < Collatz.S (w.rot j) t) : c.x i < c.x j
+'Collatz.R31.dominance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R31.envelope {w : Collatz.Word} (c : Collatz.Cycle w) (u i : ℕ) (hi : i ≤ w.k) (mn : c.x u ≤ c.x (u + i)) :
+  max 1 (3 ^ i / 2 ^ Collatz.S (w.rot u) i) * ↑(c.x u) ≤ ↑(c.x (u + i)) ∧
+    ↑(c.x (u + i)) ≤ 2 ^ Collatz.S w.a w.k / (3 ^ (w.k - i) * 2 ^ Collatz.S (w.rot u) i) * ↑(c.x u)
+'Collatz.R31.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R31.capacity {N H U L x y C' : ℚ} {n : ℕ} (pos : 0 < N) (cap : N ≤ H) (lo : L * N ≤ x) (hi : y ≤ U * N)
+  (lt : x < y) (cp : 0 < C') (eq : y - x = C' * ↑n) : L < U ∧ n ≤ ⌊H * (U - L) / C'⌋₊
+'Collatz.R31.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R31.grid (x N : ℕ) (hn : 0 < N) (ox : Odd x) (on' : Odd N) (lt : N < x) : ∃ t, 0 < t ∧ ↑x / ↑N = 1 + 2 * ↑t / ↑N
+'Collatz.R31.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R31.normalized {w : Collatz.Word} (c : Collatz.Cycle w) (u i : ℕ) :
+  2 ^ w.a i * (↑(c.x (i + 1)) / ↑(c.x u)) = 3 * (↑(c.x i) / ↑(c.x u)) + 1 / ↑(c.x u)
+'Collatz.R31.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R31.returnGap {N y a : ℕ} (hn : 1 < N) (lt : N < y) (st : 2 ^ a * N = 3 * y + 1) :
+  2 ≤ a ∧ (1 - 1 / ↑N) / 3 ≤ ↑y / ↑N - 1
+'Collatz.R31.returnGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R31.residue {x y X Y a b q : ℤ} (sx : a * X = 3 * x + q) (sy : b * Y = 3 * y + q) :
+  a * b * (Y - X) = 3 * (a * y - b * x) + (a - b) * q
+'Collatz.R31.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R31.parityCut {a b d : ℤ} (e : 4 * a + 4 * b = 8 * d) (hd : Odd d) : ¬4 ∣ a + b
+'Collatz.R31.parityCut' depends on axioms: [propext, Quot.sound]
+Collatz.R31.fiveCut {b c e : ℤ} (neg : b < 0) (pos : 0 < c) (rise : 0 < e) (odd : Odd c) (res : 4 * c % 3 = 1)
+  (triangle : b + 4 * c = 6 * e) (width : 4 * c + 6 * c < 54) : False
+'Collatz.R31.fiveCut' depends on axioms: [propext, Quot.sound]
+Collatz.R31.seventeenCut {a b d f g h : ℤ} (cut : a = 5 ∨ a = 11) (odd : Odd b) (t3 : 162 + d = 4 * a)
+  (t4 : d + 4 * b = 6 * a) (t6 : 6 * b + f = 4 * g) (t7 : f + 4 * h = 6 * g) (pos : 0 < g) (cap : 4 * h + 6 * h ≤ 571) :
+  False
+'Collatz.R31.seventeenCut' depends on axioms: [propext, Quot.sound]

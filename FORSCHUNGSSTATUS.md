@@ -1,5 +1,7 @@
 # Forschungsstatus · Collatz
 
+**[Runde 31 · 17. Dezember 2026](COLLATZ_RUNDE31_ABSCHLUSS.md)** · Die gemeinsame Prüfung zweier Verschiebungen trennt eine [unendliche Familie](COLLATZ_RUNDE31_P5_FAMILIEN.md) von den getrennten Abstandstests. Ältere Verbote greifen ebenfalls. [20 neue Lean-Sätze](COLLATZ_RUNDE31_LEAN_PRUEFUNG.md) sind geprüft. Der allgemeine Zyklusausschluss bleibt offen.
+
 **Runde 30 · 16. Dezember 2026** · [Abschlussbericht](COLLATZ_RUNDE30_ABSCHLUSS.md). [cycleThree](COLLATZ_RUNDE30_P3_LEAN_ABSCHLUSS.md) sichert den Zweitrefferausschluss vollständig in Lean ab. [Gekoppelte Bahnabstände](COLLATZ_RUNDE30_P1_VERSCHIEBUNGSBAHNEN.md) liefern eine strengere Prüfung als einzeln lösbare Zeilen. Der universelle Ausschluss bleibt offen.
 
 **Runde 29 · 16. Dezember 2026** · [Ergebnisse](COLLATZ_RUNDE29_ABSCHLUSS.md). Jede primitive ganzzahlige Zusatzperiode benötigt mindestens drei Extremfenster mit Vorsprung ab zwei. Die Herleitung verbindet [Lean-Teilsätze](COLLATZ_RUNDE29_LEAN_PRUEFUNG.md) und eine exakte endliche Rechnung. Der allgemeine Zyklusausschluss bleibt offen.

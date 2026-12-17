@@ -1,5 +1,7 @@
 # The Paradox of One | Das Paradoxon der Eins
 
+**[Runde 31 · 17. Dezember 2026](COLLATZ_RUNDE31_ABSCHLUSS.md)** · Die gemeinsame Prüfung zweier Verschiebungen trennt eine [unendliche Familie](COLLATZ_RUNDE31_P5_FAMILIEN.md) von den getrennten Abstandstests. Ältere Verbote greifen ebenfalls. [20 neue Lean-Sätze](COLLATZ_RUNDE31_LEAN_PRUEFUNG.md) sind geprüft. Der allgemeine Zyklusausschluss bleibt offen.
+
 *Mathematical and Philosophical Investigation of the Collatz Conjecture*
 
 **Stevan Menicanin** · Version 1.1 · 13 December 2026 / 13. Dezember 2026 · [v1.0](https://github.com/Clickybunty/Collatz/tree/13e08af10156535be0ec1572f0071da0a1f2e32e)
