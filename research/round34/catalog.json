@@ -1,0 +1,154 @@
+[
+  {
+    "id": "R34.01",
+    "primary": "A",
+    "claim": "Profil B am angenommenen Minimum und verschwindende Schrittfehler",
+    "lean": [
+      "Collatz.R34.envelope",
+      "Collatz.R34.exactStep"
+    ]
+  },
+  {
+    "id": "R34.02",
+    "primary": "D",
+    "claim": "Gemeinsamer Fehler erzwingt die kgV-Differenz",
+    "lean": [
+      "Collatz.R34.difference",
+      "Collatz.R34.lattice"
+    ]
+  },
+  {
+    "id": "R34.03",
+    "primary": "B",
+    "claim": "Scharfes Maximum bei einseitigen Endgrenzen",
+    "lean": [
+      "Collatz.R34.rounded",
+      "Collatz.R34.boundLow",
+      "Collatz.R34.boundHigh",
+      "Collatz.R34.attain"
+    ]
+  },
+  {
+    "id": "R34.04",
+    "primary": "B",
+    "claim": "Schnitt 77 mit reduzierten Endbedingungen",
+    "lean": [
+      "Collatz.R34.short77",
+      "Collatz.R34.grid77middle"
+    ]
+  },
+  {
+    "id": "R34.05",
+    "primary": "D",
+    "claim": "Minimalweg genau bei Erfüllbarkeit der Kette",
+    "lean": [
+      "Collatz.R34.lowerPath",
+      "Collatz.R34.minimal"
+    ]
+  },
+  {
+    "id": "R34.06",
+    "primary": "B",
+    "claim": "Eine positive Komponente verbraucht eine Gitterstufe",
+    "lean": [
+      "Collatz.R34.gridCost"
+    ]
+  },
+  {
+    "id": "R34.07",
+    "primary": "B",
+    "claim": "Überlappende Pflichtgruppen durch duale Kosten begrenzen",
+    "lean": []
+  },
+  {
+    "id": "R34.08",
+    "primary": "B",
+    "claim": "Gewichtete Negativität verbietet gemeinsame Nichtnegativität",
+    "lean": [
+      "Collatz.R34.separate"
+    ]
+  },
+  {
+    "id": "R34.09",
+    "primary": "D",
+    "claim": "Gewicht existiert genau bei disjunkter konvexer Hülle und Orthant",
+    "lean": []
+  },
+  {
+    "id": "R34.10",
+    "primary": "B",
+    "claim": "Nichtnegative Mischung zweier Punkte verhindert ein Gewicht",
+    "lean": [
+      "Collatz.R34.obstruction"
+    ]
+  },
+  {
+    "id": "R34.11",
+    "primary": "B",
+    "claim": "Gewicht (1,1) trennt Fenster 1313 in der angegebenen Box",
+    "lean": [
+      "Collatz.R34.windowA"
+    ]
+  },
+  {
+    "id": "R34.12",
+    "primary": "B",
+    "claim": "Diskrete Trennung in der Box 1221",
+    "lean": [
+      "Collatz.R34.windowB",
+      "Collatz.R34.projectB",
+      "Collatz.R34.witnessesB",
+      "Collatz.R34.twoBranches",
+      "Collatz.R34.noWeightB"
+    ]
+  },
+  {
+    "id": "R34.13",
+    "primary": "B",
+    "claim": "Kein Cycle mit Minimum 16367, Budget 126 und sechs Kontexttiefen",
+    "lean": [
+      "Collatz.R34.cycleB"
+    ]
+  },
+  {
+    "id": "R34.14",
+    "primary": "B",
+    "claim": "Innere Bindung allein reicht in B nach beidseitiger Rundung",
+    "lean": []
+  },
+  {
+    "id": "R34.15",
+    "primary": "B",
+    "claim": "Translation bei stabilem Boden und festen Klassen",
+    "lean": [
+      "Collatz.R34.shift",
+      "Collatz.R34.shiftBox",
+      "Collatz.R34.floorStable",
+      "Collatz.R34.transferFloor"
+    ]
+  },
+  {
+    "id": "R34.16",
+    "primary": "B",
+    "claim": "Fortsetzung mit zwei zufälligen Blockphasen und Restkorrektur",
+    "lean": []
+  },
+  {
+    "id": "R34.17",
+    "primary": "C",
+    "claim": "Beide Vorzeichenmechanismen trennen nach zwölf Startschritten",
+    "lean": []
+  },
+  {
+    "id": "R34.18",
+    "primary": "E",
+    "claim": "Ein einziges Gewicht genügt für jede diskrete Trennung (widerlegt)",
+    "lean": []
+  },
+  {
+    "id": "R34.19",
+    "primary": "E",
+    "claim": "Existenz unter wachsender Präfix- und Suffixprüfung (offen)",
+    "lean": []
+  }
+]

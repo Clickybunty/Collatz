@@ -1,3 +1,4 @@
+import CollatzFormal.Signs
 import CollatzFormal.Inner
 import CollatzFormal.Potentials
 import CollatzFormal.Families

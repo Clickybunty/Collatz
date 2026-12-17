@@ -1,5 +1,7 @@
 # The Paradox of One | Das Paradoxon der Eins
 
+**[Runde 34 · Gemeinsame Positivität](COLLATZ_RUNDE34_ABSCHLUSS.md)** · Zwei gemischte Fenster trennen nach zwölf korrekten Startschritten. [Gewichtete und diskrete Zertifikate](COLLATZ_RUNDE34_L4_VORZEICHENTRENNUNG.md), [unendliche Vergleichsfamilien](COLLATZ_RUNDE34_L5_TRANSFER.md) und [26 neue Lean-Theoreme](COLLATZ_RUNDE34_LEAN_PRUEFUNG.md). Längere Präfixtests verwerfen beide Beispiele. Kein allgemeiner Zyklusausschluss. [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_34.md).
+
 **[Runde 33 · Gemeinsame innere Zustände](COLLATZ_RUNDE33_ABSCHLUSS.md)** · Die [positive relative Zunahme](COLLATZ_RUNDE33_PLUS_EINS_GITTER.md) schließt am Schnitt 77 beide verbleibenden Fehler aus. [Unendliche Testfamilien](COLLATZ_RUNDE33_UEBERDECKUNG.md) und [30 neue Lean-Theoreme](COLLATZ_RUNDE33_LEAN_PRUEFUNG.md). Kein zusätzlicher Gesamtausschluss gegenüber den Altverfahren nachgewiesen. [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_33.md).
 
 **[Runde 32 · 17. Dezember 2026](COLLATZ_RUNDE32_ABSCHLUSS.md)** · 31 und 671 erreichen Vielfache des Starts vor der ersten Unterschreitung. [Zwei Primfaktoren](COLLATZ_RUNDE32_P8_MATRIXVERKETTUNG.md) schließen zusammen eine lokal zulässige Belegung aus. [38 neue Lean-Sätze](COLLATZ_RUNDE32_LEAN_PRUEFUNG.md) und [Gesamtaudit](COLLATZ_RUNDE32_P11_GESAMTAUDIT.md). Der allgemeine Zyklusausschluss bleibt offen.
