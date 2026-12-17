@@ -1,0 +1,162 @@
+[
+  {
+    "round": 17,
+    "source": "UEBERGABE_AN_CHATGPT_RUNDE_17.md",
+    "focus": "relative Extremgrenze, T03",
+    "remaining": "Einzelsätze außerhalb der verknüpften IDs",
+    "id": "SURVEY17",
+    "primary": "A",
+    "topic": 2,
+    "claim": "M>(2+c)N mit der in R17 formalisierten positiven Konstante"
+  },
+  {
+    "round": 18,
+    "source": "UEBERGABE_AN_CHATGPT_RUNDE_18.md",
+    "focus": "enge Höhen, 4779 mod 5184 nur unter Vorbedingung",
+    "remaining": "Einzelsätze außerhalb der verknüpften IDs",
+    "id": "SURVEY18",
+    "primary": "B",
+    "topic": 5,
+    "claim": "4M<9N+5 impliziert M-2N=4779 mod 5184 und N≥19963"
+  },
+  {
+    "round": 19,
+    "source": "UEBERGABE_AN_CHATGPT_RUNDE_19.md",
+    "focus": "universelle Verstärkung von c um Faktor 336555",
+    "remaining": "Einzelsätze außerhalb der verknüpften IDs",
+    "id": "SURVEY19",
+    "primary": "A",
+    "topic": 2,
+    "claim": "M>(2+336555c)N für erste U-Rückkehr mit Länge >1, c wie R17"
+  },
+  {
+    "round": 20,
+    "source": "UEBERGABE_AN_CHATGPT_RUNDE_20.md",
+    "focus": "Nullstellen und Kongruenzen, Endlichkeit bedeutet keine Leerheit",
+    "remaining": "Einzelsätze außerhalb der verknüpften IDs",
+    "id": "SURVEY20",
+    "primary": "A",
+    "topic": 6,
+    "claim": "Am Minimum endet die klassische Periode mit 4N,2N,N und 3y+1=2^a N für a≥2"
+  },
+  {
+    "round": 21,
+    "source": "UEBERGABE_AN_CHATGPT_RUNDE_21.md",
+    "focus": "Äquivalenzkriterium für Ausnahmen, ungeeignet als unabhängige Annahme",
+    "remaining": "Einzelsätze außerhalb der verknüpften IDs",
+    "id": "SURVEY21",
+    "primary": "D",
+    "topic": 4,
+    "claim": "Konvergenz eines positiven ungeraden n genau bei A_k(n)>k log2(10/3)+log2(n) für mindestens ein k≥1"
+  },
+  {
+    "round": 22,
+    "source": "UEBERGABE_AN_CHATGPT_RUNDE_22.md",
+    "focus": "Hebungen, endliche Vertreter nicht beliebig lange identisch",
+    "remaining": "Einzelsätze außerhalb der verknüpften IDs",
+    "id": "SURVEY22",
+    "primary": "D",
+    "topic": 5,
+    "claim": "Die positiven ungeraden Realisierungen eines endlichen Tiefenworts mit Summe S sind eine Klasse modulo 2^(S+1)"
+  },
+  {
+    "round": 23,
+    "source": "UEBERGABE_AN_CHATGPT_RUNDE_23.md",
+    "focus": "Zählung verschiedener Zustände, Flucht getrennt",
+    "remaining": "Einzelsätze außerhalb der verknüpften IDs",
+    "id": "SURVEY23",
+    "primary": "D",
+    "topic": 4,
+    "claim": "Keine positive Flucht genau wenn für jeden positiven ungeraden Start irgendwann 2^A_k>3^k bei k≥1"
+  },
+  {
+    "round": 24,
+    "source": "UEBERGABE_AN_CHATGPT_RUNDE_24.md",
+    "focus": "freie endliche Verkettungen haben Vertreter",
+    "remaining": "Einzelsätze außerhalb der verknüpften IDs",
+    "id": "SURVEY24",
+    "primary": "D",
+    "topic": 9,
+    "claim": "Jede freie endliche Verkettung positiver Tiefenblöcke hat positive ungerade Vertreter (Folge des R22-Kriteriums)"
+  },
+  {
+    "round": 25,
+    "source": "UEBERGABE_AN_CHATGPT_RUNDE_25.md",
+    "focus": "Modellalphabet 1 und 12, kein allgemeines Bahnverbot",
+    "remaining": "Einzelsätze außerhalb der verknüpften IDs",
+    "id": "SURVEY25",
+    "primary": "B",
+    "topic": 9,
+    "claim": "Für unbeschränkte positive Bahn hat die Tiefenkomplexität liminf p(l)/l≥1/(log2(3)-1)"
+  },
+  {
+    "round": 26,
+    "source": "UEBERGABE_AN_CHATGPT_RUNDE_26.md",
+    "focus": "direkte 4N-Nähe bei festem k",
+    "remaining": "Einzelsätze außerhalb der verknüpften IDs",
+    "id": "SURVEY26",
+    "primary": "B",
+    "topic": 6,
+    "claim": "Für festes k gilt |3U^k(N)+1-4N|≥max(0,min(bN,eN-C)) mit Parametern nach R26"
+  },
+  {
+    "round": 27,
+    "source": "UEBERGABE_AN_CHATGPT_RUNDE_27.md",
+    "focus": "Fensterkorrektur über rationale Rotation, alle Perioden",
+    "remaining": "Einzelsätze außerhalb der verknüpften IDs",
+    "id": "SURVEY27",
+    "primary": "A",
+    "topic": 4,
+    "claim": "Für teilerfremde p,q mit q>0 gilt die Fensterkorrektur A_k/k-α≤Σ c(N 2^max(0,j/q-R))/q über 0≤j<q mit R wie R27"
+  },
+  {
+    "round": 28,
+    "source": "UEBERGABE_AN_CHATGPT_RUNDE_28.md",
+    "focus": "Blocklängen und E08, Zusatzannahmen erhalten",
+    "remaining": "Einzelsätze außerhalb der verknüpften IDs",
+    "id": "SURVEY28",
+    "primary": "B",
+    "topic": 9,
+    "claim": "Bei Blockzerlegung mit konstantem positiven Budget H und 3^l<2^H für jede Blocklänge ist Blockwiederholung ausgeschlossen"
+  },
+  {
+    "round": 29,
+    "source": "UEBERGABE_AN_CHATGPT_RUNDE_29.md",
+    "focus": "mindestens drei Extremtreffer mit j=0",
+    "remaining": "Einzelsätze außerhalb der verknüpften IDs",
+    "id": "SURVEY29",
+    "primary": "A",
+    "topic": 10,
+    "claim": "Mindestens drei Extremtreffer einschließlich j=0 nach Definition R29"
+  },
+  {
+    "round": 30,
+    "source": "UEBERGABE_AN_CHATGPT_RUNDE_30.md",
+    "focus": "gemeinsame Läufe und Budgetgrenzen",
+    "remaining": "Einzelsätze außerhalb der verknüpften IDs",
+    "id": "SURVEY30",
+    "primary": "B",
+    "topic": 10,
+    "claim": "1111212232 erfordert bei Verschiebung 2 gemeinsame Breite ≥88"
+  },
+  {
+    "round": 31,
+    "source": "UEBERGABE_AN_CHATGPT_RUNDE_31.md",
+    "focus": "Potentiale, Dimension und E3",
+    "remaining": "Einzelsätze außerhalb der verknüpften IDs",
+    "id": "SURVEY31",
+    "primary": "B",
+    "topic": 12,
+    "claim": "Für (12113)^(n-1)12115 ab n=301 bestehen beide E3-Einzelmodelle, gemeinsame Dreiecke scheitern"
+  },
+  {
+    "round": 32,
+    "source": "UEBERGABE_AN_CHATGPT_RUNDE_32.md",
+    "focus": "Startteiler und partielle Schließung",
+    "remaining": "Einzelsätze außerhalb der verknüpften IDs",
+    "id": "SURVEY32",
+    "primary": "B",
+    "topic": 12,
+    "claim": "Für W200 bei N=4991 hat die lokale Dreieckskette 100 Belegungen, mit 7 und 23 keine"
+  }
+]

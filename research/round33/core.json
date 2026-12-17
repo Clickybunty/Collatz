@@ -1,0 +1,779 @@
+[
+  {
+    "id": "STEP",
+    "statement": "2^a x' = 3x+1+E",
+    "variables": [
+      "x",
+      "x'",
+      "a",
+      "E"
+    ],
+    "shared": "gleicher Index und gleicher Name innerhalb eines Modells, Kopien nach M1",
+    "requires": "a>0",
+    "dependencies": [],
+    "scope": "Definition",
+    "quantifiers": "∀ zulässige Daten unter Voraussetzungen",
+    "lean_reference": "R32.partialPath",
+    "status": "mathematisch hergeleitet oder Definition, Lean-Verweis ggf. Teilaspekt",
+    "equivalences": [],
+    "countermodels": [],
+    "synergies": [
+      "EQUAL",
+      "VAL",
+      "PAST",
+      "PRIME",
+      "HEIGHT",
+      "CUT",
+      "G02",
+      "POS77"
+    ],
+    "bounds_origin": "keine eigene Höhenschranke",
+    "return_info": "keine in der Regel selbst",
+    "primary": "D",
+    "topic": 7
+  },
+  {
+    "id": "JOIN",
+    "statement": "(∀j ∃xj Rj(xj,0)) → ∃x ∀j Rj(xj,0)",
+    "variables": [
+      "R",
+      "x",
+      "e"
+    ],
+    "shared": "gleicher Index und gleicher Name innerhalb eines Modells, Kopien nach M1",
+    "requires": "disjunkte lokale Variablen",
+    "dependencies": [],
+    "scope": "K1",
+    "quantifiers": "∀R, wie Formel",
+    "lean_reference": "glue",
+    "status": "LEAN-VERIFIZIERT im Typumfang gemäß AXIOMS33.txt",
+    "equivalences": [],
+    "countermodels": [
+      "gemeinsames y=1 und y=3 ohne Disjunktheit"
+    ],
+    "synergies": [],
+    "bounds_origin": "keine eigene Höhenschranke",
+    "return_info": "keine in der Regel selbst",
+    "primary": "B",
+    "topic": 12
+  },
+  {
+    "id": "EQUAL",
+    "statement": "E_i=E_j",
+    "variables": [
+      "x",
+      "E",
+      "a"
+    ],
+    "shared": "gleicher Index und gleicher Name innerhalb eines Modells, Kopien nach M1",
+    "requires": "gleiche Tiefe, transportierte Sehne",
+    "dependencies": [
+      "STEP"
+    ],
+    "scope": "Differenz",
+    "quantifiers": "∀ zulässige Daten unter Voraussetzungen",
+    "lean_reference": "same",
+    "status": "LEAN-VERIFIZIERT im Typumfang gemäß AXIOMS33.txt",
+    "equivalences": [],
+    "countermodels": [],
+    "synergies": [
+      "CUT",
+      "FOUR"
+    ],
+    "bounds_origin": "keine eigene Höhenschranke",
+    "return_info": "keine in der Regel selbst",
+    "primary": "D",
+    "topic": 10
+  },
+  {
+    "id": "VAL",
+    "statement": "3x+1 ≡ 2^a mod 2^(a+1)",
+    "variables": [
+      "x",
+      "a"
+    ],
+    "shared": "gleicher Index und gleicher Name innerhalb eines Modells, Kopien nach M1",
+    "requires": "ungerader Nachfolger, E=0",
+    "dependencies": [
+      "STEP"
+    ],
+    "scope": "exakte Bewertung",
+    "quantifiers": "∀ zulässige Daten unter Voraussetzungen",
+    "lean_reference": "R32.defectPin",
+    "status": "mathematisch hergeleitet oder Definition, Lean-Verweis ggf. Teilaspekt",
+    "equivalences": [
+      "v2(3x+1)=a"
+    ],
+    "countermodels": [],
+    "synergies": [
+      "CUT40",
+      "PR134",
+      "POS77"
+    ],
+    "bounds_origin": "keine eigene Höhenschranke",
+    "return_info": "keine in der Regel selbst",
+    "primary": "A",
+    "topic": 3
+  },
+  {
+    "id": "PAST",
+    "statement": "x' ≡ (3x+1)/2^a mod 3^l",
+    "variables": [
+      "x",
+      "x'",
+      "a",
+      "l"
+    ],
+    "shared": "gleicher Index und gleicher Name innerhalb eines Modells, Kopien nach M1",
+    "requires": "l≥1, E=0",
+    "dependencies": [
+      "STEP"
+    ],
+    "scope": "Rückwärtsrest",
+    "quantifiers": "∀ zulässige Daten unter Voraussetzungen",
+    "lean_reference": "R32.defectPin",
+    "status": "mathematisch hergeleitet oder Definition, Lean-Verweis ggf. Teilaspekt",
+    "equivalences": [],
+    "countermodels": [],
+    "synergies": [
+      "CUT40",
+      "PR134",
+      "POS77"
+    ],
+    "bounds_origin": "keine eigene Höhenschranke",
+    "return_info": "keine in der Regel selbst",
+    "primary": "A",
+    "topic": 5
+  },
+  {
+    "id": "PRIME",
+    "statement": "2^S_i x_i ≡ P_i mod d",
+    "variables": [
+      "x",
+      "N",
+      "d"
+    ],
+    "shared": "gleicher Index und gleicher Name innerhalb eines Modells, Kopien nach M1",
+    "requires": "d|N, exaktes Präfix",
+    "dependencies": [
+      "STEP"
+    ],
+    "scope": "Startteiler",
+    "quantifiers": "∀ zulässige Daten unter Voraussetzungen",
+    "lean_reference": "R32.prefixGcd",
+    "status": "mathematisch hergeleitet oder Definition, Lean-Verweis ggf. Teilaspekt",
+    "equivalences": [],
+    "countermodels": [],
+    "synergies": [
+      "GCD",
+      "PR134"
+    ],
+    "bounds_origin": "keine eigene Höhenschranke",
+    "return_info": "keine in der Regel selbst",
+    "primary": "A",
+    "topic": 8
+  },
+  {
+    "id": "GCD",
+    "statement": "gcd(x_i,d)=gcd(P_i,d)",
+    "variables": [
+      "x",
+      "d",
+      "N"
+    ],
+    "shared": "gleicher Index und gleicher Name innerhalb eines Modells, Kopien nach M1",
+    "requires": "d|N ungerade, exaktes Präfix",
+    "dependencies": [
+      "PRIME"
+    ],
+    "scope": "Projektion",
+    "quantifiers": "∀ zulässige Daten unter Voraussetzungen",
+    "lean_reference": "R32.prefixGcd",
+    "status": "mathematisch hergeleitet oder Definition, Lean-Verweis ggf. Teilaspekt",
+    "equivalences": [],
+    "countermodels": [],
+    "synergies": [],
+    "bounds_origin": "keine eigene Höhenschranke",
+    "return_info": "keine in der Regel selbst",
+    "primary": "A",
+    "topic": 8
+  },
+  {
+    "id": "HEIGHT",
+    "statement": "N T_i ≤ x_i ≤ N ρ T_i",
+    "variables": [
+      "N",
+      "x",
+      "T",
+      "ρ"
+    ],
+    "shared": "gleicher Index und gleicher Name innerhalb eines Modells, Kopien nach M1",
+    "requires": "Rückkehr, E=0",
+    "dependencies": [
+      "STEP"
+    ],
+    "scope": "vorwärts und rückwärts",
+    "quantifiers": "∀ zulässige Daten unter Voraussetzungen",
+    "lean_reference": "R32.defectPin",
+    "status": "mathematisch hergeleitet oder Definition, Lean-Verweis ggf. Teilaspekt",
+    "equivalences": [],
+    "countermodels": [],
+    "synergies": [],
+    "bounds_origin": "Produkt der Tiefen und N",
+    "return_info": "Suffixungleichung",
+    "primary": "A",
+    "topic": 2
+  },
+  {
+    "id": "MIN",
+    "statement": "x_i≥N+2",
+    "variables": [
+      "N",
+      "x"
+    ],
+    "shared": "gleicher Index und gleicher Name innerhalb eines Modells, Kopien nach M1",
+    "requires": "primitiv, ungerade, 0<i<k, Minimum",
+    "dependencies": [],
+    "scope": "Minimum",
+    "quantifiers": "∀ zulässige Daten unter Voraussetzungen",
+    "lean_reference": null,
+    "status": "mathematisch hergeleitet oder Definition, Lean-Verweis ggf. Teilaspekt",
+    "equivalences": [],
+    "countermodels": [],
+    "synergies": [],
+    "bounds_origin": "Parität und Minimum",
+    "return_info": "Primitivität",
+    "primary": "A",
+    "topic": 2
+  },
+  {
+    "id": "GRID",
+    "statement": "N r_i=x_i, N(r_j-r_i)∈2Z",
+    "variables": [
+      "N",
+      "x",
+      "r"
+    ],
+    "shared": "gleicher Index und gleicher Name innerhalb eines Modells, Kopien nach M1",
+    "requires": "ungerade Zustände, N>0",
+    "dependencies": [],
+    "scope": "Normierung",
+    "quantifiers": "∀ zulässige Daten unter Voraussetzungen",
+    "lean_reference": null,
+    "status": "mathematisch hergeleitet oder Definition, Lean-Verweis ggf. Teilaspekt",
+    "equivalences": [],
+    "countermodels": [],
+    "synergies": [],
+    "bounds_origin": "keine eigene Höhenschranke",
+    "return_info": "keine in der Regel selbst",
+    "primary": "D",
+    "topic": 11
+  },
+  {
+    "id": "CUT",
+    "statement": "D y=A x+p+b e",
+    "variables": [
+      "x",
+      "y",
+      "e",
+      "D",
+      "A",
+      "p",
+      "b"
+    ],
+    "shared": "gleicher Index und gleicher Name innerhalb eines Modells, Kopien nach M1",
+    "requires": "ein gemeinsamer Fehler, Rest null",
+    "dependencies": [
+      "STEP",
+      "EQUAL"
+    ],
+    "scope": "Teilweg",
+    "quantifiers": "∀ zulässige Daten unter Voraussetzungen",
+    "lean_reference": "R32.partialPath",
+    "status": "mathematisch hergeleitet oder Definition, Lean-Verweis ggf. Teilaspekt",
+    "equivalences": [],
+    "countermodels": [],
+    "synergies": [
+      "ELIM",
+      "LOW",
+      "HIGH",
+      "PAIR"
+    ],
+    "bounds_origin": "keine eigene Höhenschranke",
+    "return_info": "keine in der Regel selbst",
+    "primary": "D",
+    "topic": 7
+  },
+  {
+    "id": "ELIM",
+    "statement": "(cD1+bA2)y=c(A1x+p1)+b(D2z-p2)",
+    "variables": [
+      "x",
+      "y",
+      "z",
+      "e",
+      "b",
+      "c"
+    ],
+    "shared": "gleicher Index und gleicher Name innerhalb eines Modells, Kopien nach M1",
+    "requires": "zwei Wege gleicher Fehler",
+    "dependencies": [
+      "CUT"
+    ],
+    "scope": "K2",
+    "quantifiers": "∀ zulässige Daten unter Voraussetzungen",
+    "lean_reference": "elimCut",
+    "status": "LEAN-VERIFIZIERT im Typumfang gemäß AXIOMS33.txt",
+    "equivalences": [],
+    "countermodels": [],
+    "synergies": [
+      "RES",
+      "CUT40",
+      "PR134",
+      "RUN",
+      "POS77"
+    ],
+    "bounds_origin": "keine eigene Höhenschranke",
+    "return_info": "keine in der Regel selbst",
+    "primary": "B",
+    "topic": 12
+  },
+  {
+    "id": "RES",
+    "statement": "m|(cD1+bA2)y-c(A1r+p1)-b(D2t-p2)",
+    "variables": [
+      "y",
+      "r",
+      "t",
+      "m"
+    ],
+    "shared": "gleicher Index und gleicher Name innerhalb eines Modells, Kopien nach M1",
+    "requires": "m>1, x≡r,z≡t",
+    "dependencies": [
+      "ELIM"
+    ],
+    "scope": "K2",
+    "quantifiers": "∀ zulässige Daten unter Voraussetzungen",
+    "lean_reference": "residue",
+    "status": "LEAN-VERIFIZIERT im Typumfang gemäß AXIOMS33.txt",
+    "equivalences": [],
+    "countermodels": [],
+    "synergies": [],
+    "bounds_origin": "keine eigene Höhenschranke",
+    "return_info": "keine in der Regel selbst",
+    "primary": "B",
+    "topic": 5
+  },
+  {
+    "id": "DUAL",
+    "statement": "λB=λAH=0 mod m → λ(Ar-p)=0 mod m",
+    "variables": [
+      "A",
+      "H",
+      "B",
+      "r",
+      "p",
+      "λ",
+      "m"
+    ],
+    "shared": "gleicher Index und gleicher Name innerhalb eines Modells, Kopien nach M1",
+    "requires": "Az=Bt+p,z=r+Hq",
+    "dependencies": [],
+    "scope": "K3",
+    "quantifiers": "∀ zulässige Daten unter Voraussetzungen",
+    "lean_reference": "dual",
+    "status": "LEAN-VERIFIZIERT im Typumfang gemäß AXIOMS33.txt",
+    "equivalences": [],
+    "countermodels": [],
+    "synergies": [
+      "PAIR"
+    ],
+    "bounds_origin": "keine eigene Höhenschranke",
+    "return_info": "keine in der Regel selbst",
+    "primary": "B",
+    "topic": 12
+  },
+  {
+    "id": "LOW",
+    "statement": "16y=27x+19+4e",
+    "variables": [
+      "x",
+      "y",
+      "e"
+    ],
+    "shared": "gleicher Index und gleicher Name innerhalb eines Modells, Kopien nach M1",
+    "requires": "112, Fehler nur am Ende",
+    "dependencies": [
+      "CUT"
+    ],
+    "scope": "K4",
+    "quantifiers": "∀ zulässige Daten unter Voraussetzungen",
+    "lean_reference": "block",
+    "status": "LEAN-VERIFIZIERT im Typumfang gemäß AXIOMS33.txt",
+    "equivalences": [],
+    "countermodels": [],
+    "synergies": [
+      "FOUR"
+    ],
+    "bounds_origin": "keine eigene Höhenschranke",
+    "return_info": "keine in der Regel selbst",
+    "primary": "B",
+    "topic": 9
+  },
+  {
+    "id": "HIGH",
+    "statement": "32y=27x+19",
+    "variables": [
+      "x",
+      "y"
+    ],
+    "shared": "gleicher Index und gleicher Name innerhalb eines Modells, Kopien nach M1",
+    "requires": "113, exakt",
+    "dependencies": [
+      "CUT"
+    ],
+    "scope": "K4",
+    "quantifiers": "∀ zulässige Daten unter Voraussetzungen",
+    "lean_reference": "block",
+    "status": "LEAN-VERIFIZIERT im Typumfang gemäß AXIOMS33.txt",
+    "equivalences": [],
+    "countermodels": [],
+    "synergies": [
+      "FIVE",
+      "LIFT"
+    ],
+    "bounds_origin": "keine eigene Höhenschranke",
+    "return_info": "keine in der Regel selbst",
+    "primary": "B",
+    "topic": 9
+  },
+  {
+    "id": "FOUR",
+    "statement": "L^4(x)≡x mod 5",
+    "variables": [
+      "x",
+      "e"
+    ],
+    "shared": "gleicher Index und gleicher Name innerhalb eines Modells, Kopien nach M1",
+    "requires": "viermal 112, konstanter Endfehler",
+    "dependencies": [
+      "LOW",
+      "EQUAL"
+    ],
+    "scope": "K4",
+    "quantifiers": "∀ zulässige Daten unter Voraussetzungen",
+    "lean_reference": "four",
+    "status": "LEAN-VERIFIZIERT im Typumfang gemäß AXIOMS33.txt",
+    "equivalences": [],
+    "countermodels": [
+      "verschiedene Endfehler"
+    ],
+    "synergies": [
+      "FIVE",
+      "LIFT"
+    ],
+    "bounds_origin": "keine eigene Höhenschranke",
+    "return_info": "keine in der Regel selbst",
+    "primary": "B",
+    "topic": 5
+  },
+  {
+    "id": "FIVE",
+    "statement": "5|h",
+    "variables": [
+      "h",
+      "x"
+    ],
+    "shared": "gleicher Index und gleicher Name innerhalb eines Modells, Kopien nach M1",
+    "requires": "geschlossenes K4-Wort",
+    "dependencies": [
+      "FOUR",
+      "HIGH"
+    ],
+    "scope": "K4",
+    "quantifiers": "∀ zulässige Daten unter Voraussetzungen",
+    "lean_reference": "closed",
+    "status": "LEAN-VERIFIZIERT im Typumfang gemäß AXIOMS33.txt",
+    "equivalences": [],
+    "countermodels": [],
+    "synergies": [
+      "LIFT"
+    ],
+    "bounds_origin": "keine eigene Höhenschranke",
+    "return_info": "geschlossene Restbahn",
+    "primary": "B",
+    "topic": 6
+  },
+  {
+    "id": "G02",
+    "statement": "GN=P",
+    "variables": [
+      "G",
+      "N",
+      "P"
+    ],
+    "shared": "gleicher Index und gleicher Name innerhalb eines Modells, Kopien nach M1",
+    "requires": "geschlossener exakter Umlauf",
+    "dependencies": [
+      "STEP"
+    ],
+    "scope": "Referenz",
+    "quantifiers": "∀ zulässige Daten unter Voraussetzungen",
+    "lean_reference": "R32.partialPath",
+    "status": "mathematisch hergeleitet oder Definition, Lean-Verweis ggf. Teilaspekt",
+    "equivalences": [],
+    "countermodels": [],
+    "synergies": [
+      "G03"
+    ],
+    "bounds_origin": "keine eigene Höhenschranke",
+    "return_info": "voll",
+    "primary": "D",
+    "topic": 6,
+    "legacy_alias": "G02"
+  },
+  {
+    "id": "G03",
+    "statement": "G|P",
+    "variables": [
+      "G",
+      "P"
+    ],
+    "shared": "gleicher Index und gleicher Name innerhalb eines Modells, Kopien nach M1",
+    "requires": "G>0, ganzzahliger Fixpunkt",
+    "dependencies": [
+      "G02"
+    ],
+    "scope": "Referenz",
+    "quantifiers": "∀ zulässige Daten unter Voraussetzungen",
+    "lean_reference": null,
+    "status": "mathematisch hergeleitet oder Definition, Lean-Verweis ggf. Teilaspekt",
+    "equivalences": [
+      "positiver ganzzahliger Fixpunkt bei G>0"
+    ],
+    "countermodels": [
+      "113 rational"
+    ],
+    "synergies": [],
+    "bounds_origin": "keine eigene Höhenschranke",
+    "return_info": "voll",
+    "primary": "D",
+    "topic": 6,
+    "legacy_alias": "G03"
+  },
+  {
+    "id": "CUT40",
+    "statement": "5y=3x+2z unmöglich",
+    "scope": "W200, i=40",
+    "requires": "x in [13158,13192] mod18=17, z in [29605,29687] mod24=17",
+    "dependencies": [
+      "ELIM",
+      "PAST",
+      "VAL"
+    ],
+    "lean_reference": "minConflict",
+    "topic": 12,
+    "primary": "B",
+    "variables": [
+      "x",
+      "y",
+      "z"
+    ],
+    "shared": "gleiche Namen innerhalb einer Projektion",
+    "quantifiers": "∀ zulässige Belegungen",
+    "return_info": "keine",
+    "bounds_origin": "Vorwärtshülle",
+    "equivalences": [],
+    "countermodels": [],
+    "synergies": [],
+    "status": "LEAN-VERIFIZIERT im Typumfang gemäß AXIOMS33.txt"
+  },
+  {
+    "id": "PR134",
+    "statement": "5y=3x+2z unmöglich",
+    "scope": "W200, i=134",
+    "requires": "x in {13043,13127}, z in {29411,29495,29579}",
+    "dependencies": [
+      "ELIM",
+      "PRIME",
+      "VAL",
+      "PAST"
+    ],
+    "lean_reference": "inner134",
+    "topic": 8,
+    "primary": "B",
+    "variables": [
+      "x",
+      "y",
+      "z"
+    ],
+    "shared": "gleiche Namen innerhalb einer Projektion",
+    "quantifiers": "∀ zulässige Belegungen",
+    "return_info": "keine",
+    "bounds_origin": "Vorwärtshülle",
+    "equivalences": [],
+    "countermodels": [],
+    "synergies": [],
+    "status": "LEAN-VERIFIZIERT im Typumfang gemäß AXIOMS33.txt"
+  },
+  {
+    "id": "PAIR",
+    "statement": "gemeinsame ganzzahlige e,f unmöglich",
+    "scope": "W200, N=4991, B",
+    "requires": "beide K3-Zeilen und Domänen in witnesses.json",
+    "dependencies": [
+      "DUAL",
+      "CUT"
+    ],
+    "lean_reference": "twoRows",
+    "topic": 12,
+    "primary": "B",
+    "variables": [
+      "e",
+      "f",
+      "x",
+      "y"
+    ],
+    "shared": "gleiche Namen innerhalb einer Projektion",
+    "quantifiers": "∀ zulässige Belegungen",
+    "return_info": "keine",
+    "bounds_origin": "Vorwärtshülle",
+    "equivalences": [],
+    "countermodels": [],
+    "synergies": [],
+    "status": "LEAN-VERIFIZIERT im Typumfang gemäß AXIOMS33.txt"
+  },
+  {
+    "id": "RUN",
+    "statement": "AD teilt Y",
+    "scope": "zwei Einsenläufe gleicher Länge",
+    "requires": "D|X, A|Z, gcd(A+D,AD)=1, gemeinsamer Fehler",
+    "dependencies": [
+      "ELIM"
+    ],
+    "lean_reference": "ascentCut",
+    "topic": 9,
+    "primary": "B",
+    "variables": [
+      "A",
+      "D",
+      "X",
+      "Y",
+      "Z",
+      "e"
+    ],
+    "shared": "gleiche Namen innerhalb einer Projektion",
+    "quantifiers": "∀ zulässige Belegungen",
+    "return_info": "keine",
+    "bounds_origin": "keine",
+    "equivalences": [],
+    "countermodels": [],
+    "synergies": [],
+    "status": "LEAN-VERIFIZIERT im Typumfang gemäß AXIOMS33.txt"
+  },
+  {
+    "id": "GEOM",
+    "statement": "(a-1)S_r=a^r-1",
+    "scope": "affine Wiederholung",
+    "requires": "r natürlich, S_r geometrische Summe",
+    "dependencies": [],
+    "lean_reference": "geometric",
+    "topic": 5,
+    "primary": "D",
+    "variables": [
+      "a",
+      "r"
+    ],
+    "shared": "gleiche Namen innerhalb einer Projektion",
+    "quantifiers": "∀ zulässige Belegungen",
+    "return_info": "keine",
+    "bounds_origin": "keine",
+    "equivalences": [],
+    "countermodels": [],
+    "synergies": [],
+    "status": "LEAN-VERIFIZIERT im Typumfang gemäß AXIOMS33.txt"
+  },
+  {
+    "id": "LIFT",
+    "statement": "n x +4n +2ΣH_vor +2h/5 +4Σe_j ≡ 0 mod5",
+    "scope": "K4",
+    "requires": "5|h und geschlossene Blockfolge",
+    "dependencies": [
+      "FIVE",
+      "FOUR",
+      "HIGH"
+    ],
+    "lean_reference": null,
+    "topic": 5,
+    "primary": "B",
+    "variables": [
+      "n",
+      "x",
+      "h",
+      "e"
+    ],
+    "shared": "gleiche Namen innerhalb einer Projektion",
+    "quantifiers": "∀ zulässige Belegungen",
+    "return_info": "Rückkehr modulo 25",
+    "bounds_origin": "keine",
+    "equivalences": [],
+    "countermodels": [],
+    "synergies": [],
+    "status": "MATHEMATISCH BEWIESEN"
+  },
+  {
+    "id": "LOSS",
+    "statement": "kein Vielfaches vor Unterschreitung",
+    "scope": "Start N>1 ungerade",
+    "requires": "klassische Bahn",
+    "dependencies": [],
+    "lean_reference": "R32.hit31",
+    "topic": 8,
+    "primary": "E",
+    "variables": [
+      "N"
+    ],
+    "shared": "gleiche Namen innerhalb einer Projektion",
+    "quantifiers": "∀ zulässige Belegungen",
+    "return_info": "keine",
+    "bounds_origin": "keine",
+    "equivalences": [],
+    "countermodels": [
+      "31",
+      "671"
+    ],
+    "synergies": [],
+    "status": "WIDERLEGT"
+  },
+  {
+    "id": "POS77",
+    "statement": "Gemeinsames e ist −12 oder −24, daher 1+e>0 unmöglich",
+    "scope": "Index 77, W200 und gleiche lokale Daten",
+    "requires": "B, S77=122, lokales 3111, N=4991, gemeinsamer Fehler",
+    "dependencies": [
+      "ELIM",
+      "VAL",
+      "PAST",
+      "STEP"
+    ],
+    "lean_reference": "positiveJoin",
+    "topic": 12,
+    "primary": "B",
+    "variables": [
+      "x",
+      "y",
+      "z",
+      "e"
+    ],
+    "shared": "gleiche Namen innerhalb einer Projektion",
+    "quantifiers": "∀ zulässige Belegungen",
+    "return_info": "keine",
+    "bounds_origin": "Vorwärtshülle",
+    "equivalences": [],
+    "countermodels": [
+      "M2s mit Fehlern 12 und 0"
+    ],
+    "synergies": [],
+    "status": "LEAN-VERIFIZIERT im Typumfang gemäß AXIOMS33.txt"
+  }
+]

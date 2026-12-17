@@ -1,0 +1,89 @@
+﻿Collatz.R33.glue {J E : Type} [Zero E] {X : J → Type} (R : (j : J) → X j → E → Prop) (h : ∀ (j : J), ∃ x, R j x 0) :
+  ∃ f, ∀ (j : J), R j (f j) 0
+'Collatz.R33.glue' depends on axioms: [Classical.choice]
+Collatz.R33.same {D x y z t : ℤ} (h : D * (t - y) = 3 * (z - x)) : D * y - 3 * x - 1 = D * t - 3 * z - 1
+'Collatz.R33.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R33.elimCut {D F A B x y z p q b c e : ℤ} (l : D * y = A * x + p + b * e) (r : F * z = B * y + q + c * e) :
+  (c * D + b * B) * y = c * (A * x + p) + b * (F * z - q)
+'Collatz.R33.elimCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R33.residue {D F A B x y z p q b c e m u v : ℤ} (l : D * y = A * x + p + b * e) (r : F * z = B * y + q + c * e)
+  (hx : m ∣ x - u) (hz : m ∣ z - v) : m ∣ (c * D + b * B) * y - (c * (A * u + p) + b * (F * v - q))
+'Collatz.R33.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R33.inner40 {x y z e : ℤ} (xl : 13158 ≤ x) (xu : x ≤ 13192) (xr : x % 18 = 17) (zl : 29605 ≤ z) (zu : z ≤ 29687)
+  (zr : z % 24 = 17) (l : 2 * y = 3 * x + 1 + e) (r : 2 * z = 3 * y + 1 + e) : False
+'Collatz.R33.inner40' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R33.inner134 {x y z e : ℤ} (hx : x = 13043 ∨ x = 13127) (hz : z = 29411 ∨ z = 29495 ∨ z = 29579)
+  (l : 2 * y = 3 * x + 1 + e) (r : 2 * z = 3 * y + 1 + e) : False
+'Collatz.R33.inner134' depends on axioms: [propext, Quot.sound]
+Collatz.R33.witnesses :
+  2 * 19763 = 3 * 13175 + 1 ∧ 2 * 29609 = 3 * 19739 + 1 ∧ 2 * 19763 = 3 * 13175 + 1 + 0 ∧ 2 * 29657 = 3 * 19763 + 1 + 24
+'Collatz.R33.witnesses' does not depend on any axioms
+Collatz.R33.dual {I J : Type} [Fintype I] [Fintype J] (M : I → J → ℤ) (t : J → ℤ) (r lam : I → ℤ) (m : ℤ)
+  (eq : ∀ (i : I), r i = ∑ j, M i j * t j) (ker : ∀ (j : J), m ∣ ∑ i, lam i * M i j) : m ∣ ∑ i, lam i * r i
+'Collatz.R33.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R33.twoRows {x y e f : ℤ} (_hx : x = 14611 ∨ x = 14623) (hy : y = 13163 ∨ y = 13175 ∨ y = 13187)
+  (r : 128 * x = 243 * 7699 + 251 + 183 * e + 68 * f) (s : 512 * 56293 = 2187 * y + 2579 + 2127 * e + 452 * f) : False
+'Collatz.R33.twoRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R33.block {x u v y D e : ℤ} (a : 2 * u = 3 * x + 1) (b : 2 * v = 3 * u + 1) (d : D * y = 3 * v + 1 + e) :
+  4 * D * y = 27 * x + 19 + 4 * e
+'Collatz.R33.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R33.four {x y z t u e : ℤ} (a : 16 * y = 27 * x + 19 + 4 * e) (b : 16 * z = 27 * y + 19 + 4 * e)
+  (c : 16 * t = 27 * z + 19 + 4 * e) (d : 16 * u = 27 * t + 19 + 4 * e) : 5 ∣ u - x
+'Collatz.R33.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R33.high {x y : ℤ} (a : 32 * y = 27 * x + 19) : 5 ∣ y - x - 2
+'Collatz.R33.high' depends on axioms: [propext, Quot.sound]
+Collatz.R33.accumulated {x y : ℤ} {n : ℕ} (h : Collatz.R33.Walk x y n) : 5 ∣ y - x - 2 * ↑n
+'Collatz.R33.accumulated' depends on axioms: [propext, Quot.sound]
+Collatz.R33.closed {x : ℤ} {n : ℕ} (h : Collatz.R33.Walk x x n) : 5 ∣ n
+'Collatz.R33.closed' depends on axioms: [propext, Quot.sound]
+Collatz.R33.repeatAffine (a b x : ℤ) (n : ℕ) : (fun t => a * t + b)^[n] x = a ^ n * x + Collatz.R33.geom a n * b
+'Collatz.R33.repeatAffine' depends on axioms: [propext, Quot.sound]
+Collatz.R33.geometric (a : ℤ) (n : ℕ) : (a - 1) * Collatz.R33.geom a n = a ^ n - 1
+'Collatz.R33.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R33.kill {a b c e x m : ℤ} {n : ℕ} (h : m ∣ Collatz.R33.geom a n) : m ∣ (fun t => a * t + (b + c * e))^[n] x - x
+'Collatz.R33.kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R33.minConflict {x y z : ℤ} (xl : 13158 ≤ x) (xu : x ≤ 13192) (xr : x % 18 = 17) (zl : 29605 ≤ z)
+  (zu : z ≤ 29687) (zr : z % 24 = 17) (h : 5 * y = 3 * x + 2 * z) : False
+'Collatz.R33.minConflict' depends on axioms: [propext, Quot.sound]
+Collatz.R33.translateConflict {x y z e a b c : ℤ} (ab : 2 * b = 3 * a) (bc : 2 * c = 3 * b) (xl : 13158 ≤ x - a)
+  (xu : x - a ≤ 13192) (xr : (x - a) % 18 = 17) (zl : 29605 ≤ z - c) (zu : z - c ≤ 29687) (zr : (z - c) % 24 = 17)
+  (l : 2 * y = 3 * x + 1 + e) (r : 2 * z = 3 * y + 1 + e) : False
+'Collatz.R33.translateConflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R33.identityNotSum : 5 ∣ 1 ^ 2 - 1 ∧ ¬5 ∣ Collatz.R33.geom 1 2
+'Collatz.R33.identityNotSum' depends on axioms: [propext]
+Collatz.R33.nextSum (a : ℕ → ℕ) (i : ℕ) : Collatz.S a (i + 1) = Collatz.S a i + a i
+'Collatz.R33.nextSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R33.forward {w : Collatz.Word} (C : Collatz.Cycle w) (hn : C.x 0 = 4991) (lo : ∀ (i : ℕ), 4991 ≤ C.x i)
+  (i : ℕ) : 3 ^ i * 4991 ≤ 2 ^ Collatz.S w.a i * C.x i ∧ 4991 ^ i * (2 ^ Collatz.S w.a i * C.x i) ≤ 14974 ^ i * 4991
+'Collatz.R33.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R33.cycle40 {w : Collatz.Word} (C : Collatz.Cycle w) (hn : C.x 0 = 4991) (lo : ∀ (i : ℕ), 4991 ≤ C.x i)
+  (s : Collatz.S w.a 40 = 62) (a : w.a 38 = 1) (b : w.a 39 = 1) (c : w.a 40 = 1) (d : w.a 41 = 1) (f : w.a 42 = 2) :
+  False
+'Collatz.R33.cycle40' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R33.ascentCut {A D X Y Z e : ℤ} (l : D * Y = A * X + (A - D) * e) (r : D * Z = A * Y + (A - D) * e) (hx : D ∣ X)
+  (hz : A ∣ Z) (cop : IsCoprime (A + D) (A * D)) : A * D ∣ Y
+'Collatz.R33.ascentCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R33.ascentImpossible {A D X Y Z e : ℤ} (l : D * Y = A * X + (A - D) * e) (r : D * Z = A * Y + (A - D) * e)
+  (hx : D ∣ X) (hz : A ∣ Z) (cop : IsCoprime (A + D) (A * D)) (p : 0 < Y) (q : Y < A * D) : False
+'Collatz.R33.ascentImpossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R33.splitErrors (A D : ℤ) :
+  D * (4 * A + 2 * D) = A * (6 * D) + (A - D) * (-2 * D) ∧ D * (6 * A) = A * (4 * A + 2 * D) + (A - D) * (-4 * A)
+'Collatz.R33.splitErrors' depends on axioms: [propext, Quot.sound]
+Collatz.R33.lift25 {x y e : ℤ} (l : 16 * y = 27 * x + 19 + 4 * e) (d : 5 ∣ e) : 25 ∣ 5 * y - 5 * (2 * x + 4)
+'Collatz.R33.lift25' depends on axioms: [propext, Quot.sound]
+Collatz.R33.positiveJoin {x y z e : ℤ} (xl : 5139 ≤ x) (xu : x ≤ 5165) (xr : x % 12 = 11) (yl : 7709 ≤ y)
+  (yu : y ≤ 7748) (yr : y % 12 = 11) (zl : 11563 ≤ z) (zu : z ≤ 11623) (zr : z % 12 = 11) (l : 2 * y = 3 * x + 1 + e)
+  (r : 2 * z = 3 * y + 1 + e) : x = 5147 ∧ y = 7715 ∧ z = 11567 ∧ e = -12 ∨ x = 5159 ∧ y = 7727 ∧ z = 11579 ∧ e = -24
+'Collatz.R33.positiveJoin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R33.positiveWitness :
+  2 * 7739 = 3 * 5159 + 1 ∧
+    2 * 11591 = 3 * 7727 + 1 ∧
+      2 * 7727 = 3 * 5147 + 1 + 12 ∧
+        2 * 11591 = 3 * 7727 + 1 + 0 ∧
+          2 * 7715 = 3 * 5147 + 1 - 12 ∧
+            2 * 11567 = 3 * 7715 + 1 - 12 ∧ 2 * 7727 = 3 * 5159 + 1 - 24 ∧ 2 * 11579 = 3 * 7727 + 1 - 24
+'Collatz.R33.positiveWitness' does not depend on any axioms
+Collatz.R33.positiveGrid {x y z e : ℤ} (xl : 5139 ≤ x) (xu : x ≤ 5165) (xr : x % 12 = 11) (yl : 7709 ≤ y)
+  (yu : y ≤ 7748) (yr : y % 12 = 11) (zl : 11563 ≤ z) (zu : z ≤ 11623) (zr : z % 12 = 11) (l : 2 * y = 3 * x + 1 + e)
+  (r : 2 * z = 3 * y + 1 + e) (h : 0 < 1 + e) : False
+'Collatz.R33.positiveGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
