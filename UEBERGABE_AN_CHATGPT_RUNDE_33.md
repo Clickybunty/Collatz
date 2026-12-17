@@ -43,3 +43,9 @@ Die Hierarchie präzise definierter Relaxationen mit positiven Gegenzeugen. Im M
 ## 10. Was würde ich als Nächstes untersuchen?
 
 Den positiven Zuwachs an gemischten inneren Fenstern mit mehreren Fehlerkomponenten, bestandenem frühem Präfix, D03, M02 und wirkungslosen direkten Resttests. Die [konkrete Hypothese](COLLATZ_RUNDE33_FEHLENDES_LEMMA.md) verlangt Zeugen vor der Kopplung und mehrere nachweislich mögliche Fehlertupel vor dem Vorzeichentest. Ihr Wert liegt darin, die bisherige Abhängigkeit von homogenen Anstiegen und sehr frühen Fehlschlägen zu überwinden. Eine allgemeine Überdeckung und erst recht die Fluchtfrage bleiben offen.
+
+## Git und Abschlussprüfung
+
+Branch `main`. Der [Forschungscommit ce0170135d214fc83e5a186d0fcef89ee5ba0853](https://github.com/Clickybunty/Collatz/commit/ce0170135d214fc83e5a186d0fcef89ee5ba0853) mit 30 Dateien wurde erfolgreich nach `origin/main` gepusht. `git rev-parse HEAD` und `git ls-remote origin refs/heads/main` lieferten unmittelbar danach denselben vollständigen Hash. Keine Commit- oder Pushfehler. Git meldete lediglich Hinweise zur lokalen Windows-Zeilenumwandlung. Die drei bereits vorhandenen unversionierten Forschungstexte sind unverändert und nicht im Commit.
+
+Der nachträgliche Verifikationsvermerk wird separat versioniert. Die Prüfung dieses Folgecommits ist in der abschließenden Antwort dokumentiert.
