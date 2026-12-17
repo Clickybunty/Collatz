@@ -1,5 +1,7 @@
 # Forschungsstatus · Collatz
 
+**[Runde 32 · 17. Dezember 2026](COLLATZ_RUNDE32_ABSCHLUSS.md)** · 31 und 671 erreichen Vielfache des Starts vor der ersten Unterschreitung. [Zwei Primfaktoren](COLLATZ_RUNDE32_P8_MATRIXVERKETTUNG.md) schließen zusammen eine lokal zulässige Belegung aus. [38 neue Lean-Sätze](COLLATZ_RUNDE32_LEAN_PRUEFUNG.md) und [Gesamtaudit](COLLATZ_RUNDE32_P11_GESAMTAUDIT.md). Der allgemeine Zyklusausschluss bleibt offen.
+
 **[Runde 31 · 17. Dezember 2026](COLLATZ_RUNDE31_ABSCHLUSS.md)** · Die gemeinsame Prüfung zweier Verschiebungen trennt eine [unendliche Familie](COLLATZ_RUNDE31_P5_FAMILIEN.md) von den getrennten Abstandstests. Ältere Verbote greifen ebenfalls. [20 neue Lean-Sätze](COLLATZ_RUNDE31_LEAN_PRUEFUNG.md) sind geprüft. Der allgemeine Zyklusausschluss bleibt offen.
 
 **Runde 30 · 16. Dezember 2026** · [Abschlussbericht](COLLATZ_RUNDE30_ABSCHLUSS.md). [cycleThree](COLLATZ_RUNDE30_P3_LEAN_ABSCHLUSS.md) sichert den Zweitrefferausschluss vollständig in Lean ab. [Gekoppelte Bahnabstände](COLLATZ_RUNDE30_P1_VERSCHIEBUNGSBAHNEN.md) liefern eine strengere Prüfung als einzeln lösbare Zeilen. Der universelle Ausschluss bleibt offen.

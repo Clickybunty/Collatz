@@ -1,0 +1,31 @@
+LEAN32 the-collatz-conjecture-2ef8e6d495043274e052cb05bb2608dc5d5ef003/LeanProofs/Basic.lean 0 <stdin>:255:8: warning: declaration uses `sorry`
+'E_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'three_pow_ne_two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'no_nontrivial_cycles' depends on axioms: [sorryAx]
+'no_divergent_orbits' depends on axioms: [sorryAx]
+'collatz_convergence' depends on axioms: [sorryAx]
+LEAN32 collatz-proof-lean4-829b32478a78b8169500eb44d571294011859ef7/CollatzComplete_EN.lean 1 <stdin>:83:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+<stdin>:119:2: error: Invalid alternative name `h`: Expected `ind`
+<stdin>:118:2: error: Alternative `ind` has not been provided
+<stdin>:175:2: error: Invalid alternative name `h`: Expected `ind`
+<stdin>:174:2: error: Alternative `ind` has not been provided
+'MersenneOrder.reach_4n1_from_4n3' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'CollatzGeneration.generation_lt_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN32 collatz-proof-lean4-829b32478a78b8169500eb44d571294011859ef7/CollatzComplete_EN.lean-adapted 0 <stdin>:83:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+'MersenneOrder.reach_4n1_from_4n3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzGeneration.generation_lt_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN32 collatz-proof-lean4-829b32478a78b8169500eb44d571294011859ef7/JSP-000941.lean 0 'InfiniteTree1D.tree1D' depends on axioms: [propext, Quot.sound]
+'InfiniteTree1D.n_gt_k_1D' depends on axioms: [propext, Quot.sound]
+'InfiniteTree1D.exists_gen_and_n_gt_k_1D' depends on axioms: [propext, Quot.sound]
+'InfiniteTree2D.tree2D' depends on axioms: [propext, Quot.sound]
+'InfiniteTree2D.n_gt_k_2D' depends on axioms: [propext, Quot.sound]
+'InfiniteTree2D.reach_and_gen_2D' depends on axioms: [propext, Quot.sound]
+'InfiniteTree2D.atGen2D_unique' depends on axioms: [propext, Quot.sound]
+'CollatzBridge.collatz_of_inFullTree3D' depends on axioms: [propext]
+'CollatzBridge.collatz_of_inDirect3D' depends on axioms: [propext, Quot.sound]
+The End of Every Hailstone.pdf md5:6292959be1b67f08cea54658c3dc95cd
+Collatz_#1.lean md5:b9661bc51ff12c89ee8dc0ef72c34263
+LEAN32 Zenodo 0 'universal_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'uniqueness_of_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'terminal_state' depends on axioms: [propext]
+'odd_power_of_two_is_one' depends on axioms: [propext]

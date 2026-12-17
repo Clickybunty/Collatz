@@ -1,3 +1,4 @@
+import CollatzFormal.Recovery
 import CollatzFormal.Potentials
 import CollatzFormal.Families
 import CollatzFormal.Balances
