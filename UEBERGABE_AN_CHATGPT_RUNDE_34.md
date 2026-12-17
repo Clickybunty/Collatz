@@ -19,4 +19,4 @@ Projektleitung Stevan Menicanin · [Abschluss mit allen Nachweisen](COLLATZ_RUND
 
 ## Git
 
-Ausgangsstand 712ffe107f956e2a0b2ba7d76d7f293a3b800bc4 auf main. Die fünf vorgefundenen unversionierten Texte bleiben außerhalb der Änderungen. Die Remote-Verifikation folgt nach dem Forschungscommit.
+Ausgangsstand 712ffe107f956e2a0b2ba7d76d7f293a3b800bc4 auf main. Der [Forschungscommit 8006ef062a54feb4e2977112ebbdd169d2846a96](https://github.com/Clickybunty/Collatz/commit/8006ef062a54feb4e2977112ebbdd169d2846a96) umfasst 34 Dateien und wurde erfolgreich nach origin/main gepusht. Git rev-parse HEAD und git ls-remote origin refs/heads/main ergaben unmittelbar danach denselben vollständigen Hash. Keine Commit- oder Pushfehler. Der erste Remote-Abruf in der Sandbox scheiterte am Netzwerkzugriff, der freigegebene Abruf gelang. Die fünf vorgefundenen unversionierten Texte blieben unangetastet. Dieser Vermerk wird separat versioniert und der abschließende Stand in der Antwort verifiziert.
