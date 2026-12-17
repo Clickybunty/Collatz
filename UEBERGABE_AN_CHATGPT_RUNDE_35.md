@@ -15,4 +15,4 @@
 
 ## Git
 
-Branch main. Ausgang f8ef9311132a58c6b5e507f93a5d9e4985afc8f4. Die Prüfung des Forschungscommits wird nach dem Push ergänzt.
+Branch main. Ausgang f8ef9311132a58c6b5e507f93a5d9e4985afc8f4. [Forschungscommit 9c63c02a3f26321c8c5cc69cef0227eb9081cf6a](https://github.com/Clickybunty/Collatz/commit/9c63c02a3f26321c8c5cc69cef0227eb9081cf6a) erfolgreich auf origin/main gepusht. Lokaler HEAD und die mit git ls-remote gelesene Spitze von refs/heads/main stimmten vollständig überein. Keine Push-Fehler. Die fünf vorgefundenen unversionierten Dateien blieben unangetastet. Der nachfolgende Dokumentationscommit enthält allein diesen Prüfvermerk.
