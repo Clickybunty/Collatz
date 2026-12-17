@@ -1,3 +1,7 @@
+import CollatzFormal.HTable37
+import CollatzFormal.Memory37
+import CollatzFormal.Wide37
+import CollatzFormal.Table37
 import CollatzFormal.Cover36
 import CollatzFormal.Phase
 import CollatzFormal.Capacity

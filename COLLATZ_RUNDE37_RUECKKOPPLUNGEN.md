@@ -1,0 +1,9 @@
+# Was sich durch die Rückprüfung geändert hat
+
+1. **M1 zurück auf M.** Die neun nötigen Schlusssymbole bei 29 lösen den konkreten Mischfehler. Das Einzelwort bei 46 bleibt sogar bei vollständigem Wortgedächtnis. Die Zielgröße muss daher auch gemeinsame Zustandsbelegungen berücksichtigen.
+2. **M3 zurück auf H.** Der frühe Test trennt die beiden 29er-Historien. Die eigene zweite Tabelle verwendet nur gerichtete Klassen, Anker, den gemeinsamen Produktbereich zwischen den Enden und die kurzen Verbindungen. Der separate direkte Test hängt davon nicht ab.
+3. **Globale Preise zurück auf M3.** In [Zeile 21](COLLATZ_RUNDE37_GEGENMODELLE.md) entfernt bereits eine einzige Fixierung die letzte exakte Zweierverbindung. Der Wert 1079 braucht wieder 1619, während 1607 nach 2411 führt. Die gleichen drei Fehlerpaare wie im Kern bei 103 erscheinen in einem anderen Wort. Das erklärt den zusätzlichen Gewinn gegenüber einer einmaligen Kantenprüfung.
+4. **M4 zurück auf M2.** Gemeinsame Hebung erhält Fehler. Bei freiem Hebungsparameter muss zusätzlich die gemeinsame zulässige Parametermenge bis zum Schnitt erhalten bleiben. Dass die Projektionen einzeln nichtleer sind, erlaubt noch keinen Schnitt. Im Pilot blieb nach den Abschnitten kein Wort für einen zusätzlichen Hebungsausschluss.
+5. **M5 zurück auf die Klassifikation.** Die Untergrenze aus langen Einsläufen schließt eine nichtperiodische Teilklasse aus. Die Nichtregularität des Minimumstests begrenzt endliche verlustfreie Verfahren. Ein Beweis für alle überlebenden Zweige fehlt.
+
+Die Bilanzstudie zeigt außerdem, dass die Indexgrenzen selbst den ggT erreichbarer Werte erhöhen können. Bei 81007 fällt eine ganze alternative Phase weg, obwohl die Null in der anderen Phase erhalten bleibt. Das begründet die getrennte Prüfung von Schrittweite, erreichbarer Phase und Abstand zur Null.

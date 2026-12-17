@@ -1,5 +1,7 @@
 # Forschungsstatus · Collatz
 
+**[Runde 37 · Produktintervalle und gemeinsame Schnittwerte](COLLATZ_RUNDE37_ABSCHLUSS.md)** · Beide Fassungen von M widerlegt, [H bis k=50 endlich geprüft](COLLATZ_RUNDE37_HYPOTHESE_H.md). Eine Preisgrenze für einen einzelnen Wert erzeugt einen lokalen Zweierwiderspruch. 568 benannte Lean-Theoreme und 290 Katalogeinträge. Der allgemeine Zyklusausschluss bleibt offen. [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_37.md).
+
 **[Runde 36 · Diskrete Phasen und verkettete Fenster](COLLATZ_RUNDE36_ABSCHLUSS.md)** · Zwei starke Randkonflikte mit überlappenden exakten Hüllen, Lean-Beweis für das Wort mit Minimum 66943 und [endliche Prüfung der Überdeckungshypothese H](COLLATZ_RUNDE36_HYPOTHESE_H.md) bis k=41. 535 benannte Lean-Theoreme, 266 Katalogeinträge. Der allgemeine Zyklusausschluss bleibt offen. [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_36.md).
 
 **[Runde 35 · Kompensation und diskrete Lücken](COLLATZ_RUNDE35_ABSCHLUSS.md)** · Beide L4-Typen bei h=14 und 20, drei zusätzliche Teilbilanzkonflikte und [wachsende exakte Endstücke](COLLATZ_RUNDE35_STREIFENTRANSFER.md). 517 benannte Lean-Theoreme, 242 Katalogeinträge. Der allgemeine Zyklusausschluss bleibt offen. [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_35.md).

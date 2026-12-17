@@ -1,0 +1,113 @@
+﻿Collatz.R37.okLeft : Collatz.R37.left.ok = true
+'Collatz.R37.okLeft' depends on axioms: [propext]
+Collatz.R37.okRight : Collatz.R37.right.ok = true
+'Collatz.R37.okRight' depends on axioms: [propext]
+Collatz.R37.sides :
+  Collatz.R37.left.below = true ∧
+    Collatz.R37.left.above = false ∧ Collatz.R37.right.below = false ∧ Collatz.R37.right.above = true
+'Collatz.R37.sides' depends on axioms: [propext]
+Collatz.R37.notM : ¬Collatz.R37.M
+'Collatz.R37.notM' depends on axioms: [propext]
+Collatz.R37.memory {α : Type} (opposite : α → α → Prop) (common : α → α → ℕ) (u v : α) (w : opposite u v)
+  (maximal : ∀ (a b : α), opposite a b → common a b ≤ common u v) (L : ℕ) :
+  (∀ (a b : α), opposite a b → common a b < L) ↔ common u v + 1 ≤ L
+'Collatz.R37.memory' does not depend on any axioms
+Collatz.R37.cut (D l u b c : ℚ) (hb : 0 < b) (hc : 0 < c) : l ≤ D / b ∧ D / c ≤ u ↔ l * b ≤ D ∧ D ≤ u * c
+'Collatz.R37.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R37.equalZero (e f : ℤ) (h : e = f) (s : e + f = 0) : e = 0 ∧ f = 0
+'Collatz.R37.equalZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R37.conflict :
+  Collatz.R37.left.a 16 = 1 ∧
+    Collatz.R37.left.a 17 = 1 ∧
+      Collatz.R37.right.a 16 = 1 ∧
+        Collatz.R37.right.a 17 = 1 ∧
+          Collatz.R37.triple Collatz.R37.left = false ∧ Collatz.R37.triple Collatz.R37.right = false
+'Collatz.R37.conflict' depends on axioms: [propext]
+Collatz.R37.shiftStep (x y c d m D : ℕ) (h : D * y = 3 * x + 1) (s : D * d = 3 * c) :
+  D * (y + d * m) = 3 * (x + c * m) + 1
+'Collatz.R37.shiftStep' depends on axioms: [propext]
+Collatz.R37.jumpCut (s : Collatz.Schedule) (t : ℕ → ℕ) (large : ∀ (i : ℕ), i ≤ t i)
+  (jump : ∀ (i : ℕ), ∃ j, t i ≤ j ∧ j < t (i + 1) ∧ s.rep j < s.rep (j + 1)) :
+  ¬∃ n, Odd n ∧ ∀ (i : ℕ), Collatz.v (Collatz.U^[i] n) = s.a i
+'Collatz.R37.jumpCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R37.rejectH (d : Collatz.R37.Data) (hd : d = Collatz.R37.left ∨ d = Collatz.R37.right) (x y z : ℕ)
+  (hx : x ∈ d.grid 16) (hy : y ∈ d.grid 17) (hz : z ∈ d.grid 18) (e f : ℤ) (he : e = 2 * ↑y - 3 * ↑x - 1)
+  (hf : f = 2 * ↑z - 3 * ↑y - 1) (eq : e = f) (s : e + f = 0) : False
+'Collatz.R37.rejectH' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R37.memoryPair (L : ℕ) :
+  List.take L Collatz.R37.left.w.reverse = List.take L Collatz.R37.right.w.reverse ↔ L ≤ 8
+'Collatz.R37.memoryPair' depends on axioms: [propext, Quot.sound]
+Collatz.R37.runAdd (i j x : ℕ) : Collatz.R37.run (i + j) x = Collatz.R37.run j (Collatz.R37.run i x)
+'Collatz.R37.runAdd' depends on axioms: [propext]
+Collatz.R37.evenRun (a y : ℕ) : Collatz.R37.run a (2 ^ a * y) = y
+'Collatz.R37.evenRun' depends on axioms: [propext]
+Collatz.R37.bitBlock (x a y : ℕ) (o : Odd x) (h : 2 ^ (a + 1) * y = 3 * x + 1) : Collatz.R37.run (a + 1) x = y
+'Collatz.R37.bitBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R37.clock {w : Collatz.Word} (C : Collatz.Cycle w) (i : ℕ) : Collatz.R37.run (Collatz.S w.a i) (C.x 0) = C.x i
+'Collatz.R37.clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R37.table29 : ((List.range' 3 384).all fun n => (List.range' 46 5).all fun a => Collatz.R37.run a n != n) = true
+'Collatz.R37.table29' does not depend on any axioms
+Collatz.R37.bound29 (N A : ℕ) (hn : 3 ≤ N) (l : 3 ^ 29 < 2 ^ A) (u : N ^ 29 * 2 ^ A ≤ (3 * N + 1) ^ 29) :
+  N < 387 ∧ 46 ≤ A ∧ A ≤ 50
+'Collatz.R37.bound29' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R37.cycle29 {w : Collatz.Word} (C : Collatz.Cycle w) (len : w.k = 29) (lo : ∀ (i : ℕ), C.x 0 ≤ C.x i) : False
+'Collatz.R37.cycle29' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R37.readWide {w : Collatz.Word} (hw : ∀ i < 306, w.a i = Collatz.R37.wideDigit i) (p j : ℕ)
+  (bound : p + j ≤ 306) : Collatz.S (fun i => w.a (p + i)) j = Collatz.R37.wideBlock p j
+'Collatz.R37.readWide' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R37.ends25727 {w : Collatz.Word} (C : Collatz.Cycle w) (len : w.k = 306)
+  (hw : ∀ i < 306, w.a i = Collatz.R37.wideDigit i) (x0 : C.x 0 = 25727) : C.x 14 = 117359 ∧ C.x 292 = 11828202157
+'Collatz.R37.ends25727' depends on axioms: [propext, Quot.sound]
+Collatz.R37.cycle25727 {w : Collatz.Word} (C : Collatz.Cycle w) (len : w.k = 306)
+  (hw : ∀ i < 306, w.a i = Collatz.R37.wideDigit i) (hn : C.x 0 = 25727) (lo : ∀ (i : ℕ), 25727 ≤ C.x i) : False
+'Collatz.R37.cycle25727' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R37.single46 :
+  Collatz.R37.single.ok = true ∧ Collatz.R37.single.below = false ∧ Collatz.R37.single.above = false
+'Collatz.R37.single46' depends on axioms: [propext]
+Collatz.R37.notIndividual : ¬Collatz.R37.Individual
+'Collatz.R37.notIndividual' depends on axioms: [propext]
+Collatz.R37.mixedGap (a b c : ℤ) (ha : 0 ≤ a ∧ a ≤ 3) (hb : 0 ≤ b ∧ b ≤ 2) (hc : 0 ≤ c ∧ c ≤ 1) :
+  16 * c - 2 * b - 3 * a ≠ 2
+'Collatz.R37.mixedGap' depends on axioms: [propext, Quot.sound]
+Collatz.R37.mixed46 :
+  Collatz.R37.single.a 35 = 1 ∧
+    Collatz.R37.single.a 36 = 2 ∧
+      Collatz.R37.single.grid 35 = [1427, 1439, 1451, 1463] ∧
+        Collatz.R37.single.grid 36 = [2129, 2153, 2177] ∧
+          Collatz.R37.single.grid 37 = [1597, 1645] ∧
+            ((Collatz.R37.single.grid 35).any fun x =>
+                (Collatz.R37.single.grid 36).any fun y =>
+                  (Collatz.R37.single.grid 37).any fun z => 4 * z == 3 * x + y + 2) =
+              false
+'Collatz.R37.mixed46' depends on axioms: [propext]
+Collatz.R37.phase48 (a b c d f : ℤ) (ha : 0 ≤ a) (hb : 0 ≤ b ∧ b ≤ 5) (hd : 0 ≤ d ∧ d ≤ 6) (hf : f ≤ 5)
+  (e : 2 + 4 * b - 3 * a = 4 * d - 3 * c) (g : 2 * c - 3 * b = 1 + 4 * f - 3 * d) :
+  b - d = 1 ∧ a = 4 + 2 * f ∧ 48 ∣ -2 * (24 + 48 * b - 36 * a + (48 * c - 72 * b))
+'Collatz.R37.phase48' depends on axioms: [propext, Quot.sound]
+Collatz.R37.constantBlock (I : Finset ℕ) (e : ℕ → ℤ) (p : ℤ) (ne : I.Nonempty) (same : ∀ i ∈ I, e i = p)
+  (zero : ∑ i ∈ I, e i = 0) : p = 0
+'Collatz.R37.constantBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R37.H29.rows : ((List.range' 7 95 4).all fun n => Collatz.R37.H29.row n 46 && Collatz.R37.H29.row n 47) = true
+'Collatz.R37.H29.rows' depends on axioms: [propext]
+Collatz.R37.H29.allRows (n A : ℕ) (hn : 7 ≤ n) (phase : n % 4 = 3) (low : 3 ^ 29 < 2 ^ A)
+  (high : n ^ 29 * 2 ^ A ≤ (3 * n + 1) ^ 29) : Collatz.R37.H29.row n A = true
+'Collatz.R37.H29.allRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R37.H29.controls :
+  Collatz.R37.H29.dead 103 175 0 39 18 1 1 [175] 0 [] = false ∧
+    Collatz.R37.H29.dead 103 175 3893 32 22 1 1 [175] 0 [] = true
+'Collatz.R37.H29.controls' depends on axioms: [propext]
+Collatz.R37.jointPrice :
+  Collatz.R37.joint.ok = true ∧
+    Collatz.R37.joint.above = false ∧
+      Collatz.R37.joint.below = false ∧
+        Collatz.R37.joint.a 24 = 1 ∧
+          Collatz.R37.joint.a 25 = 1 ∧
+            Collatz.R37.joint.grid 24 = [1055, 1067, 1079] ∧
+              Collatz.R37.joint.grid 25 = [1583, 1595, 1607, 1619] ∧
+                Collatz.R37.joint.grid 26 = [2363, 2375, 2387, 2399, 2411, 2423, 2435] ∧
+                  Collatz.R37.fixedLower Collatz.R37.joint 24 1055
+'Collatz.R37.jointPrice' depends on axioms: [propext]
+Collatz.R37.jointCut (x y z : ℕ) (hx : x ∈ Collatz.R37.joint.grid 24) (hy : y ∈ Collatz.R37.joint.grid 25)
+  (hz : z ∈ Collatz.R37.joint.grid 26) (price : x ≠ 1055) (tie : 2 * ↑y - 3 * ↑x - 1 = 2 * ↑z - 3 * ↑y - 1)
+  (bal : 2 * ↑y - 3 * ↑x - 1 + (2 * ↑z - 3 * ↑y - 1) = 0) : False
+'Collatz.R37.jointCut' depends on axioms: [propext, Quot.sound]

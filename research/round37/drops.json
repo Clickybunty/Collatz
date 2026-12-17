@@ -1,0 +1,433 @@
+[
+ {
+  "price": [
+   319,
+   479
+  ],
+  "distinct": null,
+  "sum": [
+   319,
+   467
+  ],
+  "ties": null
+ },
+ {
+  "price": [
+   2129,
+   1597
+  ],
+  "distinct": null,
+  "sum": [
+   2129,
+   1645
+  ],
+  "ties": null
+ },
+ {
+  "price": [
+   319,
+   479
+  ],
+  "distinct": null,
+  "sum": [
+   319,
+   467
+  ],
+  "ties": null
+ },
+ {
+  "price": null,
+  "distinct": null,
+  "sum": [
+   1427,
+   2129,
+   1597
+  ],
+  "ties": null
+ },
+ {
+  "price": [
+   319,
+   479
+  ],
+  "distinct": null,
+  "sum": [
+   319,
+   467
+  ],
+  "ties": null
+ },
+ {
+  "price": [
+   6005,
+   563
+  ],
+  "distinct": null,
+  "sum": [
+   6005,
+   575
+  ],
+  "ties": null
+ },
+ {
+  "price": null,
+  "distinct": null,
+  "sum": [
+   6383,
+   9581,
+   3701
+  ],
+  "ties": null
+ },
+ {
+  "price": [
+   319,
+   479
+  ],
+  "distinct": null,
+  "sum": [
+   319,
+   467
+  ],
+  "ties": null
+ },
+ {
+  "price": null,
+  "distinct": null,
+  "sum": null,
+  "ties": [
+   887,
+   1331,
+   2003,
+   2999
+  ]
+ },
+ {
+  "price": null,
+  "distinct": null,
+  "sum": [
+   1121,
+   847,
+   1271,
+   1907
+  ],
+  "ties": [
+   1121,
+   847,
+   1271,
+   1895
+  ]
+ },
+ {
+  "price": null,
+  "distinct": null,
+  "sum": [
+   1121,
+   847,
+   1271,
+   1907
+  ],
+  "ties": [
+   1121,
+   847,
+   1271,
+   1895
+  ]
+ },
+ {
+  "price": null,
+  "distinct": null,
+  "sum": null,
+  "ties": [
+   755,
+   1127,
+   1679,
+   2537
+  ]
+ },
+ {
+  "price": null,
+  "distinct": null,
+  "sum": [
+   2131,
+   3233,
+   2443,
+   3701
+  ],
+  "ties": [
+   2179,
+   3257,
+   2395,
+   3701
+  ]
+ },
+ {
+  "price": null,
+  "distinct": null,
+  "sum": null,
+  "ties": [
+   707,
+   1055,
+   1595,
+   2387
+  ]
+ },
+ {
+  "price": null,
+  "distinct": null,
+  "sum": [
+   2135,
+   3257,
+   2431,
+   3701
+  ],
+  "ties": [
+   2171,
+   3281,
+   2395,
+   3701
+  ]
+ },
+ {
+  "price": [
+   319,
+   479
+  ],
+  "distinct": null,
+  "sum": [
+   319,
+   467
+  ],
+  "ties": null
+ },
+ {
+  "price": null,
+  "distinct": null,
+  "sum": [
+   2009,
+   1507,
+   2273,
+   1705
+  ],
+  "ties": [
+   2009,
+   1507,
+   2297,
+   1705
+  ]
+ },
+ {
+  "price": [
+   1991,
+   2987,
+   4481
+  ],
+  "distinct": null,
+  "sum": [
+   2003,
+   3023,
+   4553
+  ],
+  "ties": [
+   2003,
+   2999,
+   4505
+  ]
+ },
+ {
+  "price": [
+   319,
+   479
+  ],
+  "distinct": null,
+  "sum": [
+   319,
+   467
+  ],
+  "ties": null
+ },
+ {
+  "price": null,
+  "distinct": null,
+  "sum": null,
+  "ties": [
+   887,
+   1331,
+   2003,
+   2999
+  ]
+ },
+ {
+  "price": null,
+  "distinct": null,
+  "sum": null,
+  "ties": [
+   887,
+   1331,
+   2003,
+   2999
+  ]
+ },
+ {
+  "price": [
+   1055,
+   1583,
+   2375
+  ],
+  "distinct": null,
+  "sum": [
+   1079,
+   1607,
+   2399
+  ],
+  "ties": [
+   1079,
+   1607,
+   2423
+  ]
+ },
+ {
+  "price": null,
+  "distinct": null,
+  "sum": [
+   1823,
+   2753,
+   2071,
+   3125
+  ],
+  "ties": [
+   1847,
+   2777,
+   2071,
+   3125
+  ]
+ },
+ {
+  "price": [
+   319,
+   479
+  ],
+  "distinct": null,
+  "sum": [
+   319,
+   467
+  ],
+  "ties": null
+ },
+ {
+  "price": null,
+  "distinct": null,
+  "sum": [
+   4829,
+   1823,
+   2753
+  ],
+  "ties": null
+ },
+ {
+  "price": null,
+  "distinct": null,
+  "sum": [
+   1823,
+   2753,
+   2071,
+   3125
+  ],
+  "ties": [
+   1847,
+   2777,
+   2071,
+   3125
+  ]
+ },
+ {
+  "price": null,
+  "distinct": null,
+  "sum": [
+   1823,
+   2753,
+   2071,
+   3125
+  ],
+  "ties": [
+   1847,
+   2777,
+   2071,
+   3125
+  ]
+ },
+ {
+  "price": null,
+  "distinct": null,
+  "sum": [
+   1823,
+   2753,
+   2071,
+   3125
+  ],
+  "ties": [
+   1847,
+   2777,
+   2071,
+   3125
+  ]
+ },
+ {
+  "price": null,
+  "distinct": null,
+  "sum": [
+   2141,
+   803,
+   1211
+  ],
+  "ties": null
+ },
+ {
+  "price": null,
+  "distinct": null,
+  "sum": [
+   2141,
+   803,
+   1211
+  ],
+  "ties": null
+ },
+ {
+  "price": [
+   319,
+   479
+  ],
+  "distinct": null,
+  "sum": [
+   319,
+   467
+  ],
+  "ties": null
+ },
+ {
+  "price": null,
+  "distinct": null,
+  "sum": [
+   2141,
+   803,
+   1211
+  ],
+  "ties": null
+ },
+ {
+  "price": null,
+  "distinct": null,
+  "sum": [
+   2381,
+   887,
+   1331,
+   1997
+  ],
+  "ties": [
+   2381,
+   899,
+   1343,
+   1997
+  ]
+ }
+]

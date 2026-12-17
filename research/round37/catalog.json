@@ -1,0 +1,194 @@
+[
+ {
+  "id": "R37.01",
+  "primary": "E",
+  "claim": "Endklassenfassung M widerlegt",
+  "lean": [
+   "Collatz.R37.okLeft",
+   "Collatz.R37.okRight",
+   "Collatz.R37.sides",
+   "Collatz.R37.notM"
+  ]
+ },
+ {
+  "id": "R37.02",
+  "primary": "B",
+  "claim": "Maximale Übereinstimmung von Gegenpaaren und konkrete Paargrenze",
+  "lean": [
+   "Collatz.R37.memory",
+   "Collatz.R37.memoryPair"
+  ]
+ },
+ {
+  "id": "R37.03",
+  "primary": "C",
+  "claim": "Neun Stellen für die terminale Trennung bei 29",
+  "lean": []
+ },
+ {
+  "id": "R37.04",
+  "primary": "B",
+  "claim": "Positiver Rückwärtsschnitt",
+  "lean": [
+   "Collatz.R37.cut"
+  ]
+ },
+ {
+  "id": "R37.05",
+  "primary": "B",
+  "claim": "Gemeinsamer Fehler im Nullblock",
+  "lean": [
+   "Collatz.R37.equalZero",
+   "Collatz.R37.constantBlock"
+  ]
+ },
+ {
+  "id": "R37.06",
+  "primary": "B",
+  "claim": "Ausschluss der beiden 29er-Fenster",
+  "lean": [
+   "Collatz.R37.conflict",
+   "Collatz.R37.rejectH"
+  ]
+ },
+ {
+  "id": "R37.07",
+  "primary": "E",
+  "claim": "Einzelwortfassung und reine Vereinigung widerlegt",
+  "lean": [
+   "Collatz.R37.single46",
+   "Collatz.R37.notIndividual"
+  ]
+ },
+ {
+  "id": "R37.08",
+  "primary": "B",
+  "claim": "Gemischter 12-Block bei 31",
+  "lean": [
+   "Collatz.R37.mixedGap",
+   "Collatz.R37.mixed46"
+  ]
+ },
+ {
+  "id": "R37.09",
+  "primary": "B",
+  "claim": "Ein Fixierungspreis und zwei gebundene Einsen",
+  "lean": [
+   "Collatz.R37.jointPrice",
+   "Collatz.R37.jointCut"
+  ]
+ },
+ {
+  "id": "R37.10",
+  "primary": "C",
+  "claim": "Weglassproben der 33 Restabschnitte",
+  "lean": []
+ },
+ {
+  "id": "R37.11",
+  "primary": "D",
+  "claim": "Affine gemeinsame Hebung",
+  "lean": [
+   "Collatz.R37.shiftStep"
+  ]
+ },
+ {
+  "id": "R37.12",
+  "primary": "B",
+  "claim": "Parameterintervall mit CRT und Kollisionslöchern",
+  "lean": []
+ },
+ {
+  "id": "R37.13",
+  "primary": "B",
+  "claim": "Unendliche Präfixklassen mit Abstieg",
+  "lean": []
+ },
+ {
+  "id": "R37.14",
+  "primary": "B",
+  "claim": "Sprungzertifikat für natürliche Realisierbarkeit",
+  "lean": [
+   "Collatz.R37.jumpCut"
+  ]
+ },
+ {
+  "id": "R37.15",
+  "primary": "B",
+  "claim": "Untergrenze aus späteren langen Einsläufen",
+  "lean": []
+ },
+ {
+  "id": "R37.16",
+  "primary": "D",
+  "claim": "Paritätsuhr und Tiefensumme",
+  "lean": [
+   "Collatz.R37.runAdd",
+   "Collatz.R37.evenRun",
+   "Collatz.R37.bitBlock",
+   "Collatz.R37.clock"
+  ]
+ },
+ {
+  "id": "R37.17",
+  "primary": "B",
+  "claim": "Endliche direkte Zyklusprüfung Länge 29",
+  "lean": [
+   "Collatz.R37.table29",
+   "Collatz.R37.bound29",
+   "Collatz.R37.cycle29"
+  ]
+ },
+ {
+  "id": "R37.18",
+  "primary": "B",
+  "claim": "Separate H-Tabelle bei Länge 29",
+  "lean": [
+   "Collatz.R37.H29.rows",
+   "Collatz.R37.H29.allRows",
+   "Collatz.R37.H29.controls"
+  ]
+ },
+ {
+  "id": "R37.19",
+  "primary": "B",
+  "claim": "Nahtkonflikt ab konkretem Cycle",
+  "lean": [
+   "Collatz.R37.readWide",
+   "Collatz.R37.ends25727",
+   "Collatz.R37.cycle25727"
+  ]
+ },
+ {
+  "id": "R37.20",
+  "primary": "B",
+  "claim": "Zusätzliche Verdopplung im 1212-Gitter",
+  "lean": [
+   "Collatz.R37.phase48"
+  ]
+ },
+ {
+  "id": "R37.21",
+  "primary": "B",
+  "claim": "Nichtregularität der Sprache des reinen Minimumstests",
+  "lean": []
+ },
+ {
+  "id": "R37.22",
+  "primary": "B",
+  "claim": "Endliche Prüfung von H bis 50",
+  "lean": []
+ },
+ {
+  "id": "R37.23",
+  "primary": "A",
+  "claim": "Reservierung aller Werte eines belegten Abschnitts",
+  "lean": []
+ },
+ {
+  "id": "R37.24",
+  "primary": "E",
+  "claim": "Allgemeine Deckung über gemeinsame Reservierung offen",
+  "lean": []
+ }
+]

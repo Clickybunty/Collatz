@@ -1,5 +1,27 @@
 # Welche Zyklusbedingungen voneinander abhängen
 
+## Runde 37 · Erhaltene und verlorene Information
+
+~~~mermaid
+flowchart TD
+  C[Cycle in Minimumsrotation] --> V[V2 und exakte Enden]
+  C --> T[T-U-Uhr und Produktgrenzen]
+  T --> D[Direkte Tabelle 29]
+  V --> P[Wortintervalle und Restprodukte M2]
+  P --> F[Einzelpreise K6]
+  V --> Z[Gemeinsame Schnitte M3]
+  F --> J[Preis für 1055 und Zweierkonflikt]
+  Z --> J
+  P --> A[H-Prüfung bis 50]
+  Z --> A
+  J --> A
+  V --> W[Naht 25727 über widePhase und wideGap]
+  B[Binäre Klasse] --> L[Gemeinsame Hebung M4]
+  B --> S[Sprungzertifikat M5]
+~~~
+
+[M1](COLLATZ_RUNDE37_M1_GEDAECHTNIS.md) bewertet den Informationsverlust der Endhülle. Die beiden Widerlegungen von M sind keine Prämissen der H-Prüfung. Der direkte Cycle-Beweis bei 29 ist von der H-Tabellenrechnung unabhängig. Die [Nichtregularität](COLLATZ_RUNDE37_MUSTERUEBERDECKUNG.md) begrenzt nur verlustfreie endliche Automaten für den reinen Minimumstest.
+
 ## Runde 36 · Gemeinsame Randwerte und Produktbudget
 
 ```mermaid
