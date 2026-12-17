@@ -1,0 +1,179 @@
+{
+ "2": {},
+ "3": {
+  "anchors": 1
+ },
+ "4": {},
+ "5": {
+  "anchors": 10,
+  "nodes": 16
+ },
+ "6": {
+  "anchors": 1
+ },
+ "7": {},
+ "8": {
+  "anchors": 3,
+  "nodes": 7
+ },
+ "9": {
+  "anchors": 1
+ },
+ "10": {
+  "anchors": 10,
+  "nodes": 22
+ },
+ "11": {
+  "anchors": 2,
+  "nodes": 4
+ },
+ "12": {
+  "anchors": 1
+ },
+ "13": {
+  "anchors": 4,
+  "nodes": 7
+ },
+ "14": {
+  "anchors": 2,
+  "nodes": 4
+ },
+ "15": {
+  "anchors": 11,
+  "nodes": 222
+ },
+ "16": {
+  "anchors": 3,
+  "nodes": 7
+ },
+ "17": {
+  "anchors": 50,
+  "nodes": 114184,
+  "boxes": 7361,
+  "product": 1,
+  "sample": "(47, 27, [2, 2, 2, 4, 4, 2, 4, 2, 2, 2, 2, 2, 2, 2, 16, 8, 8])"
+ },
+ "18": {
+  "anchors": 6,
+  "nodes": 7
+ },
+ "19": {
+  "anchors": 2,
+  "nodes": 4
+ },
+ "20": {
+  "anchors": 12,
+  "nodes": 23701,
+  "boxes": 141
+ },
+ "21": {
+  "anchors": 5,
+  "nodes": 7
+ },
+ "22": {
+  "anchors": 15,
+  "nodes": 300001,
+  "boxes": 11795,
+  "capped": 1
+ },
+ "23": {
+  "anchors": 7,
+  "nodes": 9
+ },
+ "24": {
+  "anchors": 4,
+  "nodes": 7
+ },
+ "25": {
+  "anchors": 10,
+  "nodes": 300001,
+  "boxes": 13944,
+  "capped": 1
+ },
+ "26": {
+  "anchors": 5,
+  "nodes": 7
+ },
+ "27": {
+  "anchors": 10,
+  "nodes": 300001,
+  "boxes": 7857,
+  "capped": 1
+ },
+ "28": {
+  "anchors": 8,
+  "nodes": 13
+ },
+ "29": {
+  "anchors": 10,
+  "nodes": 300001,
+  "boxes": 29832,
+  "capped": 1
+ },
+ "30": {
+  "anchors": 10,
+  "nodes": 300001,
+  "boxes": 11867,
+  "capped": 1
+ },
+ "31": {
+  "anchors": 8,
+  "nodes": 11
+ },
+ "32": {
+  "anchors": 10,
+  "nodes": 300001,
+  "boxes": 11100,
+  "capped": 1
+ },
+ "33": {
+  "anchors": 9,
+  "nodes": 13
+ },
+ "34": {
+  "anchors": 10,
+  "nodes": 300001,
+  "boxes": 24908,
+  "product": 12,
+  "sample": "(31, 54, [2, 2, 2, 2, 4, 4, 2, 4, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 8192, 8, 2, 8, 2, 4])",
+  "capped": 1
+ },
+ "35": {
+  "anchors": 10,
+  "nodes": 300001,
+  "boxes": 12675,
+  "capped": 1
+ },
+ "36": {
+  "anchors": 8,
+  "nodes": 11
+ },
+ "37": {
+  "anchors": 10,
+  "nodes": 300001,
+  "boxes": 18003,
+  "capped": 1
+ },
+ "38": {
+  "anchors": 10,
+  "nodes": 16
+ },
+ "39": {
+  "anchors": 10,
+  "nodes": 300001,
+  "boxes": 22023,
+  "capped": 1
+ },
+ "40": {
+  "anchors": 10,
+  "nodes": 300001,
+  "boxes": 16474,
+  "capped": 1
+ },
+ "41": {
+  "anchors": 10,
+  "nodes": 300001,
+  "boxes": 28210,
+  "capped": 1
+ }
+}

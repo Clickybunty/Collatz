@@ -1,5 +1,9 @@
 # Collatz – Bedingungskatalog für zusätzliche positive Zyklen
 
+## Stand nach Runde 36
+
+Die [24 Ergänzungen](research/round36/catalog.json) enthalten 3 universell notwendige Bedingungen, 15 bedingte Aussagen, 2 Modellvergleiche, 2 Definitionen bzw. Identitäten und 2 offene oder widerlegte Aussagen. Zusammen mit 242 früheren Einträgen sind es 266 Datensätze, davon A 94, B 95, C 6, D 60 und E 11. Die 18 neuen benannten Lean-Sätze sind direkt zugeordnet. Die Einträge erfassen unterschiedliche Aussagefassungen. Ihre Anzahl misst keine logische Unabhängigkeit. [Formale Reichweite](COLLATZ_RUNDE36_LEAN_PRUEFUNG.md) und [wissenschaftliche Ergebnisse](COLLATZ_RUNDE36_ABSCHLUSS.md).
+
 ## Stand nach Runde 35
 
 [219 bisherige Einträge](COLLATZ_RUNDE34_BEDINGUNGSKATALOG.md) und [23 Ergänzungen mit Lean-Zuordnung](research/round35/catalog.json) ergeben 242 Datensätze. Nach Primärklasse sind das 91 universell notwendige Bedingungen (A), 80 bedingte Sätze und Verfahren (B), vier Modellvergleiche (C), 58 Definitionen, Identitäten und Äquivalenzen (D) sowie neun widerlegte oder offene Aussagen (E). Die neuen Einträge verteilen sich auf 5, 9, 2, 5 und 2. Die folgenden älteren Abschnitte behalten ihren historischen Umfang. [Audit](COLLATZ_RUNDE35_AUDIT.md).

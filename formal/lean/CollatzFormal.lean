@@ -1,3 +1,5 @@
+import CollatzFormal.Cover36
+import CollatzFormal.Phase
 import CollatzFormal.Capacity
 import CollatzFormal.Signs
 import CollatzFormal.Inner

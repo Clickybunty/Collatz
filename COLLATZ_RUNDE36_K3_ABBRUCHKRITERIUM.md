@@ -1,0 +1,14 @@
+# K3 · Wann ein diskreter Konflikt ausgeschlossen ist
+
+Betrachte r exakte Kanten links und s rechts derselben Stelle j. Alle Höhen sind Intervalle, alle Tiefen positiv, die eingehende Tiefe am Anfang und die ausgehende am Ende sind bekannt. Nur die beiden gerichteten einfachen Klassen aus [K1](COLLATZ_RUNDE36_K1_PHASE.md) werden verwendet. Keine feste Fremdposition schränkt zunächst den Abschnitt ein.
+
+Rückwärts sei der nächste Wert in einer Klasse modulo $2^t$. Dann ist der aktuelle Wert durch $3x+1\equiv 2^a y\bmod 2^{a+t}$ in genau einer Klasse bestimmt. Beginnt man nach der letzten bekannten Ausgangstiefe mit einem ungeraden Wert, liefert das für ein Stück $[u,v]$ die Startweite $3\cdot2^{1+\sum_{i=u}^v a_i}$. Der Dreierfaktor kommt allein vom Eingang. Spätere Dreierklassen folgen aus den Gleichungen. Alle Werte sind positiv affine Funktionen desselben Parameters, daher schneiden die Höhen diesen auf ein Intervall. Leere Listen und Einzelpunkte gesondert behandeln.
+
+Mit $M=3\cdot2^{a_j+1}$ hat die linke Endprojektion nach Multiplikation mit $3^r/2^{\sum_{i=j-r}^{j-1}a_i}$ die Weite $M3^r$, die rechte Startprojektion die Weite $M2^{\sum_{i=j+1}^{j+s}a_i}$. In der gemeinsamen M-Koordinate sind die Restweiten teilerfremd. Allgemein muss bei $x\equiv a\bmod m$, $x\equiv b\bmod n$ zunächst $g=\gcd(m,n)$ die Differenz teilen. Dann liefert Inversion von $m/g$ modulo $n/g$ eine gemeinsame Phase z modulo $D=mn/g$. Im Hüllenschnitt $[L,U]$ ist die Trefferzahl
+$$\max(0,\lfloor(U-z)/D\rfloor-\lceil(L-z)/D\rceil+1).$$
+
+Jede der $r+s+1$ Positionen ist affin vom gemeinsamen y abhängig. Zwei Steigungen können wegen $3^d\ne 2^A$ bei positivem Abstand d nicht gleich sein. Jedes Positionspaar streicht daher höchstens einen y-Wert. Bei mehr als $\binom{r+s+1}2$ Treffern existiert ein injektiver gemeinsamer exakter Weg. Bei f verbotenen festen Werten addiere $f(r+s+1)$. Die Naht zählt einmal. Sind Positionen schon durch disjunkte Höhen getrennt, entfallen ihre Paare. Die [Lean-Aussage crtStop](formal/lean/CollatzFormal/Phase.lean) prüft das allgemeine endliche Zählargument, die Progressionsherleitung oben ist mathematisch.
+
+Da exakte Wege auch gebundene Nullsummenwege sind, ist die Suche nach disjunkten Z dann erfolglos. Für durchlöcherte Listen oder zusätzliche nichtlokale Bindungen darf der Schluss ohne neue Lochschranke nicht angewandt werden. Umgekehrt bedeutet zu geringe Trefferzahl keine Trennung. Bei gleicher gefüllter Progression genügt Hüllenüberlappung. Verschiedene Schritte wie bei $\{0,3\}$ und $\{1,5\}$ erlauben dagegen Überlappung ohne gemeinsamen Wert.
+
+[Implementierung](naht_runde36.py) bestimmt die beiden rohen exakten Progressionen durch Fortsetzung der Einzelstarts und prüft vor der Z-Suche den CRT-Schnitt. Im 1+1-Bestand wurden 215 Fälle schon durch die Zählschranke erledigt. Die rechnerische Kostenersparnis gegenüber dem direkten Acht-Schritt-Test ist damit nicht belegt.

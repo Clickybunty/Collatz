@@ -1,0 +1,13 @@
+# Die Eins in der Phasenrechnung
+
+Der Zusammenhang mit der Referenz $4x$ lässt sich direkt in die Fehlerzeile schreiben. Für festen ungeraden Zuschlag c und $\epsilon=2^ay-3x-c$ gilt
+$$x-c=(4-2^a)y+4(x-y)+\epsilon.$$
+Bei Summation über einen Abschnitt bleiben Anfang und Ende als Randterm. Die lokale Positivität von $x-1$ fixiert keine Restphase von sich aus. Entscheidend ist, welche Gitter die exakte Eins erzeugt und welche Fehler nach gemeinsamer Elimination möglich bleiben.
+
+**Zuschlag.** Die gerichteten Bedingungen sind $3x+c\equiv2^a\bmod2^{a+1}$ und $2^ay\equiv c\bmod3$. Bei Gitterursprüngen l trägt der Zuschlag zum konstanten Term $2^al_{i+1}-3l_i-c$ bei. In Differenzen gleicher Fehler fällt das explizite c weg. In der Nullsumme über r Kanten bleibt $-rc$. Zusätzlich hängen die Gitterursprünge selbst von c ab. Bloßes Ersetzen der Konstanten in alten Listen wäre unzulässig.
+
+**Primfaktoren.** Die Invertierbarkeit von 3 modulo Zweierpotenzen bestimmt die Vorwärtsphase. Die Invertierbarkeit von 2 modulo Dreierpotenzen bestimmt die Rückwärtsphase. Die Weiten bleiben für feste Tiefen bei einfachem Klassenmodell gleich. Ist $3\mid c$, können Nachfolger durch drei teilbar sein. Dann ist eine getrennte Dreierfreiheitsforderung aus dem klassischen System unzulässig. Die Faktoren 7 in der Nahtphase 84 und 17 in 3400 illustrieren, dass Kombinationen der Zeilen weitere Primfaktoren erzeugen können.
+
+**Skalierung.** Für ungerades $m>0$ skaliert $(x,y,c)\mapsto(mx,my,mc)$ auch $\epsilon$ mit m, bei unveränderter exakter Tiefe. Unter $c=N$ schließt N unmittelbar mit Tiefe zwei und hat Fehlbetrag $x-c=0$ am Start. Die universelle Behauptung, alle Restphasen verschwänden bei diesem Zuschlag, wäre falsch. Bei $x=3N$ bleibt $x-c=2N$ positiv, und $3x+c=10N$ hat Tiefe eins. Die skalierten Bilder bilden im Allgemeinen nur Untergitter. Die Zerlegung in primitive Zähler und gemeinsamen Nenner muss bei Rückübertragung berücksichtigt werden. Die Schleife 19,31,49 bei c=5 und ihre rationale Version zeigen, weshalb das Vorzeichen allein nicht genügt.
+
+**Gemeinsame Größe.** Für eine Listenwahl sind die beiden Abweichungen $\sum d_i$ und $\prod r(x_i)/\rho$ gekoppelt. Die Charaktere $B^{p\sum d_i}(\prod r/\rho)^q$ müssen eins sein, lokale Teilmomente zusätzlich ihre jeweiligen Nullphasen treffen. [K6](COLLATZ_RUNDE36_K6_GLOBALE_KAPAZITAET.md) zeigt eine gemischte Trennung, [K4](COLLATZ_RUNDE36_K4_RANDKONFLIKTE.md) eine fehlende gemeinsame Phase. Die gemeinsame Information ist die Belegung der Variablen. Ein einziges global streng gerichtetes Potential wurde nicht gefunden. Das Einsetzen aller exakten Fehlergleichungen oder der vollständigen normierten Offsetgleichung wäre zirkulär als vermeintlich unabhängige Nichtnullannahme.

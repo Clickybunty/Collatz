@@ -1,5 +1,31 @@
 # Welche Zyklusbedingungen voneinander abhängen
 
+## Runde 36 · Gemeinsame Randwerte und Produktbudget
+
+```mermaid
+flowchart TD
+  C[Cycle in Minimumsrotation] --> X[V2 und gerichtete Klassen]
+  C --> M[Masse und Produkt]
+  X --> G[Gebundene Gitterzeilen]
+  G --> P[K1 und K2 Phasen]
+  X --> T[K3 CRT und Kollisionen]
+  P --> Z[K4 Randprojektionen]
+  T --> Z
+  Z --> R[K5 Relationen mit Gedächtnis]
+  X --> Y[K6 injektive Preisprüfung]
+  M --> Y
+  R --> D[Einzelkantengraph mit Produktgrenzen]
+  Y --> D
+  D --> F[Endliche Prüfung bis 41]
+  Z --> S[K7 verschobene Vergleichsfamilien]
+  S --> A[Zusätzlicher Produktausschluss]
+  Y --> A
+  H[Hypothese H offen] --> U[Abstrakte Deckung Cover]
+  U --> E[Bedingter Zyklusausschluss]
+```
+
+Der endliche Pfad führt nicht zur allgemeinen Deckung. Die tatsächliche Belegung erfüllt laut cycleBudget die von Cover geschützten Bedingungen. Die Übertragung der konkreten Preisregel auf diese Abstraktion ist mathematisch beschrieben. [Direkte Referenzen](formal/lean/GRAPH36.tsv) und [transitive Abhängigkeiten](research/round36/dependencies.json) ergänzen den sachlichen Graphen. [Lean-Prüfung](COLLATZ_RUNDE36_LEAN_PRUEFUNG.md).
+
 ## Runde 35 · Sachliche Abhängigkeiten
 
 ```mermaid

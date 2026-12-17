@@ -1,0 +1,199 @@
+{
+ "2": {},
+ "3": {},
+ "4": {},
+ "5": {
+  "prefix": 5,
+  "states": 15
+ },
+ "6": {},
+ "7": {},
+ "8": {
+  "prefix": 2,
+  "states": 5
+ },
+ "9": {},
+ "10": {
+  "prefix": 5,
+  "states": 16
+ },
+ "11": {
+  "prefix": 1,
+  "states": 3
+ },
+ "12": {},
+ "13": {
+  "prefix": 2,
+  "states": 5
+ },
+ "14": {
+  "prefix": 1,
+  "states": 3
+ },
+ "15": {
+  "prefix": 5,
+  "states": 25
+ },
+ "16": {
+  "prefix": 2,
+  "states": 3
+ },
+ "17": {
+  "prefix": 19,
+  "states": 136,
+  "path": 1
+ },
+ "18": {
+  "prefix": 2,
+  "states": 3
+ },
+ "19": {
+  "prefix": 1,
+  "states": 2
+ },
+ "20": {
+  "prefix": 5,
+  "states": 141
+ },
+ "21": {
+  "prefix": 2,
+  "states": 3
+ },
+ "22": {
+  "prefix": 11,
+  "states": 540,
+  "path": 2
+ },
+ "23": {
+  "prefix": 2,
+  "states": 3
+ },
+ "24": {
+  "prefix": 1,
+  "states": 1
+ },
+ "25": {
+  "prefix": 3,
+  "states": 511
+ },
+ "26": {
+  "prefix": 1,
+  "states": 1
+ },
+ "27": {
+  "prefix": 5,
+  "states": 1519,
+  "path": 2
+ },
+ "28": {
+  "prefix": 2,
+  "states": 2
+ },
+ "29": {
+  "prefix": 33,
+  "states": 7624,
+  "path": 9,
+  "open": 1,
+  "example": [
+   103,
+   46
+  ],
+  "survivors": [
+   [
+    103,
+    46
+   ]
+  ],
+  "suffixes": 2,
+  "v2": [
+   [
+    103,
+    46,
+    36,
+    3893,
+    5
+   ]
+  ],
+  "split": 4
+ },
+ "30": {
+  "prefix": 3,
+  "states": 1268
+ },
+ "31": {
+  "prefix": 2,
+  "states": 2
+ },
+ "32": {
+  "prefix": 2,
+  "states": 3324,
+  "path": 2
+ },
+ "33": {},
+ "34": {
+  "prefix": 8,
+  "states": 7554,
+  "path": 5,
+  "open": 2,
+  "example": [
+   31,
+   54
+  ],
+  "survivors": [
+   [
+    31,
+    54
+   ],
+   [
+    47,
+    54
+   ]
+  ],
+  "suffixes": 4
+ },
+ "35": {
+  "prefix": 1,
+  "states": 2450
+ },
+ "36": {},
+ "37": {
+  "prefix": 2,
+  "states": 6138,
+  "path": 1
+ },
+ "38": {},
+ "39": {
+  "prefix": 6,
+  "states": 11352,
+  "path": 4
+ },
+ "40": {
+  "prefix": 1,
+  "states": 4177
+ },
+ "41": {
+  "prefix": 58,
+  "states": 57393,
+  "path": 10,
+  "open": 3,
+  "example": [
+   167,
+   65
+  ],
+  "survivors": [
+   [
+    167,
+    65
+   ],
+   [
+    223,
+    65
+   ],
+   [
+    251,
+    65
+   ]
+  ],
+  "suffixes": 41
+ }
+}

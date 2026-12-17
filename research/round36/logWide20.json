@@ -1,0 +1,16 @@
+{
+ "t": 49999,
+ "pool": 156,
+ "counts": {
+  "boxes": 11028,
+  "overlap": 663,
+  "examined": 1,
+  "pattern": 1,
+  "small": 1,
+  "raw": 1,
+  "P": 1,
+  "disjoint": 1,
+  "Z": 1,
+  "strong": 1
+ }
+}

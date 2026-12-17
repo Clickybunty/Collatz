@@ -1,0 +1,59 @@
+﻿Collatz.R36.widePhase (a b c d f g h i j : ℤ) (l : -12 * a + 8 * b + 12 * c - 8 * d = -8)
+  (m : -3 * b + 8 * c + 3 * d - 2 * f = -4) (n : -12 * a + 5 * b - 4 * c + 5 * d + 2 * f = 2)
+  (o : -3 * f + 16 * g + 3 * i - 2 * j = -7) (p : -24 * g + 152 * h - 16 * i = 0)
+  (q : -3 * f - 8 * g + 104 * h + 13 * i + 2 * j = -21) :
+  (b - 80 * f - 631) % 228 = 0 ∧ (f - 1104 * j + 11998) % 3400 = 0
+'Collatz.R36.widePhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R36.wideGap (b f j : ℤ) (hb : 0 ≤ b ∧ b ≤ 209) (hf : 0 ≤ f ∧ f ≤ 176) (hj : 0 ≤ j ∧ j ≤ 13)
+  (phase : (b - 80 * f - 631) % 228 = 0 ∧ (f - 1104 * j + 11998) % 3400 = 0) : False
+'Collatz.R36.wideGap' depends on axioms: [propext, Quot.sound]
+Collatz.R36.generalPhase (a b c d f E G H J t : ℤ) (l : E + 4 * b - 3 * a = J + 4 * f - 3 * d)
+  (r : G + 8 * c - 6 * b = H + 4 * d - 6 * c) (s : t = -(E + 4 * b - 3 * a + (G + 8 * c - 6 * b))) :
+  (4 * t - 10 * (c - b) - (-4 * (E + G) + 12 * (J - E) + 3 * (G - H))) % 48 = 0
+'Collatz.R36.generalPhase' depends on axioms: [propext, Quot.sound]
+Collatz.R36.phase (a b c d f t : ℤ) (l : -1 + 4 * b - 3 * a = -1 + 4 * f - 3 * d)
+  (r : 2 + 8 * c - 6 * b = 2 + 4 * d - 6 * c) (s : t = -(-1 + 4 * b - 3 * a + (2 + 8 * c - 6 * b))) :
+  (c - b - 10 * (t + 1)) % 24 = 0
+'Collatz.R36.phase' depends on axioms: [propext, Quot.sound]
+Collatz.R36.phaseGap (a b c d f : ℤ) (span : -7 ≤ c - b ∧ c - b ≤ 5) (l : -1 + 4 * b - 3 * a = -1 + 4 * f - 3 * d)
+  (r : 2 + 8 * c - 6 * b = 2 + 4 * d - 6 * c) (s : -1 + 4 * b - 3 * a + (2 + 8 * c - 6 * b) = 0) : False
+'Collatz.R36.phaseGap' depends on axioms: [propext, Quot.sound]
+Collatz.R36.modularCut {ι : Type} (I : Finset ι) (p lhs rhs : ι → ℤ) (m v z : ℤ) (eq : ∀ i ∈ I, lhs i = rhs i)
+  (elim : m ∣ v - ∑ i ∈ I, p i * lhs i) (target : z = ∑ i ∈ I, p i * rhs i) : m ∣ v - z
+'Collatz.R36.modularCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R36.crtStop {ι : Type} (T : Finset ℤ) (B : Finset ι) (bad : ι → ℤ → Prop)
+  (few : ∀ i ∈ B, ∀ x ∈ T, ∀ y ∈ T, bad i x → bad i y → x = y) (many : B.card < T.card) : ∃ t ∈ T, ∀ i ∈ B, ¬bad i t
+'Collatz.R36.crtStop' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R36.productDual {ι σ : Type} [DecidableEq σ] (I : Finset ι) (V : Finset σ) (f : ι → σ) (u : ι → ℚ) (v : σ → ℚ)
+  (cost : ι → σ → ℚ) (inj : Set.InjOn f ↑I) (mem : ∀ i ∈ I, f i ∈ V) (pos : ∀ s ∈ V, 1 ≤ v s) (hu : ∀ i ∈ I, 0 ≤ u i)
+  (hc : ∀ i ∈ I, 0 ≤ cost i (f i)) (edge : ∀ i ∈ I, cost i (f i) ≤ u i * v (f i)) :
+  ∏ i ∈ I, cost i (f i) ≤ (∏ i ∈ I, u i) * ∏ s ∈ V, v s
+'Collatz.R36.productDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R36.seam {α : Type} (A B : Set α) (gap : Disjoint A B) (y : α) (l : y ∈ A) (r : y ∈ B) : False
+'Collatz.R36.seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R36.shift (x y v w D t : ℤ) (hom : D * w = 3 * v) : D * (y + t * w) - 3 * (x + t * v) - 1 = D * y - 3 * x - 1
+'Collatz.R36.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R36.readBlock {w : Collatz.Word} (hw : ∀ i < 306, w.a i = Collatz.R36.digit i) (p j : ℕ) (bound : p + j ≤ 306) :
+  Collatz.S (fun i => w.a (p + i)) j = Collatz.R36.block p j
+'Collatz.R36.readBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R36.ends66943 {w : Collatz.Word} (C : Collatz.Cycle w) (len : w.k = 306)
+  (hw : ∀ i < 306, w.a i = Collatz.R36.digit i) (hn : C.x 0 = 66943) : C.x 14 = 1221439 ∧ C.x 292 = 61555103917
+'Collatz.R36.ends66943' depends on axioms: [propext, Quot.sound]
+Collatz.R36.cycle66943 {w : Collatz.Word} (C : Collatz.Cycle w) (len : w.k = 306)
+  (hw : ∀ i < 306, w.a i = Collatz.R36.digit i) (hn : C.x 0 = 66943) (lo : ∀ (i : ℕ), 66943 ≤ C.x i) : False
+'Collatz.R36.cycle66943' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R36.modCycle {w : Collatz.Word} (C : Collatz.Cycle w) (i : ℕ) : C.x i = C.x (i % w.k)
+'Collatz.R36.modCycle' depends on axioms: [propext]
+Collatz.R36.cycleBudget {w : Collatz.Word} (C : Collatz.Cycle w) (lo : ∀ (i : ℕ), C.x 0 ≤ C.x i) :
+  Collatz.R36.budget w (C.x 0) C.x
+'Collatz.R36.cycleBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R36.coverExcludes (H : Collatz.R36.Cover) {w : Collatz.Word} (C : Collatz.Cycle w) : False
+'Collatz.R36.coverExcludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R36.seam14 (a b c d f g h i j : ℤ) (l : -3 * a + 4 * b + 3 * d - 2 * f = -2) (m : -6 * b + 14 * c - 4 * d = 4)
+  (n : -3 * a - 2 * b + 2 * c + d + 2 * f = 0) (o : -3 * f + 4 * g + 3 * i - 2 * j = 1)
+  (p : -6 * g + 14 * h - 4 * i = 0) (q : -3 * f - 2 * g + 2 * h + i + 2 * j = -1)
+  (span : -22 ≤ 2 * b - d ∧ 2 * b - d ≤ 40) : False
+'Collatz.R36.seam14' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.R36.chainCut {α : Type} (R S T : α → α → Prop) (bad : ∀ (b c : α), S b c → (∃ a, R a b) → ¬∃ d, T c d) :
+  ¬∃ a b c d, R a b ∧ S b c ∧ T c d
+'Collatz.R36.chainCut' does not depend on any axioms

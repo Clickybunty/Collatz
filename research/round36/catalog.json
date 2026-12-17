@@ -1,0 +1,178 @@
+[
+ {
+  "id": "R36.01",
+  "primary": "B",
+  "claim": "Phasenkongruenz für gemeinsame 1221-Fehler",
+  "lean": [
+   "Collatz.R36.generalPhase",
+   "Collatz.R36.phase"
+  ]
+ },
+ {
+  "id": "R36.02",
+  "primary": "B",
+  "claim": "Ausschluss durch die begrenzte Indexdifferenz",
+  "lean": [
+   "Collatz.R36.phaseGap"
+  ]
+ },
+ {
+  "id": "R36.03",
+  "primary": "B",
+  "claim": "Übertragung des 306er-Wortes auf Cycle",
+  "lean": [
+   "Collatz.R36.readBlock",
+   "Collatz.R36.ends66943",
+   "Collatz.R36.cycle66943"
+  ]
+ },
+ {
+  "id": "R36.04",
+  "primary": "B",
+  "claim": "Modulare Zeilenkombination",
+  "lean": [
+   "Collatz.R36.modularCut"
+  ]
+ },
+ {
+  "id": "R36.05",
+  "primary": "B",
+  "claim": "Unimodulare Kernberechnung mit minimalen Koordinatenboxen",
+  "lean": []
+ },
+ {
+  "id": "R36.06",
+  "primary": "B",
+  "claim": "Abbruch bei mehr CRT-Treffern als Kollisionen",
+  "lean": [
+   "Collatz.R36.crtStop"
+  ]
+ },
+ {
+  "id": "R36.07",
+  "primary": "B",
+  "claim": "Unvereinbare Randmengen",
+  "lean": [
+   "Collatz.R36.seam"
+  ]
+ },
+ {
+  "id": "R36.08",
+  "primary": "B",
+  "claim": "Zwei Indexgrenzen für den 4+4-Konflikt",
+  "lean": [
+   "Collatz.R36.seam14"
+  ]
+ },
+ {
+  "id": "R36.09",
+  "primary": "B",
+  "claim": "Drei Gittergrenzen für den starken Nahtkonflikt 25727",
+  "lean": [
+   "Collatz.R36.widePhase",
+   "Collatz.R36.wideGap"
+  ]
+ },
+ {
+  "id": "R36.10",
+  "primary": "B",
+  "claim": "Dynamische Produktprüfung für die endlichen H-Längen 2 bis 41",
+  "lean": []
+ },
+ {
+  "id": "R36.11",
+  "primary": "C",
+  "claim": "Überlappende Z-Hüllen bei gemeinsamem positivem Weg",
+  "lean": []
+ },
+ {
+  "id": "R36.12",
+  "primary": "B",
+  "claim": "Drei Relationen ohne Verkettung",
+  "lean": [
+   "Collatz.R36.chainCut"
+  ]
+ },
+ {
+  "id": "R36.13",
+  "primary": "C",
+  "claim": "Gemischte Produktpreise im eingeschränkten Listenmodell",
+  "lean": []
+ },
+ {
+  "id": "R36.14",
+  "primary": "B",
+  "claim": "Multiplikative Preisprüfung",
+  "lean": [
+   "Collatz.R36.productDual"
+  ]
+ },
+ {
+  "id": "R36.15",
+  "primary": "A",
+  "claim": "Bedingte Wertreservierung bei gesättigter Positionsmenge im Zyklus",
+  "lean": []
+ },
+ {
+  "id": "R36.16",
+  "primary": "A",
+  "claim": "Produktschranken aus beiden Stellengitterextremen",
+  "lean": []
+ },
+ {
+  "id": "R36.17",
+  "primary": "B",
+  "claim": "Gemeinsame Translation zweier Fenster",
+  "lean": [
+   "Collatz.R36.shift"
+  ]
+ },
+ {
+  "id": "R36.18",
+  "primary": "B",
+  "claim": "Übertragung der Naht 14 auf unbeschränkte Randlängen",
+  "lean": []
+ },
+ {
+  "id": "R36.19",
+  "primary": "D",
+  "claim": "Reduktion der Zustandsindizes modulo Periodenlänge",
+  "lean": [
+   "Collatz.R36.modCycle"
+  ]
+ },
+ {
+  "id": "R36.20",
+  "primary": "A",
+  "claim": "Gemeinsames notwendiges Massen- und Produktbudget",
+  "lean": [
+   "Collatz.R36.cycleBudget"
+  ]
+ },
+ {
+  "id": "R36.21",
+  "primary": "B",
+  "claim": "Hinreichende abstrakte Deckungsbedingung",
+  "lean": [
+   "Collatz.R36.coverExcludes"
+  ]
+ },
+ {
+  "id": "R36.22",
+  "primary": "E",
+  "claim": "Überdeckungshypothese H offen",
+  "lean": []
+ },
+ {
+  "id": "R36.23",
+  "primary": "E",
+  "claim": "Paarweise Verträglichkeit genügt nicht für die Gesamtkette",
+  "lean": []
+ },
+ {
+  "id": "R36.24",
+  "primary": "D",
+  "claim": "Homogene Skalierung der Modellfehler mit dem Zuschlag",
+  "lean": []
+ }
+]

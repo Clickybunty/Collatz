@@ -1,0 +1,15 @@
+{
+ "t": 1804,
+ "pool": 156,
+ "counts": {
+  "examined": 557,
+  "pattern": 557,
+  "small": 542,
+  "raw": 33,
+  "P": 32,
+  "disjoint": 2,
+  "Z": 2,
+  "exact": 1,
+  "positive": 1
+ }
+}
