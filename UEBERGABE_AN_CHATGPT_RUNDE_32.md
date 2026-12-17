@@ -47,3 +47,9 @@ Zuerst Wörter mit drei oder mehr Tiefen, mehreren Komponenten und einer gezielt
 ## Prüfstand
 
 38 neue Lean-Theoreme, insgesamt 432 eigene benannte Theoreme. Vollständiger Build und transitive Axiomkontrolle erfolgreich. Siehe [Lean-Protokoll](COLLATZ_RUNDE32_LEAN_PRUEFUNG.md), [Graph](COLLATZ_RUNDE32_ABHAENGIGKEITSGRAPH.md) und [Rückkopplungen](COLLATZ_RUNDE32_RUECKKOPPLUNGEN.md). Die Einzeltheoreme sind von der vollständigen Übersetzung der festen Wörter zu unterscheiden. Die formale Tao-Arbeit wurde quellenkritisch geprüft, aber nicht vollständig neu gebaut.
+
+## Git-Verifikation
+
+Der [Forschungscommit a565cf76440edbf3677f2078e30e48ede69beb92](https://github.com/Clickybunty/Collatz/commit/a565cf76440edbf3677f2078e30e48ede69beb92) auf `main` umfasst 33 Dateien. Der Push nach `origin/main` war erfolgreich. `git rev-parse HEAD` und `git ls-remote origin refs/heads/main` ergaben unmittelbar danach denselben vollständigen Hash. Keine Commit- oder Pushfehler. Hinweise zur Windows-Zeilenumwandlung waren unkritisch. Drei vorgefundene unversionierte Forschungsdateien blieben unangetastet.
+
+Dieser nachträgliche Prüfvermerk steht in einem eigenen Folgecommit. Dessen Hash lässt sich mit `git log -1 --format=%H -- UEBERGABE_AN_CHATGPT_RUNDE_32.md` am Abschlussstand ermitteln.
