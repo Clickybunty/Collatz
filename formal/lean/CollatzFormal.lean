@@ -1,3 +1,4 @@
+import CollatzFormal.Bridge39
 import CollatzFormal.HTable37
 import CollatzFormal.Memory37
 import CollatzFormal.Wide37
