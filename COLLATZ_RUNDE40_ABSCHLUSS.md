@@ -19,3 +19,7 @@ Projektleitung Stevan Menicanin · 18. Dezember 2026
 [Interaktive Darstellung](research/round40/index.html) · [Vergleich](research/round40/vergleich.html) · [Lean und Reproduktion](COLLATZ_RUNDE40_LEAN_PRUEFUNG.md) · [Graph](COLLATZ_RUNDE40_ABHAENGIGKEITSGRAPH.md) · [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_40.md)
 
 673 eigene benannte Lean-Sätze, darunter 28 integrierte aus Runde 38 und 16 neue. 332 Katalogdatensätze. Die Angaben kennzeichnen den Projektbestand. Eine externe Erstentdeckung oder ein allgemeiner Beweis wird nicht beansprucht.
+
+## Verifizierter Forschungsstand
+
+Der Push des [Forschungscommits 90e743239be2d4e4134ffd9a1cfb9e7227aa9036](https://github.com/Clickybunty/Collatz/commit/90e743239be2d4e4134ffd9a1cfb9e7227aa9036) auf main war erfolgreich. Unmittelbar danach ergaben git rev-parse HEAD und git ls-remote origin refs/heads/main denselben vollständigen Hash. Lake meldete 8215 erfolgreiche Jobs einschließlich Cache. Der transitive Audit ergab ausschließlich propext, Classical.choice und Quot.sound. Dieser Nachtrag folgt dem geprüften Forschungscommit separat. Die bereits vorgefundene Löschung der historischen Graphdatei und die übrigen unversionierten Dateien außerhalb des Auftrags blieben unangetastet.
