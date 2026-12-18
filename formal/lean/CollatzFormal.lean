@@ -1,3 +1,8 @@
+import CollatzFormal.Pair38
+import CollatzFormal.Reserve38
+import CollatzFormal.Semantic38
+import CollatzFormal.Phase40
+import CollatzFormal.Drop40
 import CollatzFormal.Bridge39
 import CollatzFormal.Conflict39
 import CollatzFormal.Tables39

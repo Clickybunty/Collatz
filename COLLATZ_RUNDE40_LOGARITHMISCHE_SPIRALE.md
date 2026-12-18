@@ -1,0 +1,13 @@
+# P5 · Winkel, Radius und diskrete Zeit
+
+**A/G.** Für $u=\log_2(x/N)$ ist die Phase $u\bmod1$. Eine Halbierung addiert −1, der Rohschritt addiert $2-t(x)$ mit $t=\log_2(4x/(3x+1))$. Der Block addiert $2-a-t(x)$. Das Vorzeichen der Phasenänderung modulo eins hat erst mit der Wahl des orientierten Verlusts einen Sinn. Der abgehobene Verlust
+$$T_j=-\sum_{i<j}\log_2(1-3D_3(x_i)/4)=2j-A_j-\log_2(x_j/N)$$
+ist [formal teleskopiert](formal/lean/CollatzFormal/Phase40.lean). Die obere Grenze pro Schritt ist $360\log_2(4/3)\approx149{,}4135°$. Die nächste Phase ist durch den aktuellen Zustand bestimmt, die nächste Höhe und damit der nächste Verlust durch die tatsächliche Tiefe. Auf allen positiven reellen Höhen allein genügt die Kreisprojektion nicht, da x und 2x verschiedene Plus-eins-Anteile haben. Auf ungeraden positiven ganzen Zahlen ist die Projektion injektiv.
+
+**B.** Auf $x_i\ge N>1$ ist der Kreisbogenabstand aufeinanderfolgender ungerader Punkte genau $t(x_i)\in[t(N),\log_2(4/3))\subset(0,1/2)$. Für verschiedene Höhen bis M unterscheidet sich der Verlust um mindestens $2/[M(3M+1)\ln2]$, denn $t'=1/[x(3x+1)\ln2]$. Für jede Höhe x in einem Gitterintervall ergibt seine monotone Abbildung eine endliche Liste zulässiger Winkel. Bei gegebener Phase des Vorgängers muss die Höhe zudem dessen exaktes U-Bild sein. Der vollständige Test für ein Wort ist [P4](COLLATZ_RUNDE40_MULTIPLIKATIVE_ASYMMETRIE.md).
+
+## Abbildungen
+
+[Sieben berechnete Vergleiche](research/round40/vergleich.html) · [Interaktive Untersuchung](research/round40/index.html). Die logarithmische Spirale ist $z(u)=2^{u/4}(\cos 2\pi u,\sin 2\pi u)$. Die vierte Wurzel komprimiert den Radius, jede Blockansicht skaliert gemeinsam mit dem N-Kreis. Anders als beim [goldenen Winkel aus Runde 24](COLLATZ_GEOMETRISCHE_STRUKTUREN_RUNDE_24.md) hängt hier die Winkelkoordinate logarithmisch von der Zahl ab. Halbierungen durchlaufen je einen vollen Bogen im Uhrzeigersinn. Beim Zyklus 1 werden dieselben Bögen zurückverfolgt. Die gestrichelte Linie kann dabei die durchgezogene überdecken.
+
+Jeder Teilbogen interpoliert u linear mit 160 Teilintervallen. Nur seine Endpunkte sind Zustände. Die Zeitachse der übrigen Kurven zählt U-Schritte. Der Regler zeigt jeweils auch den ausgehenden Block, am letzten Punkt als Vorschau. D₃ und der Plus-eins-Anteil werden separat für $x=2^i$ gezeigt. Die Vergleichsseite enthält die ersten Blöcke und die Zeitreihen für 1, 7, 9, 27, 31, 63728127 und 1008932249296231. BigInt entscheidet über Bahn und Rückkehr. Die Dezimalwerte, Logarithmen und Zeichnung verwenden gerundete Zahlen. Die Bilder sind keine Beweisprämisse.

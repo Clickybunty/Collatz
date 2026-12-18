@@ -1,5 +1,9 @@
 # Forschungsstatus · Collatz
 
+## Runde 40
+
+**Offen bleibt die universelle Nichtnullheit des Rückkehrrests.** [Positive Einzelverluste](COLLATZ_RUNDE40_FEHLERFORTPFLANZUNG.md) und eine [beliebig genaue Annäherung](COLLATZ_RUNDE40_WINKELABSTAND.md) über verschiedene Starts sind vereinbar. [H3](COLLATZ_RUNDE40_PRIMFAKTORPHASEN.md) ist als universelle Aussage äquivalent zum Zyklusausschluss. Die [Aufenthaltszeitschranke](COLLATZ_RUNDE40_AUFENTHALTSDAUER.md) ist widerlegt. 673 benannte eigene Lean-Sätze, 332 Datensätze. [Fehlendes Lemma](COLLATZ_RUNDE40_FEHLENDES_LEMMA.md) · [Graph](COLLATZ_RUNDE40_ABHAENGIGKEITSGRAPH.md) · [Abschluss](COLLATZ_RUNDE40_ABSCHLUSS.md).
+
 ## Runde 39
 
 **Der allgemeine Zyklusausschluss bleibt offen.** [Formale Äquivalenz](COLLATZ_RUNDE39_LEAN_PRUEFUNG.md), $k>10(\lfloor\log_2N\rfloor+1)$ und $30r<k$ bei r führenden Tiefenpaaren 12 ab dem Minimum sind bewiesen. [Alle 87 offenen Eingaben](COLLATZ_RUNDE39_NUMERISCHE_PRUEFUNG.md) sind erledigt. Ein gemeinsames ganzzahliges Potential modulo 81 verwirft 33 Kontrollwörter. [Ein explizites Gegenmodell](COLLATZ_RUNDE39_GEGENMODELLE.md) widerlegt die allgemeine Trennung allein durch die Randreste. [Offenes Lemma](COLLATZ_RUNDE39_FEHLENDES_LEMMA.md) · [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_39.md).

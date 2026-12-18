@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Collatz · Winkel und Rückkehr</title>
+<style>
+:root{color-scheme:light dark;--a:light-dark(#006b68,#65ded0);--b:light-dark(#ad4618,#ffb37f);--line:color-mix(in srgb,CanvasText 18%,Canvas)}
+body{max-width:1120px;margin:auto;padding:3vw;font:16px/1.5 system-ui;color:CanvasText;background:Canvas;font-variant-numeric:tabular-nums}
+h1{font:normal clamp(31px,5vw,60px) Georgia;margin:.25em 0} h2{font-size:18px;margin:0} header{border-top:4px solid var(--a);padding-top:16px}
+small,strong{color:var(--a)}em{color:var(--b);font-style:normal}form,nav{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;align-items:center}
+input,button{font:inherit;padding:7px;min-width:0;max-width:95%}button{cursor:pointer} input[type=range]{width:100%;accent-color:var(--a)}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:22px}
+section{border-top:1px solid var(--line);padding:14px 0;min-width:0}svg{width:100%;display:block}text{fill:currentColor;font:14px system-ui}
+output,p{overflow-wrap:anywhere}output{display:block;margin:10px 0 24px}details{margin-top:24px}
+</style>
+<header><small>COLLATZ &nbsp; / &nbsp; RUNDE 40</small><h1>Wann trifft die Bahn den Startwert?</h1>
+<p>Eine Halbierung dreht um einen vollen Umlauf zurück. Die Phase bleibt gleich, der Radius sinkt.</p></header>
+<nav id="presets" aria-label="Beispiele"></nav>
+<form id="choose"><label>Ungerader Start N <input id="n" value="27" inputmode="numeric" maxlength="60" size="19"></label><button>Berechnen</button></form>
+<div id="error" role="alert"></div>
+<label>U-Schritt j <input id="j" type="range" min="0" value="0"></label>
+<output id="report" aria-live="polite"></output>
+<main id="plots"></main>
+<details open><summary>Leseschlüssel</summary>
+<p>Die Spirale zeigt den ausgewählten Block. Der Radius ist proportional zu (x/N)^(1/4), der Winkel in Umläufen ist log₂(x/N). Der gestrichelte Kreis markiert N. Linien zwischen Zuständen interpolieren logarithmisch. Punkte sind diskrete Operationen. Die übrigen Zeitreihen zeigen ungerade Zustände bis zur ersten Unterschreitung, Rückkehr oder 800 Schritten.</p>
+<p>Die Startwerte und Gleichheitstests sind ganzzahlig. Diagramme und Dezimalangaben sind gerundet. Auch eine angezeigte Null kann einen kleinen positiven Abstand darstellen. Nur der exakte Vergleich im Text entscheidet.</p></details>
+<script>
+const $=id=>document.getElementById(id), A='var(--a)', B='var(--b)', G='var(--line)'
+const num=x=>Number(x.toPrecision(4)).toLocaleString('de-DE',{maximumSignificantDigits:4})
+function path(n){
+ let x=n,f=0,t=0,data=[]
+ for(let i=0;i<=800;i++){
+  const y=3n*x+1n, states=[x,y]
+  let z=y
+  while(z%2n===0n){z/=2n;states.push(z)}
+  const l=Math.log2(Number(x)/Number(n))
+  data.push({x,states,f,t,l,p:100*Number(n)/Number(x),delta:Math.abs(l-Math.round(l))})
+  if(i && x<=n) break
+  f+=Number(x-1n)/(3*Number(x))
+  t+=Math.log2(4*Number(x)/Number(y))
+  x=z
+ }
+ return data
+}
+const line=(pts,c,dash='')=>'<polyline points="'+pts.join(' ')+'" fill="none" stroke="'+c+'" stroke-width="2" stroke-dasharray="'+dash+'"/>'
+const dot=(x,y,c)=>'<circle cx="'+x+'" cy="'+y+'" r="4" fill="'+c+'"/>'
+const label=(x,y,s)=>'<text x="'+x+'" y="'+y+'">'+s+'</text>'
+function panel(title,body,legend,h=205){
+ return '<section><h2>'+title+'</h2><svg role="img" aria-label="'+title+'" viewBox="0 0 440 '+h+'">'+body+'</svg>'+legend+'</section>'
+}
+function chart(title,series,j,legend,base=0,axis='j'){
+ const m=series[0].length-1, hi=Math.max(base,...series.flat())||1
+ const X=i=>76+340*i/m,Y=v=>158-128*v/hi
+ let s=label(73,186,axis+' = 0')+label(378,186,m)
+ for(const v of [0,hi/2,hi])s+=line([[76,Y(v)],[416,Y(v)]],G)+label(2,Y(v)+5,num(v))
+ if(base)s+=line([[76,Y(base)],[416,Y(base)]],'currentColor','3 5')
+ series.forEach((v,i)=>{
+  const c=i?B:A
+  s+=line(v.map((u,k)=>[X(k),Y(u)]),c,i?'6 3':'')
+  if(j!==null)s+=dot(X(j),Y(v[j]),c)
+ })
+ return panel(title,s,legend)
+}
+function spiral(n,r){
+ const v=r.states.map(x=>Math.log2(Number(x)/Number(n)))
+ const scale=142/2**(Math.max(0,...v)/4)
+ const xy=u=>[220+scale*2**(u/4)*Math.cos(2*Math.PI*u),156-scale*2**(u/4)*Math.sin(2*Math.PI*u)]
+ let s='<circle cx="220" cy="156" r="'+scale+'" fill="none" stroke="currentColor" stroke-dasharray="3 5"/>'+line([[220,156],[375,156]],G)
+ for(let i=1;i<v.length;i++){
+  s+=line(Array.from({length:161},(_,k)=>xy(v[i-1]+k*(v[i]-v[i-1])/160)),i===1?A:B,i===1?'':'5 3')
+ }
+ v.forEach((u,i)=>s+=dot(...xy(u),i?B:A))
+ return panel('Ein Block auf der Spirale',s,'<strong>3x + 1</strong> · <em>Halbierungen (gestrichelt)</em><br>'+r.states.join(' → '),314)
+}
+function render(){
+ const j=Number($('j').value),r=data[j],n=data[0].x,x=r.x
+ const end=data.at(-1).x
+ $('report').innerHTML='Schritt <b>'+j+'</b> von '+(data.length-1)+' · '+(end<n?'Abstieg':end===n?'Rückkehr':'Limit')+
+ '<br>x = '+x+' · p = '+n+'/'+x+' · x − N = '+(x-n)+' · '+(x===n?'exakt gleich':'ungleich')+
+ '<br>Phase ≈ '+num(((r.l%1)+1)%1)+' · Gesamtverlust ≈ '+num(r.t)+' Umläufe · δ ≈ '+num(r.delta)
+ const col=k=>data.map(r=>r[k]), vals=Array.from({length:21},(_,i)=>2**i)
+ $('plots').innerHTML=spiral(n,r)+panel('Lokaler Vergleich',
+ [4n*x,3n*x+1n].map((v,i)=>label(8,38+i*78,i?'3x + 1':'4x')+
+ '<rect x="8" y="'+(48+i*78)+'" height="24" width="'+410*Number(v)/Number(4n*x)+'" fill="'+(i?B:A)+'"/>').join(''),
+ 'Ideal '+4n*x+' · tatsächlich '+(3n*x+1n)+'<br>Lokaler Fehlbetrag '+(x-1n))+
+ chart('Reziproker Anteil in %',[col('p')],j,'Gestrichelt bei 100 %',100)+
+ chart('Abstand δ in Umläufen',[col('delta')],j,'Nächste ganze Umdrehung',.5)+
+ chart('Akkumulation',[col('t'),col('f')],j,'<strong>Winkelverlust in Umläufen</strong> · <em>Summe D₃</em>')+
+ chart('Grenzwerte für x = 2ⁱ',[vals.map(x=>(x-1)/(3*x)),vals.map(x=>1/(3*x))],null,'<strong>D₃</strong> · <em>1/(3x)</em> · Hilfswerte ohne Paritätsfilter',1/3,'i')
+}
+let data
+function run(){
+ let s=$('n').value.trim()
+ if(!/^[1-9][0-9]{0,59}$/.test(s)||BigInt(s)%2n===0n){$('error').textContent='Bitte eine positive ungerade Zahl mit bis zu 60 Stellen eingeben.';return}
+ $('error').textContent=''
+ data=path(BigInt(s))
+ $('j').max=data.length-1
+ $('j').value=0
+ render()
+}
+for(const s of ['1','7','9','27','31','7279','63728127','1008932249296231']){
+ const b=document.createElement('button')
+ b.textContent=s
+ b.onclick=()=>{$('n').value=s;run()}
+ $('presets').append(b)
+}
+$('choose').onsubmit=e=>{e.preventDefault();run()}
+$('j').oninput=render
+run()
+</script></html>

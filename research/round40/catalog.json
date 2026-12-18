@@ -1,0 +1,182 @@
+[
+  {
+    "id": "R40.01",
+    "primary": "B",
+    "claim": "Einzelpreise, gemeinsames Paar und Primkonflikt",
+    "lean": [
+      "Collatz.R38.cert25",
+      "Collatz.R38.cert26",
+      "Collatz.R38.noPrice",
+      "Collatz.R38.singles",
+      "Collatz.R38.lattice",
+      "Collatz.R38.lower",
+      "Collatz.R38.primeData",
+      "Collatz.R38.primeList",
+      "Collatz.R38.cell",
+      "Collatz.R38.primeGap",
+      "Collatz.R38.twoPrimes",
+      "Collatz.R38.lowerMono",
+      "Collatz.R38.forbid",
+      "Collatz.R38.allEdges",
+      "Collatz.R38.positiveList",
+      "Collatz.R38.windowEmpty"
+    ]
+  },
+  {
+    "id": "R40.02",
+    "primary": "B",
+    "claim": "Reservierung und Überdeckungsimplikation",
+    "lean": [
+      "Collatz.R38.reserve",
+      "Collatz.R38.strengthen",
+      "Collatz.R38.coverToJoint",
+      "Collatz.R38.jointExcludes"
+    ]
+  },
+  {
+    "id": "R40.03",
+    "primary": "B",
+    "claim": "Semantischer Rückwärtstest bei 29",
+    "lean": [
+      "Collatz.R38.restore",
+      "Collatz.R38.live",
+      "Collatz.R38.backwards",
+      "Collatz.R38.h29",
+      "Collatz.R38.valExact",
+      "Collatz.R38.extractDouble",
+      "Collatz.R38.band23",
+      "Collatz.R38.semantic29"
+    ]
+  },
+  {
+    "id": "R40.04",
+    "primary": "D",
+    "claim": "Reziproker Schritt",
+    "lean": [
+      "Collatz.R40.reciprocal"
+    ]
+  },
+  {
+    "id": "R40.05",
+    "primary": "B",
+    "claim": "Lokaler Abstand von 25 Prozent",
+    "lean": [
+      "Collatz.R40.quarter"
+    ]
+  },
+  {
+    "id": "R40.06",
+    "primary": "D",
+    "claim": "Verlustfaktor und Drittel",
+    "lean": [
+      "Collatz.R40.localLoss"
+    ]
+  },
+  {
+    "id": "R40.07",
+    "primary": "B",
+    "claim": "Gerichtete Summen und Teilprodukte",
+    "lean": [
+      "Collatz.R40.turnPos",
+      "Collatz.R40.accum"
+    ]
+  },
+  {
+    "id": "R40.08",
+    "primary": "D",
+    "claim": "Exakte Produktdarstellung",
+    "lean": [
+      "Collatz.R40.productPath"
+    ]
+  },
+  {
+    "id": "R40.09",
+    "primary": "D",
+    "claim": "Logarithmische Teleskopform",
+    "lean": [
+      "Collatz.R40.telescope"
+    ]
+  },
+  {
+    "id": "R40.10",
+    "primary": "D",
+    "claim": "Nullphase genau bei Rückkehr",
+    "lean": [
+      "Collatz.R40.oddLog",
+      "Collatz.R40.phaseZero"
+    ]
+  },
+  {
+    "id": "R40.11",
+    "primary": "B",
+    "claim": "Reziprokes rationales Abstandsgitter",
+    "lean": [
+      "Collatz.R40.dust"
+    ]
+  },
+  {
+    "id": "R40.12",
+    "primary": "D",
+    "claim": "Fortgepflanzte Gesamtverluste",
+    "lean": [
+      "Collatz.R40.propagated"
+    ]
+  },
+  {
+    "id": "R40.13",
+    "primary": "B",
+    "claim": "Rekonstruktion durch Primzahlpotenzen",
+    "lean": [
+      "Collatz.R40.reconstruct"
+    ]
+  },
+  {
+    "id": "R40.14",
+    "primary": "B",
+    "claim": "Abgeschlossene Trägermenge verletzt ClassicalGoal",
+    "lean": [
+      "Collatz.R40.supportCycle"
+    ]
+  },
+  {
+    "id": "R40.15",
+    "primary": "A",
+    "claim": "Mindestdrehung und Mindestdrittelsumme",
+    "lean": [
+      "Collatz.R40.floorTurn"
+    ]
+  },
+  {
+    "id": "R40.16",
+    "primary": "E",
+    "claim": "Aufenthaltszeitschranke auch dreierfrei widerlegt",
+    "lean": [
+      "Collatz.R40.sound",
+      "Collatz.R40.record"
+    ]
+  },
+  {
+    "id": "R40.17",
+    "primary": "D",
+    "claim": "H3 äquivalent zum allgemeinen Ausschluss",
+    "lean": []
+  },
+  {
+    "id": "R40.18",
+    "primary": "B",
+    "claim": "Gekoppelte Produktlücke bei Rangwechsel",
+    "lean": []
+  },
+  {
+    "id": "R40.19",
+    "primary": "B",
+    "claim": "Varianzschranke der Drehung",
+    "lean": []
+  },
+  {
+    "id": "R40.20",
+    "primary": "E",
+    "claim": "Universelle Trennung der gemeinsamen Restträger offen",
+    "lean": []
+  }
+]

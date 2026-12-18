@@ -1,0 +1,14 @@
+# Kleinerer Modulumfang durch Streichen exakter Kanten
+
+**B · Unabhängige zweite Herleitung für Häufigkeiten.** [P9](COLLATZ_RUNDE40_PRIMFAKTORPHASEN.md) braucht nur die Träger der Reste. Bei gleichen Häufigkeiten lässt sich die benötigte Obergrenze weiter senken. Für die H3-Eingaben nach dem Höhen- und Längentest setze $h=\lfloor k/8\rfloor$, $q=k-h$, $r=q-h$ und
+$$M=\left\lceil r(4k/10+13/10)\right\rceil+2k.$$
+Dann genügen für die Rekonstruktion sogar die maximalen Primzahlpotenzen bis M **für p≥5**. Es gilt $M=(3/10)k^2+O(k)$. Dies ist eine hinreichende Schranke ohne Optimalitätsanspruch.
+
+1. Streiche für jede exakte Randkante das Bild links und denselben Zielwert rechts. Übrig bleiben die Listen $Y=(U(x_h),\ldots,U(x_{q-1}))$ und $X=(x_{h+1},\ldots,x_q)$. Jede Resthäufigkeitsgleichheit bleibt erhalten.
+2. Nach P9 sind beide Einträge zum Index j von h+1 bis q kleiner als $2^{k/10+3j/5}$. Das Produkt aller oberen Schranken hat Exponent $rk/10+3r(k+1)/10$, da der mittlere Index $(k+1)/2$ ist. Jedes elementarsymmetrische Polynom ist nichtnegativ und strikt kleiner als $2^{r(4k/10+13/10)}$, denn es gibt höchstens $2^r$ Summanden und jede obere Schranke ist größer als eins.
+3. Gleiche Resthäufigkeiten implizieren identische Koeffizienten von $\prod(z-y)$ und $\prod(z-x)$ modulo jeder getesteten Potenz, durch Umordnung im Restklassenring. Alle Differenzen sind somit Vielfache des kgV bis M nach Entfernen der Zweier- und Dreierpotenz. Dieses verbleibende Produkt ist mindestens $2^M/M^2$. Für k≥131 gilt $M\le k^2<2^k$, also ist jede Differenz betragsmäßig kleiner als der Modul und muss verschwinden.
+4. Über den ganzen Zahlen sind die Polynome gleich. Einsetzen einer Nullstelle, Kürzen des zugehörigen Linearfaktors und Induktion liefern Gleichheit der Multimengen. Nach Wiedereinfügen der Ränder permutiert U die gewählten Werte. Daher liegt N auf einem Umlauf. Dass dessen Länge exakt k sein muss, wird nicht benötigt.
+
+**Konsequenzen.** Schon eine gemeinsame Wahl mit diesen gekürzten Häufigkeitstests würde den allgemeinen Ausschluss widerlegen. Die Dreierhistorie bleibt als billiger Vorfilter nützlich. Insbesondere braucht man für diesen Beweis keine eigene 81-Prämisse. Die Resthäufigkeit modulo einer Primzahlpotenz darf nicht durch die Anzahl ihrer Vielfachen ersetzt werden. Die [Gegenfamilie mit festen Primzahlen](COLLATZ_RUNDE39_EIGENE_ANSATZE.md) lässt die Höhen frei und wählt die Tests vor k. Beide Unterschiede sind wesentlich.
+
+**Adaptive Variante B.** Für konkrete obere Schranken $H_j$ beider Listen reicht jedes Produkt paarweise teilerfremder getesteter Moduln größer als $\prod(1+H_j)$. Durch Ausmultiplizieren ist dies eine gemeinsame Obergrenze sämtlicher elementarsymmetrischer Summen. Man kann zusätzliche eindeutig erzwungene Gleichheiten vorab streichen. Ein solcher Beweis ist oft kürzer als der Test aller H3-Moduln. Er garantiert kein kleines Konfliktzertifikat vor Wahl der Vertreter.
