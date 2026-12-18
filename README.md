@@ -1,5 +1,11 @@
 # The Paradox of One | Das Paradoxon der Eins
 
+## Runde 42 · Inverse Überdeckung
+
+Für jede feste Vorwärtslänge und jeden festen erlaubten Rückwärtsüberschuss gibt es beliebig große Starts ohne kleineres Einmündungszeugnis in diesem Bereich. Für injektive Wege gilt eine längenunabhängige Kompensationsgrenze. Die Collatz-Vermutung und der allgemeine Zyklusausschluss bleiben offen.
+
+[Abschluss](COLLATZ_RUNDE42_ABSCHLUSS.md) · [Lean und Reproduktion](COLLATZ_RUNDE42_LEAN_PRUEFUNG.md) · [ZIP](COLLATZ_RUNDE42_DOKUMENTATION.zip) · [Offene Ziele](COLLATZ_RUNDE42_FEHLENDES_LEMMA.md)
+
 ## Runde 41 · Erster Koeffizientenschnitt
 
 [Abschluss](COLLATZ_RUNDE41_ABSCHLUSS.md) · [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_41.md) · [Dokumentationsarchiv](COLLATZ_RUNDE41_DOKUMENTATION.zip) · [Lean und Reproduktion](COLLATZ_RUNDE41_LEAN_PRUEFUNG.md)

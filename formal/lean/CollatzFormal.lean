@@ -1,3 +1,8 @@
+import CollatzFormal.Synthesis42
+import CollatzFormal.Inverse42
+import CollatzFormal.Barrier42
+import CollatzFormal.Shell42
+import CollatzFormal.Window42
 import CollatzFormal.Cut41
 import CollatzFormal.Support41
 import CollatzFormal.Potential41

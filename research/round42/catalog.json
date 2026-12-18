@@ -1,0 +1,250 @@
+[
+  {
+    "id": "R42.01",
+    "primary": "D",
+    "claim": "Inverse Stufen und Erreichbarkeit",
+    "lean": [
+      "Collatz.R42.level",
+      "Collatz.R42.reach",
+      "Collatz.R42.cover"
+    ]
+  },
+  {
+    "id": "R42.02",
+    "primary": "A",
+    "claim": "Abschluss der Ausnahmen und der Rückkehrmenge",
+    "lean": [
+      "Collatz.R42.stable",
+      "Collatz.R42.excluded",
+      "Collatz.R42.along",
+      "Collatz.R42.oddAlong"
+    ]
+  },
+  {
+    "id": "R42.03",
+    "primary": "D",
+    "claim": "Einmündung und vollständiges Ziel",
+    "lean": [
+      "Collatz.R42.joinIff",
+      "Collatz.R42.minimum"
+    ]
+  },
+  {
+    "id": "R42.04",
+    "primary": "A",
+    "claim": "Zwei echte Rückwärtsfamilien",
+    "lean": [
+      "Collatz.R42.smaller1",
+      "Collatz.R42.smaller2"
+    ]
+  },
+  {
+    "id": "R42.05",
+    "primary": "D",
+    "claim": "Vorgängerklassen und gemeinsame Bilder",
+    "lean": [
+      "Collatz.R42.parents",
+      "Collatz.R42.sibling"
+    ]
+  },
+  {
+    "id": "R42.06",
+    "primary": "D",
+    "claim": "Exakte Wort- und Einmündungsgleichung",
+    "lean": [
+      "Collatz.R42.inverseWord",
+      "Collatz.R42.affine",
+      "Collatz.R42.certificate"
+    ]
+  },
+  {
+    "id": "R42.07",
+    "primary": "B",
+    "claim": "Rücktransport ganzzahliger Intervalle",
+    "lean": [
+      "Collatz.R42.bandStep",
+      "Collatz.R42.excess",
+      "Collatz.R42.barrier"
+    ]
+  },
+  {
+    "id": "R42.08",
+    "primary": "B",
+    "claim": "Einmündungssperre bei anfänglichen Einsern und Dreierpotenz",
+    "lean": [
+      "Collatz.R42.noShortJoin",
+      "Collatz.R42.initial"
+    ]
+  },
+  {
+    "id": "R42.09",
+    "primary": "E",
+    "claim": "Gleichmäßig begrenzte Einmündung widerlegt",
+    "lean": [
+      "Collatz.R42.unbounded"
+    ]
+  },
+  {
+    "id": "R42.10",
+    "primary": "B",
+    "claim": "Kurzschrittgleichung und Paritätsinjektion",
+    "lean": [
+      "Collatz.R42.shortEq",
+      "Collatz.R42.addBound",
+      "Collatz.R42.sameCode",
+      "Collatz.R42.codeInj"
+    ]
+  },
+  {
+    "id": "R42.11",
+    "primary": "B",
+    "claim": "Gewichtete Paritätsmasse",
+    "lean": [
+      "Collatz.R42.codeWeight",
+      "Collatz.R42.mass"
+    ]
+  },
+  {
+    "id": "R42.12",
+    "primary": "B",
+    "claim": "Schalenbelegung unter Bildinjektivität",
+    "lean": [
+      "Collatz.R42.shell"
+    ]
+  },
+  {
+    "id": "R42.13",
+    "primary": "B",
+    "claim": "Geometrische Majorante und Grenzwert",
+    "lean": [
+      "Collatz.R42.tailEq",
+      "Collatz.R42.aggregate",
+      "Collatz.R42.tailLimit"
+    ]
+  },
+  {
+    "id": "R42.14",
+    "primary": "B",
+    "claim": "Längenunabhängige Summe und Produkt",
+    "lean": [
+      "Collatz.R42.lengthFree",
+      "Collatz.R42.compensation"
+    ]
+  },
+  {
+    "id": "R42.15",
+    "primary": "A",
+    "claim": "Anschluss an tatsächliche Zyklen",
+    "lean": [
+      "Collatz.R42.iterateShort",
+      "Collatz.R42.cycleComp"
+    ]
+  },
+  {
+    "id": "R42.16",
+    "primary": "B",
+    "claim": "Randverlust bei endlichen Stücken",
+    "lean": [
+      "Collatz.R42.shortPath",
+      "Collatz.R42.oddSlot",
+      "Collatz.R42.distinctImage",
+      "Collatz.R42.finitePath",
+      "Collatz.R42.finiteComp"
+    ]
+  },
+  {
+    "id": "R42.17",
+    "primary": "B",
+    "claim": "Beschränkte Korrektur für injektive Bahnen",
+    "lean": [
+      "Collatz.R42.freeCap"
+    ]
+  },
+  {
+    "id": "R42.18",
+    "primary": "D",
+    "claim": "Fluchtfreiheit und Hebungen leichter Wörter",
+    "lean": [
+      "Collatz.R42.jumps"
+    ]
+  },
+  {
+    "id": "R42.19",
+    "primary": "D",
+    "claim": "Vollständige Rückkehr als Konjunktion beider Teilziele",
+    "lean": [
+      "Collatz.R42.splitFull",
+      "Collatz.R42.inverseSplit"
+    ]
+  },
+  {
+    "id": "R42.20",
+    "primary": "B",
+    "claim": "Ordnung maximaler Fenster",
+    "lean": [
+      "Collatz.R42.topCell",
+      "Collatz.R42.orderSpan",
+      "Collatz.R42.spread",
+      "Collatz.R42.equalSpan",
+      "Collatz.R42.spanNext"
+    ]
+  },
+  {
+    "id": "R42.21",
+    "primary": "B",
+    "claim": "Fensterzählung und Defektpreis",
+    "lean": [
+      "Collatz.R42.pack",
+      "Collatz.R42.windows",
+      "Collatz.R42.price"
+    ]
+  },
+  {
+    "id": "R42.22",
+    "primary": "B",
+    "claim": "Grenze der internen Einmündung auf ungeraden Progressionen",
+    "lean": []
+  },
+  {
+    "id": "R42.23",
+    "primary": "C",
+    "claim": "Sechsschrittvergleich von Abstieg, Inversion und Seiteneinmündung",
+    "lean": []
+  },
+  {
+    "id": "R42.24",
+    "primary": "C",
+    "claim": "Optimierung der Schalen für einzelne Mindesthöhen",
+    "lean": []
+  },
+  {
+    "id": "R42.25",
+    "primary": "B",
+    "claim": "Exakte Rangzählung gemeinsamer Bildfasern",
+    "lean": []
+  },
+  {
+    "id": "R42.26",
+    "primary": "E",
+    "claim": "Unbeschränkter Ausschluss leichter stabiler Tiefenwörter offen",
+    "lean": []
+  },
+  {
+    "id": "R42.27",
+    "primary": "E",
+    "claim": "Exakte Zykluskompensation weiterhin offen",
+    "lean": []
+  },
+  {
+    "id": "R42.28",
+    "primary": "B",
+    "claim": "Eindeutige Zweierpotenz bei nicht fallendem Schnitt mit Kehrwertmasse höchstens zwei",
+    "lean": ["Collatz.R42.uniquePower"]
+  },
+  {
+    "id": "R42.29",
+    "primary": "B",
+    "claim": "Gemeinsame Endwertkapazitäten über verschiedene Schalen bei festem ungeradem Schrittzähler",
+    "lean": []
+  }
+]

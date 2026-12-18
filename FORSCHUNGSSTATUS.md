@@ -1,5 +1,11 @@
 # Forschungsstatus · Collatz
 
+## Runde 42 · 766 eigene Lean-Sätze in 78 Modulen
+
+Die inverse Überdeckung und das allgemeine Einmündungslemma sind formal äquivalent zur klassischen Vermutung. Feste Suchfenster scheitern an einer unendlichen Gegenfamilie. Die längenunabhängige Schalenabschätzung erledigt die Cap-Voraussetzung für injektive Wege. Offen bleiben die unendliche Hebung und der Ausschluss zusätzlicher Zykluswörter. Die optimierte gemeinsame Bildbelegung ab Minimum 2^62 ist außerhalb von Lean nachgerechnet.
+
+[Abschluss](COLLATZ_RUNDE42_ABSCHLUSS.md) · [Graph](COLLATZ_RUNDE42_ABHAENGIGKEITSGRAPH.md) · [Beweislücken](COLLATZ_RUNDE42_FEHLENDES_LEMMA.md)
+
 ## Runde 41 · 18. Dezember 2026
 
 [Erster Schnitt](COLLATZ_RUNDE41_KOEFFIZIENTENSCHNITT.md) länger als zehn Bitlängen bei Nichtabstieg ab 7000. Die getrennte exakte Suche schließt unter den Startfiltern Schnittlängen bis 20000 aus. [Restträger](COLLATZ_RUNDE41_BILDPAARE.md) und Mengenform sind formal mit dem klassischen Ziel verbunden. Die allgemeine Trennung für innere Schnitte und exakte Rückkehr bleibt [offen](COLLATZ_RUNDE41_FEHLENDES_LEMMA.md). 712 eigene Lean-Sätze, 356 Katalogeinträge. [Abschluss](COLLATZ_RUNDE41_ABSCHLUSS.md) · [Graph](COLLATZ_RUNDE41_ABHAENGIGKEITSGRAPH.md).

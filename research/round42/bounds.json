@@ -1,0 +1,58 @@
+[
+  {
+    "binaryExponent": 28,
+    "stop": 1000,
+    "sharedCeiling": 5239932004,
+    "scaledCeiling": 7977070912,
+    "baseCeiling": 283233828774
+  },
+  {
+    "binaryExponent": 40,
+    "stop": 1000,
+    "sharedCeiling": 3721720092,
+    "scaledCeiling": 5654661835,
+    "baseCeiling": 197256380273
+  },
+  {
+    "binaryExponent": 62,
+    "stop": 1000,
+    "sharedCeiling": 1987688174,
+    "scaledCeiling": 3000282354,
+    "baseCeiling": 123361364842
+  },
+  {
+    "binaryExponent": 71,
+    "stop": 1000,
+    "sharedCeiling": 1531675559,
+    "scaledCeiling": 2310755230,
+    "baseCeiling": 98044564826
+  },
+  {
+    "binaryExponent": 128,
+    "stop": 1000,
+    "sharedCeiling": 323623009,
+    "scaledCeiling": 486299595,
+    "baseCeiling": 29051191607
+  },
+  {
+    "binaryExponent": 256,
+    "stop": 1000,
+    "sharedCeiling": 11299517,
+    "scaledCeiling": 16902983,
+    "baseCeiling": 1941667418
+  },
+  {
+    "binaryExponent": 512,
+    "stop": 1020,
+    "sharedCeiling": 15968,
+    "scaledCeiling": 23628,
+    "baseCeiling": 11233746
+  },
+  {
+    "binaryExponent": 1024,
+    "stop": 2045,
+    "sharedCeiling": 1,
+    "scaledCeiling": 1,
+    "baseCeiling": 390
+  }
+]

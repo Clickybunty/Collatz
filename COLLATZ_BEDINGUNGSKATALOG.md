@@ -1,5 +1,11 @@
 # Collatz – Bedingungskatalog für zusätzliche positive Zyklen
 
+## Stand nach Runde 42
+
+[29 neue Datensätze](research/round42/catalog.json) zu inversen Wegen, Einmündungssperre, Bildbelegung, Fensterzählung und Synthese. Insgesamt 385 Datensätze mit 383 verschiedenen Kennungen. G02 und G03 sind im historischen Bestand jeweils doppelt vergeben. Die primären Kataloggruppen umfassen A 106, B 160, C 13, D 83 und E 23. Diese Gruppierung ist von der wissenschaftlichen Beweisklassifikation zu unterscheiden.
+
+[Abhängigkeiten](COLLATZ_RUNDE42_ABHAENGIGKEITSGRAPH.md) · [Audit](COLLATZ_RUNDE42_LEAN_PRUEFUNG.md)
+
 ## Stand nach Runde 41
 
 [24 Ergänzungen](research/round41/catalog.json) mit allen 39 neuen Lean-Sätzen. Insgesamt 356 Datensätze, 354 verschiedene Kennungen wegen G02 und G03 in legacy und core. Historische Primärklassen A 103, B 145, C 11, D 77, E 20. Die wissenschaftliche Bewertung steht im [Abschluss](COLLATZ_RUNDE41_ABSCHLUSS.md). [Graph](COLLATZ_RUNDE41_ABHAENGIGKEITSGRAPH.md) · [Verknüpfungen](COLLATZ_RUNDE41_RUECKKOPPLUNGEN.md).
