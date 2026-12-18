@@ -50,7 +50,7 @@ def merge(parts,stats):
         return [(res[0][0],res[-1][1])]
     return res
 
-def compute(k,n,A,stats):
+def compute(k,n,A,stats,*,suffix_check=None):
     h=k//8
     v=forward(n,h)
     if not v:return
@@ -119,6 +119,8 @@ def compute(k,n,A,stats):
         if cand:
             stats['survivors']=stats.get('survivors',[])+[[n,A]]
             stats['suffixes']+=len(cand)
+            if suffix_check is not None:
+                return suffix_check(sorted(cand))
             for S,Z,B,P,Q,tail in sorted(cand):
                 q=k-h
                 @lru_cache(None)
