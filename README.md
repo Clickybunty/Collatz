@@ -1,5 +1,11 @@
 # The Paradox of One | Das Paradoxon der Eins
 
+## Runde 41 · Erster Koeffizientenschnitt
+
+[Abschluss](COLLATZ_RUNDE41_ABSCHLUSS.md) · [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_41.md) · [Dokumentationsarchiv](COLLATZ_RUNDE41_DOKUMENTATION.zip) · [Lean und Reproduktion](COLLATZ_RUNDE41_LEAN_PRUEFUNG.md)
+
+Der allgemeine Zyklusausschluss bleibt offen. Lean prüft die Mindestlänge bereits für das erste kontrahierende Präfix mit nichtnegativem Rest. Die endliche Suche und die [Schranken aus Injektivität](COLLATZ_RUNDE41_KOMPENSATION.md) ergänzen diesen Satz.
+
 **[Runde 40 · Winkel und exakte Rückkehr](COLLATZ_RUNDE40_ABSCHLUSS.md)** · Der allgemeine Zyklusausschluss bleibt offen. Lean prüft die Nullphasen-Äquivalenz und widerlegt die Aufenthaltszeitschranke mit 559 statt weniger als 501 Schritten. [Gemeinsame Restklassen und V2-Höhen](COLLATZ_RUNDE40_PRIMFAKTORPHASEN.md) machen H3 zum äquivalenten Ziel. [Interaktive Darstellung zum lokalen Öffnen](research/round40/index.html) · [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_40.md) · [Reproduktion](COLLATZ_RUNDE40_LEAN_PRUEFUNG.md).
 
 **[Runde 39 · Bitlänge des Minimums und Primzahlpotenzen](COLLATZ_RUNDE39_ABSCHLUSS.md)** · Lean beweist für jeden hypothetischen Zusatzzyklus mit Minimum N und ungerader Periode k die Grenze $N^{10}<2^k$. [Beide Ränder](COLLATZ_RUNDE39_SYNERGIEN.md) bestimmen N einzeln. Ihre Übereinstimmung allein reicht nicht. [H ist bis 60 endlich geprüft](COLLATZ_RUNDE39_NUMERISCHE_PRUEFUNG.md). Der allgemeine Ausschluss bleibt offen. [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_39.md) · [Graph](COLLATZ_RUNDE39_ABHAENGIGKEITSGRAPH.md) · [Reproduktion](COLLATZ_RUNDE39_REPRODUKTION.md).

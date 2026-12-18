@@ -1,0 +1,203 @@
+[
+  {
+    "id": "R41.01",
+    "primary": "D",
+    "claim": "Abgeschlossene Mengen und Permutationen",
+    "lean": [
+      "Collatz.R41.finiteIff",
+      "Collatz.R41.permIff",
+      "Collatz.R41.targets"
+    ]
+  },
+  {
+    "id": "R41.02",
+    "primary": "D",
+    "claim": "Gerichteter ganzzahliger Rest",
+    "lean": [
+      "Collatz.R41.scaled"
+    ]
+  },
+  {
+    "id": "R41.03",
+    "primary": "A",
+    "claim": "Erster Schnitt und diskrete Alternative",
+    "lean": [
+      "Collatz.R41.dichotomy"
+    ]
+  },
+  {
+    "id": "R41.04",
+    "primary": "D",
+    "claim": "Normierte Drittelbilanz",
+    "lean": [
+      "Collatz.R41.thirds",
+      "Collatz.R41.defect"
+    ]
+  },
+  {
+    "id": "R41.05",
+    "primary": "B",
+    "claim": "Binäre Obergrenze des ganzen Präfixes",
+    "lean": [
+      "Collatz.R41.sharp",
+      "Collatz.R41.unit"
+    ]
+  },
+  {
+    "id": "R41.06",
+    "primary": "B",
+    "claim": "Paargrenzen bei gerader und ungerader Länge",
+    "lean": [
+      "Collatz.R41.pair",
+      "Collatz.R41.pairs",
+      "Collatz.R41.evenCap",
+      "Collatz.R41.oddCap"
+    ]
+  },
+  {
+    "id": "R41.07",
+    "primary": "B",
+    "claim": "Beliebige Blocklängen und relative Lage des Maximums",
+    "lean": [
+      "Collatz.R41.blocks",
+      "Collatz.R41.ratioShift",
+      "Collatz.R41.peakBound",
+      "Collatz.R41.peakSum",
+      "Collatz.R41.roofShift",
+      "Collatz.R41.localBlock"
+    ]
+  },
+  {
+    "id": "R41.08",
+    "primary": "B",
+    "claim": "Dreier- und Viererschranke",
+    "lean": [
+      "Collatz.R41.triple",
+      "Collatz.R41.quartet"
+    ]
+  },
+  {
+    "id": "R41.09",
+    "primary": "B",
+    "claim": "Bitlängenbarriere schon am ersten nichtnegativen Schnitt",
+    "lean": [
+      "Collatz.R41.bitCut",
+      "Collatz.R41.firstLength"
+    ]
+  },
+  {
+    "id": "R41.10",
+    "primary": "A",
+    "claim": "Mindestlänge des ersten Koeffizientenschnitts im Cycle",
+    "lean": [
+      "Collatz.R41.cycleFirst"
+    ]
+  },
+  {
+    "id": "R41.11",
+    "primary": "B",
+    "claim": "Diskreter Preis jeder Abweichung vom oberen Exponenten",
+    "lean": [
+      "Collatz.R41.lossCell",
+      "Collatz.R41.lossTotal"
+    ]
+  },
+  {
+    "id": "R41.12",
+    "primary": "D",
+    "claim": "Transport erster und zweiter Momente",
+    "lean": [
+      "Collatz.R41.variance",
+      "Collatz.R41.collapse",
+      "Collatz.R41.atom"
+    ]
+  },
+  {
+    "id": "R41.13",
+    "primary": "D",
+    "claim": "Gewichtete Bilanz gemischter Blöcke",
+    "lean": [
+      "Collatz.R41.mixed",
+      "Collatz.R41.mixedSum"
+    ]
+  },
+  {
+    "id": "R41.14",
+    "primary": "B",
+    "claim": "Multimengenstreichung",
+    "lean": [
+      "Collatz.R41.cancelPair"
+    ]
+  },
+  {
+    "id": "R41.15",
+    "primary": "B",
+    "claim": "Rückwege in derselben Restklasse",
+    "lean": [
+      "Collatz.R41.riseChain",
+      "Collatz.R41.oddMultiple",
+      "Collatz.R41.downReturn"
+    ]
+  },
+  {
+    "id": "R41.16",
+    "primary": "B",
+    "claim": "Verbot schließlich monotoner Potentiale pro festem Rest",
+    "lean": [
+      "Collatz.R41.noMono"
+    ]
+  },
+  {
+    "id": "R41.17",
+    "primary": "B",
+    "claim": "Höhen aus den konkreten Boxen und Restabdeckung",
+    "lean": [
+      "Collatz.R41.bandHeight",
+      "Collatz.R41.fromBoxes"
+    ]
+  },
+  {
+    "id": "R41.18",
+    "primary": "D",
+    "claim": "Äquivalenz der Ablehnung einer gemeinsamen Restträgerwahl mit ClassicalGoal",
+    "lean": [
+      "Collatz.R41.supportTarget"
+    ]
+  },
+  {
+    "id": "R41.19",
+    "primary": "B",
+    "claim": "Erzwungene Defekte durch die Anzahl verschiedener Tiefenfenster",
+    "lean": []
+  },
+  {
+    "id": "R41.20",
+    "primary": "B",
+    "claim": "Unendliche diskrete Lücke bei binären Mittelstücken",
+    "lean": []
+  },
+  {
+    "id": "R41.21",
+    "primary": "B",
+    "claim": "Ausschluss eines nichtnegativen ersten Schnittes bis 20000 unter den L1-Startfiltern",
+    "lean": []
+  },
+  {
+    "id": "R41.22",
+    "primary": "C",
+    "claim": "Scharfe Blockkapazität gegenüber Paargrenze und Grenzmittel",
+    "lean": []
+  },
+  {
+    "id": "R41.23",
+    "primary": "E",
+    "claim": "L1 in beiden unbeschränkten Fassungen offen",
+    "lean": []
+  },
+  {
+    "id": "R41.24",
+    "primary": "E",
+    "claim": "L2 im Fall des ersten Schnitts am Periodenende offen",
+    "lean": []
+  }
+]

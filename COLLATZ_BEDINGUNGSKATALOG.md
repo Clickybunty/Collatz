@@ -1,5 +1,9 @@
 # Collatz – Bedingungskatalog für zusätzliche positive Zyklen
 
+## Stand nach Runde 41
+
+[24 Ergänzungen](research/round41/catalog.json) mit allen 39 neuen Lean-Sätzen. Insgesamt 356 Datensätze, 354 verschiedene Kennungen wegen G02 und G03 in legacy und core. Historische Primärklassen A 103, B 145, C 11, D 77, E 20. Die wissenschaftliche Bewertung steht im [Abschluss](COLLATZ_RUNDE41_ABSCHLUSS.md). [Graph](COLLATZ_RUNDE41_ABHAENGIGKEITSGRAPH.md) · [Verknüpfungen](COLLATZ_RUNDE41_RUECKKOPPLUNGEN.md).
+
 ## Stand nach Runde 40
 
 [20 Ergänzungen](research/round40/catalog.json) ordnen alle 28 integrierten und 16 neuen Lean-Sätze zu. 332 Datensätze, 330 verschiedene Kennungen ohne Herkunft. Historische Primärklassen A 101, B 132, C 10, D 71, E 18. Die wissenschaftlichen Klassen A bis G im [Abschluss](COLLATZ_RUNDE40_ABSCHLUSS.md) werden separat geführt. [Widerspruchsmatrix](COLLATZ_RUNDE40_WIDERSPRUCHSMATRIX.md) · [Synergien](COLLATZ_RUNDE40_SYNERGIEN.md) · [Abhängigkeitsgraph](COLLATZ_RUNDE40_ABHAENGIGKEITSGRAPH.md).

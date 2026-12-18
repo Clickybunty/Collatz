@@ -1,3 +1,6 @@
+import CollatzFormal.Cut41
+import CollatzFormal.Support41
+import CollatzFormal.Potential41
 import CollatzFormal.Pair38
 import CollatzFormal.Reserve38
 import CollatzFormal.Semantic38

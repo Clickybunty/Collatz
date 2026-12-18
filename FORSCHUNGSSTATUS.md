@@ -1,5 +1,9 @@
 # Forschungsstatus · Collatz
 
+## Runde 41 · 18. Dezember 2026
+
+[Erster Schnitt](COLLATZ_RUNDE41_KOEFFIZIENTENSCHNITT.md) länger als zehn Bitlängen bei Nichtabstieg ab 7000. Die getrennte exakte Suche schließt unter den Startfiltern Schnittlängen bis 20000 aus. [Restträger](COLLATZ_RUNDE41_BILDPAARE.md) und Mengenform sind formal mit dem klassischen Ziel verbunden. Die allgemeine Trennung für innere Schnitte und exakte Rückkehr bleibt [offen](COLLATZ_RUNDE41_FEHLENDES_LEMMA.md). 712 eigene Lean-Sätze, 356 Katalogeinträge. [Abschluss](COLLATZ_RUNDE41_ABSCHLUSS.md) · [Graph](COLLATZ_RUNDE41_ABHAENGIGKEITSGRAPH.md).
+
 ## Runde 40
 
 **Offen bleibt die universelle Nichtnullheit des Rückkehrrests.** [Positive Einzelverluste](COLLATZ_RUNDE40_FEHLERFORTPFLANZUNG.md) und eine [beliebig genaue Annäherung](COLLATZ_RUNDE40_WINKELABSTAND.md) über verschiedene Starts sind vereinbar. [H3](COLLATZ_RUNDE40_PRIMFAKTORPHASEN.md) ist als universelle Aussage äquivalent zum Zyklusausschluss. Die [Aufenthaltszeitschranke](COLLATZ_RUNDE40_AUFENTHALTSDAUER.md) ist widerlegt. 673 benannte eigene Lean-Sätze, 332 Datensätze. [Fehlendes Lemma](COLLATZ_RUNDE40_FEHLENDES_LEMMA.md) · [Graph](COLLATZ_RUNDE40_ABHAENGIGKEITSGRAPH.md) · [Abschluss](COLLATZ_RUNDE40_ABSCHLUSS.md).
