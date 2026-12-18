@@ -46,6 +46,49 @@ def compare(names,log):
         s=f"'{n}' depends on axioms: {a[1:]}" if a!='#[]' else f"'{n}' does not depend on any axioms"
         assert s in log,n
 
+def graph(names):
+    # Reachability through local definition bodies and generated helpers.
+    deps={}
+    for line in read(inv).splitlines():
+        mod,kind,name,a,uses=line.split('\t')
+        deps[name]=set(uses[2:-1].split(', '))-{''}
+    rel={}
+    for n in sorted(names):
+        marked=set()
+        todo=[n]
+        while todo:
+            x=todo.pop()
+            if x in marked:continue
+            marked.add(x)
+            todo.extend(deps[x]-marked)
+        rel[n]=sorted((marked & names.keys())-{n})
+    assert all(n not in rel[d] for n in rel for d in rel[n])
+    match={}
+    def augment(n,seen):
+        for d in rel[n]:
+            if d in seen:continue
+            seen.add(d)
+            if d not in match or augment(match[d],seen):
+                match[d]=n
+                return True
+        return False
+    for n in rel:augment(n,set())
+    # Alternating paths give an antichain of the same size as the chain cover.
+    left=set(rel)-set(match.values())
+    right=set()
+    todo=list(left)
+    while todo:
+        for d in rel[todo.pop()]:
+            if d not in right:
+                right.add(d)
+                left.add(match[d])
+                todo.append(match[d])
+    anti=left-right
+    assert len(anti)==len(rel)-len(match) and all(anti.isdisjoint(rel[n]) for n in anti)
+    print('reachable pairs',sum(map(len,rel.values())),'width',len(anti))
+    data=dict(dependencies=rel,antichain=sorted(anti),chainLinks=match)
+    (out/'dependencies.json').write_text(json.dumps(data,sort_keys=True)+'\n')
+
 def run():
     live='--live' in sys.argv
     if live:
@@ -58,6 +101,7 @@ def run():
         ax.write_text(lake(code),encoding='utf8')
     assert code==read(audit)
     compare(names,read(ax))
+    graph(names)
     if live and local:
         pre=''.join('import CollatzFormal.'+p.stem+'\n' for p in local)
         raw=lake(pre+read(base/'Inventory35.lean'))
@@ -69,7 +113,10 @@ def run():
         rows=[r for g in ('legacy','core','survey') for r in json.loads(read(Path('research/round33')/(g+'.json')))]
         for i in [34,35,36,37,39]:rows+=json.loads(read(Path(f'research/round{i}/catalog.json')))
         ids=[r.get('id',r.get('ID')) for r in rows]
-        assert None not in ids and len(ids)==len(set(ids))
+        assert None not in ids
+        assert Counter(ids)-Counter(set(ids))==Counter(['G02','G03'])
+        unique=[('legacy' if 'ID' in r else 'later',key) for key,r in zip(ids,rows)]
+        assert len(set(unique))==len(rows)
         links=[n for r in rows if r.get('id','').startswith('R39.') for n in r['lean']]
         assert sorted(links)==sorted(n for n in names if n.startswith('Collatz.R39.'))
         print('catalog',len(rows),Counter(r['primary'] for r in rows))

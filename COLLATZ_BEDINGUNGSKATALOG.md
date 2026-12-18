@@ -1,5 +1,9 @@
 # Collatz – Bedingungskatalog für zusätzliche positive Zyklen
 
+## Stand nach Runde 39
+
+[22 Ergänzungen](research/round39/catalog.json) mit Zuordnung aller 61 neuen versionierten Lean-Sätze. Insgesamt 312 Datensätze mit A 100, B 122, C 10, D 64, E 16 nach der historischen Primärklassifikation. Die Kennungen G02 und G03 benötigen die Herkunft legacy oder core. Es gibt 310 verschiedene Kennungen ohne Herkunft. Die Buchstaben der wissenschaftlichen Ergebnisbewertung A bis G sind ein eigenes Schema. [Gesamtaudit](COLLATZ_RUNDE39_GESAMTAUDIT.md) · [Aktualisierter Abhängigkeitsgraph](COLLATZ_RUNDE39_ABHAENGIGKEITSGRAPH.md).
+
 ## Stand nach Runde 37
 
 Die [24 Ergänzungen](research/round37/catalog.json) enthalten eine universell notwendige Bedingung, 16 bedingte Aussagen, zwei Modellvergleiche, zwei Identitäten und drei widerlegte oder offene Aussagen. Gesamtbestand 290 mit A 95, B 111, C 8, D 62 und E 14. Alle 33 neuen Lean-Theoreme sind zugeordnet. Die neue Einzelwortwiderlegung betrifft das freie Produktintervall. Die [Überdeckung H](COLLATZ_RUNDE37_HYPOTHESE_H.md) bleibt allgemein offen.

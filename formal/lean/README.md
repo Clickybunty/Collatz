@@ -1,5 +1,7 @@
 # CollatzFormal · Runde 17
 
+**[Stand Runde 39](../../COLLATZ_RUNDE39_LEAN_PRUEFUNG.md)** · 629 benannte Sätze im versionierten Build. [Zieläquivalenz](CollatzFormal/Bridge39.lean), [Länge](CollatzFormal/Length39.lean), [Konflikte](CollatzFormal/Conflict39.lean), [Potenzial](CollatzFormal/Flow39.lean), [Tabellen](CollatzFormal/Tables39.lean), [Potenzschicht](CollatzFormal/Square39.lean). [Inventar](INVENTORY39.tsv) · [Transitive Axiome](AXIOMS39.txt) · [Reproduktion](../../COLLATZ_RUNDE39_REPRODUKTION.md).
+
 **Runde 28** · [OffsetMass](CollatzFormal/OffsetMass.lean) · [Audit](Audit28.lean) · [Prüfbericht](../../COLLATZ_RUNDE28_LEAN_PRUEFUNG.md)
 
 **Runde 27** · [Paargrenze und Kurzperioden](CollatzFormal/PairBound.lean) · [Audit](Audit27.lean) · [Prüfbericht](../../COLLATZ_LEAN_PRUEFUNG_RUNDE_27.md)

@@ -1,0 +1,208 @@
+[
+  {
+    "id": "R39.01",
+    "primary": "D",
+    "claim": "Äquivalenz der drei globalen Zielaussagen",
+    "lean": [
+      "Collatz.R39.expand",
+      "Collatz.R39.compress",
+      "Collatz.R39.closed",
+      "Collatz.R39.classicalIff",
+      "Collatz.R39.wordIff",
+      "Collatz.R39.target"
+    ]
+  },
+  {
+    "id": "R39.02",
+    "primary": "B",
+    "claim": "Untere und obere Zertifikate für Konfliktgröße",
+    "lean": [
+      "Collatz.R39.lowerCertificate",
+      "Collatz.R39.minimalCertificate"
+    ]
+  },
+  {
+    "id": "R39.03",
+    "primary": "B",
+    "claim": "Widerspruch der vier projizierten Bilanzen aus Zeile 9",
+    "lean": [
+      "Collatz.R39.fourCut"
+    ]
+  },
+  {
+    "id": "R39.04",
+    "primary": "B",
+    "claim": "Minimales gerichtetes Testpaar an Position 31",
+    "lean": [
+      "Collatz.R39.squareCut",
+      "Collatz.R39.cellsChecked",
+      "Collatz.R39.minimal9"
+    ]
+  },
+  {
+    "id": "R39.05",
+    "primary": "A",
+    "claim": "Erhaltung aller Restklassenhäufigkeiten des U-Bildes",
+    "lean": [
+      "Collatz.R39.moment",
+      "Collatz.R39.layers"
+    ]
+  },
+  {
+    "id": "R39.06",
+    "primary": "B",
+    "claim": "Einseitige Resthebung mit Summenschranke",
+    "lean": [
+      "Collatz.R39.liftLower",
+      "Collatz.R39.noWrap"
+    ]
+  },
+  {
+    "id": "R39.07",
+    "primary": "B",
+    "claim": "Zyklusausschluss mit separierbarem Restklassenpotential",
+    "lean": [
+      "Collatz.R39.floorLe",
+      "Collatz.R39.scoreLe",
+      "Collatz.R39.flowCut"
+    ]
+  },
+  {
+    "id": "R39.08",
+    "primary": "B",
+    "claim": "Positiver Score auf 33 Wörtern der Länge 46",
+    "lean": [
+      "Collatz.R39.drift0",
+      "Collatz.R39.drift1",
+      "Collatz.R39.drift2",
+      "Collatz.R39.drift3",
+      "Collatz.R39.drift4",
+      "Collatz.R39.drift5",
+      "Collatz.R39.drift6",
+      "Collatz.R39.drift7",
+      "Collatz.R39.drift8",
+      "Collatz.R39.drift9",
+      "Collatz.R39.drift10",
+      "Collatz.R39.drift11",
+      "Collatz.R39.drift12",
+      "Collatz.R39.drift13",
+      "Collatz.R39.drift14",
+      "Collatz.R39.drift15",
+      "Collatz.R39.drift16",
+      "Collatz.R39.drift17",
+      "Collatz.R39.drift18",
+      "Collatz.R39.drift19",
+      "Collatz.R39.drift20",
+      "Collatz.R39.drift21",
+      "Collatz.R39.drift22",
+      "Collatz.R39.drift23",
+      "Collatz.R39.drift24",
+      "Collatz.R39.drift25",
+      "Collatz.R39.drift26",
+      "Collatz.R39.drift27",
+      "Collatz.R39.drift28",
+      "Collatz.R39.drift29",
+      "Collatz.R39.drift30",
+      "Collatz.R39.drift31",
+      "Collatz.R39.drift32"
+    ]
+  },
+  {
+    "id": "R39.09",
+    "primary": "B",
+    "claim": "Binärer logarithmischer Größenvergleich mit Matveev",
+    "lean": [
+      "Collatz.R39.binaryCut"
+    ]
+  },
+  {
+    "id": "R39.10",
+    "primary": "A",
+    "claim": "Das ungerade Minimum ist mindestens 7000",
+    "lean": [
+      "Collatz.R39.descent7000",
+      "Collatz.R39.min7000"
+    ]
+  },
+  {
+    "id": "R39.11",
+    "primary": "A",
+    "claim": "Die Periode übersteigt zehnmal die Bitlänge des Minimums",
+    "lean": [
+      "Collatz.R39.logBarrier",
+      "Collatz.R39.tenthPower"
+    ]
+  },
+  {
+    "id": "R39.12",
+    "primary": "A",
+    "claim": "Eindeutigkeit des Minimums an beiden Rändern",
+    "lean": [
+      "Collatz.R39.horizon",
+      "Collatz.R39.smallRoot",
+      "Collatz.R39.endRoots"
+    ]
+  },
+  {
+    "id": "R39.13",
+    "primary": "A",
+    "claim": "Weniger als k/30 Wiederholungen von 12 ab dem Minimum",
+    "lean": [
+      "Collatz.R39.run12"
+    ]
+  },
+  {
+    "id": "R39.14",
+    "primary": "C",
+    "claim": "Kleinste Exponentenkonflikte und Potenzschichtkonflikte auf 17 Wörtern",
+    "lean": []
+  },
+  {
+    "id": "R39.15",
+    "primary": "C",
+    "claim": "Vorgängerklassen mit drei Tiefen verwerfen alle 33 Kontrollwörter",
+    "lean": []
+  },
+  {
+    "id": "R39.16",
+    "primary": "B",
+    "claim": "Unbeschränkte Mindestkonflikte in freien gerichteten Listen",
+    "lean": []
+  },
+  {
+    "id": "R39.17",
+    "primary": "E",
+    "claim": "Universelle Trennung allein durch die Randreste widerlegt",
+    "lean": []
+  },
+  {
+    "id": "R39.18",
+    "primary": "B",
+    "claim": "Gegenfamilie mit sechs möglichen Fehlerkanten bei festem Prüfumfang",
+    "lean": []
+  },
+  {
+    "id": "R39.19",
+    "primary": "B",
+    "claim": "Endliche H-Prüfung für 51 bis 60",
+    "lean": []
+  },
+  {
+    "id": "R39.20",
+    "primary": "D",
+    "claim": "Produktgleichheit und vollständige Primexponentenbilanz bei korrekten Tiefen",
+    "lean": []
+  },
+  {
+    "id": "R39.21",
+    "primary": "B",
+    "claim": "Kompensationsschranke aus geordneten dreierfreien Zuständen und Reservierungen",
+    "lean": []
+  },
+  {
+    "id": "R39.22",
+    "primary": "E",
+    "claim": "Allgemeine Überdeckung H3 offen",
+    "lean": []
+  }
+]

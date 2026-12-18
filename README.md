@@ -1,5 +1,7 @@
 # The Paradox of One | Das Paradoxon der Eins
 
+**[Runde 39 · Bitlänge des Minimums und Primzahlpotenzen](COLLATZ_RUNDE39_ABSCHLUSS.md)** · Lean beweist für jeden hypothetischen Zusatzzyklus mit Minimum N und ungerader Periode k die Grenze $N^{10}<2^k$. [Beide Ränder](COLLATZ_RUNDE39_SYNERGIEN.md) bestimmen N einzeln. Ihre Übereinstimmung allein reicht nicht. [H ist bis 60 endlich geprüft](COLLATZ_RUNDE39_NUMERISCHE_PRUEFUNG.md). Der allgemeine Ausschluss bleibt offen. [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_39.md) · [Graph](COLLATZ_RUNDE39_ABHAENGIGKEITSGRAPH.md) · [Reproduktion](COLLATZ_RUNDE39_REPRODUKTION.md).
+
 **[Runde 37 · Produktintervalle und gemeinsame Schnittwerte](COLLATZ_RUNDE37_ABSCHLUSS.md)** · Beide Fassungen von M widerlegt, [H bis k=50 endlich geprüft](COLLATZ_RUNDE37_HYPOTHESE_H.md). Eine Preisgrenze für einen einzelnen Wert erzeugt einen lokalen Zweierwiderspruch. 568 benannte Lean-Theoreme und 290 Katalogeinträge. Der allgemeine Zyklusausschluss bleibt offen. [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_37.md).
 
 **[Runde 36 · Diskrete Phasen und verkettete Fenster](COLLATZ_RUNDE36_ABSCHLUSS.md)** · Zwei starke Randkonflikte mit überlappenden exakten Hüllen, Lean-Beweis für das Wort mit Minimum 66943 und [endliche Prüfung der Überdeckungshypothese H](COLLATZ_RUNDE36_HYPOTHESE_H.md) bis k=41. 535 benannte Lean-Theoreme, 266 Katalogeinträge. Der allgemeine Zyklusausschluss bleibt offen. [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_36.md).

@@ -1,5 +1,9 @@
 # Forschungsstatus · Collatz
 
+## Runde 39
+
+**Der allgemeine Zyklusausschluss bleibt offen.** [Formale Äquivalenz](COLLATZ_RUNDE39_LEAN_PRUEFUNG.md), $k>10(\lfloor\log_2N\rfloor+1)$ und $30r<k$ bei r führenden Tiefenpaaren 12 ab dem Minimum sind bewiesen. [Alle 87 offenen Eingaben](COLLATZ_RUNDE39_NUMERISCHE_PRUEFUNG.md) sind erledigt. Ein gemeinsames ganzzahliges Potential modulo 81 verwirft 33 Kontrollwörter. [Ein explizites Gegenmodell](COLLATZ_RUNDE39_GEGENMODELLE.md) widerlegt die allgemeine Trennung allein durch die Randreste. [Offenes Lemma](COLLATZ_RUNDE39_FEHLENDES_LEMMA.md) · [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_39.md).
+
 **[Runde 37 · Produktintervalle und gemeinsame Schnittwerte](COLLATZ_RUNDE37_ABSCHLUSS.md)** · Beide Fassungen von M widerlegt, [H bis k=50 endlich geprüft](COLLATZ_RUNDE37_HYPOTHESE_H.md). Eine Preisgrenze für einen einzelnen Wert erzeugt einen lokalen Zweierwiderspruch. 568 benannte Lean-Theoreme und 290 Katalogeinträge. Der allgemeine Zyklusausschluss bleibt offen. [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_37.md).
 
 **[Runde 36 · Diskrete Phasen und verkettete Fenster](COLLATZ_RUNDE36_ABSCHLUSS.md)** · Zwei starke Randkonflikte mit überlappenden exakten Hüllen, Lean-Beweis für das Wort mit Minimum 66943 und [endliche Prüfung der Überdeckungshypothese H](COLLATZ_RUNDE36_HYPOTHESE_H.md) bis k=41. 535 benannte Lean-Theoreme, 266 Katalogeinträge. Der allgemeine Zyklusausschluss bleibt offen. [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_36.md).
