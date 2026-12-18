@@ -1,4 +1,8 @@
 import CollatzFormal.Bridge39
+import CollatzFormal.Conflict39
+import CollatzFormal.Tables39
+import CollatzFormal.Length39
+import CollatzFormal.Square39
 import CollatzFormal.HTable37
 import CollatzFormal.Memory37
 import CollatzFormal.Wide37
