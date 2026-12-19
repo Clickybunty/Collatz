@@ -1,0 +1,86 @@
+[
+  {
+    "id": "R43.01",
+    "primary": "A",
+    "claim": "Induktion und Einmündung",
+    "lean": [
+      "Collatz.R43.advance",
+      "Collatz.R43.fromJoin"
+    ]
+  },
+  {
+    "id": "R43.02",
+    "primary": "A",
+    "claim": "Elementare Regeln",
+    "lean": [
+      "Collatz.R43.ruleA",
+      "Collatz.R43.ruleB",
+      "Collatz.R43.ruleC",
+      "Collatz.R43.ruleD",
+      "Collatz.R43.ruleE",
+      "Collatz.R43.eliminate"
+    ]
+  },
+  {
+    "id": "R43.03",
+    "primary": "D",
+    "claim": "Restklassen",
+    "lean": [
+      "Collatz.R43.classify",
+      "Collatz.R43.countClasses"
+    ]
+  },
+  {
+    "id": "R43.04",
+    "primary": "A",
+    "claim": "Dreierfreiheit und Übergang",
+    "lean": [
+      "Collatz.R43.irreversible",
+      "Collatz.R43.classC",
+      "Collatz.R43.backwards",
+      "Collatz.R43.cycleFree"
+    ]
+  },
+  {
+    "id": "R43.05",
+    "primary": "B",
+    "claim": "Affiner Vergleich",
+    "lean": [
+      "Collatz.R43.affineTest"
+    ]
+  },
+  {
+    "id": "R43.06",
+    "primary": "A",
+    "claim": "Kandidaten und Grenzkriterium",
+    "lean": [
+      "Collatz.R43.nested",
+      "Collatz.R43.intersection",
+      "Collatz.R43.escape"
+    ]
+  },
+  {
+    "id": "R43.07",
+    "primary": "D",
+    "claim": "Gemeinsames Fenster bis sieben",
+    "lean": []
+  },
+  {
+    "id": "R43.08",
+    "primary": "B",
+    "claim": "Sperre bei festem u und r",
+    "lean": []
+  },
+  {
+    "id": "R43.09",
+    "primary": "B",
+    "claim": "Seitliche Familie 1731 modulo 2916",
+    "lean": []
+  },
+  {
+    "id": "R43.10",
+    "primary": "E",
+    "claim": "Universelle Entleerung offen",
+    "lean": []
+  }
+]

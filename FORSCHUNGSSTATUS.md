@@ -1,5 +1,9 @@
 # Forschungsstatus · Collatz
 
+## Runde 43 · 784 benannte Lean-Sätze in 79 Modulen
+
+Der [Abschluss](COLLATZ_RUNDE43_ABSCHLUSS.md) trennt den analytischen Gegenbeweis zur adaptiven Längenhypothese von 18 neuen Lean-Sätzen und der endlichen Fensterprüfung. Für ungerade n≥7000 bleiben 188 244 von 4 478 976 Klassen im Fenster i,b≤7 offen. Offen bleiben auch der Ausschluss zusätzlicher Zyklen und injektiver Bahnen. [Nächstes Lemma](COLLATZ_RUNDE43_FEHLENDES_LEMMA.md).
+
 ## Runde 42 · 766 eigene Lean-Sätze in 78 Modulen
 
 Die inverse Überdeckung und das allgemeine Einmündungslemma sind formal äquivalent zur klassischen Vermutung. Feste Suchfenster scheitern an einer unendlichen Gegenfamilie. Die längenunabhängige Schalenabschätzung erledigt die Cap-Voraussetzung für injektive Wege. Offen bleiben die unendliche Hebung und der Ausschluss zusätzlicher Zykluswörter. Die optimierte gemeinsame Bildbelegung ab Minimum 2^62 ist außerhalb von Lean nachgerechnet.

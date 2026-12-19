@@ -1,5 +1,11 @@
 # The Paradox of One | Das Paradoxon der Eins
 
+## Runde 43 · Kleinere Einmündungszeugen
+
+Selbst bei festen Werten v₂(n+1)=2 und v₃(n)=0 reichen keine festen Suchfenster. Die [Gegenfamilie](COLLATZ_RUNDE43_ADAPTIVE_LAENGEN.md) widerlegt die vorgeschlagene adaptive Schranke. Das erweiterte [Siebenerfenster](COLLATZ_RUNDE43_RESTKLASSEN.md) erfasst 52 884 weitere Klassen auf dem gemeinsamen Modul. Die Collatz-Vermutung bleibt offen.
+
+[Abschluss](COLLATZ_RUNDE43_ABSCHLUSS.md) · [Lean und Reproduktion](COLLATZ_RUNDE43_LEAN_PRUEFUNG.md) · [Archiv](COLLATZ_RUNDE43_DOKUMENTATION.zip)
+
 ## Runde 42 · Inverse Überdeckung
 
 Für jede feste Vorwärtslänge und jeden festen erlaubten Rückwärtsüberschuss gibt es beliebig große Starts ohne kleineres Einmündungszeugnis in diesem Bereich. Für injektive Wege gilt eine längenunabhängige Kompensationsgrenze. Die Collatz-Vermutung und der allgemeine Zyklusausschluss bleiben offen.

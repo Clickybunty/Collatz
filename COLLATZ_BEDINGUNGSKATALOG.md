@@ -1,5 +1,9 @@
 # Collatz – Bedingungskatalog für zusätzliche positive Zyklen
 
+## Stand nach Runde 43
+
+[Zehn neue Einträge](research/round43/catalog.json) erfassen Induktion, elementare Regeln, Dreierfreiheit, Kandidatenmengen und die Grenzen adaptiver Suchfenster. Insgesamt 395 Datensätze mit 393 verschiedenen Kennungen einschließlich der historischen Doppelbelegung G02 und G03. Die Gruppen umfassen A 110, B 163, C 13, D 85 und E 24. [Abhängigkeiten](COLLATZ_RUNDE43_ABHAENGIGKEITSGRAPH.md) und [Beweisarten](COLLATZ_RUNDE43_LEAN_PRUEFUNG.md) sind getrennt ausgewiesen.
+
 ## Stand nach Runde 42
 
 [29 neue Datensätze](research/round42/catalog.json) zu inversen Wegen, Einmündungssperre, Bildbelegung, Fensterzählung und Synthese. Insgesamt 385 Datensätze mit 383 verschiedenen Kennungen. G02 und G03 sind im historischen Bestand jeweils doppelt vergeben. Die primären Kataloggruppen umfassen A 106, B 160, C 13, D 83 und E 23. Diese Gruppierung ist von der wissenschaftlichen Beweisklassifikation zu unterscheiden.
