@@ -1,0 +1,2 @@
+# Keep the release payload byte-identical to SHA256SUMS across platforms.
+package/** -text

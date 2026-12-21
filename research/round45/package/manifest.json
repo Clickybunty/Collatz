@@ -1,0 +1,30 @@
+{
+  "round": 45,
+  "status": "review draft",
+  "lean": "4.36.0",
+  "dependencies": "lean/lake-manifest.json",
+  "sha256": {
+    "README_DE.md": "01ee6c82b7546916220c69beb713286e131caefb43d74e199ff3f1658c4b81b0",
+    "README_EN.md": "e720f500822a9377bf031e4d5d63154315d08c722d266b8cf71fcd478b0ab61f",
+    "article/DE.pdf": "5f770343b0d2922ececf7497797e972bedd20b40254f8d48408c226fcd0eb69e",
+    "article/DE.tex": "8ac93b5fbbdc47f8800c18967f69d1f511f8dd4e90e60c7fd1f9b80a1c9339e7",
+    "article/EN.pdf": "8755f37ba2e6fe4cf78a4228fcbf92580d1a3dd9d8ebb6a8cbef89b674e9ad3c",
+    "article/EN.tex": "2f2b3c9af61fa6ecf614435a85f108d3b7191b1b8a53b24cde6af8807ab71808",
+    "article/references.bib": "98739717e2728925336cd0f8c34bab82b512876b775b2f3e9c3351a97074360d",
+    "axioms.txt": "1539894bb065f299145ce326bd261ef6709a1ddca70c6b81d61aec584cdafe99",
+    "control.json": "6dc2333334ef3067e1059b23034c0c5ec3c19045b5221a6ca6cfce76e89ac218",
+    "control.py": "20b2d5c953592f771ca58f0230317d663bcfee548aa2ac596b27eaf11138343a",
+    "kernel.json": "b66abba56c806ab51e7294d86cce400372b51e1cdacee54a00f7fa80eeeee0aa",
+    "kernel.py": "ce4999f58bc38dd2fa0f9742a7b493bb7f6b8047606bb146abc957ff496bebfd",
+    "lean/Audit.lean": "22a6bc4f643e8d934e55b615b080aac0d0918466687588bcfd70b5804cbad502",
+    "lean/CollatzFormal.lean": "445a1df9a247098e75aefb90e3855935879600811c24b44c3e1b7e30bc851720",
+    "lean/CollatzFormal/Adaptive45.lean": "758b3a72054aaed378889b96433cf55ea998ed54c911fcf250ec8e6763a8c6b1",
+    "lean/CollatzFormal/Copy45.lean": "246a9ec4876b31a83f0d8a5c5b1d2e3eb50bcc872729b562600e829f1adf01bd",
+    "lean/CollatzFormal/Definitions.lean": "4e5b7b943ea762219a225faee7f2170bef118a99649144267dbfaa0ea22f6cb4",
+    "lean/CollatzFormal/Prefix45.lean": "cd3b26347f82e924fe1f0dd3807eeeb5877d008fc3d2ac5e8717afa2e39e951d",
+    "lean/lake-manifest.json": "1db454ee23ff369769a125b06e70ee51b3c4bfdc5781c27d4c184be464ffdb56",
+    "lean/lakefile.toml": "1881d9c3ac6343886a54fa37665f3a40b1bab0113556da0299b98bc42058ba3e",
+    "lean/lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "verify.py": "00482385a2344c75d563bc6cc726091e83e9925ca0e0220b72982cbf22be94cb"
+  }
+}

@@ -38,3 +38,8 @@ Der vollständige [Auftrag](COLLATZ_RUNDE45_FORSCHUNGSAUFTRAG.md) ist gesichert.
 | P8 | abgeschlossen | Interne KI-Prüfung |
 | P9 | überprüft | Zwei Artikel mit je sechs Seiten einschließlich Quellenvergleich |
 | P10 | begonnen | Archivtest ausstehend |
+| P10 | überprüft | Test aus ZIP mit frischen Projektmodulen und externem Cache, PDFs und Kontrollrechnung |
+| P11 | abgeschlossen | Alle 15 Berichte, zwei Archive im Abschlusslauf |
+| P12 | überprüft | Auftrag, Protokoll und Soll-Ist-Abgleich im Abschlussbericht |
+| P14 | überprüft | 14 Antworten im Abschlussbericht |
+| P13 | begonnen | Drei Zwischencommits, Remote vor Push ad3f33e. Abschlussprüfung nach dem Push mit tools45/verify_release.py, Ergebnis im Übergabedialog. |
