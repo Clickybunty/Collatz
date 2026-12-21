@@ -1,5 +1,22 @@
 # Collatz – Bedingungskatalog für zusätzliche positive Zyklen
 
+## Nachtrag 46
+
+Für K3, bei K4 relativ zum tatsächlichen Minimum N. Alle Zählungen betreffen die ungerade Periode. [Nachweise](COLLATZ_ABHAENGIGKEITSGRAPH_RUNDE_46.md)
+
+|ID|Bedingung|Reichweite|
+|---|---|---|
+|46.1|20x≤21N impliziert x mod 12288 in Z|452 Reste, Papier und Rechenprüfung|
+|46.2|p,q≥0 und L=8d−5S≥1|Lean cone und price|
+|46.3|E=8k−5A−m>0|Lean cycleBudget|
+|46.4|Höchstens 21 elementare Abstände am Stück|Lean no22 für Segmentdaten|
+|46.5|a≤7p+10q+1≤10(E+1)+1|Lean depth mit lokaler Budgetprämisse|
+|46.6|665m≤47k und E≥35|Papier mit exakten Zertifikaten|
+|46.7|E≥141|zusätzlich endlicher Befund Runde 41|
+|46.8|Quantitativer Rand bei Injektion und Mindesthöhe|Papier, auch für offene Mengen|
+
+Die F7–F9-Siebe betreffen K1/K2. Ein kleinerer externer Vorgänger allein sperrt K3 nicht.
+
 ## Stand nach Runde 43
 
 [Zehn neue Einträge](research/round43/catalog.json) erfassen Induktion, elementare Regeln, Dreierfreiheit, Kandidatenmengen und die Grenzen adaptiver Suchfenster. Insgesamt 395 Datensätze mit 393 verschiedenen Kennungen einschließlich der historischen Doppelbelegung G02 und G03. Die Gruppen umfassen A 110, B 163, C 13, D 85 und E 24. [Abhängigkeiten](COLLATZ_RUNDE43_ABHAENGIGKEITSGRAPH.md) und [Beweisarten](COLLATZ_RUNDE43_LEAN_PRUEFUNG.md) sind getrennt ausgewiesen.

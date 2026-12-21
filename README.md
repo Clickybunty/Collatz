@@ -1,5 +1,11 @@
 # The Paradox of One | Das Paradoxon der Eins
 
+## Runde 46 · Besuchsgrenzen für hypothetische Zusatzzyklen
+
+[Ergebnisse und Grenzen](COLLATZ_RUNDE46_ABSCHLUSS.md) · [Lean-Prüfung](COLLATZ_RUNDE46_LEAN_PRUEFUNG.md) · [Daten](research/round46) · [Graphnachtrag](COLLATZ_ABHAENGIGKEITSGRAPH_RUNDE_46.md)
+
+Der Fall ausschließlich elementarer Bandabstände ist ausgeschlossen. Der allgemeine Zyklusausschluss und die Collatz-Vermutung bleiben offen.
+
 ## Runde 44 · Wissenschaftliches Gesamtaudit
 
 **Die Collatz-Vermutung bleibt offen.** Der saubere Neuaufbau des Stands von Runde 43 bestätigt 784 benannte Lean-Sätze in 79 Modulen. Das Audit trennt formale Beweise, Papierargumente, endliche Zertifikate und offene Ziele. Der frühe vollständige Beweisanspruch aus 2025 ist zurückgenommen.

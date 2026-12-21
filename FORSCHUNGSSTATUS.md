@@ -1,5 +1,9 @@
 # Forschungsstatus · Collatz
 
+## Runde 46 · Strikte Besuchsgrenze
+
+Für primitive Zusatzzyklen gilt 5A+m<8k im Band [N,21N/20]. Der Hauptsatz und der Ausschluss von 22 elementaren Abständen unter den Segmentbedingungen sind in Lean geprüft. E≥141 verwendet zusätzlich die endliche Prüfung der Runde 41 und die Papierabschätzungen aus [NIEDRIGBAND](COLLATZ_RUNDE46_NIEDRIGBAND.md). Der [allgemeine Übergang](COLLATZ_RUNDE46_FEHLENDES_LEMMA.md) bleibt offen. [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_46.md).
+
 ## Runde 44 · Gesamtprüfung vom 21. Dezember 2026
 
 Der geprüfte Referenzstand enthält 764 öffentliche und 20 private Sätze. Der Neuaufbau aller 79 eigenen Bibliotheksmodule und der Axiomabgleich sind abgeschlossen. Zwei ergänzende Sätze zu den Kandidatenstufen wurden separat geprüft. Weder der Ausschluss zusätzlicher positiver Zyklen noch der Ausschluss unbeschränkter Bahnen ist bewiesen. Die adaptive Einmündungssperre liegt als Papierbeweis vor.
