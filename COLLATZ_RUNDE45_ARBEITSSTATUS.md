@@ -43,3 +43,5 @@ Der vollständige [Auftrag](COLLATZ_RUNDE45_FORSCHUNGSAUFTRAG.md) ist gesichert.
 | P12 | überprüft | Auftrag, Protokoll und Soll-Ist-Abgleich im Abschlussbericht |
 | P14 | überprüft | 14 Antworten im Abschlussbericht |
 | P13 | begonnen | Drei Zwischencommits, Remote vor Push ad3f33e. Abschlussprüfung nach dem Push mit tools45/verify_release.py, Ergebnis im Übergabedialog. |
+| P11 | überprüft | 15 Berichte, 184 Einträge Dokumentation, 24 Einträge Veröffentlichung, CRC und Bytevergleich erfolgreich |
+| P13 | überprüft | 7044e1116d5212e312e531e7559982a8045a1fd1 lokal, origin/main und git ls-remote identisch. Dieser Nachtrag wird mit aktualisiertem Dokumentationsarchiv erneut übertragen und durch verify_release.py geprüft. |
