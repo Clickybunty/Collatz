@@ -1,0 +1,9 @@
+# Einordnung und Priorität
+
+Die Recherche ergänzt die Literaturvergleiche der Runden 44 und 45 gezielt um Zykluslängen, Kehrwertsummen, die Näherung 1054/665 und Phasen in kurzen Höhenintervallen. Sie ist keine umfassende internationale Prioritätsprüfung.
+
+* [Christian Hercher, Journal of Integer Sequences 26 (2023), 23.3.5](https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/hercher5.pdf), Definition 5 und Satz 16. Dort zählt m lokale Minima. Die Kehrwertkontrolle für die Exponentensumme ist eng verwandt. Unsere m zählen alle Bandbesuche. Die hier intern geprüften Längenschranken sind kein Fortschritt gegenüber den großen bekannten Längenuntergrenzen.
+* [Paradoxical Collatz lengths, rStation 231](https://rstation.ai/problems/collatz/papers/231), Abschnitt mit der 665er-Blockrechnung vor dem ersten niedrigen ungeraden Zustand. Der öffentliche Text benutzt bereits 1054/665, annähernd äquidistante logarithmische Phasen und eine Kehrwertgrenze 3611/5000 für höhere Ausgangsschwellen. Das Phasenprinzip ist somit vorbeschrieben. Die hier gewählte rationale Rangrechnung mit H=4000000 und 480/665 ist eine konkrete Variante. Die Quelle dient dem Vergleich und ist keine Prämisse.
+* [Öffentliche Diskussion zu Perioden und Näherungen](https://math.stackexchange.com/questions/4579180/is-there-a-way-to-predict-periodic-behavior-in-collatz-conjecture-1-cycles) zeigt ebenfalls die geläufigen Paare 53/84 und 665/1054. Die bloßen Paare besitzen keinen Neuheitswert.
+
+Für eine mögliche kurze Arbeit steht der formal kontrollierte Konflikt aus Vierer- und Neunzehnerabschnitten im Vordergrund, ergänzt durch den quantitativen Rand für injektive endliche Mengen. Vor Einreichung sind die Konsequenzen bekannter Phasenabschätzungen bei genau dieser Bandbreite, Vorarbeiten zu Besuchszeiten und eine externe Prüfung der Lean-Semantik abzugleichen. Die Priorität der exakten Kombination ist offen. Keine Erstentdeckungsbehauptung und keine Einreichung.

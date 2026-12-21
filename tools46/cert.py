@@ -17,6 +17,9 @@ assert 3**b>2**a and b*c-a*h==1 and (3*H+1)**h<2**c*H**h
 assert 21**b*(3*H+1)**(b*(b-1))<20**b*2**(47+a*(b-1))*H**(b*(b-1))
 from fractions import Fraction as F
 rate=8-5*F(c,h)-F(47,b)
+t,w=F(1001042869,1000000000),F(10001,10000)
+assert 1<t and t**665<2 and F(3*H+1,H)**665<2**1054*w
+assert w*(1-t**-665)/(1-1/t)<480
 print(steps,rate,rate*(b+h),flush=True)
 J=206178386
 power=3**20000
