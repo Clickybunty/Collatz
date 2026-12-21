@@ -4,7 +4,7 @@ assert __debug__
 tmp=Path(sys.argv[1])
 j=out/'build.json'
 b=json.loads(j.read_text())
-for f in ['CollatzFormal/Band46.lean','CollatzFormal/Visits46.lean','CollatzFormal.lean']:
+for f in ['CollatzFormal/Band46.lean','CollatzFormal/Visits46.lean','CollatzFormal/Run46.lean','CollatzFormal.lean']:
     (tmp/f).write_bytes((src/f).read_bytes())
     run(tmp,['-o',f[:-5]+'.olean',f],f+'.log')
     if f not in b['modules']: b['modules'].append(f)

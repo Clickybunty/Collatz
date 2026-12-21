@@ -5,9 +5,9 @@ d=Path(sys.argv[1])
 lean,paths=json.loads((d/'env.json').read_text())
 lean=Path(lean)
 env=dict(os.environ,LEAN_PATH=os.pathsep.join(map(str,[d,*paths])),LEAN_NUM_THREADS='1')
-names=['Collatz.R46.'+n for f in ['Band46','Visits46'] for n in re.findall(r'^theorem ([\w.]+)',(d/f'CollatzFormal/{f}.lean').read_text(encoding='utf8'),re.M)]
+names=['Collatz.R46.'+n for f in ['Band46','Visits46','Run46'] for n in re.findall(r'^theorem ([\w.]+)',(d/f'CollatzFormal/{f}.lean').read_text(encoding='utf8'),re.M)]
 with (d/'proof.ndjson').open('wb') as stream:
-    sp.run([lean.with_name('leanexport'),'CollatzFormal.Visits46','--',*names],env=env,cwd=d,stdout=stream,check=True)
+    sp.run([lean.with_name('leanexport'),'CollatzFormal.Run46','--',*names],env=env,cwd=d,stdout=stream,check=True)
 cfg=dict(export_file_path='proof.ndjson',num_threads=2,permitted_axioms=['propext','Classical.choice','Quot.sound'],unpermitted_axiom_hard_error=True,nat_extension=True,string_extension=True)
 exe=lean.with_name('nanoda_bin.exe' if os.name=='nt' else 'nanoda_bin')
 report=dict(roots=names,config=cfg.copy(),nanoda=hashlib.sha256(exe.read_bytes()).hexdigest(),exportBytes=(d/'proof.ndjson').stat().st_size)

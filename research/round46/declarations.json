@@ -1,0 +1,7660 @@
+[
+ {
+  "name": "Collatz.R45.Witness",
+  "kind": "def",
+  "line": 8,
+  "module": "CollatzFormal.Adaptive45",
+  "private": false
+ },
+ {
+  "name": "Collatz.R45.Window",
+  "kind": "def",
+  "line": 11,
+  "module": "CollatzFormal.Adaptive45",
+  "private": false
+ },
+ {
+  "name": "Collatz.R45.uval",
+  "kind": "def",
+  "line": 14,
+  "module": "CollatzFormal.Adaptive45",
+  "private": false
+ },
+ {
+  "name": "Collatz.R45.rval",
+  "kind": "def",
+  "line": 15,
+  "module": "CollatzFormal.Adaptive45",
+  "private": false
+ },
+ {
+  "name": "Collatz.R45.Adaptive",
+  "kind": "def",
+  "line": 17,
+  "module": "CollatzFormal.Adaptive45",
+  "private": false
+ },
+ {
+  "name": "Collatz.R45.slack",
+  "kind": "def",
+  "line": 20,
+  "module": "CollatzFormal.Adaptive45",
+  "private": false
+ },
+ {
+  "name": "Collatz.R45.alignment",
+  "kind": "theorem",
+  "line": 22,
+  "module": "CollatzFormal.Adaptive45",
+  "private": false
+ },
+ {
+  "name": "Collatz.R45.blocked",
+  "kind": "theorem",
+  "line": 73,
+  "module": "CollatzFormal.Adaptive45",
+  "private": false
+ },
+ {
+  "name": "Collatz.R45.obstruction",
+  "kind": "theorem",
+  "line": 107,
+  "module": "CollatzFormal.Adaptive45",
+  "private": false
+ },
+ {
+  "name": "Collatz.R45.fixedPair",
+  "kind": "theorem",
+  "line": 113,
+  "module": "CollatzFormal.Adaptive45",
+  "private": false
+ },
+ {
+  "name": "Collatz.R45.noFunctions",
+  "kind": "theorem",
+  "line": 119,
+  "module": "CollatzFormal.Adaptive45",
+  "private": false
+ },
+ {
+  "name": "Collatz.R45.noAdaptive",
+  "kind": "theorem",
+  "line": 126,
+  "module": "CollatzFormal.Adaptive45",
+  "private": false
+ },
+ {
+  "name": "Collatz.windowBalance",
+  "kind": "theorem",
+  "line": 6,
+  "module": "CollatzFormal.Balances",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.factor",
+  "kind": "def",
+  "line": 30,
+  "module": "CollatzFormal.Balances",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.product",
+  "kind": "theorem",
+  "line": 31,
+  "module": "CollatzFormal.Balances",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.G01",
+  "kind": "theorem",
+  "line": 54,
+  "module": "CollatzFormal.Balances",
+  "private": false
+ },
+ {
+  "name": "Collatz.budgetAt",
+  "kind": "def",
+  "line": 8,
+  "module": "CollatzFormal.BalanceTest",
+  "private": false
+ },
+ {
+  "name": "Collatz.nextBudget",
+  "kind": "theorem",
+  "line": 10,
+  "module": "CollatzFormal.BalanceTest",
+  "private": false
+ },
+ {
+  "name": "Collatz.reachesOne",
+  "kind": "def",
+  "line": 14,
+  "module": "CollatzFormal.BalanceTest",
+  "private": false
+ },
+ {
+  "name": "Collatz.pullback",
+  "kind": "theorem",
+  "line": 16,
+  "module": "CollatzFormal.BalanceTest",
+  "private": false
+ },
+ {
+  "name": "Collatz.doubles",
+  "kind": "theorem",
+  "line": 21,
+  "module": "CollatzFormal.BalanceTest",
+  "private": false
+ },
+ {
+  "name": "Collatz.oddParent",
+  "kind": "theorem",
+  "line": 24,
+  "module": "CollatzFormal.BalanceTest",
+  "private": false
+ },
+ {
+  "name": "Collatz.oddAt",
+  "kind": "theorem",
+  "line": 29,
+  "module": "CollatzFormal.BalanceTest",
+  "private": false
+ },
+ {
+  "name": "Collatz.oddReach",
+  "kind": "theorem",
+  "line": 34,
+  "module": "CollatzFormal.BalanceTest",
+  "private": false
+ },
+ {
+  "name": "Collatz.noHitBudget",
+  "kind": "theorem",
+  "line": 62,
+  "module": "CollatzFormal.BalanceTest",
+  "private": false
+ },
+ {
+  "name": "Collatz.prefixTest",
+  "kind": "theorem",
+  "line": 82,
+  "module": "CollatzFormal.BalanceTest",
+  "private": false
+ },
+ {
+  "name": "Collatz.reachTest",
+  "kind": "theorem",
+  "line": 89,
+  "module": "CollatzFormal.BalanceTest",
+  "private": false
+ },
+ {
+  "name": "Collatz.R46.Leg",
+  "kind": "structure",
+  "line": 8,
+  "module": "CollatzFormal.Band46",
+  "private": false
+ },
+ {
+  "name": "Collatz.R46.Leg.append",
+  "kind": "theorem",
+  "line": 13,
+  "module": "CollatzFormal.Band46",
+  "private": false
+ },
+ {
+  "name": "Collatz.R46.total",
+  "kind": "def",
+  "line": 32,
+  "module": "CollatzFormal.Band46",
+  "private": false
+ },
+ {
+  "name": "Collatz.R46.path",
+  "kind": "theorem",
+  "line": 36,
+  "module": "CollatzFormal.Band46",
+  "private": false
+ },
+ {
+  "name": "Collatz.R46.Band",
+  "kind": "def",
+  "line": 50,
+  "module": "CollatzFormal.Band46",
+  "private": false
+ },
+ {
+  "name": "Collatz.R46.limits",
+  "kind": "theorem",
+  "line": 52,
+  "module": "CollatzFormal.Band46",
+  "private": false
+ },
+ {
+  "name": "Collatz.R46.cone",
+  "kind": "theorem",
+  "line": 61,
+  "module": "CollatzFormal.Band46",
+  "private": false
+ },
+ {
+  "name": "Collatz.R46.price",
+  "kind": "theorem",
+  "line": 100,
+  "module": "CollatzFormal.Band46",
+  "private": false
+ },
+ {
+  "name": "Collatz.R46.depth",
+  "kind": "theorem",
+  "line": 105,
+  "module": "CollatzFormal.Band46",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.bandStep",
+  "kind": "theorem",
+  "line": 7,
+  "module": "CollatzFormal.Barrier42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.excess",
+  "kind": "theorem",
+  "line": 21,
+  "module": "CollatzFormal.Barrier42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.barrier",
+  "kind": "theorem",
+  "line": 50,
+  "module": "CollatzFormal.Barrier42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.noShortJoin",
+  "kind": "theorem",
+  "line": 94,
+  "module": "CollatzFormal.Barrier42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.initial",
+  "kind": "theorem",
+  "line": 99,
+  "module": "CollatzFormal.Barrier42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.unbounded",
+  "kind": "theorem",
+  "line": 117,
+  "module": "CollatzFormal.Barrier42",
+  "private": false
+ },
+ {
+  "name": "Collatz.fibSix",
+  "kind": "theorem",
+  "line": 7,
+  "module": "CollatzFormal.Blocks",
+  "private": false
+ },
+ {
+  "name": "Collatz.fibFive",
+  "kind": "theorem",
+  "line": 22,
+  "module": "CollatzFormal.Blocks",
+  "private": false
+ },
+ {
+  "name": "Collatz.firstMask",
+  "kind": "theorem",
+  "line": 31,
+  "module": "CollatzFormal.Blocks",
+  "private": false
+ },
+ {
+  "name": "Collatz.primeFirst",
+  "kind": "theorem",
+  "line": 42,
+  "module": "CollatzFormal.Blocks",
+  "private": false
+ },
+ {
+  "name": "Collatz.fibBarrier",
+  "kind": "theorem",
+  "line": 45,
+  "module": "CollatzFormal.Blocks",
+  "private": false
+ },
+ {
+  "name": "Collatz.criticalFirst",
+  "kind": "theorem",
+  "line": 52,
+  "module": "CollatzFormal.Blocks",
+  "private": false
+ },
+ {
+  "name": "Collatz.joined12",
+  "kind": "theorem",
+  "line": 62,
+  "module": "CollatzFormal.Blocks",
+  "private": false
+ },
+ {
+  "name": "Collatz.blockBound",
+  "kind": "theorem",
+  "line": 71,
+  "module": "CollatzFormal.Blocks",
+  "private": false
+ },
+ {
+  "name": "Collatz.blockStay",
+  "kind": "theorem",
+  "line": 84,
+  "module": "CollatzFormal.Blocks",
+  "private": false
+ },
+ {
+  "name": "Collatz.blockJump",
+  "kind": "theorem",
+  "line": 100,
+  "module": "CollatzFormal.Blocks",
+  "private": false
+ },
+ {
+  "name": "Collatz.fibShift",
+  "kind": "theorem",
+  "line": 113,
+  "module": "CollatzFormal.Blocks",
+  "private": false
+ },
+ {
+  "name": "Collatz.fibGate",
+  "kind": "theorem",
+  "line": 119,
+  "module": "CollatzFormal.Blocks",
+  "private": false
+ },
+ {
+  "name": "Collatz.criticalSeven",
+  "kind": "theorem",
+  "line": 128,
+  "module": "CollatzFormal.Blocks",
+  "private": false
+ },
+ {
+  "name": "Collatz.fifteen",
+  "kind": "theorem",
+  "line": 152,
+  "module": "CollatzFormal.Blocks",
+  "private": false
+ },
+ {
+  "name": "Collatz.fiveCover",
+  "kind": "theorem",
+  "line": 162,
+  "module": "CollatzFormal.Blocks",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.small",
+  "kind": "def",
+  "line": 6,
+  "module": "CollatzFormal.Bridge39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.ClassicalGoal",
+  "kind": "def",
+  "line": 7,
+  "module": "CollatzFormal.Bridge39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.OddGoal",
+  "kind": "def",
+  "line": 8,
+  "module": "CollatzFormal.Bridge39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.WordGoal",
+  "kind": "def",
+  "line": 9,
+  "module": "CollatzFormal.Bridge39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.expand",
+  "kind": "theorem",
+  "line": 11,
+  "module": "CollatzFormal.Bridge39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.compress",
+  "kind": "theorem",
+  "line": 20,
+  "module": "CollatzFormal.Bridge39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.closed",
+  "kind": "theorem",
+  "line": 43,
+  "module": "CollatzFormal.Bridge39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.classicalIff",
+  "kind": "theorem",
+  "line": 51,
+  "module": "CollatzFormal.Bridge39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.wordIff",
+  "kind": "theorem",
+  "line": 73,
+  "module": "CollatzFormal.Bridge39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.target",
+  "kind": "theorem",
+  "line": 92,
+  "module": "CollatzFormal.Bridge39",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.loop",
+  "kind": "def",
+  "line": 9,
+  "module": "CollatzFormal.Budget",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.clearDen",
+  "kind": "theorem",
+  "line": 16,
+  "module": "CollatzFormal.Budget",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.zEq",
+  "kind": "theorem",
+  "line": 27,
+  "module": "CollatzFormal.Budget",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.primitive",
+  "kind": "theorem",
+  "line": 32,
+  "module": "CollatzFormal.Budget",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.budget",
+  "kind": "theorem",
+  "line": 39,
+  "module": "CollatzFormal.Budget",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.smallE",
+  "kind": "theorem",
+  "line": 62,
+  "module": "CollatzFormal.Budget",
+  "private": false
+ },
+ {
+  "name": "Collatz.logGap",
+  "kind": "theorem",
+  "line": 102,
+  "module": "CollatzFormal.Budget",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.gridPoint",
+  "kind": "theorem",
+  "line": 6,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.late",
+  "kind": "theorem",
+  "line": 15,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.anchor",
+  "kind": "theorem",
+  "line": 31,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.rankSum",
+  "kind": "theorem",
+  "line": 50,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.assignmentDual",
+  "kind": "theorem",
+  "line": 62,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.thread",
+  "kind": "theorem",
+  "line": 76,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.pathBalance",
+  "kind": "theorem",
+  "line": 83,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.zeroTrap",
+  "kind": "theorem",
+  "line": 93,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.dust",
+  "kind": "theorem",
+  "line": 105,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.dustSum",
+  "kind": "theorem",
+  "line": 111,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.scaleStep",
+  "kind": "theorem",
+  "line": 128,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.localFive",
+  "kind": "theorem",
+  "line": 131,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.sharpLate",
+  "kind": "theorem",
+  "line": 134,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.dustRatio",
+  "kind": "theorem",
+  "line": 145,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.noCyclicPotential",
+  "kind": "theorem",
+  "line": 150,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.cDifference",
+  "kind": "theorem",
+  "line": 163,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.asymm",
+  "kind": "theorem",
+  "line": 166,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.window20A",
+  "kind": "theorem",
+  "line": 170,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.strict35",
+  "kind": "theorem",
+  "line": 182,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.gap35",
+  "kind": "theorem",
+  "line": 195,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.window20B",
+  "kind": "theorem",
+  "line": 207,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.noWeight20B",
+  "kind": "theorem",
+  "line": 220,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.cycleMass",
+  "kind": "theorem",
+  "line": 227,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.shiftOperator",
+  "kind": "theorem",
+  "line": 238,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.dual79",
+  "kind": "theorem",
+  "line": 242,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.pairGap",
+  "kind": "theorem",
+  "line": 245,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.commonStrip",
+  "kind": "theorem",
+  "line": 250,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.stripStable",
+  "kind": "theorem",
+  "line": 258,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R35.distinctSlope",
+  "kind": "theorem",
+  "line": 279,
+  "module": "CollatzFormal.Capacity",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.conflict",
+  "kind": "def",
+  "line": 7,
+  "module": "CollatzFormal.Conflict39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.lowerCertificate",
+  "kind": "theorem",
+  "line": 10,
+  "module": "CollatzFormal.Conflict39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.minimalCertificate",
+  "kind": "theorem",
+  "line": 22,
+  "module": "CollatzFormal.Conflict39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.fourCut",
+  "kind": "theorem",
+  "line": 35,
+  "module": "CollatzFormal.Conflict39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.squareCut",
+  "kind": "theorem",
+  "line": 39,
+  "module": "CollatzFormal.Conflict39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.liftLower",
+  "kind": "theorem",
+  "line": 46,
+  "module": "CollatzFormal.Conflict39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.noWrap",
+  "kind": "theorem",
+  "line": 53,
+  "module": "CollatzFormal.Conflict39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.moment",
+  "kind": "theorem",
+  "line": 65,
+  "module": "CollatzFormal.Conflict39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.layers",
+  "kind": "theorem",
+  "line": 75,
+  "module": "CollatzFormal.Conflict39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R45.oddIter",
+  "kind": "theorem",
+  "line": 7,
+  "module": "CollatzFormal.Copy45",
+  "private": false
+ },
+ {
+  "name": "Collatz.R45.copyBack",
+  "kind": "theorem",
+  "line": 14,
+  "module": "CollatzFormal.Copy45",
+  "private": false
+ },
+ {
+  "name": "Collatz.R45.pull",
+  "kind": "theorem",
+  "line": 70,
+  "module": "CollatzFormal.Copy45",
+  "private": false
+ },
+ {
+  "name": "Collatz.meanBound",
+  "kind": "theorem",
+  "line": 11,
+  "module": "CollatzFormal.Counting",
+  "private": false
+ },
+ {
+  "name": "Collatz.T01_mean",
+  "kind": "theorem",
+  "line": 27,
+  "module": "CollatzFormal.Counting",
+  "private": false
+ },
+ {
+  "name": "Collatz.twoChoices",
+  "kind": "theorem",
+  "line": 39,
+  "module": "CollatzFormal.Counting",
+  "private": false
+ },
+ {
+  "name": "Collatz.prefixEnvelope",
+  "kind": "theorem",
+  "line": 53,
+  "module": "CollatzFormal.Counting",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.turn",
+  "kind": "def",
+  "line": 6,
+  "module": "CollatzFormal.Cover36",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.modCycle",
+  "kind": "theorem",
+  "line": 13,
+  "module": "CollatzFormal.Cover36",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.move",
+  "kind": "def",
+  "line": 20,
+  "module": "CollatzFormal.Cover36",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.band",
+  "kind": "def",
+  "line": 36,
+  "module": "CollatzFormal.Cover36",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.err",
+  "kind": "def",
+  "line": 40,
+  "module": "CollatzFormal.Cover36",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.boxes",
+  "kind": "def",
+  "line": 43,
+  "module": "CollatzFormal.Cover36",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.budget",
+  "kind": "def",
+  "line": 53,
+  "module": "CollatzFormal.Cover36",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.intervalOK",
+  "kind": "def",
+  "line": 59,
+  "module": "CollatzFormal.Cover36",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.Cover",
+  "kind": "def",
+  "line": 65,
+  "module": "CollatzFormal.Cover36",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.cycleBudget",
+  "kind": "theorem",
+  "line": 73,
+  "module": "CollatzFormal.Cover36",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.coverExcludes",
+  "kind": "theorem",
+  "line": 91,
+  "module": "CollatzFormal.Cover36",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.seam14",
+  "kind": "theorem",
+  "line": 145,
+  "module": "CollatzFormal.Cover36",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.chainCut",
+  "kind": "theorem",
+  "line": 154,
+  "module": "CollatzFormal.Cover36",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.widePhase",
+  "kind": "theorem",
+  "line": 161,
+  "module": "CollatzFormal.Cover36",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.wideGap",
+  "kind": "theorem",
+  "line": 176,
+  "module": "CollatzFormal.Cover36",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.good",
+  "kind": "def",
+  "line": 8,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.noClosed",
+  "kind": "def",
+  "line": 9,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.noPerm",
+  "kind": "def",
+  "line": 10,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.finiteIff",
+  "kind": "theorem",
+  "line": 12,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.permIff",
+  "kind": "theorem",
+  "line": 47,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.targets",
+  "kind": "theorem",
+  "line": 75,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.cut",
+  "kind": "def",
+  "line": 78,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.rest",
+  "kind": "def",
+  "line": 80,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.r",
+  "kind": "def",
+  "line": 81,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.cap",
+  "kind": "def",
+  "line": 82,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.scaled",
+  "kind": "theorem",
+  "line": 84,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.dichotomy",
+  "kind": "theorem",
+  "line": 91,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.thirds",
+  "kind": "theorem",
+  "line": 125,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.sharp",
+  "kind": "theorem",
+  "line": 136,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.unit",
+  "kind": "theorem",
+  "line": 145,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.pair",
+  "kind": "theorem",
+  "line": 149,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.pairs",
+  "kind": "theorem",
+  "line": 167,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.evenCap",
+  "kind": "theorem",
+  "line": 175,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.oddCap",
+  "kind": "theorem",
+  "line": 180,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.blocks",
+  "kind": "theorem",
+  "line": 185,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.variance",
+  "kind": "theorem",
+  "line": 194,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.collapse",
+  "kind": "theorem",
+  "line": 199,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.mixed",
+  "kind": "theorem",
+  "line": 203,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.cancelPair",
+  "kind": "theorem",
+  "line": 207,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.roof",
+  "kind": "def",
+  "line": 210,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.ratioShift",
+  "kind": "theorem",
+  "line": 214,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.peakBound",
+  "kind": "theorem",
+  "line": 225,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.peakSum",
+  "kind": "theorem",
+  "line": 252,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.roofShift",
+  "kind": "theorem",
+  "line": 259,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.localBlock",
+  "kind": "theorem",
+  "line": 262,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.triple",
+  "kind": "theorem",
+  "line": 276,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.quartet",
+  "kind": "theorem",
+  "line": 282,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.defect",
+  "kind": "theorem",
+  "line": 288,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.bitCut",
+  "kind": "theorem",
+  "line": 296,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.firstLength",
+  "kind": "theorem",
+  "line": 383,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.cycleFirst",
+  "kind": "theorem",
+  "line": 396,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.lossCell",
+  "kind": "theorem",
+  "line": 404,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.lossTotal",
+  "kind": "theorem",
+  "line": 421,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.mixedSum",
+  "kind": "theorem",
+  "line": 429,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.atom",
+  "kind": "theorem",
+  "line": 437,
+  "module": "CollatzFormal.Cut41",
+  "private": false
+ },
+ {
+  "name": "Collatz.C",
+  "kind": "def",
+  "line": 12,
+  "module": "CollatzFormal.Definitions",
+  "private": false
+ },
+ {
+  "name": "Collatz.v",
+  "kind": "def",
+  "line": 13,
+  "module": "CollatzFormal.Definitions",
+  "private": false
+ },
+ {
+  "name": "Collatz.U",
+  "kind": "def",
+  "line": 14,
+  "module": "CollatzFormal.Definitions",
+  "private": false
+ },
+ {
+  "name": "Collatz.exactStep",
+  "kind": "theorem",
+  "line": 16,
+  "module": "CollatzFormal.Definitions",
+  "private": false
+ },
+ {
+  "name": "Collatz.oddU",
+  "kind": "theorem",
+  "line": 19,
+  "module": "CollatzFormal.Definitions",
+  "private": false
+ },
+ {
+  "name": "Collatz.posV",
+  "kind": "theorem",
+  "line": 28,
+  "module": "CollatzFormal.Definitions",
+  "private": false
+ },
+ {
+  "name": "Collatz.uniqueStep",
+  "kind": "theorem",
+  "line": 36,
+  "module": "CollatzFormal.Definitions",
+  "private": false
+ },
+ {
+  "name": "Collatz.ordinary",
+  "kind": "theorem",
+  "line": 51,
+  "module": "CollatzFormal.Definitions",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word",
+  "kind": "structure",
+  "line": 61,
+  "module": "CollatzFormal.Definitions",
+  "private": false
+ },
+ {
+  "name": "Collatz.Primitive",
+  "kind": "def",
+  "line": 68,
+  "module": "CollatzFormal.Definitions",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle",
+  "kind": "structure",
+  "line": 71,
+  "module": "CollatzFormal.Definitions",
+  "private": false
+ },
+ {
+  "name": "Collatz.Loop",
+  "kind": "structure",
+  "line": 79,
+  "module": "CollatzFormal.Definitions",
+  "private": false
+ },
+ {
+  "name": "Collatz.extrema",
+  "kind": "theorem",
+  "line": 85,
+  "module": "CollatzFormal.Definitions",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.base",
+  "kind": "def",
+  "line": 8,
+  "module": "CollatzFormal.Deviation",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.defect",
+  "kind": "theorem",
+  "line": 11,
+  "module": "CollatzFormal.Deviation",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.residueJump",
+  "kind": "theorem",
+  "line": 48,
+  "module": "CollatzFormal.Deviation",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.denominatorBase",
+  "kind": "theorem",
+  "line": 60,
+  "module": "CollatzFormal.Deviation",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.transfer",
+  "kind": "theorem",
+  "line": 78,
+  "module": "CollatzFormal.Deviation",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.cover",
+  "kind": "theorem",
+  "line": 88,
+  "module": "CollatzFormal.Deviation",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.neighborObstruction",
+  "kind": "theorem",
+  "line": 104,
+  "module": "CollatzFormal.Deviation",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.adjacentBarrier",
+  "kind": "theorem",
+  "line": 118,
+  "module": "CollatzFormal.Deviation",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.suffixResidual",
+  "kind": "theorem",
+  "line": 132,
+  "module": "CollatzFormal.Deviation",
+  "private": false
+ },
+ {
+  "name": "Collatz.pattern",
+  "kind": "def",
+  "line": 10,
+  "module": "CollatzFormal.Distribution",
+  "private": false
+ },
+ {
+  "name": "Collatz.halfParity",
+  "kind": "theorem",
+  "line": 12,
+  "module": "CollatzFormal.Distribution",
+  "private": false
+ },
+ {
+  "name": "_private.CollatzFormal.Distribution.0.Collatz.affinePerm",
+  "kind": "theorem",
+  "line": 17,
+  "module": "CollatzFormal.Distribution",
+  "private": true
+ },
+ {
+  "name": "_private.CollatzFormal.Distribution.0.Collatz.evenBase",
+  "kind": "theorem",
+  "line": 38,
+  "module": "CollatzFormal.Distribution",
+  "private": true
+ },
+ {
+  "name": "Collatz.patternClass",
+  "kind": "theorem",
+  "line": 52,
+  "module": "CollatzFormal.Distribution",
+  "private": false
+ },
+ {
+  "name": "Collatz.oddCount",
+  "kind": "def",
+  "line": 93,
+  "module": "CollatzFormal.Distribution",
+  "private": false
+ },
+ {
+  "name": "Collatz.OddDensity",
+  "kind": "def",
+  "line": 97,
+  "module": "CollatzFormal.Distribution",
+  "private": false
+ },
+ {
+  "name": "Collatz.classCount",
+  "kind": "theorem",
+  "line": 100,
+  "module": "CollatzFormal.Distribution",
+  "private": false
+ },
+ {
+  "name": "Collatz.classDensity",
+  "kind": "theorem",
+  "line": 122,
+  "module": "CollatzFormal.Distribution",
+  "private": false
+ },
+ {
+  "name": "Collatz.patternDensity",
+  "kind": "theorem",
+  "line": 144,
+  "module": "CollatzFormal.Distribution",
+  "private": false
+ },
+ {
+  "name": "Collatz.depthDensity",
+  "kind": "theorem",
+  "line": 149,
+  "module": "CollatzFormal.Distribution",
+  "private": false
+ },
+ {
+  "name": "Collatz.depthMean",
+  "kind": "theorem",
+  "line": 156,
+  "module": "CollatzFormal.Distribution",
+  "private": false
+ },
+ {
+  "name": "Collatz.depthSecond",
+  "kind": "theorem",
+  "line": 160,
+  "module": "CollatzFormal.Distribution",
+  "private": false
+ },
+ {
+  "name": "Collatz.R40.check",
+  "kind": "def",
+  "line": 7,
+  "module": "CollatzFormal.Drop40",
+  "private": false
+ },
+ {
+  "name": "Collatz.R40.sound",
+  "kind": "theorem",
+  "line": 11,
+  "module": "CollatzFormal.Drop40",
+  "private": false
+ },
+ {
+  "name": "Collatz.R40.start",
+  "kind": "def",
+  "line": 28,
+  "module": "CollatzFormal.Drop40",
+  "private": false
+ },
+ {
+  "name": "Collatz.R40.witness",
+  "kind": "def",
+  "line": 29,
+  "module": "CollatzFormal.Drop40",
+  "private": false
+ },
+ {
+  "name": "Collatz.R40.record",
+  "kind": "theorem",
+  "line": 590,
+  "module": "CollatzFormal.Drop40",
+  "private": false
+ },
+ {
+  "name": "Collatz.R43.P",
+  "kind": "def",
+  "line": 8,
+  "module": "CollatzFormal.Elimination43",
+  "private": false
+ },
+ {
+  "name": "Collatz.R43.advance",
+  "kind": "theorem",
+  "line": 10,
+  "module": "CollatzFormal.Elimination43",
+  "private": false
+ },
+ {
+  "name": "Collatz.R43.fromJoin",
+  "kind": "theorem",
+  "line": 16,
+  "module": "CollatzFormal.Elimination43",
+  "private": false
+ },
+ {
+  "name": "Collatz.R43.ruleA",
+  "kind": "theorem",
+  "line": 22,
+  "module": "CollatzFormal.Elimination43",
+  "private": false
+ },
+ {
+  "name": "Collatz.R43.ruleB",
+  "kind": "theorem",
+  "line": 26,
+  "module": "CollatzFormal.Elimination43",
+  "private": false
+ },
+ {
+  "name": "Collatz.R43.ruleC",
+  "kind": "theorem",
+  "line": 32,
+  "module": "CollatzFormal.Elimination43",
+  "private": false
+ },
+ {
+  "name": "Collatz.R43.ruleD",
+  "kind": "theorem",
+  "line": 33,
+  "module": "CollatzFormal.Elimination43",
+  "private": false
+ },
+ {
+  "name": "Collatz.R43.ruleE",
+  "kind": "theorem",
+  "line": 35,
+  "module": "CollatzFormal.Elimination43",
+  "private": false
+ },
+ {
+  "name": "Collatz.R43.left4",
+  "kind": "def",
+  "line": 47,
+  "module": "CollatzFormal.Elimination43",
+  "private": false
+ },
+ {
+  "name": "Collatz.R43.left5",
+  "kind": "def",
+  "line": 48,
+  "module": "CollatzFormal.Elimination43",
+  "private": false
+ },
+ {
+  "name": "Collatz.R43.classify",
+  "kind": "theorem",
+  "line": 50,
+  "module": "CollatzFormal.Elimination43",
+  "private": false
+ },
+ {
+  "name": "Collatz.R43.countClasses",
+  "kind": "theorem",
+  "line": 58,
+  "module": "CollatzFormal.Elimination43",
+  "private": false
+ },
+ {
+  "name": "Collatz.R43.eliminate",
+  "kind": "theorem",
+  "line": 63,
+  "module": "CollatzFormal.Elimination43",
+  "private": false
+ },
+ {
+  "name": "Collatz.R43.irreversible",
+  "kind": "theorem",
+  "line": 84,
+  "module": "CollatzFormal.Elimination43",
+  "private": false
+ },
+ {
+  "name": "Collatz.R43.classC",
+  "kind": "theorem",
+  "line": 88,
+  "module": "CollatzFormal.Elimination43",
+  "private": false
+ },
+ {
+  "name": "Collatz.R43.backwards",
+  "kind": "theorem",
+  "line": 92,
+  "module": "CollatzFormal.Elimination43",
+  "private": false
+ },
+ {
+  "name": "Collatz.R43.cycleFree",
+  "kind": "theorem",
+  "line": 102,
+  "module": "CollatzFormal.Elimination43",
+  "private": false
+ },
+ {
+  "name": "Collatz.R43.affineTest",
+  "kind": "theorem",
+  "line": 111,
+  "module": "CollatzFormal.Elimination43",
+  "private": false
+ },
+ {
+  "name": "Collatz.R43.K",
+  "kind": "def",
+  "line": 115,
+  "module": "CollatzFormal.Elimination43",
+  "private": false
+ },
+ {
+  "name": "Collatz.R43.nested",
+  "kind": "theorem",
+  "line": 118,
+  "module": "CollatzFormal.Elimination43",
+  "private": false
+ },
+ {
+  "name": "Collatz.R43.intersection",
+  "kind": "theorem",
+  "line": 123,
+  "module": "CollatzFormal.Elimination43",
+  "private": false
+ },
+ {
+  "name": "Collatz.R43.escape",
+  "kind": "theorem",
+  "line": 137,
+  "module": "CollatzFormal.Elimination43",
+  "private": false
+ },
+ {
+  "name": "Collatz.codeMass",
+  "kind": "theorem",
+  "line": 6,
+  "module": "CollatzFormal.Entropy",
+  "private": false
+ },
+ {
+  "name": "Collatz.logF",
+  "kind": "def",
+  "line": 23,
+  "module": "CollatzFormal.Entropy",
+  "private": false
+ },
+ {
+  "name": "Collatz.codeBound",
+  "kind": "theorem",
+  "line": 25,
+  "module": "CollatzFormal.Entropy",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.avg",
+  "kind": "def",
+  "line": 60,
+  "module": "CollatzFormal.Entropy",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.avg_gt",
+  "kind": "theorem",
+  "line": 62,
+  "module": "CollatzFormal.Entropy",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.entropy",
+  "kind": "theorem",
+  "line": 74,
+  "module": "CollatzFormal.Entropy",
+  "private": false
+ },
+ {
+  "name": "Collatz.gain",
+  "kind": "def",
+  "line": 7,
+  "module": "CollatzFormal.EscapeTest",
+  "private": false
+ },
+ {
+  "name": "Collatz.Critical",
+  "kind": "def",
+  "line": 8,
+  "module": "CollatzFormal.EscapeTest",
+  "private": false
+ },
+ {
+  "name": "Collatz.Free",
+  "kind": "def",
+  "line": 9,
+  "module": "CollatzFormal.EscapeTest",
+  "private": false
+ },
+ {
+  "name": "Collatz.gainAdd",
+  "kind": "theorem",
+  "line": 11,
+  "module": "CollatzFormal.EscapeTest",
+  "private": false
+ },
+ {
+  "name": "Collatz.rising",
+  "kind": "theorem",
+  "line": 22,
+  "module": "CollatzFormal.EscapeTest",
+  "private": false
+ },
+ {
+  "name": "Collatz.returnLoss",
+  "kind": "theorem",
+  "line": 29,
+  "module": "CollatzFormal.EscapeTest",
+  "private": false
+ },
+ {
+  "name": "Collatz.repeatedLoss",
+  "kind": "theorem",
+  "line": 40,
+  "module": "CollatzFormal.EscapeTest",
+  "private": false
+ },
+ {
+  "name": "Collatz.boundedFree",
+  "kind": "theorem",
+  "line": 52,
+  "module": "CollatzFormal.EscapeTest",
+  "private": false
+ },
+ {
+  "name": "Collatz.criticalEscape",
+  "kind": "theorem",
+  "line": 70,
+  "module": "CollatzFormal.EscapeTest",
+  "private": false
+ },
+ {
+  "name": "Collatz.tailGround",
+  "kind": "theorem",
+  "line": 74,
+  "module": "CollatzFormal.EscapeTest",
+  "private": false
+ },
+ {
+  "name": "Collatz.gainEscape",
+  "kind": "theorem",
+  "line": 86,
+  "module": "CollatzFormal.EscapeTest",
+  "private": false
+ },
+ {
+  "name": "Collatz.tailCritical",
+  "kind": "theorem",
+  "line": 98,
+  "module": "CollatzFormal.EscapeTest",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.pred",
+  "kind": "theorem",
+  "line": 7,
+  "module": "CollatzFormal.Extremes",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.limits",
+  "kind": "theorem",
+  "line": 11,
+  "module": "CollatzFormal.Extremes",
+  "private": false
+ },
+ {
+  "name": "_private.CollatzFormal.Extremes.0.Collatz.Cycle.impossible",
+  "kind": "theorem",
+  "line": 25,
+  "module": "CollatzFormal.Extremes",
+  "private": true
+ },
+ {
+  "name": "Collatz.Cycle.J06",
+  "kind": "theorem",
+  "line": 45,
+  "module": "CollatzFormal.Extremes",
+  "private": false
+ },
+ {
+  "name": "Collatz.Sample",
+  "kind": "structure",
+  "line": 7,
+  "module": "CollatzFormal.Families",
+  "private": false
+ },
+ {
+  "name": "Collatz.Sample.N",
+  "kind": "def",
+  "line": 15,
+  "module": "CollatzFormal.Families",
+  "private": false
+ },
+ {
+  "name": "Collatz.Sample.M",
+  "kind": "def",
+  "line": 16,
+  "module": "CollatzFormal.Families",
+  "private": false
+ },
+ {
+  "name": "Collatz.Sample.ratio",
+  "kind": "def",
+  "line": 17,
+  "module": "CollatzFormal.Families",
+  "private": false
+ },
+ {
+  "name": "Collatz.Sample.np",
+  "kind": "theorem",
+  "line": 19,
+  "module": "CollatzFormal.Families",
+  "private": false
+ },
+ {
+  "name": "Collatz.Sample.minGrows",
+  "kind": "theorem",
+  "line": 21,
+  "module": "CollatzFormal.Families",
+  "private": false
+ },
+ {
+  "name": "Collatz.target",
+  "kind": "def",
+  "line": 72,
+  "module": "CollatzFormal.Families",
+  "private": false
+ },
+ {
+  "name": "Collatz.target_gt",
+  "kind": "theorem",
+  "line": 73,
+  "module": "CollatzFormal.Families",
+  "private": false
+ },
+ {
+  "name": "Collatz.eventual_bound",
+  "kind": "theorem",
+  "line": 80,
+  "module": "CollatzFormal.Families",
+  "private": false
+ },
+ {
+  "name": "Collatz.T02",
+  "kind": "theorem",
+  "line": 167,
+  "module": "CollatzFormal.Families",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.weights",
+  "kind": "def",
+  "line": 7,
+  "module": "CollatzFormal.Flow39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.F",
+  "kind": "def",
+  "line": 8,
+  "module": "CollatzFormal.Flow39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.delta",
+  "kind": "def",
+  "line": 9,
+  "module": "CollatzFormal.Flow39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.floorCost",
+  "kind": "def",
+  "line": 10,
+  "module": "CollatzFormal.Flow39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.score",
+  "kind": "def",
+  "line": 12,
+  "module": "CollatzFormal.Flow39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.floorLe",
+  "kind": "theorem",
+  "line": 16,
+  "module": "CollatzFormal.Flow39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.scoreLe",
+  "kind": "theorem",
+  "line": 26,
+  "module": "CollatzFormal.Flow39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.flowCut",
+  "kind": "theorem",
+  "line": 38,
+  "module": "CollatzFormal.Flow39",
+  "private": false
+ },
+ {
+  "name": "Collatz.burst",
+  "kind": "def",
+  "line": 7,
+  "module": "CollatzFormal.FourMark",
+  "private": false
+ },
+ {
+  "name": "Collatz.miss",
+  "kind": "def",
+  "line": 8,
+  "module": "CollatzFormal.FourMark",
+  "private": false
+ },
+ {
+  "name": "Collatz.fourMiss",
+  "kind": "def",
+  "line": 9,
+  "module": "CollatzFormal.FourMark",
+  "private": false
+ },
+ {
+  "name": "Collatz.initialFour",
+  "kind": "theorem",
+  "line": 11,
+  "module": "CollatzFormal.FourMark",
+  "private": false
+ },
+ {
+  "name": "Collatz.initialRate",
+  "kind": "theorem",
+  "line": 15,
+  "module": "CollatzFormal.FourMark",
+  "private": false
+ },
+ {
+  "name": "Collatz.burstPath",
+  "kind": "theorem",
+  "line": 21,
+  "module": "CollatzFormal.FourMark",
+  "private": false
+ },
+ {
+  "name": "Collatz.missScaled",
+  "kind": "theorem",
+  "line": 27,
+  "module": "CollatzFormal.FourMark",
+  "private": false
+ },
+ {
+  "name": "Collatz.fourFormula",
+  "kind": "theorem",
+  "line": 36,
+  "module": "CollatzFormal.FourMark",
+  "private": false
+ },
+ {
+  "name": "Collatz.markHit",
+  "kind": "theorem",
+  "line": 45,
+  "module": "CollatzFormal.FourMark",
+  "private": false
+ },
+ {
+  "name": "Collatz.markChain",
+  "kind": "theorem",
+  "line": 60,
+  "module": "CollatzFormal.FourMark",
+  "private": false
+ },
+ {
+  "name": "Collatz.logFour",
+  "kind": "theorem",
+  "line": 64,
+  "module": "CollatzFormal.FourMark",
+  "private": false
+ },
+ {
+  "name": "Collatz.twoRises",
+  "kind": "theorem",
+  "line": 83,
+  "module": "CollatzFormal.FourMark",
+  "private": false
+ },
+ {
+  "name": "Collatz.runMark",
+  "kind": "theorem",
+  "line": 93,
+  "module": "CollatzFormal.FourMark",
+  "private": false
+ },
+ {
+  "name": "Collatz.markResidue",
+  "kind": "theorem",
+  "line": 100,
+  "module": "CollatzFormal.FourMark",
+  "private": false
+ },
+ {
+  "name": "Collatz.markNine",
+  "kind": "theorem",
+  "line": 106,
+  "module": "CollatzFormal.FourMark",
+  "private": false
+ },
+ {
+  "name": "Collatz.markGap",
+  "kind": "theorem",
+  "line": 120,
+  "module": "CollatzFormal.FourMark",
+  "private": false
+ },
+ {
+  "name": "Collatz.nearBack",
+  "kind": "theorem",
+  "line": 126,
+  "module": "CollatzFormal.FourMark",
+  "private": false
+ },
+ {
+  "name": "Collatz.nearFront",
+  "kind": "theorem",
+  "line": 140,
+  "module": "CollatzFormal.FourMark",
+  "private": false
+ },
+ {
+  "name": "Collatz.nearCRT",
+  "kind": "theorem",
+  "line": 159,
+  "module": "CollatzFormal.FourMark",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.tightGap",
+  "kind": "theorem",
+  "line": 173,
+  "module": "CollatzFormal.FourMark",
+  "private": false
+ },
+ {
+  "name": "Collatz.offsetBounds",
+  "kind": "theorem",
+  "line": 202,
+  "module": "CollatzFormal.FourMark",
+  "private": false
+ },
+ {
+  "name": "Collatz.splitForecast",
+  "kind": "theorem",
+  "line": 229,
+  "module": "CollatzFormal.FourMark",
+  "private": false
+ },
+ {
+  "name": "Collatz.twoPointForecast",
+  "kind": "theorem",
+  "line": 245,
+  "module": "CollatzFormal.FourMark",
+  "private": false
+ },
+ {
+  "name": "Collatz.grid",
+  "kind": "theorem",
+  "line": 7,
+  "module": "CollatzFormal.Grid",
+  "private": false
+ },
+ {
+  "name": "Collatz.groupCount",
+  "kind": "theorem",
+  "line": 7,
+  "module": "CollatzFormal.Groups",
+  "private": false
+ },
+ {
+  "name": "Collatz.Schedule.Light",
+  "kind": "def",
+  "line": 7,
+  "module": "CollatzFormal.GrowthMasks",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cap",
+  "kind": "def",
+  "line": 8,
+  "module": "CollatzFormal.GrowthMasks",
+  "private": false
+ },
+ {
+  "name": "Collatz.lightIff",
+  "kind": "theorem",
+  "line": 10,
+  "module": "CollatzFormal.GrowthMasks",
+  "private": false
+ },
+ {
+  "name": "Collatz.lightStable",
+  "kind": "theorem",
+  "line": 19,
+  "module": "CollatzFormal.GrowthMasks",
+  "private": false
+ },
+ {
+  "name": "Collatz.criticalTails",
+  "kind": "theorem",
+  "line": 26,
+  "module": "CollatzFormal.GrowthMasks",
+  "private": false
+ },
+ {
+  "name": "Collatz.growthJumps",
+  "kind": "theorem",
+  "line": 31,
+  "module": "CollatzFormal.GrowthMasks",
+  "private": false
+ },
+ {
+  "name": "Collatz.repeatGap",
+  "kind": "theorem",
+  "line": 47,
+  "module": "CollatzFormal.GrowthMasks",
+  "private": false
+ },
+ {
+  "name": "Collatz.longRise",
+  "kind": "theorem",
+  "line": 68,
+  "module": "CollatzFormal.GrowthMasks",
+  "private": false
+ },
+ {
+  "name": "Collatz.riseClass",
+  "kind": "theorem",
+  "line": 80,
+  "module": "CollatzFormal.GrowthMasks",
+  "private": false
+ },
+ {
+  "name": "Collatz.depthLedger",
+  "kind": "theorem",
+  "line": 91,
+  "module": "CollatzFormal.GrowthMasks",
+  "private": false
+ },
+ {
+  "name": "Collatz.heightWindow",
+  "kind": "theorem",
+  "line": 101,
+  "module": "CollatzFormal.GrowthMasks",
+  "private": false
+ },
+ {
+  "name": "Collatz.offset",
+  "kind": "def",
+  "line": 5,
+  "module": "CollatzFormal.Hit",
+  "private": false
+ },
+ {
+  "name": "Collatz.offsetStep",
+  "kind": "theorem",
+  "line": 7,
+  "module": "CollatzFormal.Hit",
+  "private": false
+ },
+ {
+  "name": "Collatz.hitNext",
+  "kind": "theorem",
+  "line": 13,
+  "module": "CollatzFormal.Hit",
+  "private": false
+ },
+ {
+  "name": "Collatz.hitTime",
+  "kind": "theorem",
+  "line": 18,
+  "module": "CollatzFormal.Hit",
+  "private": false
+ },
+ {
+  "name": "Collatz.halvings",
+  "kind": "theorem",
+  "line": 22,
+  "module": "CollatzFormal.Hit",
+  "private": false
+ },
+ {
+  "name": "Collatz.clockAt",
+  "kind": "def",
+  "line": 29,
+  "module": "CollatzFormal.Hit",
+  "private": false
+ },
+ {
+  "name": "Collatz.clockNext",
+  "kind": "theorem",
+  "line": 31,
+  "module": "CollatzFormal.Hit",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.oddSlot",
+  "kind": "theorem",
+  "line": 40,
+  "module": "CollatzFormal.Hit",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.evenSlot",
+  "kind": "theorem",
+  "line": 48,
+  "module": "CollatzFormal.Hit",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.hitSlot",
+  "kind": "theorem",
+  "line": 54,
+  "module": "CollatzFormal.Hit",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.hitUnique",
+  "kind": "theorem",
+  "line": 78,
+  "module": "CollatzFormal.Hit",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.evenSeparation",
+  "kind": "theorem",
+  "line": 113,
+  "module": "CollatzFormal.Hit",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.H29.valuation",
+  "kind": "def",
+  "line": 9,
+  "module": "CollatzFormal.HTable37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.H29.depth",
+  "kind": "def",
+  "line": 12,
+  "module": "CollatzFormal.HTable37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.H29.go",
+  "kind": "def",
+  "line": 13,
+  "module": "CollatzFormal.HTable37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.H29.dead",
+  "kind": "def",
+  "line": 17,
+  "module": "CollatzFormal.HTable37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.H29.back",
+  "kind": "def",
+  "line": 39,
+  "module": "CollatzFormal.HTable37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.H29.row",
+  "kind": "def",
+  "line": 49,
+  "module": "CollatzFormal.HTable37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.H29.rows",
+  "kind": "theorem",
+  "line": 59,
+  "module": "CollatzFormal.HTable37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.H29.allRows",
+  "kind": "theorem",
+  "line": 62,
+  "module": "CollatzFormal.HTable37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.H29.controls",
+  "kind": "theorem",
+  "line": 84,
+  "module": "CollatzFormal.HTable37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.glue",
+  "kind": "theorem",
+  "line": 5,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.same",
+  "kind": "theorem",
+  "line": 9,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.elimCut",
+  "kind": "theorem",
+  "line": 12,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.residue",
+  "kind": "theorem",
+  "line": 17,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.inner40",
+  "kind": "theorem",
+  "line": 27,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.inner134",
+  "kind": "theorem",
+  "line": 34,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.witnesses",
+  "kind": "theorem",
+  "line": 39,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.dual",
+  "kind": "theorem",
+  "line": 44,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.twoRows",
+  "kind": "theorem",
+  "line": 56,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.block",
+  "kind": "theorem",
+  "line": 65,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.four",
+  "kind": "theorem",
+  "line": 69,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.high",
+  "kind": "theorem",
+  "line": 75,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.Walk",
+  "kind": "inductive",
+  "line": 77,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.accumulated",
+  "kind": "theorem",
+  "line": 82,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.closed",
+  "kind": "theorem",
+  "line": 89,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.geom",
+  "kind": "def",
+  "line": 93,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.repeatAffine",
+  "kind": "theorem",
+  "line": 97,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.geometric",
+  "kind": "theorem",
+  "line": 105,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.kill",
+  "kind": "theorem",
+  "line": 112,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.minConflict",
+  "kind": "theorem",
+  "line": 120,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.translateConflict",
+  "kind": "theorem",
+  "line": 124,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.identityNotSum",
+  "kind": "theorem",
+  "line": 131,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.nextSum",
+  "kind": "theorem",
+  "line": 133,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.forward",
+  "kind": "theorem",
+  "line": 136,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.cycle40",
+  "kind": "theorem",
+  "line": 156,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.ascentCut",
+  "kind": "theorem",
+  "line": 183,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.ascentImpossible",
+  "kind": "theorem",
+  "line": 193,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.splitErrors",
+  "kind": "theorem",
+  "line": 199,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.lift25",
+  "kind": "theorem",
+  "line": 204,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.positiveJoin",
+  "kind": "theorem",
+  "line": 207,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.positiveWitness",
+  "kind": "theorem",
+  "line": 217,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "Collatz.R33.positiveGrid",
+  "kind": "theorem",
+  "line": 223,
+  "module": "CollatzFormal.Inner",
+  "private": false
+ },
+ {
+  "name": "_private.CollatzFormal.InnerMask.0.Collatz.Cycle.tailFive",
+  "kind": "theorem",
+  "line": 9,
+  "module": "CollatzFormal.InnerMask",
+  "private": true
+ },
+ {
+  "name": "Collatz.Cycle.elevenSteps",
+  "kind": "theorem",
+  "line": 37,
+  "module": "CollatzFormal.InnerMask",
+  "private": false
+ },
+ {
+  "name": "_private.CollatzFormal.InnerMask.0.Collatz.Cycle.deltaCRT",
+  "kind": "theorem",
+  "line": 47,
+  "module": "CollatzFormal.InnerMask",
+  "private": true
+ },
+ {
+  "name": "_private.CollatzFormal.InnerMask.0.Collatz.Cycle.minCRT20",
+  "kind": "theorem",
+  "line": 58,
+  "module": "CollatzFormal.InnerMask",
+  "private": true
+ },
+ {
+  "name": "Collatz.Cycle.innerGrid",
+  "kind": "theorem",
+  "line": 68,
+  "module": "CollatzFormal.InnerMask",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.top_zero",
+  "kind": "theorem",
+  "line": 7,
+  "module": "CollatzFormal.IntegerClosure",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.oddD",
+  "kind": "theorem",
+  "line": 10,
+  "module": "CollatzFormal.IntegerClosure",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.divides",
+  "kind": "theorem",
+  "line": 18,
+  "module": "CollatzFormal.IntegerClosure",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.g",
+  "kind": "def",
+  "line": 32,
+  "module": "CollatzFormal.IntegerClosure",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.q",
+  "kind": "def",
+  "line": 33,
+  "module": "CollatzFormal.IntegerClosure",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.z",
+  "kind": "def",
+  "line": 34,
+  "module": "CollatzFormal.IntegerClosure",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.gp",
+  "kind": "theorem",
+  "line": 36,
+  "module": "CollatzFormal.IntegerClosure",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.gz",
+  "kind": "theorem",
+  "line": 37,
+  "module": "CollatzFormal.IntegerClosure",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.gq",
+  "kind": "theorem",
+  "line": 39,
+  "module": "CollatzFormal.IntegerClosure",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.q_one",
+  "kind": "theorem",
+  "line": 41,
+  "module": "CollatzFormal.IntegerClosure",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.oddZ",
+  "kind": "theorem",
+  "line": 52,
+  "module": "CollatzFormal.IntegerClosure",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.normalized",
+  "kind": "theorem",
+  "line": 57,
+  "module": "CollatzFormal.IntegerClosure",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.coprime",
+  "kind": "theorem",
+  "line": 62,
+  "module": "CollatzFormal.IntegerClosure",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.G03",
+  "kind": "theorem",
+  "line": 90,
+  "module": "CollatzFormal.IntegerClosure",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.stage",
+  "kind": "def",
+  "line": 7,
+  "module": "CollatzFormal.Inverse42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.R",
+  "kind": "def",
+  "line": 12,
+  "module": "CollatzFormal.Inverse42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.F",
+  "kind": "def",
+  "line": 13,
+  "module": "CollatzFormal.Inverse42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.full",
+  "kind": "def",
+  "line": 14,
+  "module": "CollatzFormal.Inverse42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.join",
+  "kind": "def",
+  "line": 15,
+  "module": "CollatzFormal.Inverse42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.joins",
+  "kind": "def",
+  "line": 16,
+  "module": "CollatzFormal.Inverse42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.level",
+  "kind": "theorem",
+  "line": 18,
+  "module": "CollatzFormal.Inverse42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.reach",
+  "kind": "theorem",
+  "line": 47,
+  "module": "CollatzFormal.Inverse42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.cover",
+  "kind": "theorem",
+  "line": 55,
+  "module": "CollatzFormal.Inverse42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.stable",
+  "kind": "theorem",
+  "line": 67,
+  "module": "CollatzFormal.Inverse42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.excluded",
+  "kind": "theorem",
+  "line": 78,
+  "module": "CollatzFormal.Inverse42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.along",
+  "kind": "theorem",
+  "line": 84,
+  "module": "CollatzFormal.Inverse42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.oddAlong",
+  "kind": "theorem",
+  "line": 89,
+  "module": "CollatzFormal.Inverse42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.joinIff",
+  "kind": "theorem",
+  "line": 94,
+  "module": "CollatzFormal.Inverse42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.minimum",
+  "kind": "theorem",
+  "line": 115,
+  "module": "CollatzFormal.Inverse42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.smaller1",
+  "kind": "theorem",
+  "line": 122,
+  "module": "CollatzFormal.Inverse42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.smaller2",
+  "kind": "theorem",
+  "line": 127,
+  "module": "CollatzFormal.Inverse42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.sibling",
+  "kind": "theorem",
+  "line": 137,
+  "module": "CollatzFormal.Inverse42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.inverseWord",
+  "kind": "theorem",
+  "line": 143,
+  "module": "CollatzFormal.Inverse42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.affine",
+  "kind": "theorem",
+  "line": 149,
+  "module": "CollatzFormal.Inverse42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.binaryCut",
+  "kind": "theorem",
+  "line": 7,
+  "module": "CollatzFormal.Length39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.descent7000",
+  "kind": "theorem",
+  "line": 29,
+  "module": "CollatzFormal.Length39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.min7000",
+  "kind": "theorem",
+  "line": 34,
+  "module": "CollatzFormal.Length39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.logBarrier",
+  "kind": "theorem",
+  "line": 54,
+  "module": "CollatzFormal.Length39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.horizon",
+  "kind": "theorem",
+  "line": 110,
+  "module": "CollatzFormal.Length39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.smallRoot",
+  "kind": "theorem",
+  "line": 115,
+  "module": "CollatzFormal.Length39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.endRoots",
+  "kind": "theorem",
+  "line": 125,
+  "module": "CollatzFormal.Length39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.tenthPower",
+  "kind": "theorem",
+  "line": 147,
+  "module": "CollatzFormal.Length39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.run12",
+  "kind": "theorem",
+  "line": 153,
+  "module": "CollatzFormal.Length39",
+  "private": false
+ },
+ {
+  "name": "_private.CollatzFormal.LengthTest.0.Collatz.Cycle.slack",
+  "kind": "theorem",
+  "line": 9,
+  "module": "CollatzFormal.LengthTest",
+  "private": true
+ },
+ {
+  "name": "Collatz.Cycle.narrowLength",
+  "kind": "theorem",
+  "line": 19,
+  "module": "CollatzFormal.LengthTest",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.narrowResonance",
+  "kind": "theorem",
+  "line": 52,
+  "module": "CollatzFormal.LengthTest",
+  "private": false
+ },
+ {
+  "name": "_private.CollatzFormal.LengthTest.0.Collatz.Cycle.innerSlack",
+  "kind": "theorem",
+  "line": 69,
+  "module": "CollatzFormal.LengthTest",
+  "private": true
+ },
+ {
+  "name": "Collatz.Cycle.innerLength",
+  "kind": "theorem",
+  "line": 79,
+  "module": "CollatzFormal.LengthTest",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.innerResonance",
+  "kind": "theorem",
+  "line": 112,
+  "module": "CollatzFormal.LengthTest",
+  "private": false
+ },
+ {
+  "name": "Collatz.Schedule",
+  "kind": "structure",
+  "line": 7,
+  "module": "CollatzFormal.Lifts",
+  "private": false
+ },
+ {
+  "name": "Collatz.Schedule.idx",
+  "kind": "def",
+  "line": 14,
+  "module": "CollatzFormal.Lifts",
+  "private": false
+ },
+ {
+  "name": "Collatz.Schedule.modulus",
+  "kind": "def",
+  "line": 15,
+  "module": "CollatzFormal.Lifts",
+  "private": false
+ },
+ {
+  "name": "Collatz.Schedule.rep",
+  "kind": "def",
+  "line": 16,
+  "module": "CollatzFormal.Lifts",
+  "private": false
+ },
+ {
+  "name": "Collatz.Schedule.Stable",
+  "kind": "def",
+  "line": 17,
+  "module": "CollatzFormal.Lifts",
+  "private": false
+ },
+ {
+  "name": "Collatz.Schedule.Jumps",
+  "kind": "def",
+  "line": 18,
+  "module": "CollatzFormal.Lifts",
+  "private": false
+ },
+ {
+  "name": "Collatz.Schedule.Low",
+  "kind": "def",
+  "line": 19,
+  "module": "CollatzFormal.Lifts",
+  "private": false
+ },
+ {
+  "name": "Collatz.Schedule.size",
+  "kind": "theorem",
+  "line": 21,
+  "module": "CollatzFormal.Lifts",
+  "private": false
+ },
+ {
+  "name": "Collatz.Schedule.repSpec",
+  "kind": "theorem",
+  "line": 29,
+  "module": "CollatzFormal.Lifts",
+  "private": false
+ },
+ {
+  "name": "Collatz.Schedule.classIff",
+  "kind": "theorem",
+  "line": 35,
+  "module": "CollatzFormal.Lifts",
+  "private": false
+ },
+ {
+  "name": "Collatz.Schedule.leastRep",
+  "kind": "theorem",
+  "line": 52,
+  "module": "CollatzFormal.Lifts",
+  "private": false
+ },
+ {
+  "name": "Collatz.Schedule.nested",
+  "kind": "theorem",
+  "line": 57,
+  "module": "CollatzFormal.Lifts",
+  "private": false
+ },
+ {
+  "name": "Collatz.Schedule.increasing",
+  "kind": "theorem",
+  "line": 62,
+  "module": "CollatzFormal.Lifts",
+  "private": false
+ },
+ {
+  "name": "Collatz.Schedule.digit",
+  "kind": "theorem",
+  "line": 67,
+  "module": "CollatzFormal.Lifts",
+  "private": false
+ },
+ {
+  "name": "Collatz.Schedule.stay",
+  "kind": "theorem",
+  "line": 80,
+  "module": "CollatzFormal.Lifts",
+  "private": false
+ },
+ {
+  "name": "Collatz.Schedule.eventualRep",
+  "kind": "theorem",
+  "line": 95,
+  "module": "CollatzFormal.Lifts",
+  "private": false
+ },
+ {
+  "name": "Collatz.Schedule.stableIff",
+  "kind": "theorem",
+  "line": 103,
+  "module": "CollatzFormal.Lifts",
+  "private": false
+ },
+ {
+  "name": "Collatz.Schedule.jumpsIff",
+  "kind": "theorem",
+  "line": 116,
+  "module": "CollatzFormal.Lifts",
+  "private": false
+ },
+ {
+  "name": "Collatz.Exceptional",
+  "kind": "def",
+  "line": 131,
+  "module": "CollatzFormal.Lifts",
+  "private": false
+ },
+ {
+  "name": "Collatz.emptyExceptional",
+  "kind": "theorem",
+  "line": 133,
+  "module": "CollatzFormal.Lifts",
+  "private": false
+ },
+ {
+  "name": "Collatz.lowJumps",
+  "kind": "theorem",
+  "line": 139,
+  "module": "CollatzFormal.Lifts",
+  "private": false
+ },
+ {
+  "name": "Collatz.R45.unboundedWindow",
+  "kind": "theorem",
+  "line": 6,
+  "module": "CollatzFormal.Link45",
+  "private": false
+ },
+ {
+  "name": "Collatz.R45.inductionStep",
+  "kind": "theorem",
+  "line": 13,
+  "module": "CollatzFormal.Link45",
+  "private": false
+ },
+ {
+  "name": "Collatz.R45.refinedStage",
+  "kind": "theorem",
+  "line": 17,
+  "module": "CollatzFormal.Link45",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.remAt",
+  "kind": "def",
+  "line": 7,
+  "module": "CollatzFormal.LocalJump",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.noJumpBound",
+  "kind": "theorem",
+  "line": 9,
+  "module": "CollatzFormal.LocalJump",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.localJump",
+  "kind": "theorem",
+  "line": 23,
+  "module": "CollatzFormal.LocalJump",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.maskClearance",
+  "kind": "theorem",
+  "line": 42,
+  "module": "CollatzFormal.LocalJump",
+  "private": false
+ },
+ {
+  "name": "Collatz.alpha",
+  "kind": "def",
+  "line": 6,
+  "module": "CollatzFormal.Locations",
+  "private": false
+ },
+ {
+  "name": "Collatz.excess",
+  "kind": "def",
+  "line": 7,
+  "module": "CollatzFormal.Locations",
+  "private": false
+ },
+ {
+  "name": "Collatz.height",
+  "kind": "def",
+  "line": 8,
+  "module": "CollatzFormal.Locations",
+  "private": false
+ },
+ {
+  "name": "Collatz.drift",
+  "kind": "def",
+  "line": 9,
+  "module": "CollatzFormal.Locations",
+  "private": false
+ },
+ {
+  "name": "Collatz.driftBounds",
+  "kind": "theorem",
+  "line": 12,
+  "module": "CollatzFormal.Locations",
+  "private": false
+ },
+ {
+  "name": "Collatz.kappa",
+  "kind": "def",
+  "line": 7,
+  "module": "CollatzFormal.Logarithms",
+  "private": false
+ },
+ {
+  "name": "Collatz.K",
+  "kind": "def",
+  "line": 8,
+  "module": "CollatzFormal.Logarithms",
+  "private": false
+ },
+ {
+  "name": "Collatz.lowerLog",
+  "kind": "theorem",
+  "line": 10,
+  "module": "CollatzFormal.Logarithms",
+  "private": false
+ },
+ {
+  "name": "Collatz.matveev23",
+  "kind": "theorem",
+  "line": 15,
+  "module": "CollatzFormal.Logarithms",
+  "private": false
+ },
+ {
+  "name": "_private.CollatzFormal.Longer.0.Collatz.Cycle.down",
+  "kind": "theorem",
+  "line": 10,
+  "module": "CollatzFormal.Longer",
+  "private": true
+ },
+ {
+  "name": "_private.CollatzFormal.Longer.0.Collatz.Cycle.up",
+  "kind": "theorem",
+  "line": 21,
+  "module": "CollatzFormal.Longer",
+  "private": true
+ },
+ {
+  "name": "Collatz.Cycle.fourFromMax",
+  "kind": "theorem",
+  "line": 31,
+  "module": "CollatzFormal.Longer",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.sixFromMin",
+  "kind": "theorem",
+  "line": 40,
+  "module": "CollatzFormal.Longer",
+  "private": false
+ },
+ {
+  "name": "_private.CollatzFormal.Longer.0.Collatz.Cycle.minCRT",
+  "kind": "theorem",
+  "line": 54,
+  "module": "CollatzFormal.Longer",
+  "private": true
+ },
+ {
+  "name": "_private.CollatzFormal.Longer.0.Collatz.Cycle.maxCRT",
+  "kind": "theorem",
+  "line": 62,
+  "module": "CollatzFormal.Longer",
+  "private": true
+ },
+ {
+  "name": "Collatz.Cycle.extendedClasses",
+  "kind": "theorem",
+  "line": 71,
+  "module": "CollatzFormal.Longer",
+  "private": false
+ },
+ {
+  "name": "_private.CollatzFormal.Longer.0.Collatz.Cycle.fromRise",
+  "kind": "theorem",
+  "line": 87,
+  "module": "CollatzFormal.Longer",
+  "private": true
+ },
+ {
+  "name": "_private.CollatzFormal.Longer.0.Collatz.Cycle.fromFall",
+  "kind": "theorem",
+  "line": 99,
+  "module": "CollatzFormal.Longer",
+  "private": true
+ },
+ {
+  "name": "Collatz.Cycle.innerTight",
+  "kind": "theorem",
+  "line": 114,
+  "module": "CollatzFormal.Longer",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.fifthSources",
+  "kind": "theorem",
+  "line": 117,
+  "module": "CollatzFormal.Longer",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.sixFromMax",
+  "kind": "theorem",
+  "line": 142,
+  "module": "CollatzFormal.Longer",
+  "private": false
+ },
+ {
+  "name": "_private.CollatzFormal.Longer.0.Collatz.Cycle.innerCRT",
+  "kind": "theorem",
+  "line": 150,
+  "module": "CollatzFormal.Longer",
+  "private": true
+ },
+ {
+  "name": "Collatz.Cycle.innerClass",
+  "kind": "theorem",
+  "line": 159,
+  "module": "CollatzFormal.Longer",
+  "private": false
+ },
+ {
+  "name": "Collatz.maskIff",
+  "kind": "theorem",
+  "line": 7,
+  "module": "CollatzFormal.Mask",
+  "private": false
+ },
+ {
+  "name": "Collatz.timedMask",
+  "kind": "theorem",
+  "line": 46,
+  "module": "CollatzFormal.Mask",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.Data",
+  "kind": "structure",
+  "line": 9,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.Data.k",
+  "kind": "def",
+  "line": 16,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.Data.h",
+  "kind": "def",
+  "line": 17,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.Data.q",
+  "kind": "def",
+  "line": 18,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.Data.s",
+  "kind": "def",
+  "line": 19,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.Data.a",
+  "kind": "def",
+  "line": 20,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.Data.fixedVal",
+  "kind": "def",
+  "line": 21,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.Data.up",
+  "kind": "def",
+  "line": 24,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.Data.limits",
+  "kind": "def",
+  "line": 25,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.Data.grid",
+  "kind": "def",
+  "line": 39,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.Data.ok",
+  "kind": "def",
+  "line": 46,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.Data.same",
+  "kind": "def",
+  "line": 62,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.Data.factors",
+  "kind": "def",
+  "line": 67,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.Data.below",
+  "kind": "def",
+  "line": 72,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.Data.above",
+  "kind": "def",
+  "line": 76,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.M",
+  "kind": "def",
+  "line": 81,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.left",
+  "kind": "def",
+  "line": 85,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.right",
+  "kind": "def",
+  "line": 86,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.okLeft",
+  "kind": "theorem",
+  "line": 88,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.okRight",
+  "kind": "theorem",
+  "line": 89,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.sides",
+  "kind": "theorem",
+  "line": 90,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.notM",
+  "kind": "theorem",
+  "line": 92,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.memory",
+  "kind": "theorem",
+  "line": 98,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.cut",
+  "kind": "theorem",
+  "line": 107,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.equalZero",
+  "kind": "theorem",
+  "line": 111,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.triple",
+  "kind": "def",
+  "line": 113,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.conflict",
+  "kind": "theorem",
+  "line": 117,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.shiftStep",
+  "kind": "theorem",
+  "line": 120,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.jumpCut",
+  "kind": "theorem",
+  "line": 125,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.rejectH",
+  "kind": "theorem",
+  "line": 133,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.memoryPair",
+  "kind": "theorem",
+  "line": 150,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.single",
+  "kind": "def",
+  "line": 161,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.Individual",
+  "kind": "def",
+  "line": 165,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.single46",
+  "kind": "theorem",
+  "line": 167,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.notIndividual",
+  "kind": "theorem",
+  "line": 170,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.mixedGap",
+  "kind": "theorem",
+  "line": 175,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.mixed46",
+  "kind": "theorem",
+  "line": 178,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.phase48",
+  "kind": "theorem",
+  "line": 184,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.constantBlock",
+  "kind": "theorem",
+  "line": 194,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.joint",
+  "kind": "def",
+  "line": 200,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.fixedLower",
+  "kind": "def",
+  "line": 204,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.jointPrice",
+  "kind": "theorem",
+  "line": 208,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.jointCut",
+  "kind": "theorem",
+  "line": 216,
+  "module": "CollatzFormal.Memory37",
+  "private": false
+ },
+ {
+  "name": "Collatz.Ground",
+  "kind": "def",
+  "line": 6,
+  "module": "CollatzFormal.MinimumBudget",
+  "private": false
+ },
+ {
+  "name": "Collatz.affineGround",
+  "kind": "theorem",
+  "line": 8,
+  "module": "CollatzFormal.MinimumBudget",
+  "private": false
+ },
+ {
+  "name": "Collatz.groundProduct",
+  "kind": "theorem",
+  "line": 15,
+  "module": "CollatzFormal.MinimumBudget",
+  "private": false
+ },
+ {
+  "name": "Collatz.groundBudget",
+  "kind": "theorem",
+  "line": 32,
+  "module": "CollatzFormal.MinimumBudget",
+  "private": false
+ },
+ {
+  "name": "Collatz.globalToLocal",
+  "kind": "theorem",
+  "line": 37,
+  "module": "CollatzFormal.MinimumBudget",
+  "private": false
+ },
+ {
+  "name": "Collatz.groundExceptional",
+  "kind": "theorem",
+  "line": 48,
+  "module": "CollatzFormal.MinimumBudget",
+  "private": false
+ },
+ {
+  "name": "Collatz.localBalance",
+  "kind": "theorem",
+  "line": 55,
+  "module": "CollatzFormal.MinimumBudget",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.atMinimum",
+  "kind": "theorem",
+  "line": 81,
+  "module": "CollatzFormal.MinimumBudget",
+  "private": false
+ },
+ {
+  "name": "Collatz.exceptionalFirst",
+  "kind": "theorem",
+  "line": 101,
+  "module": "CollatzFormal.MinimumBudget",
+  "private": false
+ },
+ {
+  "name": "Collatz.denominator",
+  "kind": "theorem",
+  "line": 7,
+  "module": "CollatzFormal.ModelCheck",
+  "private": false
+ },
+ {
+  "name": "Collatz.directions",
+  "kind": "theorem",
+  "line": 14,
+  "module": "CollatzFormal.ModelCheck",
+  "private": false
+ },
+ {
+  "name": "Collatz.v_one",
+  "kind": "theorem",
+  "line": 24,
+  "module": "CollatzFormal.ModelCheck",
+  "private": false
+ },
+ {
+  "name": "Collatz.U_one",
+  "kind": "theorem",
+  "line": 25,
+  "module": "CollatzFormal.ModelCheck",
+  "private": false
+ },
+ {
+  "name": "Collatz.fixed",
+  "kind": "theorem",
+  "line": 26,
+  "module": "CollatzFormal.ModelCheck",
+  "private": false
+ },
+ {
+  "name": "Collatz.posU",
+  "kind": "theorem",
+  "line": 34,
+  "module": "CollatzFormal.ModelCheck",
+  "private": false
+ },
+ {
+  "name": "Collatz.firstReturn",
+  "kind": "theorem",
+  "line": 36,
+  "module": "CollatzFormal.ModelCheck",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.minimum",
+  "kind": "theorem",
+  "line": 92,
+  "module": "CollatzFormal.ModelCheck",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.maximum",
+  "kind": "theorem",
+  "line": 102,
+  "module": "CollatzFormal.ModelCheck",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.maxPower",
+  "kind": "theorem",
+  "line": 114,
+  "module": "CollatzFormal.ModelCheck",
+  "private": false
+ },
+ {
+  "name": "Collatz.wordRealization",
+  "kind": "theorem",
+  "line": 122,
+  "module": "CollatzFormal.ModelCheck",
+  "private": false
+ },
+ {
+  "name": "Collatz.bigK",
+  "kind": "theorem",
+  "line": 8,
+  "module": "CollatzFormal.Near",
+  "private": false
+ },
+ {
+  "name": "Collatz.cut",
+  "kind": "def",
+  "line": 19,
+  "module": "CollatzFormal.Near",
+  "private": false
+ },
+ {
+  "name": "Collatz.lengthBound",
+  "kind": "theorem",
+  "line": 22,
+  "module": "CollatzFormal.Near",
+  "private": false
+ },
+ {
+  "name": "Collatz.cut_effect",
+  "kind": "theorem",
+  "line": 38,
+  "module": "CollatzFormal.Near",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.H_eq",
+  "kind": "theorem",
+  "line": 60,
+  "module": "CollatzFormal.Near",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.near",
+  "kind": "theorem",
+  "line": 64,
+  "module": "CollatzFormal.Near",
+  "private": false
+ },
+ {
+  "name": "Collatz.R29.hits",
+  "kind": "def",
+  "line": 7,
+  "module": "CollatzFormal.Neutral",
+  "private": false
+ },
+ {
+  "name": "Collatz.R29.losses",
+  "kind": "def",
+  "line": 10,
+  "module": "CollatzFormal.Neutral",
+  "private": false
+ },
+ {
+  "name": "Collatz.R29.orbit",
+  "kind": "theorem",
+  "line": 15,
+  "module": "CollatzFormal.Neutral",
+  "private": false
+ },
+ {
+  "name": "Collatz.R29.neutralGap",
+  "kind": "theorem",
+  "line": 22,
+  "module": "CollatzFormal.Neutral",
+  "private": false
+ },
+ {
+  "name": "Collatz.R29.lengthL",
+  "kind": "theorem",
+  "line": 59,
+  "module": "CollatzFormal.Neutral",
+  "private": false
+ },
+ {
+  "name": "Collatz.R29.T",
+  "kind": "def",
+  "line": 90,
+  "module": "CollatzFormal.Neutral",
+  "private": false
+ },
+ {
+  "name": "Collatz.R29.signed",
+  "kind": "theorem",
+  "line": 92,
+  "module": "CollatzFormal.Neutral",
+  "private": false
+ },
+ {
+  "name": "Collatz.R29.path",
+  "kind": "theorem",
+  "line": 111,
+  "module": "CollatzFormal.Neutral",
+  "private": false
+ },
+ {
+  "name": "Collatz.R29.close",
+  "kind": "theorem",
+  "line": 116,
+  "module": "CollatzFormal.Neutral",
+  "private": false
+ },
+ {
+  "name": "Collatz.R29.weightL",
+  "kind": "theorem",
+  "line": 121,
+  "module": "CollatzFormal.Neutral",
+  "private": false
+ },
+ {
+  "name": "Collatz.R29.rotProduct",
+  "kind": "theorem",
+  "line": 159,
+  "module": "CollatzFormal.Neutral",
+  "private": false
+ },
+ {
+  "name": "Collatz.R29.prefixCap",
+  "kind": "theorem",
+  "line": 170,
+  "module": "CollatzFormal.Neutral",
+  "private": false
+ },
+ {
+  "name": "Collatz.R29.shiftCompare",
+  "kind": "theorem",
+  "line": 183,
+  "module": "CollatzFormal.Neutral",
+  "private": false
+ },
+ {
+  "name": "Collatz.R29.cyclicProduct",
+  "kind": "theorem",
+  "line": 197,
+  "module": "CollatzFormal.Neutral",
+  "private": false
+ },
+ {
+  "name": "Collatz.R29.density",
+  "kind": "theorem",
+  "line": 229,
+  "module": "CollatzFormal.Neutral",
+  "private": false
+ },
+ {
+  "name": "Collatz.R29.segmentWidth",
+  "kind": "theorem",
+  "line": 262,
+  "module": "CollatzFormal.Neutral",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.inc",
+  "kind": "def",
+  "line": 7,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.b",
+  "kind": "def",
+  "line": 11,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.W",
+  "kind": "def",
+  "line": 15,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.memW",
+  "kind": "theorem",
+  "line": 21,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.mass",
+  "kind": "def",
+  "line": 70,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.recMass",
+  "kind": "theorem",
+  "line": 72,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.tail",
+  "kind": "def",
+  "line": 98,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.tailDiff",
+  "kind": "theorem",
+  "line": 104,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.reserve",
+  "kind": "theorem",
+  "line": 119,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.lemmaA",
+  "kind": "theorem",
+  "line": 138,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.packing",
+  "kind": "theorem",
+  "line": 146,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.separation",
+  "kind": "theorem",
+  "line": 209,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.lemmaC",
+  "kind": "theorem",
+  "line": 226,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.bSmall",
+  "kind": "theorem",
+  "line": 264,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.shortCap",
+  "kind": "theorem",
+  "line": 279,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.lemmaB",
+  "kind": "theorem",
+  "line": 288,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.readWord",
+  "kind": "def",
+  "line": 346,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.readSpec",
+  "kind": "theorem",
+  "line": 350,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.blockPath",
+  "kind": "theorem",
+  "line": 359,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.countW",
+  "kind": "theorem",
+  "line": 371,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.prefixRatio",
+  "kind": "theorem",
+  "line": 381,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.tailMass",
+  "kind": "theorem",
+  "line": 402,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.suffixCap",
+  "kind": "theorem",
+  "line": 417,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.noSingle",
+  "kind": "theorem",
+  "line": 430,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.oneLead",
+  "kind": "theorem",
+  "line": 459,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.twoLeads",
+  "kind": "theorem",
+  "line": 493,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.cycleTwo",
+  "kind": "theorem",
+  "line": 536,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.segmentDiv",
+  "kind": "theorem",
+  "line": 575,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.rank",
+  "kind": "def",
+  "line": 598,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.gridPerm",
+  "kind": "theorem",
+  "line": 600,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.gridHeight",
+  "kind": "theorem",
+  "line": 627,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.corr",
+  "kind": "def",
+  "line": 699,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.radius",
+  "kind": "def",
+  "line": 701,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.corrAnti",
+  "kind": "theorem",
+  "line": 704,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.window",
+  "kind": "theorem",
+  "line": 711,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.lowClass",
+  "kind": "theorem",
+  "line": 761,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.lowRank",
+  "kind": "theorem",
+  "line": 775,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.cycleBlocks",
+  "kind": "theorem",
+  "line": 793,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.R28.betaMass",
+  "kind": "theorem",
+  "line": 825,
+  "module": "CollatzFormal.OffsetMass",
+  "private": false
+ },
+ {
+  "name": "Collatz.correction",
+  "kind": "def",
+  "line": 9,
+  "module": "CollatzFormal.OrbitDrift",
+  "private": false
+ },
+ {
+  "name": "Collatz.escape",
+  "kind": "theorem",
+  "line": 11,
+  "module": "CollatzFormal.OrbitDrift",
+  "private": false
+ },
+ {
+  "name": "_private.CollatzFormal.OrbitDrift.0.Collatz.logStep",
+  "kind": "theorem",
+  "line": 14,
+  "module": "CollatzFormal.OrbitDrift",
+  "private": true
+ },
+ {
+  "name": "Collatz.logBudget",
+  "kind": "theorem",
+  "line": 28,
+  "module": "CollatzFormal.OrbitDrift",
+  "private": false
+ },
+ {
+  "name": "Collatz.meanCorrection",
+  "kind": "theorem",
+  "line": 39,
+  "module": "CollatzFormal.OrbitDrift",
+  "private": false
+ },
+ {
+  "name": "Collatz.divergentBudget",
+  "kind": "theorem",
+  "line": 50,
+  "module": "CollatzFormal.OrbitDrift",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.narrowBarrier",
+  "kind": "theorem",
+  "line": 66,
+  "module": "CollatzFormal.OrbitDrift",
+  "private": false
+ },
+ {
+  "name": "Collatz.universalBalance",
+  "kind": "theorem",
+  "line": 83,
+  "module": "CollatzFormal.OrbitDrift",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.I",
+  "kind": "def",
+  "line": 9,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.Z",
+  "kind": "def",
+  "line": 10,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.atRow",
+  "kind": "def",
+  "line": 11,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.valid",
+  "kind": "def",
+  "line": 12,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.mass",
+  "kind": "def",
+  "line": 15,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.num",
+  "kind": "def",
+  "line": 17,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.den",
+  "kind": "def",
+  "line": 18,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.ratio",
+  "kind": "def",
+  "line": 19,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.cert",
+  "kind": "def",
+  "line": 20,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.cert25",
+  "kind": "theorem",
+  "line": 24,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.cert26",
+  "kind": "theorem",
+  "line": 29,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.NoPrice",
+  "kind": "def",
+  "line": 34,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.noPrice",
+  "kind": "theorem",
+  "line": 37,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.singles",
+  "kind": "theorem",
+  "line": 54,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.close",
+  "kind": "def",
+  "line": 56,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.allValues",
+  "kind": "def",
+  "line": 57,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.lattice",
+  "kind": "theorem",
+  "line": 58,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.lower",
+  "kind": "theorem",
+  "line": 63,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.primeData",
+  "kind": "theorem",
+  "line": 67,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.primeList",
+  "kind": "theorem",
+  "line": 72,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.cell",
+  "kind": "theorem",
+  "line": 80,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.primeGap",
+  "kind": "theorem",
+  "line": 88,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.twoPrimes",
+  "kind": "theorem",
+  "line": 118,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.lowerMono",
+  "kind": "theorem",
+  "line": 151,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.forbid",
+  "kind": "theorem",
+  "line": 162,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.ceiling",
+  "kind": "def",
+  "line": 172,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.upperCheck",
+  "kind": "def",
+  "line": 174,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.allEdges",
+  "kind": "theorem",
+  "line": 180,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.positiveList",
+  "kind": "theorem",
+  "line": 189,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.windowEmpty",
+  "kind": "theorem",
+  "line": 195,
+  "module": "CollatzFormal.Pair38",
+  "private": false
+ },
+ {
+  "name": "Collatz.loss27",
+  "kind": "def",
+  "line": 9,
+  "module": "CollatzFormal.PairBound",
+  "private": false
+ },
+ {
+  "name": "Collatz.lossIdentity",
+  "kind": "theorem",
+  "line": 13,
+  "module": "CollatzFormal.PairBound",
+  "private": false
+ },
+ {
+  "name": "Collatz.back27",
+  "kind": "theorem",
+  "line": 28,
+  "module": "CollatzFormal.PairBound",
+  "private": false
+ },
+ {
+  "name": "Collatz.pairHeight",
+  "kind": "theorem",
+  "line": 37,
+  "module": "CollatzFormal.PairBound",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.pairBudget",
+  "kind": "theorem",
+  "line": 50,
+  "module": "CollatzFormal.PairBound",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.beyondFour",
+  "kind": "theorem",
+  "line": 84,
+  "module": "CollatzFormal.PairBound",
+  "private": false
+ },
+ {
+  "name": "Collatz.excess27",
+  "kind": "theorem",
+  "line": 122,
+  "module": "CollatzFormal.PairBound",
+  "private": false
+ },
+ {
+  "name": "Collatz.relaxed27",
+  "kind": "theorem",
+  "line": 138,
+  "module": "CollatzFormal.PairBound",
+  "private": false
+ },
+ {
+  "name": "Collatz.Schedule.boundB",
+  "kind": "theorem",
+  "line": 7,
+  "module": "CollatzFormal.PeriodicLift",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.sched",
+  "kind": "def",
+  "line": 25,
+  "module": "CollatzFormal.PeriodicLift",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.blockClose",
+  "kind": "theorem",
+  "line": 27,
+  "module": "CollatzFormal.PeriodicLift",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.flatIff",
+  "kind": "theorem",
+  "line": 63,
+  "module": "CollatzFormal.PeriodicLift",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.flatHit",
+  "kind": "theorem",
+  "line": 98,
+  "module": "CollatzFormal.PeriodicLift",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.generalPhase",
+  "kind": "theorem",
+  "line": 6,
+  "module": "CollatzFormal.Phase",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.phase",
+  "kind": "theorem",
+  "line": 15,
+  "module": "CollatzFormal.Phase",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.phaseGap",
+  "kind": "theorem",
+  "line": 26,
+  "module": "CollatzFormal.Phase",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.modularCut",
+  "kind": "theorem",
+  "line": 32,
+  "module": "CollatzFormal.Phase",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.crtStop",
+  "kind": "theorem",
+  "line": 40,
+  "module": "CollatzFormal.Phase",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.productDual",
+  "kind": "theorem",
+  "line": 54,
+  "module": "CollatzFormal.Phase",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.seam",
+  "kind": "theorem",
+  "line": 72,
+  "module": "CollatzFormal.Phase",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.shift",
+  "kind": "theorem",
+  "line": 75,
+  "module": "CollatzFormal.Phase",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.code",
+  "kind": "def",
+  "line": 87,
+  "module": "CollatzFormal.Phase",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.total",
+  "kind": "def",
+  "line": 88,
+  "module": "CollatzFormal.Phase",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.digit",
+  "kind": "def",
+  "line": 89,
+  "module": "CollatzFormal.Phase",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.block",
+  "kind": "def",
+  "line": 90,
+  "module": "CollatzFormal.Phase",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.readBlock",
+  "kind": "theorem",
+  "line": 92,
+  "module": "CollatzFormal.Phase",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.ends66943",
+  "kind": "theorem",
+  "line": 109,
+  "module": "CollatzFormal.Phase",
+  "private": false
+ },
+ {
+  "name": "Collatz.R36.cycle66943",
+  "kind": "theorem",
+  "line": 228,
+  "module": "CollatzFormal.Phase",
+  "private": false
+ },
+ {
+  "name": "Collatz.R40.d",
+  "kind": "def",
+  "line": 11,
+  "module": "CollatzFormal.Phase40",
+  "private": false
+ },
+ {
+  "name": "Collatz.R40.q",
+  "kind": "def",
+  "line": 12,
+  "module": "CollatzFormal.Phase40",
+  "private": false
+ },
+ {
+  "name": "Collatz.R40.turn",
+  "kind": "def",
+  "line": 13,
+  "module": "CollatzFormal.Phase40",
+  "private": false
+ },
+ {
+  "name": "Collatz.R40.distZ",
+  "kind": "def",
+  "line": 14,
+  "module": "CollatzFormal.Phase40",
+  "private": false
+ },
+ {
+  "name": "Collatz.R40.theta",
+  "kind": "def",
+  "line": 15,
+  "module": "CollatzFormal.Phase40",
+  "private": false
+ },
+ {
+  "name": "Collatz.R40.Q",
+  "kind": "def",
+  "line": 16,
+  "module": "CollatzFormal.Phase40",
+  "private": false
+ },
+ {
+  "name": "Collatz.R40.F",
+  "kind": "def",
+  "line": 17,
+  "module": "CollatzFormal.Phase40",
+  "private": false
+ },
+ {
+  "name": "Collatz.R40.reciprocal",
+  "kind": "theorem",
+  "line": 19,
+  "module": "CollatzFormal.Phase40",
+  "private": false
+ },
+ {
+  "name": "Collatz.R40.quarter",
+  "kind": "theorem",
+  "line": 23,
+  "module": "CollatzFormal.Phase40",
+  "private": false
+ },
+ {
+  "name": "Collatz.R40.localLoss",
+  "kind": "theorem",
+  "line": 29,
+  "module": "CollatzFormal.Phase40",
+  "private": false
+ },
+ {
+  "name": "Collatz.R40.turnPos",
+  "kind": "theorem",
+  "line": 35,
+  "module": "CollatzFormal.Phase40",
+  "private": false
+ },
+ {
+  "name": "Collatz.R40.accum",
+  "kind": "theorem",
+  "line": 39,
+  "module": "CollatzFormal.Phase40",
+  "private": false
+ },
+ {
+  "name": "Collatz.R40.productPath",
+  "kind": "theorem",
+  "line": 54,
+  "module": "CollatzFormal.Phase40",
+  "private": false
+ },
+ {
+  "name": "Collatz.R40.telescope",
+  "kind": "theorem",
+  "line": 70,
+  "module": "CollatzFormal.Phase40",
+  "private": false
+ },
+ {
+  "name": "Collatz.R40.oddLog",
+  "kind": "theorem",
+  "line": 94,
+  "module": "CollatzFormal.Phase40",
+  "private": false
+ },
+ {
+  "name": "Collatz.R40.phaseZero",
+  "kind": "theorem",
+  "line": 109,
+  "module": "CollatzFormal.Phase40",
+  "private": false
+ },
+ {
+  "name": "Collatz.R40.dust",
+  "kind": "theorem",
+  "line": 142,
+  "module": "CollatzFormal.Phase40",
+  "private": false
+ },
+ {
+  "name": "Collatz.R40.propagated",
+  "kind": "theorem",
+  "line": 154,
+  "module": "CollatzFormal.Phase40",
+  "private": false
+ },
+ {
+  "name": "Collatz.R40.gap",
+  "kind": "def",
+  "line": 183,
+  "module": "CollatzFormal.Phase40",
+  "private": false
+ },
+ {
+  "name": "Collatz.R40.reconstruct",
+  "kind": "theorem",
+  "line": 185,
+  "module": "CollatzFormal.Phase40",
+  "private": false
+ },
+ {
+  "name": "Collatz.R40.supportCycle",
+  "kind": "theorem",
+  "line": 217,
+  "module": "CollatzFormal.Phase40",
+  "private": false
+ },
+ {
+  "name": "Collatz.R40.floorTurn",
+  "kind": "theorem",
+  "line": 241,
+  "module": "CollatzFormal.Phase40",
+  "private": false
+ },
+ {
+  "name": "Collatz.widthLog",
+  "kind": "def",
+  "line": 7,
+  "module": "CollatzFormal.PhaseBound",
+  "private": false
+ },
+ {
+  "name": "Collatz.lengthL",
+  "kind": "def",
+  "line": 8,
+  "module": "CollatzFormal.PhaseBound",
+  "private": false
+ },
+ {
+  "name": "Collatz.periodT",
+  "kind": "def",
+  "line": 9,
+  "module": "CollatzFormal.PhaseBound",
+  "private": false
+ },
+ {
+  "name": "Collatz.T01",
+  "kind": "theorem",
+  "line": 11,
+  "module": "CollatzFormal.PhaseBound",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.Falls",
+  "kind": "def",
+  "line": 7,
+  "module": "CollatzFormal.Potential41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.riseChain",
+  "kind": "theorem",
+  "line": 10,
+  "module": "CollatzFormal.Potential41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.oddMultiple",
+  "kind": "theorem",
+  "line": 28,
+  "module": "CollatzFormal.Potential41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.downReturn",
+  "kind": "theorem",
+  "line": 40,
+  "module": "CollatzFormal.Potential41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.noMono",
+  "kind": "theorem",
+  "line": 80,
+  "module": "CollatzFormal.Potential41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R31.gap",
+  "kind": "def",
+  "line": 10,
+  "module": "CollatzFormal.Potentials",
+  "private": false
+ },
+ {
+  "name": "Collatz.R31.two",
+  "kind": "theorem",
+  "line": 12,
+  "module": "CollatzFormal.Potentials",
+  "private": false
+ },
+ {
+  "name": "Collatz.R31.chords",
+  "kind": "theorem",
+  "line": 16,
+  "module": "CollatzFormal.Potentials",
+  "private": false
+ },
+ {
+  "name": "Collatz.R31.potential",
+  "kind": "theorem",
+  "line": 20,
+  "module": "CollatzFormal.Potentials",
+  "private": false
+ },
+ {
+  "name": "Collatz.R31.project",
+  "kind": "theorem",
+  "line": 44,
+  "module": "CollatzFormal.Potentials",
+  "private": false
+ },
+ {
+  "name": "Collatz.R31.runChords",
+  "kind": "theorem",
+  "line": 52,
+  "module": "CollatzFormal.Potentials",
+  "private": false
+ },
+ {
+  "name": "Collatz.R31.defect",
+  "kind": "def",
+  "line": 65,
+  "module": "CollatzFormal.Potentials",
+  "private": false
+ },
+ {
+  "name": "Collatz.R31.edge",
+  "kind": "theorem",
+  "line": 71,
+  "module": "CollatzFormal.Potentials",
+  "private": false
+ },
+ {
+  "name": "Collatz.R31.total",
+  "kind": "def",
+  "line": 77,
+  "module": "CollatzFormal.Potentials",
+  "private": false
+ },
+ {
+  "name": "Collatz.R31.invertible",
+  "kind": "theorem",
+  "line": 79,
+  "module": "CollatzFormal.Potentials",
+  "private": false
+ },
+ {
+  "name": "Collatz.R31.liftB",
+  "kind": "def",
+  "line": 106,
+  "module": "CollatzFormal.Potentials",
+  "private": false
+ },
+ {
+  "name": "Collatz.R31.solve",
+  "kind": "def",
+  "line": 111,
+  "module": "CollatzFormal.Potentials",
+  "private": false
+ },
+ {
+  "name": "Collatz.R31.solved",
+  "kind": "theorem",
+  "line": 115,
+  "module": "CollatzFormal.Potentials",
+  "private": false
+ },
+ {
+  "name": "Collatz.R31.dimension",
+  "kind": "theorem",
+  "line": 119,
+  "module": "CollatzFormal.Potentials",
+  "private": false
+ },
+ {
+  "name": "Collatz.R31.faithful",
+  "kind": "theorem",
+  "line": 137,
+  "module": "CollatzFormal.Potentials",
+  "private": false
+ },
+ {
+  "name": "Collatz.R31.dominance",
+  "kind": "theorem",
+  "line": 148,
+  "module": "CollatzFormal.Potentials",
+  "private": false
+ },
+ {
+  "name": "Collatz.R31.envelope",
+  "kind": "theorem",
+  "line": 163,
+  "module": "CollatzFormal.Potentials",
+  "private": false
+ },
+ {
+  "name": "Collatz.R31.capacity",
+  "kind": "theorem",
+  "line": 175,
+  "module": "CollatzFormal.Potentials",
+  "private": false
+ },
+ {
+  "name": "Collatz.R31.grid",
+  "kind": "theorem",
+  "line": 183,
+  "module": "CollatzFormal.Potentials",
+  "private": false
+ },
+ {
+  "name": "Collatz.R31.normalized",
+  "kind": "theorem",
+  "line": 192,
+  "module": "CollatzFormal.Potentials",
+  "private": false
+ },
+ {
+  "name": "Collatz.R31.returnGap",
+  "kind": "theorem",
+  "line": 198,
+  "module": "CollatzFormal.Potentials",
+  "private": false
+ },
+ {
+  "name": "Collatz.R31.residue",
+  "kind": "theorem",
+  "line": 213,
+  "module": "CollatzFormal.Potentials",
+  "private": false
+ },
+ {
+  "name": "Collatz.R31.parityCut",
+  "kind": "theorem",
+  "line": 219,
+  "module": "CollatzFormal.Potentials",
+  "private": false
+ },
+ {
+  "name": "Collatz.R31.fiveCut",
+  "kind": "theorem",
+  "line": 226,
+  "module": "CollatzFormal.Potentials",
+  "private": false
+ },
+ {
+  "name": "Collatz.R31.seventeenCut",
+  "kind": "theorem",
+  "line": 233,
+  "module": "CollatzFormal.Potentials",
+  "private": false
+ },
+ {
+  "name": "Collatz.R45.Pattern",
+  "kind": "def",
+  "line": 8,
+  "module": "CollatzFormal.Prefix45",
+  "private": false
+ },
+ {
+  "name": "Collatz.R45.ones",
+  "kind": "theorem",
+  "line": 12,
+  "module": "CollatzFormal.Prefix45",
+  "private": false
+ },
+ {
+  "name": "Collatz.R45.binary",
+  "kind": "theorem",
+  "line": 34,
+  "module": "CollatzFormal.Prefix45",
+  "private": false
+ },
+ {
+  "name": "Collatz.R45.solve",
+  "kind": "theorem",
+  "line": 86,
+  "module": "CollatzFormal.Prefix45",
+  "private": false
+ },
+ {
+  "name": "Collatz.R45.simultaneous",
+  "kind": "theorem",
+  "line": 92,
+  "module": "CollatzFormal.Prefix45",
+  "private": false
+ },
+ {
+  "name": "Collatz.R45.starts",
+  "kind": "theorem",
+  "line": 117,
+  "module": "CollatzFormal.Prefix45",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.qp",
+  "kind": "theorem",
+  "line": 7,
+  "module": "CollatzFormal.Rational",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.zp",
+  "kind": "theorem",
+  "line": 13,
+  "module": "CollatzFormal.Rational",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.zper",
+  "kind": "theorem",
+  "line": 17,
+  "module": "CollatzFormal.Rational",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.rational",
+  "kind": "def",
+  "line": 19,
+  "module": "CollatzFormal.Rational",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.zInj",
+  "kind": "theorem",
+  "line": 28,
+  "module": "CollatzFormal.Rational",
+  "private": false
+ },
+ {
+  "name": "Collatz.canonical",
+  "kind": "theorem",
+  "line": 52,
+  "module": "CollatzFormal.Rational",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.den",
+  "kind": "def",
+  "line": 5,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.half",
+  "kind": "theorem",
+  "line": 7,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.triple",
+  "kind": "theorem",
+  "line": 13,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.loss",
+  "kind": "theorem",
+  "line": 16,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.adjacent",
+  "kind": "theorem",
+  "line": 19,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.localProduct",
+  "kind": "theorem",
+  "line": 24,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.cycleNeighbors",
+  "kind": "theorem",
+  "line": 29,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.transport",
+  "kind": "theorem",
+  "line": 36,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.prefixGcd",
+  "kind": "theorem",
+  "line": 41,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.primePower",
+  "kind": "theorem",
+  "line": 44,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.full",
+  "kind": "theorem",
+  "line": 50,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.denStep",
+  "kind": "theorem",
+  "line": 54,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.cut",
+  "kind": "theorem",
+  "line": 58,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.cycleCut",
+  "kind": "theorem",
+  "line": 63,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.noPure",
+  "kind": "theorem",
+  "line": 74,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.positive",
+  "kind": "theorem",
+  "line": 81,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.excess",
+  "kind": "theorem",
+  "line": 86,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.hit31",
+  "kind": "theorem",
+  "line": 95,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.hit671",
+  "kind": "theorem",
+  "line": 102,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.gapGcd",
+  "kind": "theorem",
+  "line": 107,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.scaled",
+  "kind": "theorem",
+  "line": 111,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.multiple",
+  "kind": "theorem",
+  "line": 115,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.internal",
+  "kind": "theorem",
+  "line": 122,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.chain",
+  "kind": "theorem",
+  "line": 134,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.uniqueLift",
+  "kind": "theorem",
+  "line": 138,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.lock200",
+  "kind": "theorem",
+  "line": 148,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.chordTest",
+  "kind": "theorem",
+  "line": 158,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.firstLoss",
+  "kind": "theorem",
+  "line": 175,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.pRecover",
+  "kind": "theorem",
+  "line": 180,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.pLost",
+  "kind": "theorem",
+  "line": 185,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.accumulated",
+  "kind": "theorem",
+  "line": 193,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.relativeStrict",
+  "kind": "theorem",
+  "line": 200,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.scaledAdjacent",
+  "kind": "theorem",
+  "line": 208,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.weakCounter",
+  "kind": "theorem",
+  "line": 215,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.lockIntervals",
+  "kind": "theorem",
+  "line": 218,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.defectPin",
+  "kind": "theorem",
+  "line": 252,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.transfer",
+  "kind": "theorem",
+  "line": 280,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.weightAtDepth",
+  "kind": "def",
+  "line": 283,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.partialPath",
+  "kind": "theorem",
+  "line": 287,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.R32.partial200",
+  "kind": "theorem",
+  "line": 299,
+  "module": "CollatzFormal.Recovery",
+  "private": false
+ },
+ {
+  "name": "Collatz.ratio",
+  "kind": "def",
+  "line": 7,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.err",
+  "kind": "def",
+  "line": 8,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.orbitOffset",
+  "kind": "def",
+  "line": 9,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.relPath",
+  "kind": "theorem",
+  "line": 11,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.relSplit",
+  "kind": "theorem",
+  "line": 16,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.errScaled",
+  "kind": "theorem",
+  "line": 24,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.errZero",
+  "kind": "theorem",
+  "line": 31,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.errGrid",
+  "kind": "theorem",
+  "line": 37,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.relLog",
+  "kind": "theorem",
+  "line": 50,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.depthTwo",
+  "kind": "theorem",
+  "line": 59,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.depthOne",
+  "kind": "theorem",
+  "line": 65,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.deepLoss",
+  "kind": "theorem",
+  "line": 70,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.correctionCost",
+  "kind": "theorem",
+  "line": 75,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.cycleWindow",
+  "kind": "theorem",
+  "line": 84,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.tiltedSum",
+  "kind": "theorem",
+  "line": 98,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.tiltedMoment",
+  "kind": "theorem",
+  "line": 107,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.switchA",
+  "kind": "theorem",
+  "line": 116,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.switchB",
+  "kind": "theorem",
+  "line": 128,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.modelA",
+  "kind": "theorem",
+  "line": 136,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.modelB",
+  "kind": "theorem",
+  "line": 142,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.firstTerms",
+  "kind": "theorem",
+  "line": 151,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.jumpDrop",
+  "kind": "theorem",
+  "line": 165,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.premiumRise",
+  "kind": "theorem",
+  "line": 193,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.stablePremium",
+  "kind": "theorem",
+  "line": 207,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.velocity",
+  "kind": "theorem",
+  "line": 218,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.speedAt",
+  "kind": "theorem",
+  "line": 236,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.localWord",
+  "kind": "def",
+  "line": 242,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.windowDistinct",
+  "kind": "theorem",
+  "line": 244,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.windowCount",
+  "kind": "theorem",
+  "line": 275,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.bernoulliNat",
+  "kind": "theorem",
+  "line": 283,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.sparseImpossible",
+  "kind": "theorem",
+  "line": 291,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.sparseJump",
+  "kind": "theorem",
+  "line": 304,
+  "module": "CollatzFormal.Relative",
+  "private": false
+ },
+ {
+  "name": "Collatz.J",
+  "kind": "def",
+  "line": 6,
+  "module": "CollatzFormal.RelativeGap",
+  "private": false
+ },
+ {
+  "name": "Collatz.cutoff",
+  "kind": "def",
+  "line": 7,
+  "module": "CollatzFormal.RelativeGap",
+  "private": false
+ },
+ {
+  "name": "Collatz.gap",
+  "kind": "def",
+  "line": 8,
+  "module": "CollatzFormal.RelativeGap",
+  "private": false
+ },
+ {
+  "name": "Collatz.J_lower",
+  "kind": "theorem",
+  "line": 10,
+  "module": "CollatzFormal.RelativeGap",
+  "private": false
+ },
+ {
+  "name": "Collatz.Jpos",
+  "kind": "theorem",
+  "line": 11,
+  "module": "CollatzFormal.RelativeGap",
+  "private": false
+ },
+ {
+  "name": "Collatz.gap_pos",
+  "kind": "theorem",
+  "line": 13,
+  "module": "CollatzFormal.RelativeGap",
+  "private": false
+ },
+ {
+  "name": "Collatz.height_test",
+  "kind": "theorem",
+  "line": 22,
+  "module": "CollatzFormal.RelativeGap",
+  "private": false
+ },
+ {
+  "name": "Collatz.crush",
+  "kind": "theorem",
+  "line": 29,
+  "module": "CollatzFormal.RelativeGap",
+  "private": false
+ },
+ {
+  "name": "Collatz.T03",
+  "kind": "theorem",
+  "line": 64,
+  "module": "CollatzFormal.RelativeGap",
+  "private": false
+ },
+ {
+  "name": "Collatz.universalGap",
+  "kind": "theorem",
+  "line": 94,
+  "module": "CollatzFormal.RelativeGap",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.completion",
+  "kind": "def",
+  "line": 5,
+  "module": "CollatzFormal.Reserve38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.price",
+  "kind": "def",
+  "line": 9,
+  "module": "CollatzFormal.Reserve38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.reserved",
+  "kind": "def",
+  "line": 12,
+  "module": "CollatzFormal.Reserve38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.reserve",
+  "kind": "theorem",
+  "line": 16,
+  "module": "CollatzFormal.Reserve38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.strengthen",
+  "kind": "theorem",
+  "line": 24,
+  "module": "CollatzFormal.Reserve38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.JointCover",
+  "kind": "def",
+  "line": 30,
+  "module": "CollatzFormal.Reserve38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.coverToJoint",
+  "kind": "theorem",
+  "line": 39,
+  "module": "CollatzFormal.Reserve38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.jointExcludes",
+  "kind": "theorem",
+  "line": 47,
+  "module": "CollatzFormal.Reserve38",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.viaDouble",
+  "kind": "theorem",
+  "line": 8,
+  "module": "CollatzFormal.Return",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.sourceGap",
+  "kind": "theorem",
+  "line": 31,
+  "module": "CollatzFormal.Return",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.suffixGap",
+  "kind": "theorem",
+  "line": 47,
+  "module": "CollatzFormal.Return",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.binaryOfLow",
+  "kind": "theorem",
+  "line": 59,
+  "module": "CollatzFormal.Return",
+  "private": false
+ },
+ {
+  "name": "_private.CollatzFormal.Return.0.Collatz.Cycle.fourthSource",
+  "kind": "theorem",
+  "line": 69,
+  "module": "CollatzFormal.Return",
+  "private": true
+ },
+ {
+  "name": "Collatz.Cycle.terminalClass",
+  "kind": "theorem",
+  "line": 84,
+  "module": "CollatzFormal.Return",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.upperSource",
+  "kind": "theorem",
+  "line": 123,
+  "module": "CollatzFormal.Return",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.lowerSource",
+  "kind": "theorem",
+  "line": 158,
+  "module": "CollatzFormal.Return",
+  "private": false
+ },
+ {
+  "name": "_private.CollatzFormal.Return.0.Collatz.Cycle.nextTwo",
+  "kind": "theorem",
+  "line": 172,
+  "module": "CollatzFormal.Return",
+  "private": true
+ },
+ {
+  "name": "_private.CollatzFormal.Return.0.Collatz.Cycle.combine",
+  "kind": "theorem",
+  "line": 193,
+  "module": "CollatzFormal.Return",
+  "private": true
+ },
+ {
+  "name": "Collatz.Cycle.lowOfTight",
+  "kind": "theorem",
+  "line": 205,
+  "module": "CollatzFormal.Return",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.narrowResidue",
+  "kind": "theorem",
+  "line": 226,
+  "module": "CollatzFormal.Return",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.narrowMinimum",
+  "kind": "theorem",
+  "line": 247,
+  "module": "CollatzFormal.Return",
+  "private": false
+ },
+ {
+  "name": "_private.CollatzFormal.Return.0.Collatz.Cycle.minimumCRT",
+  "kind": "theorem",
+  "line": 254,
+  "module": "CollatzFormal.Return",
+  "private": true
+ },
+ {
+  "name": "Collatz.Cycle.narrowMinimumClass",
+  "kind": "theorem",
+  "line": 262,
+  "module": "CollatzFormal.Return",
+  "private": false
+ },
+ {
+  "name": "Collatz.R46.fourLength",
+  "kind": "theorem",
+  "line": 5,
+  "module": "CollatzFormal.Run46",
+  "private": false
+ },
+ {
+  "name": "Collatz.R46.offset",
+  "kind": "theorem",
+  "line": 15,
+  "module": "CollatzFormal.Run46",
+  "private": false
+ },
+ {
+  "name": "Collatz.R46.no22",
+  "kind": "theorem",
+  "line": 30,
+  "module": "CollatzFormal.Run46",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.Tail",
+  "kind": "inductive",
+  "line": 8,
+  "module": "CollatzFormal.Semantic38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.Interior",
+  "kind": "structure",
+  "line": 15,
+  "module": "CollatzFormal.Semantic38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.restore",
+  "kind": "theorem",
+  "line": 36,
+  "module": "CollatzFormal.Semantic38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.live",
+  "kind": "theorem",
+  "line": 51,
+  "module": "CollatzFormal.Semantic38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.backwards",
+  "kind": "theorem",
+  "line": 118,
+  "module": "CollatzFormal.Semantic38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.h29",
+  "kind": "theorem",
+  "line": 142,
+  "module": "CollatzFormal.Semantic38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.Local",
+  "kind": "def",
+  "line": 161,
+  "module": "CollatzFormal.Semantic38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.valExact",
+  "kind": "theorem",
+  "line": 168,
+  "module": "CollatzFormal.Semantic38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.extractDouble",
+  "kind": "theorem",
+  "line": 184,
+  "module": "CollatzFormal.Semantic38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.V2",
+  "kind": "structure",
+  "line": 208,
+  "module": "CollatzFormal.Semantic38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.middle",
+  "kind": "def",
+  "line": 228,
+  "module": "CollatzFormal.Semantic38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.bracket",
+  "kind": "def",
+  "line": 229,
+  "module": "CollatzFormal.Semantic38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.band23",
+  "kind": "theorem",
+  "line": 233,
+  "module": "CollatzFormal.Semantic38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R38.semantic29",
+  "kind": "theorem",
+  "line": 257,
+  "module": "CollatzFormal.Semantic38",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.short",
+  "kind": "def",
+  "line": 11,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.digit",
+  "kind": "def",
+  "line": 12,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.bitCode",
+  "kind": "def",
+  "line": 13,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.count",
+  "kind": "def",
+  "line": 14,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.addend",
+  "kind": "def",
+  "line": 15,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.shortEq",
+  "kind": "theorem",
+  "line": 19,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.addBound",
+  "kind": "theorem",
+  "line": 37,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.sameCode",
+  "kind": "theorem",
+  "line": 44,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.codeInj",
+  "kind": "theorem",
+  "line": 55,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.wt",
+  "kind": "def",
+  "line": 71,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.codeWeight",
+  "kind": "theorem",
+  "line": 73,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.mass",
+  "kind": "theorem",
+  "line": 81,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.g",
+  "kind": "def",
+  "line": 106,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.shell",
+  "kind": "theorem",
+  "line": 108,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.tail",
+  "kind": "def",
+  "line": 170,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.tailEq",
+  "kind": "theorem",
+  "line": 173,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.aggregate",
+  "kind": "theorem",
+  "line": 178,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.lengthFree",
+  "kind": "theorem",
+  "line": 214,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.compensation",
+  "kind": "theorem",
+  "line": 220,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.iterateShort",
+  "kind": "theorem",
+  "line": 232,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.cycleComp",
+  "kind": "theorem",
+  "line": 247,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.shortPath",
+  "kind": "theorem",
+  "line": 288,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.oddSlot",
+  "kind": "theorem",
+  "line": 296,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.distinctImage",
+  "kind": "theorem",
+  "line": 329,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.freeCap",
+  "kind": "theorem",
+  "line": 351,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.jumps",
+  "kind": "theorem",
+  "line": 382,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.tailLimit",
+  "kind": "theorem",
+  "line": 385,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.edgeCost",
+  "kind": "def",
+  "line": 392,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.finitePath",
+  "kind": "theorem",
+  "line": 394,
+  "module": "CollatzFormal.Shell42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R30.terminal",
+  "kind": "theorem",
+  "line": 6,
+  "module": "CollatzFormal.ShiftRuns",
+  "private": false
+ },
+ {
+  "name": "Collatz.R30.runFactor",
+  "kind": "theorem",
+  "line": 19,
+  "module": "CollatzFormal.ShiftRuns",
+  "private": false
+ },
+ {
+  "name": "Collatz.R30.orbitZero",
+  "kind": "theorem",
+  "line": 46,
+  "module": "CollatzFormal.ShiftRuns",
+  "private": false
+ },
+ {
+  "name": "Collatz.R30.cycleRun",
+  "kind": "theorem",
+  "line": 51,
+  "module": "CollatzFormal.ShiftRuns",
+  "private": false
+ },
+ {
+  "name": "Collatz.R30.coupled",
+  "kind": "theorem",
+  "line": 71,
+  "module": "CollatzFormal.ShiftRuns",
+  "private": false
+ },
+ {
+  "name": "Collatz.R30.widthEight",
+  "kind": "theorem",
+  "line": 80,
+  "module": "CollatzFormal.ShiftRuns",
+  "private": false
+ },
+ {
+  "name": "Collatz.R30.intervalCap",
+  "kind": "theorem",
+  "line": 85,
+  "module": "CollatzFormal.ShiftRuns",
+  "private": false
+ },
+ {
+  "name": "Collatz.R30.widthTen",
+  "kind": "theorem",
+  "line": 93,
+  "module": "CollatzFormal.ShiftRuns",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.difference",
+  "kind": "theorem",
+  "line": 5,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.rounded",
+  "kind": "theorem",
+  "line": 12,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.boundLow",
+  "kind": "theorem",
+  "line": 17,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.boundHigh",
+  "kind": "theorem",
+  "line": 25,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.attain",
+  "kind": "theorem",
+  "line": 31,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.short77",
+  "kind": "theorem",
+  "line": 38,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.Path",
+  "kind": "def",
+  "line": 42,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.Greedy",
+  "kind": "def",
+  "line": 46,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.lowerPath",
+  "kind": "theorem",
+  "line": 50,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.minimal",
+  "kind": "theorem",
+  "line": 58,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.separate",
+  "kind": "theorem",
+  "line": 75,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.obstruction",
+  "kind": "theorem",
+  "line": 81,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.gridCost",
+  "kind": "theorem",
+  "line": 97,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.shift",
+  "kind": "theorem",
+  "line": 111,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.shiftBox",
+  "kind": "theorem",
+  "line": 114,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.windowA",
+  "kind": "theorem",
+  "line": 120,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.windowB",
+  "kind": "theorem",
+  "line": 134,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.noWeightB",
+  "kind": "theorem",
+  "line": 147,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.exactStep",
+  "kind": "theorem",
+  "line": 152,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.envelope",
+  "kind": "theorem",
+  "line": 158,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.floorStable",
+  "kind": "theorem",
+  "line": 177,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.transferFloor",
+  "kind": "theorem",
+  "line": 195,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.twoBranches",
+  "kind": "theorem",
+  "line": 202,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.grid77middle",
+  "kind": "theorem",
+  "line": 205,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.cycleB",
+  "kind": "theorem",
+  "line": 210,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.lattice",
+  "kind": "theorem",
+  "line": 319,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.BoxB",
+  "kind": "def",
+  "line": 323,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.ErrorsB",
+  "kind": "def",
+  "line": 330,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.witnessesB",
+  "kind": "theorem",
+  "line": 333,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R34.projectB",
+  "kind": "theorem",
+  "line": 346,
+  "module": "CollatzFormal.Signs",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.cells9",
+  "kind": "def",
+  "line": 7,
+  "module": "CollatzFormal.Square39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.cellsChecked",
+  "kind": "theorem",
+  "line": 9,
+  "module": "CollatzFormal.Square39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.Bad9",
+  "kind": "def",
+  "line": 13,
+  "module": "CollatzFormal.Square39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.minimal9",
+  "kind": "theorem",
+  "line": 17,
+  "module": "CollatzFormal.Square39",
+  "private": false
+ },
+ {
+  "name": "Collatz.cutoffScale",
+  "kind": "theorem",
+  "line": 6,
+  "module": "CollatzFormal.Stronger",
+  "private": false
+ },
+ {
+  "name": "Collatz.scaleBound",
+  "kind": "theorem",
+  "line": 20,
+  "module": "CollatzFormal.Stronger",
+  "private": false
+ },
+ {
+  "name": "Collatz.strongerGap",
+  "kind": "theorem",
+  "line": 27,
+  "module": "CollatzFormal.Stronger",
+  "private": false
+ },
+ {
+  "name": "Collatz.firstReturnStrongerGap",
+  "kind": "theorem",
+  "line": 69,
+  "module": "CollatzFormal.Stronger",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.bandHeight",
+  "kind": "theorem",
+  "line": 8,
+  "module": "CollatzFormal.Support41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.support",
+  "kind": "def",
+  "line": 56,
+  "module": "CollatzFormal.Support41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.excludeSupport",
+  "kind": "def",
+  "line": 60,
+  "module": "CollatzFormal.Support41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.fromBoxes",
+  "kind": "theorem",
+  "line": 63,
+  "module": "CollatzFormal.Support41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R41.supportTarget",
+  "kind": "theorem",
+  "line": 106,
+  "module": "CollatzFormal.Support41",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.parents",
+  "kind": "theorem",
+  "line": 12,
+  "module": "CollatzFormal.Synthesis42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.certificate",
+  "kind": "theorem",
+  "line": 24,
+  "module": "CollatzFormal.Synthesis42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.splitFull",
+  "kind": "theorem",
+  "line": 66,
+  "module": "CollatzFormal.Synthesis42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.inverseSplit",
+  "kind": "theorem",
+  "line": 110,
+  "module": "CollatzFormal.Synthesis42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.finiteComp",
+  "kind": "theorem",
+  "line": 114,
+  "module": "CollatzFormal.Synthesis42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.uniquePower",
+  "kind": "theorem",
+  "line": 148,
+  "module": "CollatzFormal.Synthesis42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.T",
+  "kind": "def",
+  "line": 6,
+  "module": "CollatzFormal.Table37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.run",
+  "kind": "def",
+  "line": 7,
+  "module": "CollatzFormal.Table37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.runAdd",
+  "kind": "theorem",
+  "line": 11,
+  "module": "CollatzFormal.Table37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.evenRun",
+  "kind": "theorem",
+  "line": 16,
+  "module": "CollatzFormal.Table37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.bitBlock",
+  "kind": "theorem",
+  "line": 23,
+  "module": "CollatzFormal.Table37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.clock",
+  "kind": "theorem",
+  "line": 28,
+  "module": "CollatzFormal.Table37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.table29",
+  "kind": "theorem",
+  "line": 38,
+  "module": "CollatzFormal.Table37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.bound29",
+  "kind": "theorem",
+  "line": 41,
+  "module": "CollatzFormal.Table37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.cycle29",
+  "kind": "theorem",
+  "line": 60,
+  "module": "CollatzFormal.Table37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row0",
+  "kind": "def",
+  "line": 6,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift0",
+  "kind": "theorem",
+  "line": 7,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row1",
+  "kind": "def",
+  "line": 8,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift1",
+  "kind": "theorem",
+  "line": 9,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row2",
+  "kind": "def",
+  "line": 10,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift2",
+  "kind": "theorem",
+  "line": 11,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row3",
+  "kind": "def",
+  "line": 12,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift3",
+  "kind": "theorem",
+  "line": 13,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row4",
+  "kind": "def",
+  "line": 14,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift4",
+  "kind": "theorem",
+  "line": 15,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row5",
+  "kind": "def",
+  "line": 16,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift5",
+  "kind": "theorem",
+  "line": 17,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row6",
+  "kind": "def",
+  "line": 18,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift6",
+  "kind": "theorem",
+  "line": 19,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row7",
+  "kind": "def",
+  "line": 20,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift7",
+  "kind": "theorem",
+  "line": 21,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row8",
+  "kind": "def",
+  "line": 22,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift8",
+  "kind": "theorem",
+  "line": 23,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row9",
+  "kind": "def",
+  "line": 24,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift9",
+  "kind": "theorem",
+  "line": 25,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row10",
+  "kind": "def",
+  "line": 26,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift10",
+  "kind": "theorem",
+  "line": 27,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row11",
+  "kind": "def",
+  "line": 28,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift11",
+  "kind": "theorem",
+  "line": 29,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row12",
+  "kind": "def",
+  "line": 30,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift12",
+  "kind": "theorem",
+  "line": 31,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row13",
+  "kind": "def",
+  "line": 32,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift13",
+  "kind": "theorem",
+  "line": 33,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row14",
+  "kind": "def",
+  "line": 34,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift14",
+  "kind": "theorem",
+  "line": 35,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row15",
+  "kind": "def",
+  "line": 36,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift15",
+  "kind": "theorem",
+  "line": 37,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row16",
+  "kind": "def",
+  "line": 38,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift16",
+  "kind": "theorem",
+  "line": 39,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row17",
+  "kind": "def",
+  "line": 40,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift17",
+  "kind": "theorem",
+  "line": 41,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row18",
+  "kind": "def",
+  "line": 42,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift18",
+  "kind": "theorem",
+  "line": 43,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row19",
+  "kind": "def",
+  "line": 44,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift19",
+  "kind": "theorem",
+  "line": 45,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row20",
+  "kind": "def",
+  "line": 46,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift20",
+  "kind": "theorem",
+  "line": 47,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row21",
+  "kind": "def",
+  "line": 48,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift21",
+  "kind": "theorem",
+  "line": 49,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row22",
+  "kind": "def",
+  "line": 50,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift22",
+  "kind": "theorem",
+  "line": 51,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row23",
+  "kind": "def",
+  "line": 52,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift23",
+  "kind": "theorem",
+  "line": 53,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row24",
+  "kind": "def",
+  "line": 54,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift24",
+  "kind": "theorem",
+  "line": 55,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row25",
+  "kind": "def",
+  "line": 56,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift25",
+  "kind": "theorem",
+  "line": 57,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row26",
+  "kind": "def",
+  "line": 58,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift26",
+  "kind": "theorem",
+  "line": 59,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row27",
+  "kind": "def",
+  "line": 60,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift27",
+  "kind": "theorem",
+  "line": 61,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row28",
+  "kind": "def",
+  "line": 62,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift28",
+  "kind": "theorem",
+  "line": 63,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row29",
+  "kind": "def",
+  "line": 64,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift29",
+  "kind": "theorem",
+  "line": 65,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row30",
+  "kind": "def",
+  "line": 66,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift30",
+  "kind": "theorem",
+  "line": 67,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row31",
+  "kind": "def",
+  "line": 68,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift31",
+  "kind": "theorem",
+  "line": 69,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.row32",
+  "kind": "def",
+  "line": 70,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R39.drift32",
+  "kind": "theorem",
+  "line": 71,
+  "module": "CollatzFormal.Tables39",
+  "private": false
+ },
+ {
+  "name": "Collatz.R30.down",
+  "kind": "def",
+  "line": 12,
+  "module": "CollatzFormal.Three",
+  "private": false
+ },
+ {
+  "name": "Collatz.R30.descent",
+  "kind": "theorem",
+  "line": 16,
+  "module": "CollatzFormal.Three",
+  "private": false
+ },
+ {
+  "name": "Collatz.R30.min900",
+  "kind": "theorem",
+  "line": 21,
+  "module": "CollatzFormal.Three",
+  "private": false
+ },
+ {
+  "name": "Collatz.R30.farey",
+  "kind": "theorem",
+  "line": 41,
+  "module": "CollatzFormal.Three",
+  "private": false
+ },
+ {
+  "name": "Collatz.R30.logs",
+  "kind": "theorem",
+  "line": 53,
+  "module": "CollatzFormal.Three",
+  "private": false
+ },
+ {
+  "name": "Collatz.R30.compare",
+  "kind": "theorem",
+  "line": 67,
+  "module": "CollatzFormal.Three",
+  "private": false
+ },
+ {
+  "name": "Collatz.R30.kappaLimit",
+  "kind": "theorem",
+  "line": 86,
+  "module": "CollatzFormal.Three",
+  "private": false
+ },
+ {
+  "name": "Collatz.R30.powerLimit",
+  "kind": "theorem",
+  "line": 103,
+  "module": "CollatzFormal.Three",
+  "private": false
+ },
+ {
+  "name": "Collatz.R30.tightScalar",
+  "kind": "theorem",
+  "line": 121,
+  "module": "CollatzFormal.Three",
+  "private": false
+ },
+ {
+  "name": "Collatz.R30.caps",
+  "kind": "theorem",
+  "line": 149,
+  "module": "CollatzFormal.Three",
+  "private": false
+ },
+ {
+  "name": "Collatz.R30.lengthCut",
+  "kind": "theorem",
+  "line": 171,
+  "module": "CollatzFormal.Three",
+  "private": false
+ },
+ {
+  "name": "Collatz.R30.cycleThree",
+  "kind": "theorem",
+  "line": 193,
+  "module": "CollatzFormal.Three",
+  "private": false
+ },
+ {
+  "name": "Collatz.\u03b8",
+  "kind": "def",
+  "line": 5,
+  "module": "CollatzFormal.Threshold",
+  "private": false
+ },
+ {
+  "name": "Collatz.logF_mono",
+  "kind": "theorem",
+  "line": 7,
+  "module": "CollatzFormal.Threshold",
+  "private": false
+ },
+ {
+  "name": "Collatz.theta_bounds",
+  "kind": "theorem",
+  "line": 22,
+  "module": "CollatzFormal.Threshold",
+  "private": false
+ },
+ {
+  "name": "Collatz.reduced",
+  "kind": "theorem",
+  "line": 34,
+  "module": "CollatzFormal.Threshold",
+  "private": false
+ },
+ {
+  "name": "Collatz.shortStep",
+  "kind": "def",
+  "line": 8,
+  "module": "CollatzFormal.VisitCover",
+  "private": false
+ },
+ {
+  "name": "Collatz.massBits",
+  "kind": "def",
+  "line": 9,
+  "module": "CollatzFormal.VisitCover",
+  "private": false
+ },
+ {
+  "name": "Collatz.shortHalf",
+  "kind": "theorem",
+  "line": 11,
+  "module": "CollatzFormal.VisitCover",
+  "private": false
+ },
+ {
+  "name": "Collatz.shortOdd",
+  "kind": "theorem",
+  "line": 18,
+  "module": "CollatzFormal.VisitCover",
+  "private": false
+ },
+ {
+  "name": "Collatz.shortClock",
+  "kind": "theorem",
+  "line": 28,
+  "module": "CollatzFormal.VisitCover",
+  "private": false
+ },
+ {
+  "name": "Collatz.shortExact",
+  "kind": "theorem",
+  "line": 36,
+  "module": "CollatzFormal.VisitCover",
+  "private": false
+ },
+ {
+  "name": "Collatz.shortBound",
+  "kind": "theorem",
+  "line": 44,
+  "module": "CollatzFormal.VisitCover",
+  "private": false
+ },
+ {
+  "name": "Collatz.shortClass",
+  "kind": "theorem",
+  "line": 67,
+  "module": "CollatzFormal.VisitCover",
+  "private": false
+ },
+ {
+  "name": "Collatz.freeShort",
+  "kind": "theorem",
+  "line": 82,
+  "module": "CollatzFormal.VisitCover",
+  "private": false
+ },
+ {
+  "name": "Collatz.visitCover",
+  "kind": "theorem",
+  "line": 108,
+  "module": "CollatzFormal.VisitCover",
+  "private": false
+ },
+ {
+  "name": "Collatz.R46.splice",
+  "kind": "theorem",
+  "line": 7,
+  "module": "CollatzFormal.Visits46",
+  "private": false
+ },
+ {
+  "name": "Collatz.R46.four",
+  "kind": "theorem",
+  "line": 14,
+  "module": "CollatzFormal.Visits46",
+  "private": false
+ },
+ {
+  "name": "Collatz.R46.Edge",
+  "kind": "def",
+  "line": 26,
+  "module": "CollatzFormal.Visits46",
+  "private": false
+ },
+ {
+  "name": "Collatz.R46.extension",
+  "kind": "theorem",
+  "line": 29,
+  "module": "CollatzFormal.Visits46",
+  "private": false
+ },
+ {
+  "name": "Collatz.R46.bill",
+  "kind": "theorem",
+  "line": 41,
+  "module": "CollatzFormal.Visits46",
+  "private": false
+ },
+ {
+  "name": "Collatz.R46.strictBudget",
+  "kind": "theorem",
+  "line": 58,
+  "module": "CollatzFormal.Visits46",
+  "private": false
+ },
+ {
+  "name": "Collatz.R46.drops",
+  "kind": "def",
+  "line": 111,
+  "module": "CollatzFormal.Visits46",
+  "private": false
+ },
+ {
+  "name": "Collatz.R46.small",
+  "kind": "theorem",
+  "line": 115,
+  "module": "CollatzFormal.Visits46",
+  "private": false
+ },
+ {
+  "name": "Collatz.R46.minBound",
+  "kind": "theorem",
+  "line": 118,
+  "module": "CollatzFormal.Visits46",
+  "private": false
+ },
+ {
+  "name": "Collatz.R46.cycleBudget",
+  "kind": "theorem",
+  "line": 149,
+  "module": "CollatzFormal.Visits46",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.code",
+  "kind": "def",
+  "line": 6,
+  "module": "CollatzFormal.Wide37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.wideTotal",
+  "kind": "def",
+  "line": 7,
+  "module": "CollatzFormal.Wide37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.wideDigit",
+  "kind": "def",
+  "line": 8,
+  "module": "CollatzFormal.Wide37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.wideBlock",
+  "kind": "def",
+  "line": 9,
+  "module": "CollatzFormal.Wide37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.readWide",
+  "kind": "theorem",
+  "line": 11,
+  "module": "CollatzFormal.Wide37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.ends25727",
+  "kind": "theorem",
+  "line": 28,
+  "module": "CollatzFormal.Wide37",
+  "private": false
+ },
+ {
+  "name": "Collatz.R37.cycle25727",
+  "kind": "theorem",
+  "line": 147,
+  "module": "CollatzFormal.Wide37",
+  "private": false
+ },
+ {
+  "name": "Collatz.F",
+  "kind": "def",
+  "line": 6,
+  "module": "CollatzFormal.Width",
+  "private": false
+ },
+ {
+  "name": "Collatz.theta",
+  "kind": "def",
+  "line": 7,
+  "module": "CollatzFormal.Width",
+  "private": false
+ },
+ {
+  "name": "Collatz.log_F",
+  "kind": "theorem",
+  "line": 9,
+  "module": "CollatzFormal.Width",
+  "private": false
+ },
+ {
+  "name": "Collatz.logF_pos",
+  "kind": "theorem",
+  "line": 14,
+  "module": "CollatzFormal.Width",
+  "private": false
+ },
+ {
+  "name": "Collatz.R06",
+  "kind": "theorem",
+  "line": 20,
+  "module": "CollatzFormal.Width",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.fullCell",
+  "kind": "def",
+  "line": 8,
+  "module": "CollatzFormal.Window42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.run",
+  "kind": "def",
+  "line": 9,
+  "module": "CollatzFormal.Window42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.spanA",
+  "kind": "def",
+  "line": 10,
+  "module": "CollatzFormal.Window42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.score",
+  "kind": "def",
+  "line": 11,
+  "module": "CollatzFormal.Window42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.topCell",
+  "kind": "theorem",
+  "line": 13,
+  "module": "CollatzFormal.Window42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.orderSpan",
+  "kind": "theorem",
+  "line": 24,
+  "module": "CollatzFormal.Window42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.spread",
+  "kind": "theorem",
+  "line": 48,
+  "module": "CollatzFormal.Window42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.equalSpan",
+  "kind": "theorem",
+  "line": 57,
+  "module": "CollatzFormal.Window42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.spanNext",
+  "kind": "theorem",
+  "line": 75,
+  "module": "CollatzFormal.Window42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.pack",
+  "kind": "theorem",
+  "line": 82,
+  "module": "CollatzFormal.Window42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.windows",
+  "kind": "theorem",
+  "line": 114,
+  "module": "CollatzFormal.Window42",
+  "private": false
+ },
+ {
+  "name": "Collatz.R42.price",
+  "kind": "theorem",
+  "line": 148,
+  "module": "CollatzFormal.Window42",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.separation",
+  "kind": "theorem",
+  "line": 7,
+  "module": "CollatzFormal.Windows",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.windows",
+  "kind": "theorem",
+  "line": 53,
+  "module": "CollatzFormal.Windows",
+  "private": false
+ },
+ {
+  "name": "Collatz.S",
+  "kind": "def",
+  "line": 4,
+  "module": "CollatzFormal.Words",
+  "private": false
+ },
+ {
+  "name": "Collatz.B",
+  "kind": "def",
+  "line": 5,
+  "module": "CollatzFormal.Words",
+  "private": false
+ },
+ {
+  "name": "Collatz.weighted",
+  "kind": "theorem",
+  "line": 9,
+  "module": "CollatzFormal.Words",
+  "private": false
+ },
+ {
+  "name": "Collatz.openPath",
+  "kind": "theorem",
+  "line": 22,
+  "module": "CollatzFormal.Words",
+  "private": false
+ },
+ {
+  "name": "Collatz.D",
+  "kind": "def",
+  "line": 33,
+  "module": "CollatzFormal.Words",
+  "private": false
+ },
+ {
+  "name": "Collatz.closure",
+  "kind": "theorem",
+  "line": 35,
+  "module": "CollatzFormal.Words",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.rot",
+  "kind": "def",
+  "line": 49,
+  "module": "CollatzFormal.Words",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.top",
+  "kind": "def",
+  "line": 50,
+  "module": "CollatzFormal.Words",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.d",
+  "kind": "def",
+  "line": 51,
+  "module": "CollatzFormal.Words",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.headS",
+  "kind": "theorem",
+  "line": 52,
+  "module": "CollatzFormal.Words",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.rotS",
+  "kind": "theorem",
+  "line": 56,
+  "module": "CollatzFormal.Words",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.headB",
+  "kind": "theorem",
+  "line": 65,
+  "module": "CollatzFormal.Words",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.shift",
+  "kind": "theorem",
+  "line": 73,
+  "module": "CollatzFormal.Words",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.oddTop",
+  "kind": "theorem",
+  "line": 80,
+  "module": "CollatzFormal.Words",
+  "private": false
+ },
+ {
+  "name": "Collatz.Word.perTop",
+  "kind": "theorem",
+  "line": 91,
+  "module": "CollatzFormal.Words",
+  "private": false
+ },
+ {
+  "name": "Collatz.firstReturnGap",
+  "kind": "theorem",
+  "line": 64,
+  "module": "CollatzFormal",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.ordinaryReturn",
+  "kind": "theorem",
+  "line": 81,
+  "module": "CollatzFormal",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.atMod",
+  "kind": "theorem",
+  "line": 94,
+  "module": "CollatzFormal",
+  "private": false
+ },
+ {
+  "name": "Collatz.Cycle.uniquePred",
+  "kind": "theorem",
+  "line": 101,
+  "module": "CollatzFormal",
+  "private": false
+ }
+]
