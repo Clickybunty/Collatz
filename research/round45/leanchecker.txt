@@ -1,0 +1,3 @@
+Lean default kernel accepts the solution
+
+exit 0

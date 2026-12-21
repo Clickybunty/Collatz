@@ -1,0 +1,136 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,url}
+\usepackage[margin=29mm]{geometry}
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{3em}
+\newcommand{\N}{\mathbb N}
+\newtheorem{thm}{Satz}
+\newtheorem{lem}[thm]{Lemma}
+\newenvironment{proof}[1][\proofname]{\par\textit{#1.} }{\hfill$\square$\par}\newcommand{\proofname}{Beweis}
+\renewcommand{\abstractname}{Zusammenfassung}
+\renewcommand{\refname}{Literatur}
+\pagestyle{myheadings}
+\markright{S. Menicanin \qquad / \qquad Kleinere Einmündungszeugen}
+\begin{document}
+\begin{titlepage}
+{\small COLLATZ \quad / \quad 45 \hfill Prüfentwurf \quad 2026-12-21}
+\par\medskip\hrule\vspace{20mm}
+{\raggedright\LARGE\bfseries Grenzen adaptiver Einmündungskriterien im Collatz-Problem\par}
+\bigskip
+{\large Ein formal verifiziertes Hindernis bei zwei festen Bewertungen\par}
+\vspace{10mm}
+Stevan Menicanin \quad {\small (Projektleitung, vorgesehener Autor)}
+\vspace{12mm}
+\begin{abstract}
+Kann man für jede positive ungerade Zahl $n>1$ eine kleinere ungerade Zahl finden, deren Bahn die von $n$ innerhalb zweier lokal bestimmter Zeiten trifft? Wir zeigen, dass selbst bei $v_2(n+1)=2$ und $v_3(n)=0$ jedes feste Zeitfenster auf einer ganzen Progression versagt. Die Zeiten zählen ungerade Schritte, ohne Obergrenze für die einzelnen Zweierbewertungen. Eine Intervallabschätzung und eine ganzzahlige Rückwärtskopie liefern den Beweis. Wir beschreiben seine Formalisierung in Lean 4 und eine quantitative Folgerung. Die unbeschränkte Existenzfrage bleibt offen.
+\end{abstract}
+\vfill
+{\small MSC 2020 \quad 11B83, 11A07, 68V15\\
+Schlüsselwörter: Collatz-Abbildung, inverse Bahnen, starke Induktion, Lean}
+\end{titlepage}
+\section{Motivation und Forschungsstand}
+Ein Abstieg unter den Startwert liefert einen Induktionsschritt. Mehr Freiheit erhält man, wenn irgendeine bereits behandelte Bahn dasselbe Bild erreicht. Wegen der Determiniertheit ist die Fortsetzung dann gleich. Führt jeder ungerade Start größer als eins auf diese Weise zu einer kleineren Quelle, so folgt durch starke Induktion die Konvergenz. Umgekehrt würden bei allgemeiner Konvergenz alle Bahnen die der Eins treffen.
+
+Monks \cite[Thm.~1.1]{monks} beweist die Suffizienz jeder positiven nichtkonstanten Progression. Die inverse Konstruktion in \cite[Thm.~4.1, Preprint]{sets} kontrolliert ungerade Rückschritte zu Restklassen. Der gefundene Partner darf größer sein. Taos Dichtesatz \cite[Thm.~1.3]{tao} betrifft kleine Bahnwerte für fast alle Starts. Eine gesperrte Klasse kann mit der Fenstergröße dünner werden.
+
+Besonders nahe stehen die nicht begutachteten Plattformtexte \cite{first,delay,drop}. Sie untersuchen den ersten Treffer mit einem beliebigen kleineren Start bei freier Ankunftszeit. In \cite[Thm.~1]{delay} wächst die Zweierbewertung mit der Größenordnung des Starts. Dort werden auch positive Vergleichswerte verwendet. In \cite[Thm.~1]{drop} wird die kleinste Quelle eines markierten Ziels gewählt. Ihre beiden Bewertungen werden im Satz nicht vorgegeben. Unsere Fragestellung hält die Bewertungen konstant und beschränkt beide Uhren. Wir beanspruchen keine Priorität für die Vergleichsmethode.
+\section{Definitionen und Hauptsatz}
+Sei $\N$ einschließlich null. Für positive ungerade $x$ setzen wir
+\[
+ a(x)=v_2(3x+1),\quad U(x)=(3x+1)/2^{a(x)},\quad U^0(x)=x.
+\]
+Ein Zeuge für $n$ besteht aus einem ungeraden $0<z<n$ und $i,b\in\N$ mit $U^b(z)=U^i(n)$. Schreibe $W(n,I,R)$, wenn ein solcher Zeuge $i\le I$ und $b\le i+R$ erfüllt. Die beiden Zeiten dürfen verschieden sein.
+\begin{thm}\label{main}
+Für alle $u,I,R,L\in\N$ mit $u\ge2$ gibt es ein ungerades $n>\max(1,L)$ mit
+\[
+ v_2(n+1)=u,\qquad v_3(n)=0,\qquad \neg W(n,I,R).
+\]
+\end{thm}
+\clearpage
+\section{Beweis}
+\begin{lem}
+Es gibt eine Progression solcher Starts mit den geforderten Bewertungen und $3^R\mid n-1$, für die $x_j=U^j(n)\ge n$ bis einschließlich $I$ gilt. Die ersten $I$ Tiefen sind eins, außer an Position $u$, falls vorhanden, mit Tiefe zwei.
+\end{lem}
+\begin{proof}
+Setze $n=2^u k-1$ und fordere
+\[
+ 3^u k\equiv -1\pmod {2^{I+2}},\qquad 2^u k\equiv 2\pmod {3^{R+1}}.
+\]
+Beide Faktoren sind jeweils invertierbar. Der chinesische Restsatz liefert eine Klasse für $k$ modulo dem Produkt. Wähle beliebig große positive Vertreter. Dann ist $k$ ungerade und $n\equiv1\bmod 3$.
+
+Bei $4\mid x+1$ ist die Tiefe eins und $U(x)+1=3(x+1)/2$. Also gilt $x_j+1=2^{u-j}3^jk$ für $0\le j<u$. Nun ist $3x_{u-1}+1=2(3^uk-1)$ und $(3^uk-1)/2$ ungerade. Somit
+\[
+ x_u+1=(3^uk+1)/2\equiv0\pmod {2^{I+1}}.
+\]
+Wegen $3^u\ge2^{u+1}$ ist $x_u\ge n$. Mindestens $I$ weitere Schritte haben Tiefe eins und wachsen. Abschneiden liefert die Aussage auch für $I<u$.
+\end{proof}
+\begin{lem}
+Für diese Starts impliziert $U^b(z)=x_i$ bei $i\le I$ und positivem ungeradem $z$ entweder $z\ge n$ oder $b\ge i$ und für eine Zweierpotenz $M\ge1$
+\[
+ Mn\le U^{b-i}(z)<M(n+2).
+\]
+\end{lem}
+\begin{proof}
+Gehe paarweise zurück. Beim Hauptindex $j$ und aktuellem Fremdwert $w$ halte mit $M$ anfangs eins
+\[
+ 0\le e=w/M-x_j<d_j,\qquad d_j=\begin{cases}2&j<u,\\1&j\ge u.\end{cases}
+\]
+Für einen gemeinsamen Rückschritt seien $f=2^{a(x_{j-1})}$ und $p$ die entsprechende Zweierpotenz des anderen Schritts. Dann ist $M'=pM/f$ ganz. Der einzige mögliche Fehler $f=4,p=2,M=1$ würde $j=u$ und $w=x_u$ erzwingen. Aber $4x_u\equiv2w\equiv1\bmod3$ ist dann unmöglich.
+
+Rückrechnung ergibt $e'=(fe+1-1/M')/3$. Wegen $f d_j+1\le3d_{j-1}$ bleibt die Invariante erhalten. Endet der Fremdweg zuerst, folgt $z\ge x_{i-b}\ge n$. Sonst liefert $j=0$ das Intervall.
+\end{proof}
+\begin{lem}
+Sei $N=n-1$. Falls $U^c(z)=D+h$ für positive ganze $D,h$, ungerade $z,h$, $3^c\mid D$, $N\le D$ und $hN<3D$, dann ist $z>N$.
+\end{lem}
+\begin{proof}
+Bei $c=0$ ist die Behauptung unmittelbar. Sonst sei $p$ die letzte tatsächliche Zweierpotenz. Zerlege den Vorgänger als
+\[
+ U^{c-1}(z)=D'+h',\qquad D'=pD/3,\quad h'=(ph-1)/3.
+\]
+Die Differenz $D'$ ist ganz, gerade und durch $3^{c-1}$ teilbar. Also ist $h'$ ganz und ungerade. Wegen $ph\ge2$ ist $h'>0$. Da $h$ ungerade ist, hat $3h'+1=ph$ exakt die geforderte Bewertung. Nun ist $h'N<3D'$. Für $h'\ge3$ folgt $D'>N$. Bei $h'=1$ gilt $ph=4$, also $p=4$ und $D'\ge D$. Induktion beendet den Beweis.
+\end{proof}
+\begin{proof}[Beweis von Satz~\ref{main}]
+Wähle einen Start aus Lemma 2 oberhalb der Schwelle. Ein Zeuge mit $z<n$ liefert nach Lemma 3 das Intervall mit $c=b-i\le R$. Setze $D=M(n-1)$ und $h=U^c(z)-D$. Dann gilt $3^c\mid D$, und $D$ ist gerade. Somit ist $h$ ungerade mit $M\le h<3M$. Lemma 4 ergibt $z>n-1$, ein Widerspruch. Kein Schritt verwendet eine obere Grenze für $p$.
+\end{proof}
+\section{Konsequenzen und Grenzen}
+Für beliebige $F,G:\N^2\to\N$ setze $I=F(2,0)$ und $R=G(2,0)$. Damit scheitert die Forderung $W(n,F(u,r),G(u,r))$ für alle ungeraden $n>1$, wobei $u=v_2(n+1)$ und $r=v_3(n)$. Insbesondere scheitern $F=u+C$ und $G=r+C$. Dieselbe Wahl mit Maxima erfasst jede endliche Zusatzinformation. Auch bei Kenntnis einer festen Zahl exakter Anfangstiefen kann man das Wort entsprechend verlängern, ehe man die beiden Grenzen einsetzt.
+
+Für $u=2$ und $I=R=t\ge2$ genügen im Beweis die Moduln $2^t$ und $3^t$ für $k$. Sie sichern nach Position zwei noch $t-2$ Einser. Der kleinste positive Vertreter liefert $n<4\cdot6^t$. Jeder Zeuge benötigt $\max(i,b)>t>\log_6(n/4)$. Diese Starts sind unbeschränkt, da $3^t\mid n-1$ und $n>1$. Die Rechnung liefert keine obere Schranke.
+\section{Beispiele und offene Fragen}
+Bei $n=19$ gelten $u=2,r=0$ und $19\to29\to11$. Für $I=1,R=2$ greift der Ausschluss durch Lemma 3 und 4, da $9\mid18$. Bei $i=2,b=0$ liegt bereits ein Zeuge vor. Umgekehrt haben $11\to17\to13$ und $7\to11\to17\to13$ ein gemeinsames Bild. Das Wort allein genügt also nicht für $I=2,R=1$.
+
+Welche unbeschränkte Information könnte eine obere Grenze liefern? Die Länge des nächsten Einserlaufs und $v_3(n-1)$ messen, wie lange die Konstruktion greift. Ihr Ende erzwingt keinen Treffer. Insbesondere dürfen die Quantoren über Fenster und Start nicht vertauscht werden.
+\section{Formale Prüfung und Reproduktion}
+Das Minimalprojekt verwendet Lean 4.36.0 und Mathlib. Im Namensraum \texttt{Collatz.R45} beweist \texttt{obstruction} Satz 1, \texttt{fixedPair} schreibt die Quantoren für $u=2$ aus. \texttt{noFunctions} und \texttt{noAdaptive} liefern die beiden Negationen. Die logarithmische Folgerung ist eine Papierrechnung. Die Anleitungen und das Versionsmanifest liegen im Paket. Nach dem Build zeigt \texttt{lake env lean Audit.lean} die Axiome. Für die 14 neuen Kernsätze erscheinen nur \texttt{propext}, \texttt{Classical.choice} und \texttt{Quot.sound}.
+\paragraph{KI-Einsatz}
+Stevan Menicanin leitete das Projekt und formulierte die Forschungsziele. ChatGPT und Codex unterstützten die Hypothesenbildung und Kritik. Codex erarbeitete Beweisvarianten, Programme, Lean-Code, Recherche und beide Textfassungen. Die persönliche Prüfung und Freigabe durch den vorgesehenen Autor sowie externes Fachgutachten stehen aus.
+\clearpage
+\section{Vergleich mit dem negativen Fünferzyklus}
+In \cite[Sec.~7, Thm.~5]{first} verzögert das Wort $(OOE)^m$ den ersten Treffer für einen positiven Anteil der Klasse $n\equiv-5\bmod 2^{3m}$. Dabei bezeichnet $O$ den Schritt $(3x+1)/2$ und $E$ die Halbierung. Der Satz erlaubt unbeschränkte Besucherzeiten und fixiert bereits $u=2$. Die angegebene untere Dichteschranke von rund $0.178$ liegt unter $1/3$. Sie allein garantiert keinen Besucher-Ausschluss bei $3\nmid n$. Wir geben daher eine eigene Ableitung aus der dortigen Produktidee mit einer zusätzlichen ternären Bedingung. Diese Variante liegt außerhalb des Lean-Beweises.
+
+Wähle $m\ge1$ mit $d=2m\ge I$ und fordere
+\[
+ n\equiv-5\pmod{2^{3m+1}},\qquad n\equiv1\pmod{3^{R+1}}.
+\]
+Die negative Bahn $-5,-7,-5$ hat Tiefen $1,2$. Die zusätzliche Binärstelle sichert durch Subtraktion der beiden Bahnen die vollständigen $d$ Tiefen und ein ungerades Endbild $y=-5+g(n+5)$ mit $g=3^d/2^{3m}$. Jeder frühere Treffer lässt sich bis $y$ fortsetzen, unter Erhaltung von $b-i$.
+
+Lies die letzten $k=\min(b,d)$ Schritte des verlängerten Besuchers rückwärts, wobei $b$ nun seine verlängerte Zeit bezeichnet. Führe sie auch ab $-5$ aus. Ganzzahligkeit folgt wie in Lemma 4, da $3^d\mid y+5$. Die Beträge beginnen bei $s_0=5$ und erfüllen $s_j=(2^{a_j}s_{j-1}+1)/3$ mit Rückwärtstiefen $a_j$. Mit $S=\sum a_j$ gilt
+\[
+ 3^k/2^S=(5/s_k)\prod_{j=1}^k(1-1/(3s_j))^{-1}\le (5/s_k)g .
+\]
+Auf dem Zyklus wechseln die Beträge 7 und 5. Nach Verlassen sind sie mindestens 9, da 1 und 3 unter der ungeraden Betragsabbildung für $3s-1$ bei 1 landen und die Zykluswerte deterministisch fortgesetzt werden. Somit ist jeder Faktor höchstens der entsprechende Zyklusfaktor. Das vollständige Zyklusprodukt ist $g$.
+
+Setze $M=g2^S/3^k\ge s_k/5\ge1$. Der erreichte Wert ist $M(n+5)-s_k\ge n$. Bleiben $c=b-d>0$ Schritte, so ist $M$ eine ganze Zweierpotenz. Schreibe den Wert als $M(n-1)+h$ mit $M\le h=6M-s_k<6M$. Kopieren wie in Lemma 4 ergibt nach den $c$ Schritten mit Tiefensumme $H$
+\[
+ z=\lambda(n-1)+z_0,\quad \lambda=M2^H/3^c,\quad 0<z_0<6\lambda,\quad U^c(z_0)=h .
+\]
+Für $\lambda<1$ blieben nur $1,3,5$. Die Bahnen $1\to1$ und $5\to1$ erzwingen $\lambda>1$, ebenso $3\to5\to1$ ab zwei Schritten. Bei $3\to5$ allein müsste $M=1$ sein, also $s_k=5$ und $h=1$, unmöglich. Daher $z\ge n$. Diese alternative Progression enthält beliebig viele Zweierstellen mit jeweils nur einer Eins dazwischen.
+\appendix
+\section{Technischer Anhang}
+Lean vermeidet rationale Division in Lemma 3. Die Schranken lauten $Mx_j\le w<M(x_j+d_j)$. Das Lemma \texttt{pull} multipliziert mit $p$ und ersetzt $pM$ durch $M'f$. In \texttt{copyBack} wird $D=3^cK$ mit natürlichem $K$ gespeichert. Für den klassischen Schritt $C$ zählt jede $U$-Kante $1+a(x)$ Schritte. Ein gerader Treffpunkt führt durch Halbieren zum gleichen ungeraden Wert. Die Anzahl ungerader Operationen bis dahin ist höchstens die ursprüngliche jeweilige klassische Schrittzahl. Beschränkte klassische Uhren ergeben daher beschränkte Fenster, mit gegebenenfalls größerem $R$.
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

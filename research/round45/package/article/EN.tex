@@ -1,0 +1,136 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,url}
+\usepackage[margin=29mm]{geometry}
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{3em}
+\newcommand{\N}{\mathbb N}
+\newtheorem{thm}{Theorem}
+\newtheorem{lem}[thm]{Lemma}
+\newenvironment{proof}[1][\proofname]{\par\textit{#1.} }{\hfill$\square$\par}\newcommand{\proofname}{Proof}
+\renewcommand{\abstractname}{Abstract}
+\renewcommand{\refname}{References}
+\pagestyle{myheadings}
+\markright{S. Menicanin \qquad / \qquad Smaller merging witnesses}
+\begin{document}
+\begin{titlepage}
+{\small COLLATZ \quad / \quad 45 \hfill Review draft \quad 2026-12-21}
+\par\medskip\hrule\vspace{20mm}
+{\raggedright\LARGE\bfseries Limits of adaptive orbit-merging criteria in the Collatz problem\par}
+\bigskip
+{\large A formally verified obstruction at two fixed valuations\par}
+\vspace{10mm}
+Stevan Menicanin \quad {\small (project lead, prospective author)}
+\vspace{12mm}
+\begin{abstract}
+Can one find, for every positive odd $n>1$, a smaller odd start whose orbit meets that of $n$ within two locally determined time bounds? Even with $v_2(n+1)=2$ and $v_3(n)=0$, every fixed window fails on an entire arithmetic progression. The clocks count odd steps with no cap on individual dyadic valuations. We prove this using an interval estimate and an integral backward copy. We describe a Lean 4 formalization and derive a quantitative consequence. Unrestricted existence remains open.
+\end{abstract}
+\vfill
+{\small MSC 2020 \quad 11B83, 11A07, 68V15\\
+Keywords: Collatz map, inverse orbits, strong induction, Lean}
+\end{titlepage}
+\section{Motivation and related work}
+A drop below the starting value gives an induction step. More generally, an orbit already covered by induction can reach the same state. Determinism then gives a common tail. If every odd start above one admits such a smaller source, strong induction gives convergence. Conversely, universal convergence would give a meeting with the orbit of one.
+
+Monks \cite[Thm.~1.1]{monks} proves sufficiency of every nonconstant positive arithmetic progression. The inverse construction in \cite[Thm.~4.1, preprint]{sets} controls odd backward steps to residue classes. The partner may be larger. Tao's density theorem \cite[Thm.~1.3]{tao} concerns small orbit values for almost all starts. A blocked class may thin out as the window grows.
+
+The unrefereed platform papers \cite{first,delay,drop} are particularly close. They study first meetings with any smaller start at unrestricted arrival time. In \cite[Thm.~1]{delay} the dyadic valuation grows with the size of the start. That paper also uses positive comparison values. In \cite[Thm.~1]{drop} the least source of a marked target is selected. The statement does not prescribe both valuations of that source. Here we fix the valuations and bound both clocks. We claim no priority for the comparison method.
+\section{Definitions and main result}
+Let $\N$ include zero. For positive odd $x$ put
+\[
+ a(x)=v_2(3x+1),\quad U(x)=(3x+1)/2^{a(x)},\quad U^0(x)=x.
+\]
+A witness for $n$ consists of an odd $0<z<n$ and $i,b\in\N$ with $U^b(z)=U^i(n)$. Write $W(n,I,R)$ if some witness satisfies $i\le I$ and $b\le i+R$. The two clocks need not agree.
+\begin{thm}\label{main}
+For all $u,I,R,L\in\N$ with $u\ge2$ there is an odd $n>\max(1,L)$ with
+\[
+ v_2(n+1)=u,\qquad v_3(n)=0,\qquad \neg W(n,I,R).
+\]
+\end{thm}
+\clearpage
+\section{Proof}
+\begin{lem}
+There is a progression of starts with the prescribed valuations and $3^R\mid n-1$ such that $x_j=U^j(n)\ge n$ through index $I$. The first $I$ depths are one except at position $u$, if present, where the depth is two.
+\end{lem}
+\begin{proof}
+Set $n=2^u k-1$ and impose
+\[
+ 3^u k\equiv -1\pmod {2^{I+2}},\qquad 2^u k\equiv 2\pmod {3^{R+1}}.
+\]
+Both multipliers are units in their respective rings. The Chinese remainder theorem yields a class for $k$ modulo the product. Take arbitrarily large positive representatives. Then $k$ is odd and $n\equiv1\bmod 3$.
+
+When $4\mid x+1$ the depth is one and $U(x)+1=3(x+1)/2$. Hence $x_j+1=2^{u-j}3^jk$ for $0\le j<u$. Now $3x_{u-1}+1=2(3^uk-1)$ and $(3^uk-1)/2$ is odd. Thus
+\[
+ x_u+1=(3^uk+1)/2\equiv0\pmod {2^{I+1}}.
+\]
+Since $3^u\ge2^{u+1}$ we have $x_u\ge n$. At least $I$ further steps have depth one and increase. Truncation covers $I<u$ as well.
+\end{proof}
+\begin{lem}
+For these starts, $U^b(z)=x_i$ with $i\le I$ and positive odd $z$ implies either $z\ge n$ or $b\ge i$ and, for some power of two $M\ge1$,
+\[
+ Mn\le U^{b-i}(z)<M(n+2).
+\]
+\end{lem}
+\begin{proof}
+Step back in pairs. At main index $j$ and current competing value $w$, maintain, initially with $M=1$,
+\[
+ 0\le e=w/M-x_j<d_j,\qquad d_j=\begin{cases}2&j<u,\\1&j\ge u.\end{cases}
+\]
+For a paired backward step let $f=2^{a(x_{j-1})}$ and let $p$ be the corresponding power on the competing step. Then $M'=pM/f$ is integral. The only possible failure $f=4,p=2,M=1$ would force $j=u$ and $w=x_u$. But then $4x_u\equiv2w\equiv1\bmod3$ is impossible.
+
+Substitution gives $e'=(fe+1-1/M')/3$. Since $f d_j+1\le3d_{j-1}$ the invariant persists. If the competing path runs out first then $z\ge x_{i-b}\ge n$. Otherwise $j=0$ yields the interval.
+\end{proof}
+\begin{lem}
+Let $N=n-1$. If $U^c(z)=D+h$ for positive integers $D,h$, odd $z,h$, $3^c\mid D$, $N\le D$ and $hN<3D$, then $z>N$.
+\end{lem}
+\begin{proof}
+For $c=0$ the claim is immediate. Otherwise let $p$ be the actual last power of two. Split the predecessor as
+\[
+ U^{c-1}(z)=D'+h',\qquad D'=pD/3,\quad h'=(ph-1)/3.
+\]
+The displacement $D'$ is integral, even and divisible by $3^{c-1}$. Thus $h'$ is an odd integer. Since $ph\ge2$, it is positive. As $h$ is odd, $3h'+1=ph$ has exactly the required valuation. Now $h'N<3D'$. If $h'\ge3$ then $D'>N$. If $h'=1$ then $ph=4$, so $p=4$ and $D'\ge D$. Induction finishes the proof.
+\end{proof}
+\begin{proof}[Proof of Theorem~\ref{main}]
+Choose a start from Lemma 2 above the threshold. A witness with $z<n$ gives the interval of Lemma 3 with $c=b-i\le R$. Put $D=M(n-1)$ and $h=U^c(z)-D$. Then $3^c\mid D$ and $D$ is even. Thus $h$ is odd with $M\le h<3M$. Lemma 4 gives $z>n-1$, a contradiction. No step uses an upper bound on $p$.
+\end{proof}
+\section{Consequences and limitations}
+For arbitrary $F,G:\N^2\to\N$ take $I=F(2,0)$ and $R=G(2,0)$. Thus the requirement $W(n,F(u,r),G(u,r))$ for every odd $n>1$ fails, where $u=v_2(n+1)$ and $r=v_3(n)$. This includes $F=u+C$ and $G=r+C$. Taking maxima covers any finite additional information. Even for a fixed number of exact initial depths we may extend the prescribed word accordingly before applying the bounds.
+
+For $u=2$ and $I=R=t\ge2$ the moduli $2^t$ and $3^t$ for $k$ suffice. They secure $t-2$ ones after position two. The least positive representative gives $n<4\cdot6^t$. Every witness needs $\max(i,b)>t>\log_6(n/4)$. These starts are unbounded since $3^t\mid n-1$ and $n>1$. This gives no upper bound.
+\section{Examples and open questions}
+For $n=19$ we have $u=2,r=0$ and $19\to29\to11$. Lemmas 3 and 4 give the exclusion for $I=1,R=2$ since $9\mid18$. At $i=2,b=0$ a witness already exists. Conversely $11\to17\to13$ and $7\to11\to17\to13$ meet. The word alone therefore does not suffice for $I=2,R=1$.
+
+What unbounded information could yield an upper bound? The length of the next run of ones and $v_3(n-1)$ measure how long the construction applies. Its end need not force a meeting. In particular the window and start quantifiers cannot be interchanged.
+\section{Formal verification and reproduction}
+The minimal project uses Lean 4.36.0 and Mathlib. In namespace \texttt{Collatz.R45}, \texttt{obstruction} proves Theorem 1 and \texttt{fixedPair} expands the quantifiers for $u=2$. The results \texttt{noFunctions} and \texttt{noAdaptive} give the two negations. The logarithmic consequence is a paper calculation. Instructions and a version manifest accompany the package. After building, \texttt{lake env lean Audit.lean} reports the axioms. The 14 new core theorems use only \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
+\paragraph{AI disclosure}
+Stevan Menicanin directed the project and set the research goals. ChatGPT and Codex assisted in developing and challenging hypotheses. Codex developed proof variants, programs, Lean code, literature comparisons and both drafts. Personal verification and approval by the prospective author and external review are pending.
+\clearpage
+\section{Comparison with the negative five cycle}
+In \cite[Sec.~7, Thm.~5]{first}, the word $(OOE)^m$ delays first meetings for a positive fraction of the class $n\equiv-5\bmod 2^{3m}$. Here $O$ denotes $(3x+1)/2$ and $E$ denotes halving. The theorem allows unrestricted visitor times and already fixes $u=2$. Its stated lower density bound of about $0.178$ lies below $1/3$. Alone it cannot guarantee protection when $3\nmid n$. We give a separate derivation from that product idea with an additional ternary condition. This variant is outside the Lean proof.
+
+Choose $m\ge1$ with $d=2m\ge I$ and impose
+\[
+ n\equiv-5\pmod{2^{3m+1}},\qquad n\equiv1\pmod{3^{R+1}}.
+\]
+The negative orbit $-5,-7,-5$ has depths $1,2$. Subtracting the two orbits shows that the extra binary digit ensures all $d$ depths and an odd final state $y=-5+g(n+5)$ with $g=3^d/2^{3m}$. Any earlier meeting extends to $y$ preserving $b-i$.
+
+Read the last $k=\min(b,d)$ steps of the extended visitor backwards, now using $b$ for its extended clock. Copy them from $-5$. Integrality follows as in Lemma 4 since $3^d\mid y+5$. Magnitudes start at $s_0=5$ and satisfy $s_j=(2^{a_j}s_{j-1}+1)/3$ with reverse depths $a_j$. For $S=\sum a_j$ we have
+\[
+ 3^k/2^S=(5/s_k)\prod_{j=1}^k(1-1/(3s_j))^{-1}\le (5/s_k)g .
+\]
+On the cycle the magnitudes alternate between 7 and 5. After departure they are at least 9 since 1 and 3 reach 1 under the odd magnitude map for $3s-1$ and the cycle values have deterministic successors. Thus each factor is at most its cycle counterpart. The full cycle product is $g$.
+
+Put $M=g2^S/3^k\ge s_k/5\ge1$. The resulting value is $M(n+5)-s_k\ge n$. If $c=b-d>0$ steps remain, $M$ is an integral power of two. Write the value as $M(n-1)+h$ with $M\le h=6M-s_k<6M$. Copying as in Lemma 4 gives, after these $c$ steps of total depth $H$,
+\[
+ z=\lambda(n-1)+z_0,\quad \lambda=M2^H/3^c,\quad 0<z_0<6\lambda,\quad U^c(z_0)=h .
+\]
+For $\lambda<1$ only $1,3,5$ remain. The paths $1\to1$ and $5\to1$ force $\lambda>1$, as does $3\to5\to1$ after at least two steps. The single step $3\to5$ would require $M=1$, hence $s_k=5$ and $h=1$, impossible. Thus $z\ge n$. This alternative progression allows arbitrarily many twos separated by just one one.
+\appendix
+\section{Technical appendix}
+Lean avoids rational division in Lemma 3. The bounds are $Mx_j\le w<M(x_j+d_j)$. The lemma \texttt{pull} multiplies by $p$ and replaces $pM$ by $M'f$. In \texttt{copyBack}, $D=3^cK$ is stored with natural $K$. For the ordinary map $C$ each $U$-edge takes $1+a(x)$ steps. An even meeting point leads by halving to the same odd value. Each count of odd operations up to that value is at most the respective original ordinary clock. Bounded ordinary clocks thus yield bounded windows, possibly with larger $R$.
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

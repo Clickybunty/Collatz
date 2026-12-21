@@ -1,0 +1,3 @@
+uncaught exception: Could not find any oleans for: proof.ndjson
+
+exit 1

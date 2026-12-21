@@ -1,0 +1,34 @@
+{
+  "roots": [
+    "Collatz.R45.oddIter",
+    "Collatz.R45.copyBack",
+    "Collatz.R45.pull",
+    "Collatz.R45.ones",
+    "Collatz.R45.binary",
+    "Collatz.R45.solve",
+    "Collatz.R45.simultaneous",
+    "Collatz.R45.starts",
+    "Collatz.R45.alignment",
+    "Collatz.R45.blocked",
+    "Collatz.R45.obstruction",
+    "Collatz.R45.fixedPair",
+    "Collatz.R45.noFunctions",
+    "Collatz.R45.noAdaptive"
+  ],
+  "config": {
+    "export_file_path": "proof.ndjson",
+    "num_threads": 2,
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "unpermitted_axiom_hard_error": true,
+    "nat_extension": true,
+    "string_extension": true
+  },
+  "exportBytes": 20674692,
+  "nanodaSHA256": "a76bed8bc1091842ea7f85996464687ca3945edc6f8194237bf6963503d2d31b",
+  "accepted": true,
+  "withoutPropext": "Error: export file declares unpermitted axiom \"propext\"\n\nrun with `-h` or `--help` for help\n"
+}

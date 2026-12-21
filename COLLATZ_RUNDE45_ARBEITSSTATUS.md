@@ -30,3 +30,11 @@ Der vollständige [Auftrag](COLLATZ_RUNDE45_FORSCHUNGSAUFTRAG.md) ist gesichert.
 | P2 | überprüft | 18 Prüfstellen, Negativkontrollen |
 | P4 | begonnen | Minimalprojekt und 14 Axiomausgaben erfolgreich |
 | P6 | begonnen | Abstand zwischen Zweierstellen und Anker 3,9 |
+| P3 | überprüft | 17 Bibliothekssätze und E12-Treiber |
+| P4 | überprüft | 83 Module, 801 Axiomausgaben, Nanoda und Negativtest im Kern |
+| P5 | abgeschlossen | Vergleich mit rStation 178 §7 ergänzt. Vollzugriff Scholar, zbMATH, MathSciNet blockiert. Priorität offen |
+| P6 | überprüft | Papierzusatz und 133 Kontrollen. Zwei Einser genügen als Abstand |
+| P7 | abgeschlossen | Komponentenminimum und Rekordproblem |
+| P8 | abgeschlossen | Interne KI-Prüfung |
+| P9 | überprüft | Zwei Artikel mit je sechs Seiten einschließlich Quellenvergleich |
+| P10 | begonnen | Archivtest ausstehend |
