@@ -1,0 +1,75 @@
+[
+  {
+    "j": 7,
+    "words": 85,
+    "openWords": 46,
+    "openBinary": 162,
+    "open": 188244,
+    "profiles": [
+      1141,
+      1168
+    ],
+    "starts": {
+      "11": 147168,
+      "12": 41076
+    },
+    "directFree": 494262,
+    "certificates": 40,
+    "children": {
+      "byNumber": {
+        "6": 127407,
+        "0": 17281,
+        "3": 43556
+      },
+      "open": 895110,
+      "leastResidue": 27
+    }
+  },
+  {
+    "j": 8,
+    "words": 173,
+    "openWords": 101,
+    "openBinary": 260,
+    "open": 895110,
+    "profiles": [
+      3396,
+      3477
+    ],
+    "starts": {
+      "11": 708330,
+      "12": 186780
+    },
+    "directFree": 2407887,
+    "certificates": 63,
+    "children": {
+      "byNumber": {
+        "12": 523289,
+        "0": 49818,
+        "8": 4312,
+        "6": 137014,
+        "4": 1120,
+        "9": 179557
+      },
+      "open": 8756541,
+      "leastResidue": 27
+    }
+  },
+  {
+    "j": 9,
+    "words": 476,
+    "openWords": 242,
+    "openBinary": 855,
+    "open": 8756541,
+    "profiles": [
+      10079,
+      10160,
+      10403
+    ],
+    "starts": {
+      "11": 7002795,
+      "12": 1753746
+    },
+    "directFree": 25489485,
+    "certificates": 156
+  }
+]
