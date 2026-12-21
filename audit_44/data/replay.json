@@ -1,0 +1,1077 @@
+{
+ "results": {
+  "anker_runde36.py": {
+   "asserts": 0,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 0,
+   "file": "anker_runde36.py",
+   "new": [],
+   "numeric": [
+    "math",
+    "pow"
+   ],
+   "outputHash": "bbb638c2136fe7e88614e1d64f16f4debc0ee0ed10a23118af4a4c709b768816",
+   "status": "exit 0",
+   "tail": "5, 'front': 1, 'nodes': 300001, 'tail': 1596, 'edge': 594, 'capped': 1}\n34 {'anchors': 5, 'front': 1, 'nodes': 300001, 'tail': 1460, 'edge': 502, 'capped': 1}\n35 {'anchors': 5, 'front': 1, 'nodes': 300001, 'capped': 1}\n37 {'anchors': 5, 'front': 1, 'nodes': 300001, 'tail': 1236, 'edge': 437, 'capped': 1}\n39 {'anchors': 5, 'front': 1, 'nodes': 300001, 'tail': 1131, 'edge': 372, 'capped': 1}\n40 {'anchors': 5, 'front': 1, 'nodes': 300001, 'capped': 1}\n41 {'anchors': 5, 'front': 1, 'nodes': 300001, 'capped': 1}\n306 {'anchors': 16710, 'front': 114}\n"
+  },
+  "audit39.py": {
+   "asserts": 12,
+   "commit": "68d240385c68e40e14f46a2e35ed6debf4d64f0e",
+   "different": [],
+   "division": 11,
+   "file": "audit39.py",
+   "new": [],
+   "numeric": [
+    "log"
+   ],
+   "outputHash": "ea95c82873f192e800255bf110b82ec57409c8111712d15071551d643a658618",
+   "status": "exit 0",
+   "tail": "modules 65 named 629 private 20 Counter({'#[propext, Classical.choice, Quot.sound]': 502, '#[propext]': 60, '#[propext, Quot.sound]': 57, '#[]': 9, '#[Classical.choice]': 1})\nreachable pairs 3469 width 376\ncatalog 312 Counter({'B': 122, 'A': 100, 'D': 64, 'E': 16, 'C': 10})\n"
+  },
+  "audit40.py": {
+   "asserts": 4,
+   "commit": "90e743239be2d4e4134ffd9a1cfb9e7227aa9036",
+   "different": [],
+   "division": 5,
+   "file": "audit40.py",
+   "new": [],
+   "numeric": [],
+   "outputHash": "94ab2365296588c41fb1ed0a29535fa152b0a28e2f92d9a3b5eea326e1df52d5",
+   "status": "exit 0",
+   "tail": "modules 70 named 673 private 20 Counter({'#[propext, Classical.choice, Quot.sound]': 539, '#[propext]': 65, '#[propext, Quot.sound]': 59, '#[]': 9, '#[Classical.choice]': 1})\nreachable pairs 3579 width 400\ncatalog 332 330 Counter({'B': 132, 'A': 101, 'D': 71, 'E': 18, 'C': 10})\n"
+  },
+  "audit41.py": {
+   "asserts": 4,
+   "commit": "8ccaaba81f5e7f4923c06b0b441244e96ecb67aa",
+   "different": [],
+   "division": 5,
+   "file": "audit41.py",
+   "new": [],
+   "numeric": [],
+   "outputHash": "ade44a3a6f204d45632e813d00361baacf90823f41aff75bc4bf119e3a53f238",
+   "status": "exit 0",
+   "tail": "modules 73 named 712 private 20 Counter({'#[propext, Classical.choice, Quot.sound]': 577, '#[propext]': 65, '#[propext, Quot.sound]': 60, '#[]': 9, '#[Classical.choice]': 1})\nreachable pairs 3853 width 418\ncatalog 356 354 Counter({'B': 145, 'A': 103, 'D': 77, 'E': 20, 'C': 11})\n"
+  },
+  "audit42.py": {
+   "asserts": 4,
+   "commit": "d1b19010a0f14fca005b0f143dcdb949aa9eff6b",
+   "different": [],
+   "division": 5,
+   "file": "audit42.py",
+   "new": [],
+   "numeric": [],
+   "outputHash": "ffdf29c5e9f82e8905726d84c570807e44d56f253f0c72bcdc549227a1d26712",
+   "status": "exit 0",
+   "tail": "modules 78 named 766 private 20 Counter({'#[propext, Classical.choice, Quot.sound]': 628, '#[propext]': 65, '#[propext, Quot.sound]': 62, '#[]': 10, '#[Classical.choice]': 1})\nreachable pairs 4342 width 443\ncatalog 385 383 Counter({'B': 160, 'A': 106, 'D': 83, 'E': 23, 'C': 13})\n"
+  },
+  "audit43.py": {
+   "asserts": 4,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 5,
+   "file": "audit43.py",
+   "new": [],
+   "numeric": [],
+   "outputHash": "2a74d95d03bbf8d2d28024b714aa0c78dd1aedba2142ff816aec3f3b5158e7ae",
+   "status": "exit 0",
+   "tail": "modules 79 named 784 private 20 Counter({'#[propext, Classical.choice, Quot.sound]': 641, '#[propext, Quot.sound]': 66, '#[propext]': 65, '#[]': 11, '#[Classical.choice]': 1})\nreachable pairs 4409 width 453\ncatalog 395 393 Counter({'B': 163, 'A': 110, 'D': 85, 'E': 24, 'C': 13})\n"
+  },
+  "audit_runde32.py": {
+   "asserts": 0,
+   "commit": "a565cf76440edbf3677f2078e30e48ede69beb92",
+   "different": [],
+   "division": 6,
+   "file": "audit_runde32.py",
+   "new": [],
+   "numeric": [],
+   "outputHash": "cf8ab99c1c20f84c5b09e969acd499d9f30f56a144a5bd62b21319953d080f72",
+   "status": "exit 0",
+   "tail": "xt]': 8, '#[]': 3})\nfiles lines nonempty 50 7403 6848\nfiles lines nonempty 67 8275 7692\naudit names, matched, unmatched 413 412 ['Matveev.matveev_real']\nR32 checked 38\ncatalog 156 156 Counter({'N': 116, 'I': 32, '\u00c4': 29, 'H': 5, 'V': 4, 'F': 1})\nbaseline markdown 210\ncurrent inventory by language [('.md', 210), ('.lean', 64), ('.png', 49), ('.csv', 15), ('.txt', 15), ('.py', 13), ('', 5), ('.pdf', 4), ('.TeX', 2), ('.tex', 2)]\nreviewed classes Counter({'A': 56, 'D': 34, 'B': 26, 'E': 4, 'C': 1})\ncatalog status 121 35\ncomplete Lean imports True\n"
+  },
+  "audit_runde33.py": {
+   "asserts": 9,
+   "commit": "ce0170135d214fc83e5a186d0fcef89ee5ba0853",
+   "different": [],
+   "division": 7,
+   "file": "audit_runde33.py",
+   "new": [],
+   "numeric": [
+    "log",
+    "log2"
+   ],
+   "outputHash": "d1246f7d20d9f62814b6c62f7fbc810645522b34dbd77620621732069ff97a03",
+   "status": "exit 0",
+   "tail": "ter({'#[propext, Classical.choice, Quot.sound]': 415, '#[propext, Quot.sound]': 32, '#[propext]': 9, '#[]': 5, '#[Classical.choice]': 1})\nfiles lines nonempty 51 7634 7045\nfiles lines nonempty 69 8569 7950\naudit names, matched, unmatched 443 442 ['Matveev.matveev_real']\nchecked 32 38\nchecked 33 30\nlegacy Counter({'A': 74, 'D': 39, 'B': 38, 'E': 4, 'C': 1})\ncore Counter({'B': 14, 'D': 7, 'A': 6, 'E': 1})\ncombined Counter({'A': 80, 'B': 52, 'D': 46, 'E': 5, 'C': 1})\nall rows Counter({'A': 85, 'B': 59, 'D': 50, 'E': 5, 'C': 1})\ncore rule links 35\n"
+  },
+  "audit_runde34.py": {
+   "asserts": 6,
+   "commit": "8006ef062a54feb4e2977112ebbdd169d2846a96",
+   "different": [],
+   "division": 6,
+   "file": "audit_runde34.py",
+   "new": [],
+   "numeric": [
+    "log"
+   ],
+   "outputHash": "fcad49cd89f962c7f36c3f7992b33e17306ac1e6e6e689ac407be372b698172f",
+   "status": "exit 0",
+   "tail": "{'thm': 1458, 'def': 199, 'other': 25}) 52\ndeclarations Counter({'theorem': 488, 'def': 97, 'structure': 5, 'inductive': 1}) 20 488\naxioms Counter({'#[propext, Classical.choice, Quot.sound]': 436, '#[propext, Quot.sound]': 37, '#[propext]': 9, '#[]': 5, '#[Classical.choice]': 1})\nfiles lines nonempty 52 7989 7368\nfiles lines nonempty 71 8978 8326\naudit names, matched, unmatched 469 468 ['Matveev.matveev_real']\nchecked 32 38\nchecked 33 30\nchecked 34 26\ncatalog 219 Counter({'A': 86, 'B': 71, 'D': 53, 'E': 7, 'C': 2}) linked rows 12 references 26\n"
+  },
+  "audit_runde35.py": {
+   "asserts": 12,
+   "commit": "9c63c02a3f26321c8c5cc69cef0227eb9081cf6a",
+   "different": [],
+   "division": 10,
+   "file": "audit_runde35.py",
+   "new": [],
+   "numeric": [
+    "log"
+   ],
+   "outputHash": "872ce29487d71a234626f642b4eb9a5d2bd88624919c561d9d39dda4eb3feea9",
+   "status": "exit 0",
+   "tail": ": 97, 'structure': 5, 'inductive': 1}) 20 517\naxioms Counter({'#[propext, Classical.choice, Quot.sound]': 458, '#[propext, Quot.sound]': 44, '#[propext]': 9, '#[]': 5, '#[Classical.choice]': 1})\nfiles lines nonempty 53 8274 7622\nfiles lines nonempty 74 9352 8667\naudit names, matched, unmatched 498 497 ['Matveev.matveev_real']\nchecked 32 38\nchecked 33 30\nchecked 34 26\nchecked 35 29\ncatalog 242 Counter({'A': 91, 'B': 80, 'D': 58, 'E': 9, 'C': 4})\nedges 6327 3113\nCycle reaches 103 107\ncycleMass ['Collatz.R34.exactStep', 'Collatz.R35.pathBalance']\n"
+  },
+  "audit_runde36.py": {
+   "asserts": 14,
+   "commit": "c859b41a63e234fcbd46570740576c74118abb55",
+   "different": [],
+   "division": 10,
+   "file": "audit_runde36.py",
+   "new": [],
+   "numeric": [
+    "log"
+   ],
+   "outputHash": "f10a26eded84f00a37e4b7eac14395c2b1d2f703eab7787fb76453c2830ba4a0",
+   "status": "exit 0",
+   "tail": "]': 49, '#[propext]': 10, '#[]': 6, '#[Classical.choice]': 1})\nfiles lines nonempty 55 8772 8087\nfiles lines nonempty 77 9889 9169\naudit names, matched, unmatched 516 515 ['Matveev.matveev_real']\nchecked 32 38\nchecked 33 30\nchecked 34 26\nchecked 35 29\nchecked 36 18\ncatalog 266 Counter({'B': 95, 'A': 94, 'D': 60, 'E': 11, 'C': 6})\nedges 6934 3157\nCycle reaches 107 112\ncycle66943 ['Collatz.R33.nextSum', 'Collatz.R35.anchor', 'Collatz.R36.ends66943', 'Collatz.R36.generalPhase', 'Collatz.R36.phase', 'Collatz.R36.phaseGap', 'Collatz.R36.readBlock']\n"
+  },
+  "audit_runde37.py": {
+   "asserts": 5,
+   "commit": "098a82cd31a7b6fad0713c057cf3f935d818b79a",
+   "different": [],
+   "division": 6,
+   "file": "audit_runde37.py",
+   "new": [],
+   "numeric": [
+    "log"
+   ],
+   "outputHash": "d8f47322ec3fdbddfc833c97c554418b504b99fcbbcdde99989e9a488b9b7f12",
+   "status": "exit 0",
+   "tail": " 'def': 275, 'other': 28}) 59\ndeclarations Counter({'theorem': 568, 'def': 143, 'structure': 6, 'inductive': 1}) 20 568\naxioms Counter({'#[propext, Classical.choice, Quot.sound]': 481, '#[propext, Quot.sound]': 54, '#[propext]': 24, '#[]': 8, '#[Classical.choice]': 1})\nfiles lines nonempty 59 9458 8715\nfiles lines nonempty 82 10642 9864\naudit names, matched, unmatched 549 548 ['Matveev.matveev_real']\nchecked 32 38\nchecked 33 30\nchecked 34 26\nchecked 35 29\nchecked 36 18\nchecked 37 33\ncatalog 24 Counter({'B': 16, 'E': 3, 'C': 2, 'D': 2, 'A': 1})\n"
+  },
+  "bounds42.py": {
+   "asserts": 2,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 2,
+   "file": "bounds42.py",
+   "new": [],
+   "numeric": [
+    "Fraction"
+   ],
+   "outputHash": "4caa1beb93002883ff19b37edf1fb9bdb2779483920d889e3017760ca0edeb40",
+   "status": "exit 0",
+   "tail": ": 1000, 'sharedCeiling': 1531675559, 'scaledCeiling': 2310755230, 'baseCeiling': 98044564826}, {'binaryExponent': 128, 'stop': 1000, 'sharedCeiling': 323623009, 'scaledCeiling': 486299595, 'baseCeiling': 29051191607}, {'binaryExponent': 256, 'stop': 1000, 'sharedCeiling': 11299517, 'scaledCeiling': 16902983, 'baseCeiling': 1941667418}, {'binaryExponent': 512, 'stop': 1020, 'sharedCeiling': 15968, 'scaledCeiling': 23628, 'baseCeiling': 11233746}, {'binaryExponent': 1024, 'stop': 2045, 'sharedCeiling': 1, 'scaledCeiling': 1, 'baseCeiling': 390}]\n"
+  },
+  "bundle41.py": {
+   "asserts": 4,
+   "commit": "8ccaaba81f5e7f4923c06b0b441244e96ecb67aa",
+   "different": [],
+   "division": 1,
+   "file": "bundle41.py",
+   "new": [],
+   "numeric": [],
+   "outputHash": "53e40c161986572606587524bdeb4601358ee1d47622759744c371787c5fba45",
+   "status": "exit 0",
+   "tail": "138 entries 455690 bytes 83b3643e1176fa3a5a4ab16ea515021b3ad80e89596db43c177061fa16798b36\n"
+  },
+  "bundle42.py": {
+   "asserts": 4,
+   "commit": "d1b19010a0f14fca005b0f143dcdb949aa9eff6b",
+   "different": [],
+   "division": 1,
+   "file": "bundle42.py",
+   "new": [],
+   "numeric": [],
+   "outputHash": "49546f8e90aaf966edeecdf1be73e4363922d7c999c16577de75970a47d8df84",
+   "status": "exit 0",
+   "tail": "149 entries 440797 bytes 6e7df48f87ac60ce0fff32799f4d2993f705ffc77090158b0e2ffd4d9edfbfca\n"
+  },
+  "bundle43.py": {
+   "asserts": 4,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 1,
+   "file": "bundle43.py",
+   "new": [],
+   "numeric": [],
+   "outputHash": "6edd06a8b326588b3c5b59f1f161a731fa302cf5cdf1f810894d85cb161b6f75",
+   "status": "exit 0",
+   "tail": "158 entries 456343 bytes afa7afc66168a3c2344b09d53f84da11ff3844f88ae990924d5c9669a4060b3d\n"
+  },
+  "check39.py": {
+   "asserts": 6,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 4,
+   "file": "check39.py",
+   "new": [],
+   "numeric": [],
+   "outputHash": "79f7100755e1d489e600cf54d02352514d53c76866217a5de3d7953dc555f809",
+   "status": "exit 0",
+   "tail": "33 7 133\n"
+  },
+  "collision39.py": {
+   "asserts": 8,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 0,
+   "file": "collision39.py",
+   "new": [],
+   "numeric": [
+    "pow"
+   ],
+   "outputHash": "fe4a67abe67431e1d8f97f3b34aaa793336f5c76db48fff0ff5f55dca4f16c4c",
+   "status": "exit 0",
+   "tail": "17063 13340496662713 335 59 91\n"
+  },
+  "controls41.py": {
+   "asserts": 21,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 0,
+   "file": "controls41.py",
+   "new": [],
+   "numeric": [
+    "pow"
+   ],
+   "outputHash": "ea094333db56168cd8184541cbe493fd76bc767b078bd855addca65624a5db44",
+   "status": "exit 0",
+   "tail": "middle 8\nR41 controls OK\n"
+  },
+  "deckung_runde36.py": {
+   "asserts": 0,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 0,
+   "file": "deckung_runde36.py",
+   "new": [],
+   "numeric": [
+    "math"
+   ],
+   "outputHash": "25fcb3d8580870494a9124d2cd0639199c3109e6040c9e8f4359d3be9fc29398",
+   "status": "exit 0",
+   "tail": "908, 'product': 12, 'sample': '(31, 54, [2, 2, 2, 2, 4, 4, 2, 4, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 8192, 8, 2, 8, 2, 4])', 'capped': 1}\n35 {'anchors': 10, 'nodes': 300001, 'boxes': 12675, 'capped': 1}\n36 {'anchors': 8, 'nodes': 11}\n37 {'anchors': 10, 'nodes': 300001, 'boxes': 18003, 'capped': 1}\n38 {'anchors': 10, 'nodes': 16}\n39 {'anchors': 10, 'nodes': 300001, 'boxes': 22023, 'capped': 1}\n40 {'anchors': 10, 'nodes': 300001, 'boxes': 16474, 'capped': 1}\n41 {'anchors': 10, 'nodes': 300001, 'boxes': 28210, 'capped': 1}\n"
+  },
+  "dual42.py": {
+   "asserts": 1,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 0,
+   "file": "dual42.py",
+   "new": [],
+   "numeric": [
+    "Fraction"
+   ],
+   "outputHash": "7694ff7d14fd38289c04cd5c040f5383b318a110eafeb3e48f1d236eb356fefa",
+   "status": "exit 0",
+   "tail": "62 1987688174 / 10^9\n71 1531675559 / 10^9\n"
+  },
+  "dynamik_runde36.py": {
+   "asserts": 0,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 0,
+   "file": "dynamik_runde36.py",
+   "new": [],
+   "numeric": [
+    "math",
+    "pow"
+   ],
+   "outputHash": "720a3b6cc3170b044fbc8b74d420fb42df51aaf537e706edfbb20b3707cb0f8f",
+   "status": "exit 0",
+   "tail": "30 {'prefix': 3, 'states': 1268}\n31 {'prefix': 2, 'states': 2}\n32 {'prefix': 2, 'states': 3324, 'path': 2}\n33 {}\n34 {'prefix': 8, 'states': 7554, 'path': 5, 'open': 2, 'example': [31, 54], 'survivors': [[31, 54], [47, 54]], 'suffixes': 4}\n35 {'prefix': 1, 'states': 2450}\n36 {}\n37 {'prefix': 2, 'states': 6138, 'path': 1}\n38 {}\n39 {'prefix': 6, 'states': 11352, 'path': 4}\n40 {'prefix': 1, 'states': 4177}\n41 {'prefix': 58, 'states': 57393, 'path': 10, 'open': 3, 'example': [167, 65], 'survivors': [[167, 65], [223, 65], [251, 65]], 'suffixes': 41}\n"
+  },
+  "elimination_runde36.py": {
+   "asserts": 1,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 2,
+   "file": "elimination_runde36.py",
+   "new": [],
+   "numeric": [
+    "math"
+   ],
+   "outputHash": "68f7d4d14ef7b1c39101555bde9ad2a9cc559bcd55ad5d2a21bcb0eb5a66320c",
+   "status": "exit 0",
+   "tail": "cost_gaplink (0, 1) None None\ncost_plain (1, 2) None None\ncost_strictlink (1, 3) None None\ncost_strict (0, 1) None None\n14Achain None [8, 1, 6, 0, 2] None\n14Bplus (0, 2) None None\n20Aplus (1, 2) None None\n20Bplus None [1, 0, 4, 4, 5] None\nseam14 (1, 3) None None\nseam20 (0, 1, 7) None None\nseamWide14 (1, 2, 8) None None\nseamWide20 (0, 1, 8) None None\n121 (1, 2) None None\n1231 None [2, 1, 2, 0, 0] None\n12121 (0,) None None\n132132 (0, 3) None None\n112211 (0, 1) None None\n123123 (0, 3) None None\n"
+  },
+  "entdecke_runde31.py": {
+   "asserts": 0,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 0,
+   "file": "entdecke_runde31.py",
+   "new": [],
+   "numeric": [
+    "milp",
+    "numpy",
+    "scipy"
+   ],
+   "outputHash": "a681d6478949fdb34ae7a0ac0880b568ac071021f1a1be3c52b89e7d715c0910",
+   "status": "exit 0",
+   "tail": ", 2, 2, 1, 1, 1, 2, 1, 4, 1, 1, 3, 3) 23 [[348, 522, -454, 742, -472, -354, 406, -328, -246, 412, 618, -478, 580, 870, -718, 1180, 1770, -3114, 786, -640, -480, -360, -270, 406, -346, 496, 744, 1116, 1674, -1288, -966, 1000, 1500, 2250, -2242, 2434, -5698, 1156, 1734, -3120, -1170], [486, 80, 120, 90, -574, 184, 138, -442, 10, 622, 92, 138, 1438, 356, 534, 2758, -1608, -2412, 314, -928, -696, -522, 112, 84, 126, 1336, 2004, 3006, 2, -2974, 10, 3052, 4578, 8, 12, -3588, -5382, 1570, -1098, -2514, -522]] 2987414697643395332166/420491770248316829\n"
+  },
+  "familie_runde34.py": {
+   "asserts": 8,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 1,
+   "file": "familie_runde34.py",
+   "new": [],
+   "numeric": [
+    "math",
+    "pow"
+   ],
+   "outputHash": "4e0534e5a032b3eb97d613d23118fd63998a9888919d4f9a59dd5312eb943868",
+   "status": "exit 0",
+   "tail": "A 31024 49172 7521 2479 1\nA 151024 239368 37456 12544 2\nB 31029 49180 7521 2479 1\nB 151029 239376 37456 12544 2\ntranslations 0 8 difference 8\n"
+  },
+  "forward39.py": {
+   "asserts": 2,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 1,
+   "file": "forward39.py",
+   "new": [],
+   "numeric": [],
+   "outputHash": "c3012c2b848aece15fdec5e5783172b51149efd93043e51e0712fb1fccbfa271",
+   "status": "exit 0",
+   "tail": "0 [25, 21, False]\n20 [25, 26, False]\n40 [27, 30, False]\n60 [25, 30, False]\n80 [28, 36, False]\n100 [51, 154, False]\n120 [27, 36, False]\n140 [51, 409, False]\n160 [51, 409, False]\n180 [28, 41, False]\n200 [51, 928, False]\n220 [51, 1832, False]\n240 [26, 34, False]\n260 [24, 27, False]\n280 [27, 37, False]\ndeep [33, 53, False]\n297 [51, 11626, True]\n300 [51, 11630, False]\ndeep [33, 53, False]\n304 [51, 15836, True]\ndeep [33, 53, False]\n307 [51, 20500, True]\nCounter({51: 125, 27: 78, 25: 38, 28: 37, 26: 18, 24: 13, 23: 1}) 299298\n"
+  },
+  "kapazitaet_runde35.py": {
+   "asserts": 0,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 1,
+   "file": "kapazitaet_runde35.py",
+   "new": [],
+   "numeric": [
+    "math"
+   ],
+   "outputHash": "d29e53c0107b7dd6eedcd507409a093f8ebc6f6a46aa648a13ef7bb4dfe138c8",
+   "status": "exit 0",
+   "tail": "gap 66943 55 16 [-312, -192, -144, -24, 24, 96, 144, 312]\nstrict 29423 810 8 [-216, -168, -120, -72, -24]\nplain 33019 1636 12 [-336, -312, -288, -264, -240, -216, -192, -168]\n1636 Counter({'box': 316, 'joint': 45, 'passes': 19, 'gap': 8, 'strict': 3, 'plain': 2})\n"
+  },
+  "kapazitaet_runde36.py": {
+   "asserts": 4,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 0,
+   "file": "kapazitaet_runde36.py",
+   "new": [],
+   "numeric": [
+    "Fraction",
+    "math"
+   ],
+   "outputHash": "544517b6294f2b883adc33a3fc34360ee5722988386636e8c071c54c465cc6aa",
+   "status": "exit 0",
+   "tail": "19\n{'w': [1, 1, 1, 2, 3], 'a': [11, 59, 47, 65, 13], 'j': 4, 'y': 253, 'm': 5175, 'p': 1, 'q': -1, 't': 138}\n"
+  },
+  "kette_runde36.py": {
+   "asserts": 0,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 0,
+   "file": "kette_runde36.py",
+   "new": [],
+   "numeric": [],
+   "outputHash": "ec4e054101e7a5745a4e1d95d49c90e0d72e8e4d14e7224082e4e2fff5f1baba",
+   "status": "exit 0",
+   "tail": "14Achain 95 [4, 1, 2, 1, 2, 2] [2, 12, 1] 4 2 [3853093, 722443, 1083761, 812803, 1219241] [1083689, 812731, 1219169, 914377, 685783]\n14Achain 17 [1, 2, 1, 2, 1, 1] [8, 23, 4] 3 1 [4988411, 7482617, 5611963, 8417945, 6313459] [5612059, 8418089, 6313567, 9470351, 14205527]\n"
+  },
+  "matrix32.py": {
+   "asserts": 0,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 5,
+   "file": "matrix32.py",
+   "new": [],
+   "numeric": [
+    "Fraction",
+    "math",
+    "pow"
+   ],
+   "outputHash": "71e22f722d8586cbd6b5171845caaa4053a0d5cc1238f34748ce25abc0fa5a4c",
+   "status": "exit 0",
+   "tail": "31974, -24154, 35884, 53826)]\ngcd 4991 0 []\nG03 separately 320097357551068931273651673147613749463540975974435009448002282141825016389729891562460227548\nradius, total, pinned under 7,23,31,161 (omit closing edge)\n1 124 [38, 112, 117, 123]\n2 74 [35, 68, 70, 73]\n6 33 [26, 32, 32, 32]\n10 15 [12, 14, 14, 14]\n20 8 [7, 8, 8, 8]\n50 5 [5, 5, 5, 5]\ninternal pins [0, 12, 17, 24, 74, 148, 185]\npartial balance 45 226755 9739 0 223093\npreliminary 1111211211511112113222122211114121121111213141111213311113131121211131321121112112231212213113 1282 11664 11664\n"
+  },
+  "memory37.py": {
+   "asserts": 6,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 4,
+   "file": "memory37.py",
+   "new": [],
+   "numeric": [
+    "Fraction",
+    "math"
+   ],
+   "outputHash": "f235a43fc753d084e0c1970a6d68ac238b7358ef137be0c567c6d0d9b90df485",
+   "status": "exit 0",
+   "tail": "old 29 0.7831161000000293 924520\nhistories 5 opposite pairs 4 minimum 9\n"
+  },
+  "modelle_runde35.py": {
+   "asserts": 25,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 1,
+   "file": "modelle_runde35.py",
+   "new": [],
+   "numeric": [
+    "Fraction",
+    "math",
+    "pow"
+   ],
+   "outputHash": "e133bed115587589b7d98698ce86e10dc4e798a73abdc3f36c9c2f48209dfb45",
+   "status": "exit 0",
+   "tail": "near-unit h 4655 sum 7378\nA free edge 16 [1, 1]\nA CRT bits 14898\nB free edge 22 [1, 1]\nB CRT bits 14906\n"
+  },
+  "naht_runde36.py": {
+   "asserts": 2,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 1,
+   "file": "naht_runde36.py",
+   "new": [],
+   "numeric": [
+    "log",
+    "math",
+    "pow"
+   ],
+   "outputHash": "fe3407d87d97ce72a18ed42bf6b709528a8178cdd7887241d8ca3eb19ce37f8f",
+   "status": "exit 0",
+   "tail": "amined': 4320, 'pattern': 4320, 'small': 630, 'raw': 525, 'exact': 270, 'P': 255, 'disjoint': 51, 'Z': 35, 'strong': 24})\n4 Counter({'examined': 4256, 'pattern': 36, 'small': 6})\nFOUND 10087 103 [1, 2, 2, 1, 1, 2, 2, 1] 14293\n14 14293 Counter({'examined': 4485, 'pattern': 4485, 'small': 4320, 'raw': 358, 'P': 346, 'disjoint': 16, 'Z': 13, 'exact': 12, 'positive': 3})\nFOUND 64763 89 [1, 2, 2, 1, 1, 3, 1, 3] 1804\n20 1804 Counter({'examined': 557, 'pattern': 557, 'small': 542, 'raw': 33, 'P': 32, 'disjoint': 2, 'Z': 2, 'exact': 1, 'positive': 1})\n"
+  },
+  "pilot37.py": {
+   "asserts": 0,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [
+    "research/round37/pilot.json"
+   ],
+   "division": 3,
+   "equalExceptTimeMemory": true,
+   "file": "pilot37.py",
+   "new": [],
+   "numeric": [
+    "Fraction",
+    "math",
+    "pow"
+   ],
+   "outputHash": "70a8a0004645537168c6d819bc1c51b6cb71f94196c59e4ba58381e0185598e6",
+   "status": "exit 0",
+   "tail": " 5 0 0 0\n14 3 0 0 0\n15 33 0 0 2\n16 3 0 0 0\n17 200 0 0 11\n18 3 0 0 0\n19 2 0 0 0\n20 306 0 0 10\n21 3 0 0 0\n22 1402 0 0 52\n23 3 0 0 0\n24 1 0 0 0\n25 1667 0 0 52\n26 1 0 0 0\n27 5487 0 0 161\n28 2 0 0 0\n29 29674 0 0 948\n30 5263 0 0 168\n31 2 0 0 0\n32 14741 0 0 476\n33 0 0 0 0\n34 34247 0 0 1135\n35 12038 0 0 382\n36 0 0 0 0\n37 32202 0 0 1051\n38 0 0 0 0\n39 59302 0 0 1961\n40 23835 0 0 793\n41 330702 0 0 13046\n42 30404 0 0 1005\n43 0 0 0 0\n44 89848 0 0 3200\n45 42613 0 0 1744\n46 480695 594 33 26431\n47 52578 0 0 2185\n48 0 0 0 0\n49 127171 0 0 5087\n50 70505 0 0 3092\n"
+  },
+  "pilot39.py": {
+   "asserts": 1,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 1,
+   "file": "pilot39.py",
+   "new": [],
+   "numeric": [],
+   "outputHash": "a1f92848a4f4cf6ce0587caaa9e2bdf0a6ac7d46c401d01f17e7a3c2c711f749",
+   "status": "exit 0",
+   "tail": "51 103 81 55728 0 0\n51 127 81 3 0 0\n52 31 83 84772 0 0\n54 31 86 101075 0 0\n54 47 86 99942 0 0\n55 31 88 110230 0 0\n56 31 89 211911 0 0\n56 47 89 77793 0 0\n56 71 89 56984 0 0\n56 91 89 76815 0 0\n56 103 89 88362 0 0\n57 31 91 129116 0 0\n58 31 92 157382 0 0\n58 71 92 1082510 0 0\n58 91 92 3165620 0 0\n58 103 92 641494 0 0\n58 127 92 2 0 0\n58 155 92 104095 0 0\n58 167 92 135152 0 0\n58 191 92 1 0 0\n58 223 92 118982 0 0\n58 239 92 5 0 0\n58 251 92 13 0 0\n58 283 92 9 0 0\n58 319 92 6 0 0\n58 359 92 3 0 0\n59 31 94 151220 0 0\n59 47 94 101742 0 0\n60 31 96 163561 0 0\n"
+  },
+  "prefix39.py": {
+   "asserts": 1,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 3,
+   "file": "prefix39.py",
+   "new": [],
+   "numeric": [
+    "pow"
+   ],
+   "outputHash": "f29b776ef50c4f909f5ba4d1d2c43be7cf79a6c5d05691cee52526744a60e603",
+   "status": "exit 0",
+   "tail": "[0, 0, 33, 33]\n"
+  },
+  "primes39.py": {
+   "asserts": 5,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 3,
+   "file": "primes39.py",
+   "new": [],
+   "numeric": [],
+   "outputHash": "12706dca1b11c241042370424eb502e973b53de2e52cd5c72693515b823b1ade",
+   "status": "exit 0",
+   "tail": "1301, 3373]]\n9 [[29, 157, 229, 2393], [229, 841]]\n10 [[43, 601, 2003], [121, 1289]]\n11 [[97, 211, 347, 1619], [97, 211, 347, 1619]]\n12 [[2467, 3701], [2467, 3701]]\n13 [[2467, 3701], [2467, 3701]]\n14 [[2467, 3701], [2467, 3701]]\n16 [[2467, 3701], [2467, 3701]]\n17 [[2467, 3701], [2467, 3701]]\n19 [[907, 4933], [907, 4933]]\n20 [[907, 4933], [907, 4933]]\n21 [[907, 4933], [907, 4933]]\n22 [[107, 409], [107, 409]]\n25 [[59, 727, 2777], [59, 727, 2777]]\n26 [[229, 601], [229, 601]]\n27 [[239, 2083, 2777], [239, 2083, 2777]]\n32 [[383, 16661], [383, 16661]]\n"
+  },
+  "pruefe_h36.py": {
+   "asserts": 1,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 1,
+   "file": "pruefe_h36.py",
+   "new": [],
+   "numeric": [
+    "Fraction",
+    "math",
+    "pow"
+   ],
+   "outputHash": "cc06ddf79b52d551ccddb9548b727af55cd9cd924033cdefdd3b8975157e653f",
+   "status": "exit 0",
+   "tail": "4 {'inputs': 78}\n25 {'inputs': 84}\n26 {'inputs': 86}\n27 {'inputs': 97}\n28 {'inputs': 101}\n29 {'inputs': 167, 'branches': 22}\n30 {'inputs': 173, 'branches': 22}\n31 {'inputs': 176, 'branches': 22}\n32 {'inputs': 186, 'branches': 22}\n33 {'inputs': 190, 'branches': 22}\n34 {'inputs': 217, 'branches': 75}\n35 {'inputs': 223, 'branches': 75}\n36 {'inputs': 226, 'branches': 75}\n37 {'inputs': 237, 'branches': 75}\n38 {'inputs': 242, 'branches': 75}\n39 {'inputs': 261, 'branches': 75}\n40 {'inputs': 269, 'branches': 75}\n41 {'inputs': 471, 'branches': 1236045}\n"
+  },
+  "pruefe_kernel36.py": {
+   "asserts": 18,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 7,
+   "file": "pruefe_kernel36.py",
+   "new": [],
+   "numeric": [
+    "math"
+   ],
+   "outputHash": "43483c9765fe0c5eb9107a789f6c0f4060c306d8149d54f03c01972b145cc378",
+   "status": "exit 0",
+   "tail": "[1, 2, 2, 1] [0, 1] 3 442368\n[2, 1, 2, 1] [1, 2] 3 331776\n[2, 1, 1, 2] [1, 3] 3 1658880\n[1, 2, 1, 2] [0, 1] 3 442368\n[3, 1, 1, 3] [0, 2] 3 1105920\n[2, 1, 2, 1] [1, 2] 3 1327104\n[1, 2, 2, 1, 1, 2, 2, 1] [1, 3] 6 4013162496\n[1, 2, 2, 1, 1, 3, 1, 3] [0, 1, 7] 6 464762437632\n[3, 1, 3, 1, 1, 4, 4, 1] [1, 2, 8] 6 62376011366400\n[1, 2, 2, 1, 1, 4, 4, 1] [0, 1, 8] 6 20792003788800\n[1, 2, 1] [1, 2] 2 3456\n[1, 2, 1, 2, 1] [0] 4 10616832\n[1, 3, 2, 1, 3, 2] [0, 3] 4 84934656\n[1, 1, 2, 2, 1, 1] [0, 1] 5 509607936\n[1, 2, 3, 1, 2, 3] [0, 3] 4 84934656\n"
+  },
+  "pruefe_operations_rhythmus.py": {
+   "asserts": 5,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 0,
+   "file": "pruefe_operations_rhythmus.py",
+   "new": [],
+   "numeric": [
+    "math",
+    "pow"
+   ],
+   "outputHash": "8cda374999e61545f264dd2dd42b13a64b7ec3be6f56fbee0f26d6a1cd5199ff",
+   "status": "exit 0",
+   "tail": "054/665 18403/11611 12483181\nSchwelle 7 Paare (A,k) ((8, 5), (8, 5))\nSchwelle 31 Paare (A,k) ((8, 5), (27, 17))\nSchwelle 50001 Paare (A,k) ((485, 306), (485, 306))\nN | U-Schritte | Halbierungen | erster kleinerer U-Wert | C-Spitze\n7 4 7 5 52\n31 35 56 23 9232\n703 51 83 157 250504\n1407 51 84 157 250504\n2111 50 83 157 250504\nWeitere Einzelstarts\n6171 36 58 3215 975400\n2047 36 58 1067 1276936\n4095 32 51 3371 1276936\n8191 27 44 3551 6810136\n3071 34 54 2845 1276936\n6143 31 50 3371 1276936\nVierstellig, N = -1 mod 64, bis zum zweiten Treffer\n1407\n2111\n"
+  },
+  "pruefe_plus_eins.py": {
+   "asserts": 19,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 9,
+   "file": "pruefe_plus_eins.py",
+   "new": [],
+   "numeric": [
+    "Decimal",
+    "Fraction",
+    "math",
+    "pow"
+   ],
+   "outputHash": "8f679e1820d74956bed802a59a32b7e96c23155fd93b697e5b3f2c2e4b4d5365",
+   "status": "exit 0",
+   "tail": "4): 2, (34, 53): 1, (39, 61): 1, (1, 1): 1})\nMaximum der Bahn aus CSV-Zeile 790: 10642362925876\nUnter 0.00418: [4623, 4619, 4617, 3643, 2307, 1823, 1215] Minimum: (Fraction(2, 4617), 4617, 2)\nRest: 29799 Minimum: (Fraction(203474, 48670143), 48670143, 203474)\nQ 0 0.00418067397089833905\nQ 1 0.00418089901530430977\nQ 2 0.00418108101469728596\nQ 3 0.00418154649325264905\nMittel gerundet: 0.00420499664978530269\nOLS Steigung, Abschnitt, R^2, MAE: 0.00418062262331867188 11.7164493194220815 0.999999992306006033 4.20689488821383464\nFehler <= d/100: 29742\n"
+  },
+  "pruefe_runde29.py": {
+   "asserts": 0,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 15,
+   "file": "pruefe_runde29.py",
+   "new": [],
+   "numeric": [
+    "Fraction"
+   ],
+   "outputHash": "57a2ba1c6f56a1aa533c9e50e867bf80d0ded50d25a5e2f29d8b80e3e359ba3c",
+   "status": "exit 0",
+   "tail": "upper p, Q: 630118245525664765 397560349370386783\ndescent witnesses, longest: 66 35\nshort table: {5: 32, 6: 6, 7: 5, 41: 1199, 70: 651, 82: 1205, 87: 401, 94: 3357, 99: 553}\neliminated by minimum, half weight, full weight: [331, 9583, 82]\n"
+  },
+  "pruefe_runde30.py": {
+   "asserts": 0,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 0,
+   "file": "pruefe_runde30.py",
+   "new": [],
+   "numeric": [
+    "Fraction",
+    "math"
+   ],
+   "outputHash": "449fb64c198507dc4cba9cb0e5f8126d40deb94a3446d91f5a2f89a11bc1fdf4",
+   "status": "exit 0",
+   "tail": "family example: k, h, floor(N), floor(1000 W/3^p) 971 970 1021 673\n11132122 [12881, 20137, 31021, 47347, 17959, 13877, 21631, 16631] 1631 34466/1631 [0, 2, 3, 3, 2, 2, 2, 1]\nM02 maximum 24\n1111212232 [87049, 133817, 203969, 309197, 467039, 351901, 531095, 399943, 301579, 113903] 6487 444046/6487 [0, 1, 2, 4, 5, 4, 4, 3, 2, 1]\nM02 maximum 54\nmin (88, 3, 1, 9, 11, 9) pairs [(4, 6, 1), (4, 7, 1), (4, 9, 1), (6, 7, 1), (6, 9, 1), (7, 9, 1)]\n"
+  },
+  "pruefe_runde31.py": {
+   "asserts": 0,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 9,
+   "file": "pruefe_runde31.py",
+   "new": [],
+   "numeric": [
+    "Fraction",
+    "math"
+   ],
+   "outputHash": "f7ee33b21a1ad593445a4b1c5e703e69384ce4733930eecad99e4b3ac2676132",
+   "status": "exit 0",
+   "tail": "B 3 5 1 (1, 1, 1, 1) direct 1\nB 10 16 2 (9, 7, 9, 7) direct 5\nB 17 27 1 (41, 29, 41, 29) direct 27\nB 41 65 1 (307, 223, 307, 223) direct 217\nB 5055 8012 1 (43013, 31029, 37155, 31029) direct 30113\ndeterminantal divisors [1, 2, 4, 8, 16, 32, 0]\n"
+  },
+  "pruefe_runde32.py": {
+   "asserts": 0,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 2,
+   "file": "pruefe_runde32.py",
+   "new": [],
+   "numeric": [
+    "Fraction",
+    "math"
+   ],
+   "outputHash": "a02672d3d9569c00e0798e758d114667496723030bdcf2339cec50965818a967",
+   "status": "exit 0",
+   "tail": "1359, 16, 73]\n[19151, '11^1*1741^1', 30, 61, 'inf', 'inf', 26, '11:30/30|1741:61/61', 850, 104, 199]\n[49996683, '3^4*11^1*56113^1', 14, 'inf', 'inf', 'inf', 8, '3:inf/inf|11:14/14|56113:inf/inf', 9758738, 148, 324]\n[49993375, '5^3*23^1*17389^1', 3, 'inf', 'inf', 'inf', 132, '5:3/inf|23:163/163|17389:inf/inf', 7565153, 42, 275]\nscan [(31, 20, 10, True), (83, 60, 26, False), (293, 79, 14, False), (347, 79, 14, False), (671, 54, 44, True), (19151, 61, 74, False)]\nhistorical 29806 odd 29806\nhistorical hits [(83, 60, 26, False), (31, 20, 10, True)]\n"
+  },
+  "pruefe_runde33.py": {
+   "asserts": 35,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 1,
+   "file": "pruefe_runde33.py",
+   "new": [],
+   "numeric": [
+    "Fraction",
+    "math",
+    "pow"
+   ],
+   "outputHash": "f5340c12d9feb477aa1f8416a856a4e5dcd06633b87a915f2bab54a14a00f46a",
+   "status": "exit 0",
+   "tail": "K2, MUS, prime, K3 and blocks OK\n"
+  },
+  "pruefe_runde34.py": {
+   "asserts": 39,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 2,
+   "file": "pruefe_runde34.py",
+   "new": [],
+   "numeric": [
+    "Fraction",
+    "math",
+    "pow"
+   ],
+   "outputHash": "21af4617a7f34e85ffc699720a91087933744c4055035faf6d9273fb4540dcb5",
+   "status": "exit 0",
+   "tail": "9, 32017, 24019, 36041], 'errors': [36, 0, 24, 24], 'paths': [((28447, 42665, 32017, 24031, 36041), [-12, 72]), ((28459, 42713, 32017, 23995, 36017), [48, -72])], 'positive': 2, 'drop': {'2': ((28447, 42665, 32017, 24031, 36041), [-12, 72, 72, -12]), '3': ((28459, 42713, 32017, 23995, 36017), [48, -72, -72, 48])}, 'first_failure': 12, 'cartesian': 432, 'triples': 36, 'direct_steps': 6, 'Q': 130668428897640369969935849253798993199104}\nmiddle {'0': (5123, 7715, 11603), '2': (5139, 7715, 11579), '4': (5147, 7727, 11597), '3': (5147, 7739, 11627)}\n"
+  },
+  "pruefe_runde35.py": {
+   "asserts": 32,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 6,
+   "file": "pruefe_runde35.py",
+   "new": [],
+   "numeric": [
+    "Fraction",
+    "math",
+    "pow"
+   ],
+   "outputHash": "e419903bf68925f7d18b6060ba33601f261e3be40a3b038c0690045e55f5a427",
+   "status": "exit 0",
+   "tail": "15 25 26 chain True False []\ncost_gaplink 66943 103 16 16 ['positive', 60, 96] ['0', '1', '2', '3'] 26880 15 24 23 chain True True []\ncost_plain 33019 171 12 12 ['positive', 0, 108] ['0', '1', '2', '3'] 15552 11 31 23 chain True True []\ncost_strict 29423 168 8 8 ['positive', 12, 48] ['0', '1', '2', '3'] 3600 9 22 22 chain False False []\ncost_strictchain 73855 119 6 6 ['positive', 0, 36] ['0', '1', '2', '3'] 10395 10 23 22 chain True True []\ncost_strictlink 73855 119 6 6 ['positive', 0, 36] ['0', '1', '2', '3'] 10395 10 23 22 chain True True []\n"
+  },
+  "pruefe_runde36.py": {
+   "asserts": 47,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 10,
+   "file": "pruefe_runde36.py",
+   "new": [],
+   "numeric": [
+    "Fraction",
+    "math",
+    "pow"
+   ],
+   "outputHash": "377984078fac3032f05cdd2a46fa97d678c343a90bb572864babc9f5f629b39e",
+   "status": "exit 0",
+   "tail": "seam 14 [1, 11, 27, 588, 1, 15, 29, 1230] 39 [True, True, True, True, True, True]\nseam 20 [1, 16, 34, 997, 1, 4, 15, 252] 44 [True, True, True, True, True, True]\nseam 14 [2, 162, 161, 112434, 1, 1, 13, 71] 225 [True, True, True, True, True, True]\nseam 20 [2, 119, 126, 35377, 1, 1, 10, 37] 151 [True, True, True, True, True, True]\nmixed [[108, Fraction(108720, 5155007)], [-132, Fraction(-313554, 100324367)]]\n"
+  },
+  "quellen_runde32.py": {
+   "asserts": 0,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "division": 0,
+   "file": "quellen_runde32.py",
+   "numeric": [],
+   "status": "static: external downloads"
+  },
+  "research/visualizations/round24/figures.py": {
+   "asserts": 2,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 8,
+   "file": "research/visualizations/round24/figures.py",
+   "new": [],
+   "numeric": [
+    "log",
+    "log2",
+    "math"
+   ],
+   "outputHash": "e3f24e14648c5ccdc0cbabd8d89621a378446d8b892e8a3a746d9ee6555ddb1f",
+   "status": "exit 0",
+   "tail": "Minima [0, 2, 3, 4, 8, 10, 11, 18, 19, 21, 23, 24, 25, 29, 30, 31, 32]\n"
+  },
+  "research/visualizations/round24/study.py": {
+   "asserts": 5,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 8,
+   "file": "research/visualizations/round24/study.py",
+   "new": [],
+   "numeric": [
+    "isqrt",
+    "log2",
+    "math",
+    "numpy",
+    "pow"
+   ],
+   "outputHash": "8713f02f7293c06c0e4cc55a39e30046000d62051b0a9d5074e46dfa0b94940b",
+   "status": "exit 0",
+   "tail": "Counter({12: 2652, 11: 525, 9: 113, 7: 30, 6: 7, 4: 2, 1: 1, 2: 1})\n1000 Counter({1: 81, 2: 38, 3: 14, 4: 10, 5: 6, 6: 6, 7: 4, 8: 3, 9: 3, 10: 1, 11: 1})\n10000 Counter({1: 787, 2: 250, 3: 98, 4: 42, 5: 16, 6: 11, 7: 8, 8: 5, 9: 5, 10: 4, 11: 2})\n100000 Counter({1: 6971, 2: 1773, 3: 531, 4: 186, 5: 65, 6: 29, 7: 15, 9: 6, 10: 5, 8: 5, 11: 4, 12: 1})\n"
+  },
+  "research/visualizations/round24/verify.py": {
+   "asserts": 7,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 3,
+   "file": "research/visualizations/round24/verify.py",
+   "new": [],
+   "numeric": [],
+   "outputHash": "6459bdce61cff217d50f09d14f7ae14cb1451d30ddd264197a0dc4b360674424",
+   "status": "exit 0",
+   "tail": "5, 11: 4, 12: 1})\nMinima [0, 2, 3, 4, 8, 10, 11, 18, 19, 21, 23, 24, 25, 29, 30, 31, 32]\nCounter({12: 2652, 11: 525, 9: 113, 7: 30, 6: 7, 4: 2, 1: 1, 2: 1})\n1000 Counter({1: 81, 2: 38, 3: 14, 4: 10, 5: 6, 6: 6, 7: 4, 8: 3, 9: 3, 10: 1, 11: 1})\n10000 Counter({1: 787, 2: 250, 3: 98, 4: 42, 5: 16, 6: 11, 7: 8, 8: 5, 9: 5, 10: 4, 11: 2})\n100000 Counter({1: 6971, 2: 1773, 3: 531, 4: 186, 5: 65, 6: 29, 7: 15, 9: 6, 10: 5, 8: 5, 11: 4, 12: 1})\nMinima [0, 2, 3, 4, 8, 10, 11, 18, 19, 21, 23, 24, 25, 29, 30, 31, 32]\n3331 words checked\n51 identical files\n"
+  },
+  "research/visualizations/round25/study.py": {
+   "asserts": 26,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 11,
+   "file": "research/visualizations/round25/study.py",
+   "new": [],
+   "numeric": [
+    "Decimal",
+    "Fraction",
+    "float",
+    "isqrt",
+    "log",
+    "log2",
+    "math",
+    "pow"
+   ],
+   "outputHash": "c3bdbea923ced4645eada70036dfa05fbc83e870248740d6f2526193d21764e8",
+   "status": "exit 0",
+   "tail": "667b5d50bc0839e0ba1e82113a7b68906fb8f8c1bd5e4aa533ea', 'means.csv': 'b8a6d2e21c0eb7ef280e0e0a08d7ac828db7379ff7737428179fd6f9c31ad3f9', 'model.csv': '251595dea00e00e66f5ab76d162a15e4f18daa064c90e3ec459dab28b2302296', 'orbits.csv': '5601662483132ba6dc6e08512348404133e044b906b7612435584a6c21dddae4', 'relative.png': '9938dce4e7e1eb9446d9db8e4a0c478e98b1312247677004da645ec25ed886dd', 'survival.csv': '692478f03deaacbd893729bbbb9d6839ac46d0f07b1d12e8cc65b82739f7d4fd', 'weights.png': '117daf85803c561dbea9568c1927da50ea20cfe28c0d2a43b4954ba1044990d6'}\n"
+  },
+  "research/visualizations/round26/study.py": {
+   "asserts": 11,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 7,
+   "file": "research/visualizations/round26/study.py",
+   "new": [],
+   "numeric": [
+    "Fraction",
+    "log2",
+    "math"
+   ],
+   "outputHash": "53741ae8c34e5bee047b711ee08fd6549266e1547b2b0d889f8cef27569182ba",
+   "status": "exit 0",
+   "tail": "3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)] 3.10.8\ndistance.png 3a4b45338296605ed098b4a2610452c1661e96db1788af6a2cb79815c0ab1259\nsteps.csv 830708f825686ed5e31c66deb6993e06bce72118c1140fe3a3e703e6ec5df876\ntables.md 09f1dd5b9834899eb4270ce0f534ae49690e54d542c98f54701c15d6b69d5978\nhalves.png 06f30a15aad512e97f9321b16b0734b6e4a47df64c63127f96c06f5ec32c0a42\nscan.csv 88045b3b2b19c49a2c806a9af04350be7bb0123411acc58c33b5354c5a031faf\nminima.csv 1bd01b12ee79f31fd3b36616b4ebaa2ff49d29a514b1f90e79c316daf9ab4a86\n"
+  },
+  "research40.py": {
+   "asserts": 14,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 4,
+   "file": "research40.py",
+   "new": [],
+   "numeric": [
+    "Fraction",
+    "pow"
+   ],
+   "outputHash": "d4da2b6147e85f2691cf3db1c3185f4b85f0ad88b672726de48c950cc1941044",
+   "status": "exit 0",
+   "tail": " 180352746940718527, 1236472189813512351, 2602714556700227743]\n1 {'i': 40, 'lo': 38392, 'hi': 38395, 'first': 38399, 'stride': 12, 'count': 0} {'i': 43, 'lo': 129573, 'hi': 129601, 'first': 129575, 'stride': 12, 'count': 3}\n3 {'i': 40, 'lo': 38392, 'hi': 38395, 'first': 38447, 'stride': 108, 'count': 0} {'i': 47, 'lo': 655960, 'hi': 656229, 'first': 655991, 'stride': 108, 'count': 3}\n4 {'i': 40, 'lo': 38392, 'hi': 38395, 'first': 38555, 'stride': 324, 'count': 0} {'i': 48, 'lo': 983939, 'hi': 984389, 'first': 983987, 'stride': 324, 'count': 2}\n"
+  },
+  "research41.py": {
+   "asserts": 13,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 2,
+   "file": "research41.py",
+   "new": [],
+   "numeric": [
+    "Fraction"
+   ],
+   "outputHash": "4aba4d1ea4a95929c8f741247908f1f1b1900781fba67ab68ce591e4e17e7014",
+   "status": "exit 0",
+   "tail": ", 12235060455: (345, 10740669913, 547), 1008932249296231: (559, 1004771328803533, 886), 180352746940718527: (609, 106657420053618641, 966), 1236472189813512351: (624, 625390947517363789, 990), 2602714556700227743: (634, 1186113899831216729, 1006)}\nmiddle 8\n[{'m': 1, 'peak': 0, 'sum': '1', 'meanThird': '1/3'}, {'m': 2, 'peak': 1, 'sum': '7/4', 'meanThird': '7/24'}, {'m': 3, 'peak': 0, 'sum': '23/9', 'meanThird': '23/81'}, {'m': 4, 'peak': 1, 'sum': '119/36', 'meanThird': '119/432'}, {'m': 5, 'peak': 0, 'sum': '319/81', 'meanThird': '319/1215'}]\n"
+  },
+  "research42.py": {
+   "asserts": 29,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 1,
+   "file": "research42.py",
+   "new": [],
+   "numeric": [
+    "pow"
+   ],
+   "outputHash": "16821a0f33e305b372e6fa428238ad462ac36d10d46fe5c87bce382297a0714f",
+   "status": "exit 0",
+   "tail": "{'counts': {'open': 20094, 'inverse': 21440, 'side': 5122, 'direct': 326592}, 'pairs': {'0,1': 15552, '0,2': 5184, '0,4': 576, '0,6': 128, '6,5': 1182, '6,1': 1576, '5,4': 1182, '4,1': 1182}, 'examples': {'0': {'n': 343359, 'z': 257519, 'u': (1, 1, 1, 1, 1, 3), 'w': (1, 1, 1, 2, 1), 'i': 6, 'y': 977771}, '1': {'n': 80191, 'z': 60143, 'u': (1, 1, 1, 1, 1, 3), 'w': (1, 1, 1, 2, 1), 'i': 6, 'y': 228359}}, 'modulus': 746496, 'remainingBy9': {0: 4131, 1: 3570, 3: 4131, 6: 4131, 7: 4131}}\n"
+  },
+  "research43.py": {
+   "asserts": 8,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 1,
+   "file": "research43.py",
+   "new": [],
+   "numeric": [
+    "pow"
+   ],
+   "outputHash": "f8f58501bfd20fc2b90e0d47b32de0f4b04982f43c60bd31e7f40774cf16bb7a",
+   "status": "exit 0",
+   "tail": "6, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94, 96, 98, 100, 102, 104, 106, 108, 110, 112, 114, 116, 118, 120, 122, 124, 126, 128, 130, 132, 134, 136, 138, 140, 142], 'B': [1, 9, 21, 25, 33, 37, 45, 57, 61, 69, 73, 81, 93, 97, 105, 109, 117, 129, 133, 141], 'E': [3, 19, 51, 99, 115], 'BC': [5, 17, 29, 41, 53, 65, 77, 89, 101, 113, 125, 137], '-': [7, 15, 27, 39, 43, 55, 63, 75, 79, 87, 91, 111, 123, 127, 135], 'C': [11, 23, 47, 59, 71, 95, 107, 119, 143], 'BD': [13, 49, 85, 121], 'D': [31, 103, 139], 'CE': [35, 83, 131], 'DE': [67]}\n"
+  },
+  "rest37.py": {
+   "asserts": 7,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 3,
+   "file": "rest37.py",
+   "new": [],
+   "numeric": [
+    "Fraction",
+    "math",
+    "pow"
+   ],
+   "outputHash": "9bf397dc789972dfb6a5f25432246420ee64cd17c9f5231597cb30aec22911e9",
+   "status": "exit 0",
+   "tail": "Counter({'section': 15, 'single': 10, 'pair': 8})\n"
+  },
+  "schnitt_runde36.py": {
+   "asserts": 1,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 5,
+   "file": "schnitt_runde36.py",
+   "new": [],
+   "numeric": [],
+   "outputHash": "2cb6b5cc9835bad9fe4cd9a8779f33bc772c5c2069526cdfa50ab12bd33a28ff",
+   "status": "exit 0",
+   "tail": "14 21 4 [384227, 576377, 432289, 324223, 486371, 729593, 547201, 410407, 615647]\n20 8 1 [1081739, 1622609, 1217017, 912823, 1369235, 2053853, 770195, 1155293, 433235]\nWide14 11 4 [7063037, 2648699, 3973085, 1489967, 2234987, 3352517, 628645, 117919, 176915]\ntest 6 2 [1369211, 2053841, 1540537, 1155559, 1733363, 2600069, 487525, 91423, 137159]\nWide20 6 2 [1369211, 2053841, 1540537, 1155559, 1733363, 2600069, 487525, 91423, 137159]\n"
+  },
+  "search39.py": {
+   "asserts": 0,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 1,
+   "file": "search39.py",
+   "new": [],
+   "numeric": [
+    "linprog",
+    "scipy"
+   ],
+   "outputHash": "e366861f20d4c5ebb21a4c4b6d3c87d8567140eb4bc485f688baf5e5aa24c9e4",
+   "status": "exit 0",
+   "tail": "81 [0, 0, 2, 0, 31, 16, 0, 0, 40, 0, 14, 0, 0, 29, 0, 0, 15, 26, 0, 0, 39, 0, 17, 0, 0, 0, 65, 0, 14, 2, 0, 3, 0, 0, 0, 24, 0, 0, 2, 0, 64, 0, 0, 0, 26, 0, 0, 17, 0, 3, 0, 0, 0, 48, 0, 0, 14, 0, 15, 0, 0, 0, 24, 0, 15, 2, 0, 39, 0, 0, 0, 41, 0, 0, 17, 0, 42, 0, 0, 0, 89]\n"
+  },
+  "stark_runde36.py": {
+   "asserts": 0,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 3,
+   "file": "stark_runde36.py",
+   "new": [],
+   "numeric": [
+    "math"
+   ],
+   "outputHash": "85bf5c383f57b93767c766ec54cb7cf04b1854d9a9fabcb219d3b8c0ee9ff30b",
+   "status": "exit 0",
+   "tail": "14 7285 Counter({'boxes': 1554, 'overlap': 114, 'examined': 1, 'pattern': 1, 'small': 1, 'raw': 1, 'P': 1, 'disjoint': 1, 'Z': 1, 'strong': 1, 'positive': 1})\n20 49999 Counter({'boxes': 11028, 'overlap': 663, 'examined': 1, 'pattern': 1, 'small': 1, 'raw': 1, 'P': 1, 'disjoint': 1, 'Z': 1, 'strong': 1})\npost 708\n"
+  },
+  "streifen_runde35.py": {
+   "asserts": 13,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 2,
+   "file": "streifen_runde35.py",
+   "new": [],
+   "numeric": [
+    "Fraction",
+    "math",
+    "pow"
+   ],
+   "outputHash": "93d031a2163775338f53873fdc59c5f2cafb34b34fc8566c5b98cbc86d2cbe34",
+   "status": "exit 0",
+   "tail": "20A 414872 414945 [2852, 11373, 55485]\n20Bplus 101404 101499 [2852, 11372, 55485]\ncost_plain 134728 134853 [2852, 11373, 55485]\ncost_strictlink 451164 451283 [2852, 11372, 55486]\ncost_gaplink 318715 318838 [2852, 11373, 55486]\n"
+  },
+  "suche_runde31.py": {
+   "asserts": 0,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 1,
+   "file": "suche_runde31.py",
+   "new": [],
+   "numeric": [
+    "Fraction",
+    "math"
+   ],
+   "outputHash": "571025b5af1863e7a34042f2522ab9b5c1d47b653c1c8346fa53345e413bf61e",
+   "status": "exit 0",
+   "tail": "6, -2, 4, 6, -2, 2, -18], [4, 6, 14, -12, -18, 6, 8, 12, -8, -12]] 222414/6487\n11 124 (1, 2, 1, 1, 3, 1, 1, 2, 1, 1, 4) False 1 [[2, -2, 4, 6, -10, 4, 6, -2, 4, 6, -18], [4, 6, 2, -4, -6, 2, 4, 6, 6, -8, -12]] 1784626/84997\n12 675 (1, 2, 1, 1, 3, 2, 1, 1, 2, 1, 1, 4) False 1 [[2, -2, 4, 6, -12, -2, 4, 6, -6, 4, 6, -10], [4, 6, 2, -2, -6, 2, 2, 4, 6, 2, -8, -12]] 6981526/517135\n13 485 (1, 2, 1, 1, 3, 1, 2, 1, 1, 3, 1, 1, 3) False 2 [[2, -2, 4, 6, -2, 2, -2, 4, 6, -10, 4, 6, -18], [4, 6, 2, -8, -12, 4, 6, 10, -4, -6, 18, -8, -12]] 9933114/502829\n"
+  },
+  "suche_runde34.py": {
+   "asserts": 0,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 0,
+   "file": "suche_runde34.py",
+   "new": [],
+   "numeric": [
+    "pow"
+   ],
+   "outputHash": "9de75c9c3e50b89d579d316aa155ad3f4685a5b30dbf6d4266516559163ce470",
+   "status": "exit 0",
+   "tail": "36 35439 106 166 [1, 1, 2, 2, 1, 3] B 11 [12, 9, 7, 10, 4]\n26250 5791 227 358 [1, 3, 1, 1, 3, 3] B 3 [6, 8, 12, 5, 1]\n26271 40063 147 231 [2, 3, 1, 1, 3, 1] B 5 [4, 6, 9, 4, 6]\n26299 28975 157 247 [1, 1, 3, 1, 3, 2] B 8 [15, 5, 9, 4, 2]\n27326 7151 191 301 [4, 3, 1, 1, 3, 1] B 6 [4, 6, 10, 4, 6]\n27337 12891 84 132 [2, 2, 1, 1, 2, 1] B 3 [2, 4, 6, 4, 6]\n27523 2151 94 147 [3, 2, 1, 1, 2, 2] B 15 [5, 8, 12, 9, 7]\n27529 20647 239 377 [4, 3, 1, 1, 3, 2] B 7 [6, 9, 13, 5, 3]\nCounter({'box': 10369, 'half': 4364, 'candidate': 3588, 'A': 330, 'B': 100})\n"
+  },
+  "suche_runde35.py": {
+   "asserts": 0,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 1,
+   "file": "suche_runde35.py",
+   "new": [],
+   "numeric": [
+    "pow"
+   ],
+   "outputHash": "ac9b99af277a901fa3eda7d99b93c3c59a6c1972249f11d9f420d4c95eeb2e80",
+   "status": "exit 0",
+   "tail": "ld': 386, 'joint': 111, 'A': 1, 'B': 1})\n20 156\n136 72859 223 [3, 1, 2, 1, 2, 1] A 16 [8, 6, 9, 6, 10]\n791 20095 189 [2, 2, 1, 1, 2, 2] A 11 [5, 7, 10, 8, 6]\n1997 76223 170 [3, 2, 1, 2, 1, 2] A 3 [3, 5, 3, 5, 4]\nFOUND 20 A 1997 590 False\n3105 17023 161 [4, 2, 1, 1, 2, 3] B 9 [6, 9, 14, 10, 3]\n5942 20731 215 [4, 2, 1, 1, 2, 2] B 15 [5, 8, 12, 9, 7]\n6096 33019 185 [4, 2, 1, 1, 2, 2] B 20 [6, 9, 14, 10, 8]\n7540 4891 104 [3, 2, 1, 1, 2, 1] B 5 [3, 4, 6, 5, 7]\nFOUND 20 B 7540 65 False\nCounter({'box': 2457, 'old': 519, 'joint': 191, 'B': 4, 'A': 3})\n"
+  },
+  "verify37.py": {
+   "asserts": 20,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 11,
+   "file": "verify37.py",
+   "new": [],
+   "numeric": [
+    "Fraction",
+    "math"
+   ],
+   "outputHash": "4f461ef433f3d9537dae3fdad600f7f2ba14f4e83c3118bc075f6d1095d4f086",
+   "status": "exit 0",
+   "tail": "relaxations {'price': 12, 'distinct': 0, 'sum': 28, 'ties': 17}\nchecked candidates, tuples 33 3386\ndirect U steps, ns incl. anchors 3954 1138000\n"
+  },
+  "verify39.py": {
+   "asserts": 6,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 4,
+   "file": "verify39.py",
+   "new": [],
+   "numeric": [
+    "math",
+    "pow"
+   ],
+   "outputHash": "a1b6ebae824c1d3ae64341544458964105118416e225f1e23ac3ea25907be9bd",
+   "status": "exit 0",
+   "tail": ", 0, 0, 0]\n54 47 86 [2190, 0, 0, 0]\n56 31 89 [5067, 1, 0, 0]\n56 47 89 [3839, 0, 0, 0]\n56 71 89 [2632, 0, 0, 0]\n56 91 89 [5979, 0, 0, 0]\n57 31 91 [6196, 0, 0, 0]\n58 31 92 [6155, 922, 0, 0]\n58 71 92 [3272, 71, 0, 0]\n58 91 92 [7275, 66, 0, 0]\n58 103 92 [5669, 8, 0, 0]\n58 127 92 [8828, 0, 0, 0]\n58 155 92 [3529, 0, 0, 0]\n58 167 92 [6166, 0, 0, 0]\n58 191 92 [3231, 0, 0, 0]\n58 223 92 [4022, 0, 0, 0]\n58 239 92 [7159, 0, 0, 0]\n58 251 92 [4095, 0, 0, 0]\n58 283 92 [6156, 0, 0, 0]\n58 319 92 [1265, 0, 0, 0]\n59 31 94 [7524, 0, 0, 0]\n59 47 94 [5746, 0, 0, 0]\n"
+  },
+  "verify41.py": {
+   "asserts": 5,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 2,
+   "file": "verify41.py",
+   "new": [],
+   "numeric": [
+    "pow"
+   ],
+   "outputHash": "22fd7bb89b38a259ce3f086df302536ec102f50655dbe69af99331fe6c4dddf9",
+   "status": "exit 0",
+   "tail": "34361898 232 4433655\n"
+  },
+  "verify42.py": {
+   "asserts": 1,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 1,
+   "file": "verify42.py",
+   "new": [],
+   "numeric": [],
+   "outputHash": "c98698fc3e9534f3005626e27fc30728d0034a3eb7b349f2c63e7e7b46c46580",
+   "status": "exit 0",
+   "tail": "Counter({'direct': 326592, 'inverse': 21440, 'open': 20094, 'side': 5122}) Counter({'6': 4131, '3': 4131, '7': 4131, '0': 4131, '1': 3570})\n"
+  },
+  "verify43.py": {
+   "asserts": 6,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 0,
+   "file": "verify43.py",
+   "new": [],
+   "numeric": [],
+   "outputHash": "229539af0618b48e5be5a4234751843d4762173ff108c86d43c1742a1672ff92",
+   "status": "exit 0",
+   "tail": "Counter({('direct', 'direct'): 3919104, ('inverse', 'inverse'): 227130, ('open', 'open'): 188244, ('side', 'side'): 49308, ('inverse', 'direct'): 30150, ('open', 'side'): 27772, ('open', 'direct'): 23640, ('side', 'direct'): 11820, ('open', 'inverse'): 1472, ('side', 'inverse'): 336}) Counter({'0': 39366, '3': 38880, '7': 38718, '6': 38394, '1': 32886})\n"
+  },
+  "wort_runde34.py": {
+   "asserts": 3,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 1,
+   "file": "wort_runde34.py",
+   "new": [],
+   "numeric": [
+    "pow"
+   ],
+   "outputHash": "ffaffaa2ef1c1222df4237c4b01b6a9670988a4cf682199e46a97b55389fd29c",
+   "status": "exit 0",
+   "tail": "3184 (101, 24398193571188076142, (2324522934, (1, 2, 1, 1, 1, 1, 2, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 2, 1), 19, 2))\n6761 (492, 2398081806904436129, (258280326, (1, 1, 2, 1, 1, 1, 1, 1, 1, 3, 1, 2, 1, 1, 1, 1, 1), 17, 2))\n"
+  },
+  "zertifikate_runde31.py": {
+   "asserts": 0,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 7,
+   "file": "zertifikate_runde31.py",
+   "new": [],
+   "numeric": [],
+   "outputHash": "201f5d99d2446bb1350cbc88b6db450ad95a8546624233a94ea11e826f629fe8",
+   "status": "exit 0",
+   "tail": "290, 1170]\npotential 2 [0, 96, 486, 176, 606, 266, 32, 450, 170, 8, 180, 630, 272, 768, 1710, 1124, 2244, 3882, 636, 1470, 950, 542, 254, 20, 366, 104, 492, 1440, 2496, 4446, 2498, 1472, 2508, 4524, 7086, 4532, 7098, 944, 1716, 2514, 618]\n41 v,mU,mT,h 36 12 19 40 N,W 188573737773570927211/420491770248316829 2987414697643395332166/420491770248316829 local,M02 2916 1458 G03 remainder 193424702324987819\nold,HH [6834, 5253] old triangle 23\nfirst empty triangle 23\n10 v,mU,mT,h 6 2 5 7 N,W 87049/6487 444046/6487 local,M02 54 54 G03 remainder 2718\nOK\n"
+  },
+  "zuordnung_runde35.py": {
+   "asserts": 7,
+   "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+   "different": [],
+   "division": 0,
+   "file": "zuordnung_runde35.py",
+   "new": [],
+   "numeric": [],
+   "outputHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": "exit 0",
+   "tail": ""
+  }
+ },
+ "versions": {
+  "Pillow": "12.1.1",
+  "matplotlib": "3.10.8",
+  "numpy": "2.3.2",
+  "python": "3.13.6",
+  "scipy": "1.17.1"
+ }
+}

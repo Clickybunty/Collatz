@@ -1,0 +1,60 @@
+{
+ "axioms": {
+  "#[Classical.choice]": 1,
+  "#[]": 11,
+  "#[propext, Classical.choice, Quot.sound]": 641,
+  "#[propext, Quot.sound]": 66,
+  "#[propext]": 65
+ },
+ "closure": 4409,
+ "declarations": 3144,
+ "difference43": [],
+ "external": 2275,
+ "iff": 83,
+ "mapped": 322,
+ "modules": 79,
+ "named": {
+  "def": 254,
+  "inductive": 2,
+  "structure": 8,
+  "theorem": 784
+ },
+ "private": 20,
+ "public": 764,
+ "reduction": 829,
+ "roots": 341,
+ "sameDisplayedType": [
+  [
+   "Collatz.R42.smaller1",
+   "Collatz.R43.ruleC"
+  ],
+  [
+   "Collatz.R42.smaller2",
+   "Collatz.R43.ruleD"
+  ]
+ ],
+ "sinks": 341,
+ "topics": {
+  "A": 10,
+  "B": 34,
+  "C": 18,
+  "D": 116,
+  "E": 18,
+  "F": 50,
+  "G": 31,
+  "H": 45,
+  "I": 10,
+  "J": 35,
+  "K": 78,
+  "L": 7,
+  "M": 109,
+  "N": 101,
+  "O": 38,
+  "P": 14,
+  "Q": 6,
+  "R": 6,
+  "S": 28,
+  "T": 6,
+  "U": 24
+ }
+}

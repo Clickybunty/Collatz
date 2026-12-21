@@ -1,0 +1,11149 @@
+{
+ "27JanuarCollatzSchrankeDe.TeX": {
+  "2N": [
+   31,
+   33,
+   40,
+   42,
+   81,
+   116,
+   138,
+   197,
+   216,
+   219,
+   226,
+   228,
+   236,
+   240,
+   282,
+   285,
+   294,
+   311,
+   321,
+   322,
+   339,
+   389,
+   451,
+   467,
+   491,
+   496,
+   550,
+   565,
+   597,
+   598
+  ],
+  "Asymmetrie": [
+   18,
+   33,
+   44,
+   91,
+   104,
+   219,
+   274,
+   280,
+   282,
+   508,
+   530
+  ],
+  "Induktion": [
+   391,
+   393,
+   407,
+   409,
+   413,
+   447,
+   451,
+   457,
+   467
+  ],
+  "Menicanin": [
+   23,
+   577
+  ],
+  "Satz": [
+   44,
+   79,
+   81
+  ],
+  "Vermutung": [
+   22,
+   38,
+   61,
+   69,
+   77,
+   234,
+   518,
+   538,
+   542
+  ],
+  "Widerleg": [
+   565
+  ],
+  "hinreichend": [
+   387,
+   534
+  ],
+  "notwendig": [
+   35,
+   44,
+   83,
+   144,
+   148,
+   209,
+   547
+  ],
+  "offen": [
+   38,
+   333,
+   518,
+   540,
+   570
+  ]
+ },
+ "27JanuarCollatzSchrankeDe.pdf": [
+  {
+   "chars": 2660,
+   "page": 1,
+   "terms": [
+    "Vermutung",
+    "Satz",
+    "offen",
+    "notwendig",
+    "Menicanin",
+    "2N",
+    "Asymmetrie"
+   ]
+  },
+  {
+   "chars": 501,
+   "page": 2,
+   "terms": [
+    "Asymmetrie"
+   ]
+  },
+  {
+   "chars": 2548,
+   "page": 3,
+   "terms": [
+    "Vermutung",
+    "Induktion",
+    "Asymmetrie"
+   ]
+  },
+  {
+   "chars": 2792,
+   "page": 4,
+   "terms": [
+    "Vermutung",
+    "Satz",
+    "notwendig",
+    "2N",
+    "Asymmetrie"
+   ]
+  },
+  {
+   "chars": 2226,
+   "page": 5,
+   "terms": [
+    "2N",
+    "Asymmetrie"
+   ]
+  },
+  {
+   "chars": 1970,
+   "page": 6,
+   "terms": [
+    "notwendig",
+    "2N",
+    "Asymmetrie"
+   ]
+  },
+  {
+   "chars": 2436,
+   "page": 7,
+   "terms": [
+    "notwendig",
+    "2N",
+    "Asymmetrie"
+   ]
+  },
+  {
+   "chars": 1903,
+   "page": 8,
+   "terms": [
+    "Vermutung",
+    "2N",
+    "Asymmetrie"
+   ]
+  },
+  {
+   "chars": 2033,
+   "page": 9,
+   "terms": [
+    "2N",
+    "Asymmetrie"
+   ]
+  },
+  {
+   "chars": 2071,
+   "page": 10,
+   "terms": [
+    "offen",
+    "hinreichend",
+    "2N",
+    "Asymmetrie"
+   ]
+  },
+  {
+   "chars": 1622,
+   "page": 11,
+   "terms": [
+    "Induktion",
+    "2N",
+    "Asymmetrie"
+   ]
+  },
+  {
+   "chars": 2327,
+   "page": 12,
+   "terms": [
+    "Induktion",
+    "2N",
+    "Asymmetrie"
+   ]
+  },
+  {
+   "chars": 2815,
+   "page": 13,
+   "terms": [
+    "Vermutung",
+    "offen",
+    "2N",
+    "Asymmetrie"
+   ]
+  },
+  {
+   "chars": 2939,
+   "page": 14,
+   "terms": [
+    "Vermutung",
+    "offen",
+    "hinreichend",
+    "notwendig",
+    "Asymmetrie"
+   ]
+  },
+  {
+   "chars": 2316,
+   "page": 15,
+   "terms": [
+    "offen",
+    "Menicanin",
+    "2N",
+    "Asymmetrie"
+   ]
+  },
+  {
+   "chars": 1953,
+   "page": 16,
+   "terms": [
+    "2N"
+   ]
+  }
+ ],
+ "27JanuarCollatzSchrankeEn.TeX": {
+  "2N": [
+   31,
+   33,
+   41,
+   43,
+   77,
+   111,
+   133,
+   189,
+   208,
+   211,
+   218,
+   220,
+   227,
+   231,
+   269,
+   272,
+   281,
+   296,
+   305,
+   306,
+   323,
+   372,
+   434,
+   450,
+   474,
+   478,
+   532,
+   547,
+   582,
+   583
+  ],
+  "Menicanin": [
+   23,
+   560
+  ]
+ },
+ "27JanuarCollatzSchrankeEn.pdf": [
+  {
+   "chars": 2491,
+   "page": 1,
+   "terms": [
+    "Menicanin",
+    "2N"
+   ]
+  },
+  {
+   "chars": 351,
+   "page": 2,
+   "terms": []
+  },
+  {
+   "chars": 2494,
+   "page": 3,
+   "terms": []
+  },
+  {
+   "chars": 2679,
+   "page": 4,
+   "terms": [
+    "2N"
+   ]
+  },
+  {
+   "chars": 2060,
+   "page": 5,
+   "terms": [
+    "2N"
+   ]
+  },
+  {
+   "chars": 1816,
+   "page": 6,
+   "terms": [
+    "2N"
+   ]
+  },
+  {
+   "chars": 2162,
+   "page": 7,
+   "terms": [
+    "2N"
+   ]
+  },
+  {
+   "chars": 1780,
+   "page": 8,
+   "terms": [
+    "2N"
+   ]
+  },
+  {
+   "chars": 1924,
+   "page": 9,
+   "terms": [
+    "2N"
+   ]
+  },
+  {
+   "chars": 1952,
+   "page": 10,
+   "terms": [
+    "2N"
+   ]
+  },
+  {
+   "chars": 1485,
+   "page": 11,
+   "terms": [
+    "2N"
+   ]
+  },
+  {
+   "chars": 2250,
+   "page": 12,
+   "terms": [
+    "2N"
+   ]
+  },
+  {
+   "chars": 2522,
+   "page": 13,
+   "terms": [
+    "2N"
+   ]
+  },
+  {
+   "chars": 2786,
+   "page": 14,
+   "terms": [
+    "2N"
+   ]
+  },
+  {
+   "chars": 1782,
+   "page": 15,
+   "terms": [
+    "Menicanin",
+    "2N"
+   ]
+  },
+  {
+   "chars": 1895,
+   "page": 16,
+   "terms": [
+    "2N"
+   ]
+  }
+ ],
+ "BEWEISVERSUCH_NICHT_NULL.md": {
+  "Asymmetrie": [
+   11,
+   88
+  ],
+  "Hypothese": [
+   3,
+   119,
+   378
+  ],
+  "Induktion": [
+   62,
+   92,
+   108
+  ],
+  "Lemma": [
+   30,
+   56,
+   92,
+   123,
+   140,
+   212,
+   218,
+   234,
+   255,
+   290,
+   362
+  ],
+  "Menicanin": [
+   3,
+   11
+  ],
+  "Satz": [
+   164,
+   251,
+   270,
+   318,
+   328,
+   347,
+   353,
+   355,
+   366,
+   368,
+   391,
+   406
+  ],
+  "Vermutung": [
+   368
+  ],
+  "Widerleg": [
+   119
+  ],
+  "hinreichend": [
+   232
+  ],
+  "notwendig": [
+   136,
+   145,
+   232
+  ],
+  "offen": [
+   366,
+   373,
+   406
+  ],
+  "äquivalent": [
+   45,
+   335
+  ]
+ },
+ "BEWEISVERSUCH_NULL_KONSTRUKTION.md": {
+  "4N": [
+   13
+  ],
+  "Asymmetrie": [
+   13,
+   143
+  ],
+  "ChatGPT": [
+   30
+  ],
+  "Codex": [
+   7
+  ],
+  "Hypothese": [
+   5
+  ],
+  "Induktion": [
+   40
+  ],
+  "Menicanin": [
+   5,
+   13
+  ],
+  "Satz": [
+   58,
+   72,
+   86,
+   104,
+   160,
+   177,
+   220,
+   235,
+   266,
+   280,
+   293,
+   302,
+   325,
+   341,
+   389
+  ],
+  "Vermutung": [
+   400
+  ],
+  "offen": [
+   9,
+   30,
+   88,
+   122,
+   382,
+   389,
+   400
+  ],
+  "äquivalent": [
+   278,
+   373
+  ]
+ },
+ "BEWEISVERSUCH_OPERATIONS_RHYTHMUS.md": {
+  "2N": [
+   60,
+   61,
+   237,
+   376
+  ],
+  "Asymmetrie": [
+   470
+  ],
+  "Codex": [
+   9
+  ],
+  "Hypothese": [
+   5
+  ],
+  "Induktion": [
+   95
+  ],
+  "Lemma": [
+   108,
+   266
+  ],
+  "Menicanin": [
+   5
+  ],
+  "Satz": [
+   33,
+   117,
+   131,
+   163,
+   202,
+   241,
+   268,
+   272,
+   290,
+   395,
+   444,
+   458,
+   495,
+   497
+  ],
+  "Vermutung": [
+   440
+  ],
+  "Widerleg": [
+   440,
+   446,
+   483
+  ],
+  "notwendig": [
+   108,
+   212,
+   309
+  ],
+  "offen": [
+   102,
+   470,
+   485
+  ],
+  "äquivalent": [
+   102
+  ]
+ },
+ "BEWEISVERSUCH_UNBESCHRAENKT.md": {
+  "Asymmetrie": [
+   3
+  ],
+  "Hypothese": [
+   3,
+   24
+  ],
+  "Induktion": [
+   35,
+   192
+  ],
+  "Lemma": [
+   28,
+   53,
+   95,
+   145,
+   268,
+   274,
+   286,
+   296,
+   326
+  ],
+  "Menicanin": [
+   3
+  ],
+  "Satz": [
+   26,
+   169,
+   179,
+   202,
+   248,
+   268,
+   296,
+   302,
+   335
+  ],
+  "Vermutung": [
+   28,
+   328
+  ],
+  "Widerleg": [
+   246
+  ],
+  "hinreichend": [
+   312
+  ],
+  "offen": [
+   7,
+   105,
+   278,
+   296,
+   327,
+   328
+  ],
+  "äquivalent": [
+   20,
+   248,
+   296
+  ]
+ },
+ "COLLATZ_100_PROZENT_BILANZ_RUNDE_25.md": {},
+ "COLLATZ_ABHAENGIGKEITSGRAPH.md": {
+  "2N": [
+   101,
+   142
+  ],
+  "Hypothese": [
+   45
+  ],
+  "Satz": [
+   140,
+   143,
+   160,
+   207,
+   246,
+   254,
+   256,
+   273,
+   277,
+   278,
+   285,
+   357
+  ],
+  "Theorem": [
+   72
+  ],
+  "Widerleg": [
+   23,
+   127,
+   128,
+   129,
+   130,
+   131,
+   132
+  ],
+  "hinreichend": [
+   121,
+   166
+  ],
+  "notwendig": [
+   135,
+   209,
+   256
+  ],
+  "offen": [
+   45,
+   127,
+   131,
+   133,
+   147,
+   160,
+   166,
+   199,
+   201,
+   209,
+   212,
+   240,
+   242,
+   256,
+   266,
+   290,
+   302,
+   354,
+   381,
+   406,
+   411
+  ],
+  "äquivalent": [
+   296
+  ]
+ },
+ "COLLATZ_ABSCHLUSS_RUNDE_27.md": {
+  "4N": [
+   19
+  ],
+  "ChatGPT": [
+   25
+  ],
+  "Gegenmodell": [
+   23
+  ],
+  "Satz": [
+   11,
+   19,
+   23
+  ],
+  "Widerleg": [
+   14
+  ],
+  "offen": [
+   3,
+   11,
+   15
+  ]
+ },
+ "COLLATZ_ABSTAND_ZU_2N_RUNDE_20.md": {
+  "2N": [
+   5,
+   11,
+   18,
+   20,
+   35,
+   47,
+   53,
+   57
+  ],
+  "4N": [
+   15,
+   20,
+   57
+  ],
+  "Satz": [
+   7
+  ],
+  "hinreichend": [
+   53
+  ],
+  "notwendig": [
+   53
+  ],
+  "offen": [
+   63
+  ]
+ },
+ "COLLATZ_ASYMMETRIEFORMEL_RUNDE_26.md": {
+  "4N": [
+   7,
+   13,
+   14
+  ],
+  "Asymmetrie": [
+   9,
+   21
+  ],
+  "Induktion": [
+   11
+  ]
+ },
+ "COLLATZ_ASYMMETRIE_N_GROESSER_1_RUNDE_25.md": {
+  "4N": [
+   28
+  ],
+  "offen": [
+   28
+  ]
+ },
+ "COLLATZ_AUDIT_RUNDE_27.md": {
+  "Asymmetrie": [
+   9
+  ],
+  "ChatGPT": [
+   7
+  ],
+  "Hypothese": [
+   55
+  ],
+  "Widerleg": [
+   43
+  ],
+  "äquivalent": [
+   49
+  ]
+ },
+ "COLLATZ_AUSNAHMEMENGE_BESUCHSDICHTE_RUNDE_23.md": {
+  "Induktion": [
+   34,
+   72,
+   85
+  ],
+  "Lemma": [
+   85
+  ],
+  "Satz": [
+   3,
+   81,
+   85
+  ],
+  "hinreichend": [
+   61,
+   66
+  ]
+ },
+ "COLLATZ_AUSNAHMEMENGE_RUNDE_22.md": {
+  "2N": [
+   18
+  ],
+  "Induktion": [
+   35
+  ],
+  "hinreichend": [
+   57
+  ]
+ },
+ "COLLATZ_BEDINGUNGSKATALOG.md": {
+  "2N": [
+   62,
+   145,
+   184,
+   204,
+   229,
+   236,
+   248,
+   274,
+   278,
+   299,
+   328,
+   332
+  ],
+  "4N": [
+   145,
+   210,
+   218
+  ],
+  "ChatGPT": [
+   37,
+   202,
+   227,
+   246
+  ],
+  "Dreierfreiheit": [
+   5
+  ],
+  "Hypothese": [
+   27,
+   322
+  ],
+  "Induktion": [
+   5,
+   51
+  ],
+  "Satz": [
+   60,
+   132,
+   141,
+   145,
+   193,
+   221,
+   229,
+   255,
+   256,
+   263,
+   269,
+   322
+  ],
+  "Theorem": [
+   27
+  ],
+  "Vermutung": [
+   43
+  ],
+  "Widerleg": [
+   27,
+   31,
+   35,
+   43,
+   189,
+   193,
+   194
+  ],
+  "hinreichend": [
+   43,
+   167,
+   193
+  ],
+  "notwendig": [
+   27,
+   31,
+   35,
+   43,
+   119,
+   167,
+   204,
+   229,
+   267
+  ],
+  "offen": [
+   27,
+   31,
+   35,
+   43,
+   52,
+   63,
+   195,
+   196,
+   219,
+   271,
+   290,
+   292,
+   308,
+   324
+  ],
+  "äquivalent": [
+   138,
+   195,
+   238,
+   261,
+   292
+  ]
+ },
+ "COLLATZ_BEKANNTE_THEOREME_RUNDE_20.md": {
+  "2N": [
+   36
+  ],
+  "Lemma": [
+   5
+  ],
+  "Satz": [
+   44,
+   70,
+   72,
+   77
+  ],
+  "Theorem": [
+   5,
+   72,
+   73
+  ],
+  "Vermutung": [
+   83
+  ],
+  "hinreichend": [
+   11,
+   58,
+   66
+  ],
+  "offen": [
+   5
+  ]
+ },
+ "COLLATZ_BLOCKVERKETTUNG_RUNDE_24.md": {
+  "hinreichend": [
+   36
+  ],
+  "äquivalent": [
+   38
+  ]
+ },
+ "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md": {
+  "2N": [
+   40,
+   119,
+   154
+  ],
+  "4N": [
+   119,
+   174,
+   187
+  ],
+  "ChatGPT": [
+   3
+  ],
+  "Hypothese": [
+   9
+  ],
+  "Induktion": [
+   13,
+   29,
+   30
+  ],
+  "Satz": [
+   7,
+   9,
+   15,
+   18,
+   19,
+   38,
+   50,
+   77,
+   106,
+   115,
+   119,
+   142,
+   163,
+   183,
+   195
+  ],
+  "Widerleg": [
+   9,
+   21,
+   131,
+   163,
+   164
+  ],
+  "hinreichend": [
+   7,
+   9,
+   17,
+   163
+  ],
+  "notwendig": [
+   9,
+   93
+  ],
+  "offen": [
+   9,
+   21,
+   27,
+   42,
+   55,
+   64,
+   67,
+   114,
+   119,
+   165,
+   166,
+   175,
+   193
+  ],
+  "äquivalent": [
+   113,
+   143,
+   165
+  ]
+ },
+ "COLLATZ_EXPONENTENZWANG_RUNDE_23.md": {
+  "hinreichend": [
+   17,
+   26
+  ]
+ },
+ "COLLATZ_EXTERNE_LEAN_FORSCHUNG.md": {
+  "Hypothese": [
+   133
+  ],
+  "Lemma": [
+   29,
+   30,
+   31,
+   32,
+   67,
+   68,
+   75,
+   81,
+   157
+  ],
+  "Satz": [
+   9,
+   44,
+   77,
+   107,
+   113,
+   117,
+   125,
+   141
+  ],
+  "Theorem": [
+   127
+  ],
+  "Widerleg": [
+   125
+  ],
+  "offen": [
+   85,
+   149
+  ]
+ },
+ "COLLATZ_FALSIFIKATION_R06_R09_RUNDE_15.md": {
+  "2N": [
+   55,
+   64
+  ],
+  "Hypothese": [
+   48
+  ],
+  "Satz": [
+   87
+  ],
+  "notwendig": [
+   68,
+   87
+  ]
+ },
+ "COLLATZ_FEHLENDER_BAUSTEIN_RUNDE_16.md": {
+  "Hypothese": [
+   48
+  ],
+  "hinreichend": [
+   15,
+   21,
+   39
+  ],
+  "notwendig": [
+   21
+  ],
+  "offen": [
+   3,
+   27,
+   51
+  ],
+  "äquivalent": [
+   13
+  ]
+ },
+ "COLLATZ_FENSTER_RUNDE_27.md": {
+  "4N": [
+   28,
+   34,
+   37,
+   41,
+   43
+  ],
+  "Satz": [
+   3,
+   39,
+   64
+  ],
+  "hinreichend": [
+   58
+  ]
+ },
+ "COLLATZ_FIBONACCI_PRIMZAHLEN_RUNDE_24.md": {},
+ "COLLATZ_FIBONACCI_VERGLEICH_RUNDE_24.md": {
+  "äquivalent": [
+   3
+  ]
+ },
+ "COLLATZ_FLUCHT_100_PROZENT_RUNDE_25.md": {
+  "hinreichend": [
+   32
+  ]
+ },
+ "COLLATZ_GANZZAHLIGE_REALISIERBARKEIT_RUNDE_22.md": {
+  "2N": [
+   35
+  ],
+  "Satz": [
+   31
+  ],
+  "notwendig": [
+   37
+  ],
+  "äquivalent": [
+   23
+  ]
+ },
+ "COLLATZ_GANZZAHLIGE_SCHLIESSBARKEIT_RUNDE_14.md": {
+  "Widerleg": [
+   46
+  ],
+  "offen": [
+   1,
+   5,
+   17,
+   31
+  ],
+  "äquivalent": [
+   62
+  ]
+ },
+ "COLLATZ_GANZZAHLIGE_SCHLIESSBARKEIT_RUNDE_15.md": {
+  "hinreichend": [
+   21
+  ],
+  "notwendig": [
+   99
+  ]
+ },
+ "COLLATZ_GANZZAHLIGE_SCHLIESSBARKEIT_RUNDE_16.md": {
+  "2N": [
+   31,
+   44
+  ],
+  "Hypothese": [
+   71
+  ],
+  "Satz": [
+   49,
+   71
+  ],
+  "hinreichend": [
+   83,
+   87
+  ],
+  "notwendig": [
+   85
+  ],
+  "offen": [
+   23
+  ]
+ },
+ "COLLATZ_GANZZAHLIGE_SCHLIESSBARKEIT_RUNDE_19.md": {
+  "Vermutung": [
+   61,
+   63
+  ],
+  "hinreichend": [
+   33
+  ],
+  "notwendig": [
+   33,
+   63
+  ],
+  "offen": [
+   65
+  ],
+  "äquivalent": [
+   13,
+   51
+  ]
+ },
+ "COLLATZ_GEGEBENHEITEN_REGISTER.md": {
+  "2N": [
+   18,
+   124,
+   232,
+   236,
+   257,
+   286,
+   290
+  ],
+  "4N": [
+   124
+  ],
+  "Hypothese": [
+   7,
+   280
+  ],
+  "Induktion": [
+   34,
+   35
+  ],
+  "Satz": [
+   5,
+   43,
+   55,
+   82,
+   111,
+   120,
+   124,
+   188,
+   200,
+   206,
+   213,
+   221,
+   227,
+   280
+  ],
+  "Widerleg": [
+   7,
+   168,
+   169
+  ],
+  "hinreichend": [
+   7,
+   144,
+   168
+  ],
+  "notwendig": [
+   7,
+   144,
+   225
+  ],
+  "offen": [
+   7,
+   35,
+   46,
+   250
+  ],
+  "äquivalent": [
+   20,
+   117,
+   118,
+   170,
+   219,
+   250
+  ]
+ },
+ "COLLATZ_GEMEINSAME_ERFUELLBARKEIT_RUNDE_11.md": {
+  "2N": [
+   40,
+   46
+  ],
+  "Hypothese": [
+   7
+  ],
+  "Induktion": [
+   17
+  ],
+  "Satz": [
+   11,
+   40,
+   52
+  ],
+  "hinreichend": [
+   17,
+   50
+  ],
+  "offen": [
+   9,
+   15,
+   62,
+   64
+  ],
+  "äquivalent": [
+   9,
+   64
+  ]
+ },
+ "COLLATZ_GEOMETRISCHE_STRUKTUREN_RUNDE_24.md": {},
+ "COLLATZ_GEOMETRISCHE_UEBERLAGERUNGEN_RUNDE_24.md": {},
+ "COLLATZ_GESAMTSYSTEM_RUNDE_11.md": {
+  "2N": [
+   49,
+   79,
+   158,
+   193,
+   245
+  ],
+  "4N": [
+   158,
+   213,
+   226
+  ],
+  "ChatGPT": [
+   3,
+   56
+  ],
+  "Hypothese": [
+   58
+  ],
+  "Induktion": [
+   68,
+   69
+  ],
+  "Satz": [
+   30,
+   32,
+   66,
+   68,
+   77,
+   89,
+   93,
+   107,
+   116,
+   128,
+   130,
+   138,
+   140,
+   141,
+   144,
+   145,
+   154,
+   155,
+   156,
+   157,
+   158,
+   202,
+   222,
+   234,
+   244
+  ],
+  "Widerleg": [
+   202,
+   203
+  ],
+  "hinreichend": [
+   50,
+   58,
+   202
+  ],
+  "notwendig": [
+   58,
+   60,
+   70,
+   76,
+   77,
+   78,
+   79,
+   81,
+   82,
+   88,
+   89,
+   90,
+   91,
+   92,
+   94,
+   100,
+   101,
+   102,
+   104,
+   105,
+   106,
+   114,
+   116,
+   117,
+   118,
+   119,
+   125,
+   126,
+   127,
+   129,
+   131,
+   132,
+   143,
+   158,
+   159,
+   177,
+   179,
+   180,
+   181,
+   189,
+   190,
+   191,
+   192,
+   193,
+   195,
+   196,
+   211,
+   212,
+   213,
+   214,
+   215,
+   222,
+   223,
+   224,
+   225,
+   226,
+   233,
+   234
+  ],
+  "offen": [
+   52,
+   56,
+   204,
+   205,
+   232
+  ],
+  "äquivalent": [
+   15,
+   45,
+   152,
+   204,
+   247
+  ]
+ },
+ "COLLATZ_GESAMTVERTRAEGLICHKEIT_RUNDE_13.md": {
+  "2N": [
+   30
+  ],
+  "Satz": [
+   34,
+   37
+  ],
+  "hinreichend": [
+   13
+  ],
+  "offen": [
+   13,
+   17,
+   21,
+   25,
+   34,
+   35
+  ],
+  "äquivalent": [
+   13
+  ]
+ },
+ "COLLATZ_HALBIERUNGSHAEUFIGKEIT_RUNDE_25.md": {
+  "Induktion": [
+   26
+  ]
+ },
+ "COLLATZ_HALBIERUNGSTIEFE_RUNDE_21.md": {
+  "Satz": [
+   44
+  ]
+ },
+ "COLLATZ_HISTORISCHE_BEWEISANSAETZE.md": {
+  "2N": [
+   306,
+   314,
+   345,
+   347,
+   350,
+   415,
+   437,
+   967,
+   971
+  ],
+  "4N": [
+   476
+  ],
+  "Asymmetrie": [
+   49,
+   54,
+   69,
+   201,
+   227,
+   265,
+   490,
+   547,
+   933
+  ],
+  "ChatGPT": [
+   544,
+   576,
+   590,
+   600,
+   631,
+   646,
+   837,
+   851,
+   870,
+   888
+  ],
+  "Hypothese": [
+   493
+  ],
+  "Induktion": [
+   5,
+   118,
+   132,
+   133,
+   142,
+   144,
+   151,
+   181,
+   188,
+   191,
+   432,
+   456,
+   618,
+   683
+  ],
+  "Lemma": [
+   520,
+   536,
+   541
+  ],
+  "Menicanin": [
+   490,
+   547
+  ],
+  "Satz": [
+   191,
+   541,
+   603,
+   685,
+   709,
+   715,
+   754,
+   792,
+   840,
+   845,
+   930,
+   931
+  ],
+  "Theorem": [
+   618
+  ],
+  "Vermutung": [
+   47,
+   51,
+   221,
+   452,
+   456,
+   476,
+   557,
+   840
+  ],
+  "Widerleg": [
+   437,
+   476,
+   581,
+   673,
+   920
+  ],
+  "hinreichend": [
+   785
+  ],
+  "notwendig": [
+   316,
+   334
+  ],
+  "offen": [
+   47,
+   502,
+   536,
+   541,
+   557,
+   593,
+   658,
+   795,
+   811,
+   840,
+   845,
+   854,
+   873,
+   923
+  ],
+  "äquivalent": [
+   541,
+   547,
+   658,
+   695,
+   709,
+   775,
+   845
+  ]
+ },
+ "COLLATZ_KATALOG_AUDIT_RUNDE_12.md": {
+  "2N": [
+   52,
+   75,
+   83,
+   127
+  ],
+  "4N": [
+   75,
+   87,
+   122
+  ],
+  "Dreierfreiheit": [
+   30,
+   60,
+   152
+  ],
+  "Hypothese": [
+   24,
+   188
+  ],
+  "Induktion": [
+   148,
+   149
+  ],
+  "Satz": [
+   12,
+   17,
+   23,
+   30,
+   31,
+   38,
+   39,
+   42,
+   46,
+   48,
+   50,
+   53,
+   75,
+   86,
+   95,
+   107,
+   132,
+   138,
+   144,
+   152,
+   167,
+   183
+  ],
+  "Theorem": [
+   31
+  ],
+  "Widerleg": [
+   15,
+   73,
+   134,
+   181,
+   185,
+   186
+  ],
+  "hinreichend": [
+   12,
+   24,
+   119,
+   185
+  ],
+  "notwendig": [
+   24,
+   134,
+   158
+  ],
+  "offen": [
+   15,
+   60,
+   176,
+   181,
+   187,
+   188
+  ],
+  "äquivalent": [
+   165,
+   187
+  ]
+ },
+ "COLLATZ_KONSTANTENSTRUKTUR_RUNDE_19.md": {
+  "2N": [
+   6,
+   33,
+   35,
+   46,
+   48,
+   50,
+   76,
+   78
+  ],
+  "4N": [
+   50
+  ],
+  "Satz": [
+   19,
+   35,
+   37,
+   48,
+   76
+  ],
+  "offen": [
+   35
+  ]
+ },
+ "COLLATZ_KONSTANTE_C_RUNDE_18.md": {
+  "2N": [
+   49
+  ]
+ },
+ "COLLATZ_KRITISCHE_BLOCKBILANZ_RUNDE_25.md": {
+  "notwendig": [
+   33
+  ],
+  "äquivalent": [
+   10
+  ]
+ },
+ "COLLATZ_KRITISCHE_BLOECKE_RUNDE_24.md": {
+  "hinreichend": [
+   3
+  ]
+ },
+ "COLLATZ_LEAN_ABWEICHUNGEN_RUNDE_17.md": {
+  "2N": [
+   18,
+   22
+  ],
+  "Hypothese": [
+   44
+  ],
+  "Induktion": [
+   18,
+   26
+  ],
+  "Satz": [
+   3,
+   11,
+   12,
+   16,
+   22,
+   26,
+   32
+  ],
+  "Theorem": [
+   32
+  ],
+  "hinreichend": [
+   38
+  ],
+  "offen": [
+   7
+  ]
+ },
+ "COLLATZ_LEAN_PRUEFUNG_RUNDE_18.md": {
+  "2N": [
+   10,
+   26,
+   32
+  ],
+  "4N": [
+   27,
+   29,
+   31
+  ],
+  "Satz": [
+   7,
+   18,
+   33
+  ],
+  "offen": [
+   48
+  ]
+ },
+ "COLLATZ_LEAN_PRUEFUNG_RUNDE_19.md": {
+  "2N": [
+   12,
+   32
+  ],
+  "4N": [
+   29,
+   30
+  ],
+  "Satz": [
+   3,
+   14,
+   21,
+   51
+  ],
+  "offen": [
+   51
+  ],
+  "äquivalent": [
+   25
+  ]
+ },
+ "COLLATZ_LEAN_PRUEFUNG_RUNDE_20.md": {
+  "2N": [
+   29,
+   30
+  ],
+  "Satz": [
+   22
+  ],
+  "Theorem": [
+   30
+  ],
+  "notwendig": [
+   22
+  ],
+  "offen": [
+   36
+  ]
+ },
+ "COLLATZ_LEAN_PRUEFUNG_RUNDE_21.md": {
+  "Hypothese": [
+   39
+  ],
+  "Induktion": [
+   17
+  ],
+  "Satz": [
+   26
+  ],
+  "offen": [
+   42
+  ]
+ },
+ "COLLATZ_LEAN_PRUEFUNG_RUNDE_22.md": {
+  "Satz": [
+   24
+  ],
+  "äquivalent": [
+   33
+  ]
+ },
+ "COLLATZ_LEAN_PRUEFUNG_RUNDE_23.md": {
+  "Hypothese": [
+   40,
+   45
+  ],
+  "Induktion": [
+   45,
+   47
+  ]
+ },
+ "COLLATZ_LEAN_PRUEFUNG_RUNDE_24.md": {
+  "Satz": [
+   18,
+   21,
+   31
+  ],
+  "offen": [
+   16
+  ]
+ },
+ "COLLATZ_LEAN_PRUEFUNG_RUNDE_25.md": {
+  "offen": [
+   3
+  ]
+ },
+ "COLLATZ_LEAN_PRUEFUNG_RUNDE_26.md": {
+  "Satz": [
+   17
+  ],
+  "notwendig": [
+   15
+  ]
+ },
+ "COLLATZ_LEAN_PRUEFUNG_RUNDE_27.md": {
+  "2N": [
+   29
+  ],
+  "4N": [
+   15
+  ],
+  "Hypothese": [
+   5,
+   19
+  ],
+  "Induktion": [
+   13,
+   26
+  ],
+  "Satz": [
+   5,
+   36
+  ],
+  "äquivalent": [
+   30,
+   31
+  ]
+ },
+ "COLLATZ_LEAN_STATUS_156.md": {
+  "2N": [
+   21,
+   70,
+   90,
+   117,
+   135,
+   139,
+   151,
+   162,
+   166
+  ],
+  "4N": [
+   70,
+   100,
+   108
+  ],
+  "Induktion": [
+   15
+  ],
+  "Lemma": [
+   7
+  ],
+  "Satz": [
+   7,
+   9,
+   19,
+   66,
+   70,
+   127
+  ],
+  "Vermutung": [
+   7
+  ],
+  "Widerleg": [
+   94,
+   95
+  ],
+  "hinreichend": [
+   7,
+   94
+  ],
+  "notwendig": [
+   7
+  ],
+  "offen": [
+   5,
+   7,
+   11,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   26,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   52,
+   53,
+   54,
+   55,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   64,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   91,
+   92,
+   93,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   117,
+   118,
+   119,
+   120,
+   121,
+   122,
+   123,
+   124,
+   125,
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135,
+   136,
+   137,
+   138,
+   139,
+   140,
+   141,
+   142,
+   143,
+   144,
+   145,
+   146,
+   147,
+   148,
+   151,
+   152,
+   153,
+   154,
+   155,
+   156,
+   157,
+   158,
+   159,
+   163,
+   164,
+   165,
+   166,
+   167
+  ],
+  "äquivalent": [
+   96
+  ]
+ },
+ "COLLATZ_LEAN_VERIFIKATION_RUNDE_17.md": {
+  "2N": [
+   30
+  ],
+  "Hypothese": [
+   50
+  ],
+  "Satz": [
+   7,
+   44
+  ],
+  "Theorem": [
+   44
+  ],
+  "Widerleg": [
+   59
+  ],
+  "hinreichend": [
+   29
+  ],
+  "notwendig": [
+   29
+  ],
+  "offen": [
+   7
+  ]
+ },
+ "COLLATZ_LOGARITHMISCHE_VIERFACHSCHRANKE_RUNDE_26.md": {
+  "4N": [
+   5,
+   19,
+   25
+  ],
+  "Satz": [
+   11
+  ]
+ },
+ "COLLATZ_LOGARITHMISCHE_WIPPE_RUNDE_21.md": {
+  "Satz": [
+   31
+  ],
+  "hinreichend": [
+   24
+  ],
+  "offen": [
+   53
+  ],
+  "äquivalent": [
+   14
+  ]
+ },
+ "COLLATZ_MATHEMATISCHE_KONSTANTEN_RUNDE_20.md": {
+  "2N": [
+   57
+  ],
+  "Satz": [
+   11
+  ],
+  "Theorem": [
+   9,
+   12,
+   14,
+   15
+  ],
+  "Widerleg": [
+   7
+  ],
+  "offen": [
+   48,
+   59
+  ]
+ },
+ "COLLATZ_MODULARE_RUECKKEHRMARKEN_RUNDE_26.md": {
+  "4N": [
+   15
+  ],
+  "äquivalent": [
+   11
+  ]
+ },
+ "COLLATZ_MUSTER_VALIDIERUNG_RUNDE_24.md": {
+  "2N": [
+   15
+  ],
+  "Widerleg": [
+   49
+  ]
+ },
+ "COLLATZ_NEUE_HYPOTHETISCHE_BEDINGUNGEN.md": {
+  "2N": [
+   140,
+   146,
+   149
+  ],
+  "Widerleg": [
+   152,
+   188
+  ],
+  "notwendig": [
+   5
+  ],
+  "offen": [
+   67,
+   196
+  ]
+ },
+ "COLLATZ_NEUE_NOTWENDIGKEITEN_RUNDE_13.md": {
+  "2N": [
+   29,
+   90
+  ],
+  "Hypothese": [
+   120
+  ],
+  "Satz": [
+   96,
+   112
+  ],
+  "Widerleg": [
+   132
+  ],
+  "hinreichend": [
+   132
+  ],
+  "notwendig": [
+   1,
+   7,
+   39,
+   64,
+   100,
+   132
+  ],
+  "offen": [
+   23
+  ],
+  "äquivalent": [
+   79,
+   114
+  ]
+ },
+ "COLLATZ_NEUE_VORAUSSETZUNGEN_RUNDE_9.md": {
+  "2N": [
+   20,
+   23,
+   25,
+   33,
+   267,
+   271
+  ],
+  "4N": [
+   28,
+   41,
+   190,
+   192,
+   277
+  ],
+  "Induktion": [
+   167
+  ],
+  "Satz": [
+   37,
+   228,
+   246,
+   263
+  ],
+  "notwendig": [
+   1,
+   202
+  ],
+  "offen": [
+   218
+  ]
+ },
+ "COLLATZ_NUMERISCHE_VALIDIERUNG_RUNDE_26.md": {
+  "4N": [
+   11
+  ]
+ },
+ "COLLATZ_OPERATIONSSTRUKTUR_RUNDE_20.md": {
+  "2N": [
+   15
+  ],
+  "Induktion": [
+   7,
+   15,
+   23
+  ],
+  "Theorem": [
+   7
+  ],
+  "offen": [
+   42,
+   52,
+   54
+  ],
+  "äquivalent": [
+   54
+  ]
+ },
+ "COLLATZ_PARITAETSVERTEILUNG_RUNDE_21.md": {
+  "Induktion": [
+   20
+  ],
+  "Satz": [
+   22,
+   40,
+   46
+  ],
+  "Widerleg": [
+   10
+  ],
+  "äquivalent": [
+   26,
+   40
+  ]
+ },
+ "COLLATZ_PI_STRUKTURPRUEFUNG_RUNDE_20.md": {
+  "2N": [
+   7,
+   9
+  ],
+  "4N": [
+   11,
+   33
+  ],
+  "Satz": [
+   67
+  ],
+  "Theorem": [
+   67
+  ],
+  "Widerleg": [
+   69
+  ],
+  "notwendig": [
+   50
+  ]
+ },
+ "COLLATZ_PLUS_EINS_AKKUMULATION_RUNDE_26.md": {
+  "4N": [
+   18,
+   20
+  ],
+  "Asymmetrie": [
+   5
+  ],
+  "Induktion": [
+   14
+  ],
+  "offen": [
+   20,
+   34
+  ],
+  "äquivalent": [
+   16,
+   20
+  ]
+ },
+ "COLLATZ_PLUS_EINS_STRUKTUR_RUNDE_25.md": {
+  "äquivalent": [
+   31
+  ]
+ },
+ "COLLATZ_PRAEFIXSCHWELLEN_RUNDE_22.md": {
+  "Satz": [
+   3
+  ],
+  "Theorem": [
+   41
+  ],
+  "hinreichend": [
+   49
+  ],
+  "offen": [
+   41
+  ]
+ },
+ "COLLATZ_PRIMZAHL_VERGLEICH_RUNDE_24.md": {
+  "Satz": [
+   5,
+   19,
+   37
+  ]
+ },
+ "COLLATZ_REANALYSE_121_BEDINGUNGEN_RUNDE_13.md": {
+  "2N": [
+   19,
+   42,
+   50,
+   94
+  ],
+  "4N": [
+   42,
+   54,
+   89
+  ],
+  "Dreierfreiheit": [
+   27,
+   119
+  ],
+  "Hypothese": [
+   155
+  ],
+  "Induktion": [
+   115,
+   116
+  ],
+  "Satz": [
+   5,
+   15,
+   17,
+   20,
+   22,
+   28,
+   42,
+   52,
+   53,
+   58,
+   59,
+   62,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   77,
+   87,
+   88,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   119,
+   131,
+   134,
+   144,
+   145,
+   146,
+   152
+  ],
+  "Vermutung": [
+   5,
+   153
+  ],
+  "Widerleg": [
+   9,
+   40,
+   84,
+   101,
+   148,
+   152,
+   153
+  ],
+  "hinreichend": [
+   5,
+   9,
+   83,
+   86,
+   152
+  ],
+  "notwendig": [
+   3,
+   5,
+   40,
+   83,
+   125,
+   145
+  ],
+  "offen": [
+   7,
+   13,
+   20,
+   26,
+   27,
+   31,
+   42,
+   55,
+   74,
+   100,
+   105,
+   107,
+   111,
+   113,
+   116,
+   119,
+   133,
+   143,
+   148,
+   150,
+   154,
+   155
+  ],
+  "äquivalent": [
+   101,
+   132,
+   139,
+   144,
+   154
+  ]
+ },
+ "COLLATZ_RELATIVE_RUECKKEHRFEHLER_RUNDE_25.md": {},
+ "COLLATZ_RESTKLASSEN_RUNDE_19.md": {
+  "2N": [
+   3,
+   9,
+   55,
+   73
+  ],
+  "4N": [
+   7,
+   20,
+   30,
+   35,
+   43,
+   55,
+   57
+  ],
+  "Satz": [
+   3,
+   49
+  ],
+  "hinreichend": [
+   73
+  ],
+  "offen": [
+   73
+  ]
+ },
+ "COLLATZ_RHIN_AUDIT_RUNDE_21.md": {
+  "Hypothese": [
+   29,
+   37
+  ],
+  "Satz": [
+   29,
+   39
+  ],
+  "Theorem": [
+   33
+  ],
+  "hinreichend": [
+   15
+  ]
+ },
+ "COLLATZ_RUECKKEHRABWEICHUNG_RUNDE_19.md": {
+  "2N": [
+   34
+  ],
+  "4N": [
+   26,
+   28
+  ],
+  "Satz": [
+   45
+  ],
+  "notwendig": [
+   49
+  ],
+  "offen": [
+   3
+  ],
+  "äquivalent": [
+   55
+  ]
+ },
+ "COLLATZ_RUECKKEHRBARRIERE_RUNDE_23.md": {
+  "Satz": [
+   3
+  ],
+  "hinreichend": [
+   12
+  ],
+  "notwendig": [
+   14
+  ],
+  "offen": [
+   5,
+   25
+  ]
+ },
+ "COLLATZ_RUECKKEHRSTRUKTUR_RUNDE_21.md": {
+  "Induktion": [
+   38
+  ],
+  "Satz": [
+   44
+  ],
+  "hinreichend": [
+   38
+  ],
+  "offen": [
+   11,
+   44
+  ]
+ },
+ "COLLATZ_RUECKKEHR_2N_RUNDE_18.md": {
+  "2N": [
+   3,
+   9,
+   11,
+   13,
+   32,
+   33,
+   35,
+   39,
+   43
+  ],
+  "Dreierfreiheit": [
+   26,
+   71
+  ],
+  "Satz": [
+   71
+  ],
+  "Widerleg": [
+   78
+  ],
+  "notwendig": [
+   26,
+   60
+  ],
+  "offen": [
+   62,
+   73,
+   78
+  ],
+  "äquivalent": [
+   17
+  ]
+ },
+ "COLLATZ_RUECKWAERTSSTRUKTUR_RUNDE_22.md": {
+  "hinreichend": [
+   11,
+   17,
+   49
+  ],
+  "notwendig": [
+   11
+  ],
+  "äquivalent": [
+   5,
+   11
+  ]
+ },
+ "COLLATZ_RUNDE28_ABSCHLUSS.md": {
+  "ChatGPT": [
+   35
+  ],
+  "Lemma": [
+   17,
+   29
+  ],
+  "Satz": [
+   11,
+   17
+  ],
+  "Widerleg": [
+   27,
+   29
+  ],
+  "hinreichend": [
+   23
+  ],
+  "offen": [
+   3,
+   33
+  ]
+ },
+ "COLLATZ_RUNDE28_LEAN_PRUEFUNG.md": {
+  "Induktion": [
+   12,
+   15,
+   27
+  ],
+  "Lemma": [
+   12,
+   17,
+   19
+  ],
+  "Satz": [
+   14,
+   26
+  ],
+  "Theorem": [
+   5,
+   9
+  ]
+ },
+ "COLLATZ_RUNDE28_P1_BLOCKMUSTER.md": {
+  "Induktion": [
+   16
+  ],
+  "Satz": [
+   52
+  ],
+  "Widerleg": [
+   70,
+   72
+  ],
+  "offen": [
+   70
+  ]
+ },
+ "COLLATZ_RUNDE28_P2_E08.md": {
+  "2N": [
+   5,
+   14,
+   37
+  ],
+  "4N": [
+   41
+  ],
+  "Satz": [
+   5
+  ],
+  "notwendig": [
+   1
+  ],
+  "offen": [
+   49,
+   51
+  ]
+ },
+ "COLLATZ_RUNDE28_P3_TEILBARKEIT.md": {
+  "2N": [
+   41
+  ],
+  "notwendig": [
+   29
+  ],
+  "offen": [
+   43
+  ]
+ },
+ "COLLATZ_RUNDE28_P4_HOEHENVERTEILUNG.md": {
+  "4N": [
+   19
+  ],
+  "Satz": [
+   3
+  ],
+  "notwendig": [
+   47
+  ]
+ },
+ "COLLATZ_RUNDE28_RUECKKOPPLUNGEN.md": {
+  "Satz": [
+   12
+  ],
+  "Vermutung": [
+   3
+  ],
+  "notwendig": [
+   9
+  ]
+ },
+ "COLLATZ_RUNDE29_ABSCHLUSS.md": {
+  "ChatGPT": [
+   31
+  ],
+  "Satz": [
+   13
+  ],
+  "Widerleg": [
+   25
+  ],
+  "notwendig": [
+   15
+  ],
+  "offen": [
+   27,
+   29
+  ]
+ },
+ "COLLATZ_RUNDE29_LEAN_PRUEFUNG.md": {
+  "Satz": [
+   3,
+   7,
+   23
+  ],
+  "offen": [
+   13
+  ]
+ },
+ "COLLATZ_RUNDE29_P1_E08.md": {
+  "2N": [
+   9,
+   60,
+   62,
+   76
+  ],
+  "Satz": [
+   3
+  ]
+ },
+ "COLLATZ_RUNDE29_P2_HOEHEN.md": {
+  "2N": [
+   9,
+   15
+  ],
+  "4N": [
+   31,
+   33,
+   47
+  ]
+ },
+ "COLLATZ_RUNDE29_P3_BLOCKMUSTER.md": {
+  "Satz": [
+   15,
+   24
+  ],
+  "Widerleg": [
+   26
+  ],
+  "hinreichend": [
+   23,
+   24
+  ],
+  "notwendig": [
+   23,
+   24
+  ],
+  "offen": [
+   28
+  ]
+ },
+ "COLLATZ_RUNDE29_P4_TEILBARKEIT.md": {
+  "hinreichend": [
+   20
+  ],
+  "offen": [
+   24
+  ]
+ },
+ "COLLATZ_RUNDE29_RUECKKOPPLUNGEN.md": {
+  "Satz": [
+   8
+  ],
+  "Widerleg": [
+   8
+  ],
+  "offen": [
+   10
+  ]
+ },
+ "COLLATZ_RUNDE29_TREFFERZAHL.md": {
+  "2N": [
+   16,
+   19
+  ],
+  "4N": [
+   13
+  ],
+  "Satz": [
+   7
+  ]
+ },
+ "COLLATZ_RUNDE30_ABSCHLUSS.md": {
+  "ChatGPT": [
+   33
+  ],
+  "Gegenmodell": [
+   25
+  ],
+  "Satz": [
+   11,
+   13,
+   15
+  ],
+  "Widerleg": [
+   27
+  ],
+  "notwendig": [
+   9
+  ],
+  "offen": [
+   3,
+   21,
+   31
+  ]
+ },
+ "COLLATZ_RUNDE30_FAMILIE.md": {
+  "Induktion": [
+   45
+  ],
+  "Satz": [
+   31
+  ],
+  "hinreichend": [
+   31,
+   53
+  ],
+  "offen": [
+   21,
+   23,
+   33,
+   55
+  ]
+ },
+ "COLLATZ_RUNDE30_LEAN_PRUEFUNG.md": {
+  "2N": [
+   31
+  ],
+  "4N": [
+   30
+  ],
+  "Induktion": [
+   12,
+   25,
+   30
+  ],
+  "Theorem": [
+   3
+  ]
+ },
+ "COLLATZ_RUNDE30_P1_VERSCHIEBUNGSBAHNEN.md": {
+  "Lemma": [
+   21
+  ],
+  "Satz": [
+   40
+  ],
+  "hinreichend": [
+   36
+  ],
+  "notwendig": [
+   32
+  ],
+  "offen": [
+   68
+  ]
+ },
+ "COLLATZ_RUNDE30_P2_TREFFERPROFILE.md": {
+  "notwendig": [
+   13,
+   30
+  ]
+ },
+ "COLLATZ_RUNDE30_P3_LEAN_ABSCHLUSS.md": {
+  "2N": [
+   39,
+   45
+  ],
+  "4N": [
+   45
+  ],
+  "Satz": [
+   3,
+   15
+  ]
+ },
+ "COLLATZ_RUNDE30_P4_TEILBARKEIT.md": {
+  "Widerleg": [
+   30
+  ]
+ },
+ "COLLATZ_RUNDE30_P5_SCHNITTGRAPH.md": {
+  "hinreichend": [
+   3
+  ],
+  "notwendig": [
+   3
+  ],
+  "offen": [
+   20
+  ]
+ },
+ "COLLATZ_RUNDE30_RUECKKOPPLUNGEN.md": {
+  "Hypothese": [
+   11
+  ],
+  "Satz": [
+   9
+  ],
+  "Widerleg": [
+   5
+  ]
+ },
+ "COLLATZ_RUNDE31_ABSCHLUSS.md": {
+  "2N": [
+   13
+  ],
+  "ChatGPT": [
+   16
+  ],
+  "Lemma": [
+   9,
+   10
+  ],
+  "Menicanin": [
+   3
+  ],
+  "offen": [
+   5
+  ]
+ },
+ "COLLATZ_RUNDE31_LEAN_PRUEFUNG.md": {
+  "Hypothese": [
+   8
+  ],
+  "Lemma": [
+   16
+  ],
+  "Satz": [
+   13,
+   16
+  ],
+  "Theorem": [
+   3
+  ],
+  "notwendig": [
+   13
+  ]
+ },
+ "COLLATZ_RUNDE31_P1_POTENTIALE.md": {
+  "Lemma": [
+   1
+  ],
+  "Widerleg": [
+   21
+  ],
+  "äquivalent": [
+   17
+  ]
+ },
+ "COLLATZ_RUNDE31_P2_EXTERNE_METHODEN.md": {
+  "Lemma": [
+   1,
+   30
+  ]
+ },
+ "COLLATZ_RUNDE31_P3_GANZZAHLIGE_MATRIX.md": {
+  "Dreierfreiheit": [
+   21
+  ],
+  "Widerleg": [
+   21
+  ],
+  "notwendig": [
+   11
+  ],
+  "offen": [
+   27
+  ],
+  "äquivalent": [
+   15,
+   27
+  ]
+ },
+ "COLLATZ_RUNDE31_P4_100_PROZENT.md": {
+  "2N": [
+   21
+  ],
+  "4N": [
+   14,
+   21
+  ],
+  "Induktion": [
+   6
+  ],
+  "Satz": [
+   6,
+   10,
+   23
+  ],
+  "notwendig": [
+   12,
+   14
+  ]
+ },
+ "COLLATZ_RUNDE31_P5_FAMILIEN.md": {
+  "2N": [
+   40
+  ],
+  "Lemma": [
+   6
+  ],
+  "hinreichend": [
+   52
+  ],
+  "offen": [
+   32,
+   52
+  ]
+ },
+ "COLLATZ_RUNDE31_P6_EXTERNE_ERWEITERUNGEN.md": {
+  "2N": [
+   21
+  ],
+  "4N": [
+   21
+  ],
+  "Satz": [
+   9,
+   21
+  ],
+  "Widerleg": [
+   21
+  ],
+  "offen": [
+   9,
+   23
+  ]
+ },
+ "COLLATZ_RUNDE31_RUECKKOPPLUNGEN.md": {
+  "2N": [
+   13
+  ],
+  "Satz": [
+   10
+  ],
+  "äquivalent": [
+   9
+  ]
+ },
+ "COLLATZ_RUNDE32_ABHAENGIGKEITSGRAPH.md": {
+  "Hypothese": [
+   3
+  ],
+  "offen": [
+   3,
+   36
+  ]
+ },
+ "COLLATZ_RUNDE32_ABSCHLUSS.md": {
+  "Asymmetrie": [
+   1,
+   14
+  ],
+  "ChatGPT": [
+   23
+  ],
+  "Gegenmodell": [
+   17
+  ],
+  "Lemma": [
+   23
+  ],
+  "Menicanin": [
+   3
+  ],
+  "Staubkorn": [
+   14
+  ],
+  "Theorem": [
+   23
+  ],
+  "Widerleg": [
+   5
+  ],
+  "offen": [
+   5,
+   18,
+   25
+  ]
+ },
+ "COLLATZ_RUNDE32_FEHLENDES_LEMMA.md": {
+  "Hypothese": [
+   13
+  ],
+  "Lemma": [
+   1,
+   3,
+   9
+  ],
+  "Satz": [
+   13
+  ],
+  "Widerleg": [
+   3
+  ],
+  "hinreichend": [
+   5,
+   9,
+   17
+  ],
+  "notwendig": [
+   7,
+   13
+  ],
+  "offen": [
+   3,
+   17,
+   19
+  ]
+ },
+ "COLLATZ_RUNDE32_LEAN_PRUEFUNG.md": {
+  "Hypothese": [
+   28,
+   30
+  ],
+  "Satz": [
+   5,
+   18,
+   25,
+   30
+  ],
+  "Theorem": [
+   5,
+   30
+  ],
+  "notwendig": [
+   19
+  ],
+  "offen": [
+   5
+  ],
+  "äquivalent": [
+   23
+  ]
+ },
+ "COLLATZ_RUNDE32_P10_FALSIFIKATION.md": {
+  "2N": [
+   37
+  ],
+  "4N": [
+   7,
+   27,
+   37
+  ],
+  "Hypothese": [
+   39
+  ],
+  "Widerleg": [
+   1,
+   39
+  ]
+ },
+ "COLLATZ_RUNDE32_P11_GESAMTAUDIT.md": {
+  "Gegenmodell": [
+   34,
+   51
+  ],
+  "Hypothese": [
+   34
+  ],
+  "Lemma": [
+   34
+  ],
+  "Satz": [
+   38,
+   50
+  ],
+  "Theorem": [
+   17,
+   22,
+   42
+  ],
+  "Widerleg": [
+   28,
+   34
+  ],
+  "notwendig": [
+   26,
+   28
+  ],
+  "offen": [
+   28,
+   34,
+   51
+  ]
+ },
+ "COLLATZ_RUNDE32_P1_TEILBARKEIT.md": {
+  "2N": [
+   14
+  ],
+  "Asymmetrie": [
+   11,
+   12
+  ],
+  "ChatGPT": [
+   7
+  ],
+  "Widerleg": [
+   3,
+   29
+  ],
+  "offen": [
+   3
+  ]
+ },
+ "COLLATZ_RUNDE32_P2_PRIMFAKTOREN.md": {
+  "Satz": [
+   5,
+   23
+  ],
+  "Widerleg": [
+   25
+  ]
+ },
+ "COLLATZ_RUNDE32_P3_MULTIPLIKATIVE_STRUKTUR.md": {
+  "Satz": [
+   19
+  ],
+  "Widerleg": [
+   11
+  ],
+  "offen": [
+   11,
+   19
+  ]
+ },
+ "COLLATZ_RUNDE32_P4_STAUBKORN_ASYMMETRIE.md": {
+  "Asymmetrie": [
+   1
+  ],
+  "Induktion": [
+   5
+  ],
+  "Staubkorn": [
+   28
+  ],
+  "Widerleg": [
+   12
+  ],
+  "offen": [
+   28
+  ],
+  "äquivalent": [
+   20
+  ]
+ },
+ "COLLATZ_RUNDE32_P5_NENNERVERHALTEN.md": {
+  "äquivalent": [
+   5
+  ]
+ },
+ "COLLATZ_RUNDE32_P6_ERSTWIEDERHERSTELLUNG.md": {
+  "2N": [
+   17,
+   18,
+   19
+  ],
+  "4N": [
+   18,
+   29
+  ],
+  "Dreierfreiheit": [
+   27
+  ],
+  "Satz": [
+   20,
+   25
+  ],
+  "offen": [
+   20
+  ]
+ },
+ "COLLATZ_RUNDE32_P7_SKALIERUNG_Q.md": {
+  "Gegenmodell": [
+   23
+  ],
+  "Satz": [
+   3,
+   7,
+   9,
+   13,
+   17
+  ],
+  "Widerleg": [
+   23
+  ],
+  "äquivalent": [
+   9
+  ]
+ },
+ "COLLATZ_RUNDE32_P8_MATRIXVERKETTUNG.md": {
+  "Hypothese": [
+   61
+  ],
+  "Induktion": [
+   80
+  ],
+  "Lemma": [
+   16,
+   22
+  ],
+  "Satz": [
+   51
+  ],
+  "hinreichend": [
+   22,
+   59
+  ],
+  "notwendig": [
+   32,
+   74,
+   92
+  ],
+  "offen": [
+   49,
+   51,
+   76,
+   80,
+   82,
+   92
+  ]
+ },
+ "COLLATZ_RUNDE32_P9_EXTERNE_LEAN_ANALYSE.md": {
+  "2N": [
+   17
+  ],
+  "4N": [
+   17
+  ],
+  "Gegenmodell": [
+   27
+  ],
+  "Satz": [
+   31,
+   33,
+   41
+  ],
+  "Widerleg": [
+   11
+  ],
+  "offen": [
+   35,
+   39
+  ]
+ },
+ "COLLATZ_RUNDE32_RUECKKOPPLUNGEN.md": {
+  "Satz": [
+   11
+  ],
+  "Widerleg": [
+   5,
+   8,
+   16
+  ],
+  "notwendig": [
+   20
+  ]
+ },
+ "COLLATZ_RUNDE33_ABHAENGIGKEITSGRAPH.md": {
+  "Satz": [
+   33
+  ]
+ },
+ "COLLATZ_RUNDE33_ABSCHLUSS.md": {
+  "ChatGPT": [
+   32
+  ],
+  "Lemma": [
+   32
+  ],
+  "Theorem": [
+   34
+  ],
+  "offen": [
+   3,
+   21
+  ]
+ },
+ "COLLATZ_RUNDE33_AFFINE_BLOCKMETHODEN.md": {
+  "Induktion": [
+   3
+  ],
+  "äquivalent": [
+   7
+  ]
+ },
+ "COLLATZ_RUNDE33_BEDINGUNGSKATALOG.md": {
+  "Hypothese": [
+   14
+  ],
+  "Satz": [
+   13,
+   22,
+   24,
+   26,
+   30
+  ],
+  "Theorem": [
+   32
+  ],
+  "Widerleg": [
+   14
+  ],
+  "notwendig": [
+   12
+  ],
+  "offen": [
+   14,
+   26
+  ],
+  "äquivalent": [
+   14
+  ]
+ },
+ "COLLATZ_RUNDE33_FEHLENDES_LEMMA.md": {
+  "Hypothese": [
+   13
+  ],
+  "Lemma": [
+   1
+  ],
+  "Satz": [
+   5,
+   13,
+   17,
+   23
+  ],
+  "Widerleg": [
+   5
+  ],
+  "hinreichend": [
+   3,
+   23
+  ],
+  "notwendig": [
+   13
+  ],
+  "offen": [
+   3,
+   23
+  ]
+ },
+ "COLLATZ_RUNDE33_K1_FEHLERPROJEKTION.md": {
+  "Satz": [
+   6
+  ],
+  "Widerleg": [
+   16
+  ]
+ },
+ "COLLATZ_RUNDE33_K2_INNERE_SCHNITTE.md": {
+  "hinreichend": [
+   11
+  ],
+  "notwendig": [
+   19
+  ]
+ },
+ "COLLATZ_RUNDE33_K3_GITTERMATRIX.md": {
+  "notwendig": [
+   3
+  ]
+ },
+ "COLLATZ_RUNDE33_K4_BLOCKFAMILIE.md": {
+  "4N": [
+   5,
+   16,
+   33
+  ],
+  "Induktion": [
+   9
+  ],
+  "Satz": [
+   15,
+   33
+  ],
+  "hinreichend": [
+   17
+  ],
+  "notwendig": [
+   29
+  ],
+  "offen": [
+   5
+  ]
+ },
+ "COLLATZ_RUNDE33_LEAN_PRUEFUNG.md": {
+  "Hypothese": [
+   11
+  ],
+  "Induktion": [
+   16
+  ],
+  "Satz": [
+   14,
+   18,
+   19,
+   24
+  ],
+  "Theorem": [
+   24,
+   26
+  ]
+ },
+ "COLLATZ_RUNDE33_PAPER_STATUS.md": {
+  "Satz": [
+   14,
+   17,
+   21
+  ],
+  "Vermutung": [
+   3
+  ],
+  "notwendig": [
+   19
+  ],
+  "äquivalent": [
+   12
+  ]
+ },
+ "COLLATZ_RUNDE33_PLUS_EINS_GITTER.md": {
+  "notwendig": [
+   14,
+   35
+  ]
+ },
+ "COLLATZ_RUNDE33_RUECKKOPPLUNGEN.md": {
+  "Satz": [
+   7
+  ]
+ },
+ "COLLATZ_RUNDE33_STRATEGIEVORSCHLAG.md": {
+  "4N": [
+   90
+  ],
+  "ChatGPT": [
+   3
+  ],
+  "Hypothese": [
+   19
+  ],
+  "Lemma": [
+   19,
+   50,
+   56
+  ],
+  "Menicanin": [
+   3
+  ],
+  "Satz": [
+   5,
+   19,
+   25,
+   90,
+   98,
+   112,
+   125
+  ],
+  "hinreichend": [
+   90
+  ],
+  "notwendig": [
+   19,
+   62
+  ],
+  "offen": [
+   23,
+   70,
+   80
+  ]
+ },
+ "COLLATZ_RUNDE33_SYNERGIEN.md": {
+  "Satz": [
+   33
+  ],
+  "notwendig": [
+   19
+  ]
+ },
+ "COLLATZ_RUNDE33_UEBERDECKUNG.md": {
+  "Induktion": [
+   9,
+   31
+  ],
+  "Satz": [
+   21
+  ],
+  "notwendig": [
+   17
+  ],
+  "offen": [
+   46
+  ]
+ },
+ "COLLATZ_RUNDE33_VERGLEICHSMODELLE.md": {
+  "Satz": [
+   8,
+   19,
+   37
+  ],
+  "offen": [
+   32
+  ]
+ },
+ "COLLATZ_RUNDE34_100_PROZENT.md": {},
+ "COLLATZ_RUNDE34_ABSCHLUSS.md": {
+  "ChatGPT": [
+   21
+  ],
+  "Lemma": [
+   21
+  ]
+ },
+ "COLLATZ_RUNDE34_AUSWEICHBEDINGUNGEN.md": {
+  "Satz": [
+   26
+  ],
+  "notwendig": [
+   3
+  ],
+  "offen": [
+   24
+  ]
+ },
+ "COLLATZ_RUNDE34_BEDINGUNGSKATALOG.md": {
+  "Satz": [
+   18
+  ],
+  "Theorem": [
+   16
+  ],
+  "Widerleg": [
+   11,
+   14
+  ],
+  "notwendig": [
+   7
+  ],
+  "offen": [
+   11,
+   14
+  ]
+ },
+ "COLLATZ_RUNDE34_DISKRETE_TRENNUNG.md": {
+  "Widerleg": [
+   3
+  ],
+  "notwendig": [
+   1
+  ]
+ },
+ "COLLATZ_RUNDE34_FEHLENDES_LEMMA.md": {
+  "Lemma": [
+   1
+  ],
+  "Satz": [
+   7
+  ],
+  "offen": [
+   3
+  ]
+ },
+ "COLLATZ_RUNDE34_GEWICHTETE_POSITIVITAET.md": {
+  "Satz": [
+   15
+  ],
+  "äquivalent": [
+   3
+  ]
+ },
+ "COLLATZ_RUNDE34_L1_DIFFERENZGRENZEN.md": {},
+ "COLLATZ_RUNDE34_L2_MINIMALWEGE.md": {
+  "Satz": [
+   5,
+   18
+  ],
+  "äquivalent": [
+   5
+  ]
+ },
+ "COLLATZ_RUNDE34_L3_GITTERWEITEN.md": {
+  "Satz": [
+   5
+  ],
+  "notwendig": [
+   3
+  ],
+  "offen": [
+   11
+  ]
+ },
+ "COLLATZ_RUNDE34_L4_VORZEICHENTRENNUNG.md": {
+  "Satz": [
+   3
+  ]
+ },
+ "COLLATZ_RUNDE34_L5_TRANSFER.md": {
+  "Dreierfreiheit": [
+   22
+  ],
+  "Satz": [
+   3
+  ],
+  "hinreichend": [
+   36
+  ]
+ },
+ "COLLATZ_RUNDE34_LEAN_PRUEFUNG.md": {
+  "Theorem": [
+   15
+  ],
+  "offen": [
+   15
+  ]
+ },
+ "COLLATZ_RUNDE34_PAPER_STATUS.md": {},
+ "COLLATZ_RUNDE34_RUECKKOPPLUNGEN.md": {
+  "Gegenmodell": [
+   5
+  ],
+  "Widerleg": [
+   5
+  ]
+ },
+ "COLLATZ_RUNDE34_SYNERGIEN.md": {},
+ "COLLATZ_RUNDE34_VERGLEICHSGRUNDLAGE.md": {
+  "100 Prozent": [
+   10
+  ],
+  "Satz": [
+   6,
+   7,
+   10
+  ]
+ },
+ "COLLATZ_RUNDE35_ABSCHLUSS.md": {
+  "ChatGPT": [
+   30
+  ],
+  "Lemma": [
+   30
+  ],
+  "Satz": [
+   3
+  ],
+  "Staubkorn": [
+   7
+  ],
+  "hinreichend": [
+   5
+  ],
+  "offen": [
+   3,
+   7
+  ]
+ },
+ "COLLATZ_RUNDE35_AUDIT.md": {
+  "ChatGPT": [
+   3
+  ],
+  "Satz": [
+   13
+  ],
+  "Theorem": [
+   3,
+   7
+  ],
+  "Widerleg": [
+   3
+  ],
+  "notwendig": [
+   15
+  ],
+  "offen": [
+   23
+  ]
+ },
+ "COLLATZ_RUNDE35_AUSWEICHBEDINGUNGEN.md": {
+  "Satz": [
+   32
+  ],
+  "Vermutung": [
+   28
+  ],
+  "Widerleg": [
+   7,
+   28
+  ],
+  "hinreichend": [
+   7,
+   28
+  ],
+  "notwendig": [
+   34
+  ],
+  "offen": [
+   30
+  ]
+ },
+ "COLLATZ_RUNDE35_FEHLENDES_LEMMA.md": {
+  "Lemma": [
+   1,
+   13
+  ],
+  "Satz": [
+   13
+  ],
+  "hinreichend": [
+   3
+  ],
+  "offen": [
+   13
+  ]
+ },
+ "COLLATZ_RUNDE35_LEAN_PRUEFUNG.md": {
+  "Theorem": [
+   16
+  ]
+ },
+ "COLLATZ_RUNDE35_PROTOKOLL.md": {
+  "Satz": [
+   21,
+   24,
+   25,
+   26
+  ],
+  "Theorem": [
+   3
+  ],
+  "offen": [
+   11,
+   19
+  ]
+ },
+ "COLLATZ_RUNDE35_RUECKKOPPLUNGEN.md": {
+  "Lemma": [
+   8
+  ]
+ },
+ "COLLATZ_RUNDE35_STAUBKORN.md": {
+  "Widerleg": [
+   22
+  ]
+ },
+ "COLLATZ_RUNDE35_STRATEGIEVORSCHLAG.md": {
+  "Gegenmodell": [
+   71
+  ],
+  "Lemma": [
+   29
+  ],
+  "Satz": [
+   29,
+   100,
+   114,
+   118
+  ],
+  "hinreichend": [
+   27,
+   55,
+   108
+  ],
+  "notwendig": [
+   75,
+   108
+  ],
+  "offen": [
+   3,
+   29,
+   31,
+   59,
+   114
+  ]
+ },
+ "COLLATZ_RUNDE35_STREIFENTRANSFER.md": {
+  "Satz": [
+   3,
+   68
+  ],
+  "hinreichend": [
+   3,
+   48,
+   52
+  ],
+  "offen": [
+   46
+  ]
+ },
+ "COLLATZ_RUNDE35_UEBERDECKUNG.md": {
+  "Satz": [
+   5,
+   21
+  ],
+  "hinreichend": [
+   27,
+   33,
+   51
+  ],
+  "offen": [
+   51
+  ]
+ },
+ "COLLATZ_RUNDE35_V1_GRENZEN.md": {
+  "notwendig": [
+   27
+  ],
+  "offen": [
+   25
+  ]
+ },
+ "COLLATZ_RUNDE35_V2_VERANKERUNG.md": {
+  "Dreierfreiheit": [
+   11
+  ],
+  "Satz": [
+   5
+  ]
+ },
+ "COLLATZ_RUNDE35_V3_MINDESTMASSEN.md": {
+  "Dreierfreiheit": [
+   5
+  ]
+ },
+ "COLLATZ_RUNDE35_V4_KOMPENSATION.md": {
+  "Satz": [
+   9
+  ]
+ },
+ "COLLATZ_RUNDE35_V5_TEILBILANZEN.md": {
+  "Satz": [
+   29
+  ],
+  "notwendig": [
+   31
+  ]
+ },
+ "COLLATZ_RUNDE35_V6_OPERATOR.md": {
+  "Dreierfreiheit": [
+   18
+  ],
+  "notwendig": [
+   12
+  ]
+ },
+ "COLLATZ_RUNDE35_V7_FENSTER.md": {
+  "Satz": [
+   20
+  ]
+ },
+ "COLLATZ_RUNDE36_ABSCHLUSS.md": {
+  "Asymmetrie": [
+   8
+  ],
+  "ChatGPT": [
+   10
+  ],
+  "Gegenmodell": [
+   10
+  ],
+  "Hypothese": [
+   8
+  ],
+  "Lemma": [
+   10
+  ],
+  "Satz": [
+   8,
+   25
+  ],
+  "offen": [
+   3
+  ]
+ },
+ "COLLATZ_RUNDE36_ASYMMETRIE.md": {
+  "2N": [
+   11
+  ],
+  "Dreierfreiheit": [
+   9
+  ]
+ },
+ "COLLATZ_RUNDE36_FEHLENDES_LEMMA.md": {
+  "Hypothese": [
+   7
+  ],
+  "Widerleg": [
+   13,
+   15,
+   16
+  ],
+  "hinreichend": [
+   11
+  ],
+  "offen": [
+   3
+  ]
+ },
+ "COLLATZ_RUNDE36_GEGENMODELLE.md": {
+  "Gegenmodell": [
+   1,
+   15
+  ],
+  "Hypothese": [
+   15
+  ],
+  "Widerleg": [
+   13
+  ]
+ },
+ "COLLATZ_RUNDE36_HYPOTHESE_H.md": {
+  "Dreierfreiheit": [
+   9,
+   33
+  ],
+  "Gegenmodell": [
+   3,
+   52
+  ],
+  "Hypothese": [
+   1
+  ],
+  "Lemma": [
+   21
+  ],
+  "Satz": [
+   19,
+   25
+  ],
+  "Widerleg": [
+   27
+  ],
+  "hinreichend": [
+   3
+  ],
+  "notwendig": [
+   27,
+   29,
+   50
+  ],
+  "offen": [
+   3,
+   36,
+   46
+  ]
+ },
+ "COLLATZ_RUNDE36_K1_PHASE.md": {
+  "Satz": [
+   50
+  ]
+ },
+ "COLLATZ_RUNDE36_K2_ELIMINATION.md": {
+  "hinreichend": [
+   9
+  ],
+  "notwendig": [
+   7
+  ],
+  "offen": [
+   9
+  ]
+ },
+ "COLLATZ_RUNDE36_K3_ABBRUCHKRITERIUM.md": {},
+ "COLLATZ_RUNDE36_K4_RANDKONFLIKTE.md": {
+  "Widerleg": [
+   7
+  ]
+ },
+ "COLLATZ_RUNDE36_K5_VERKETTUNG.md": {
+  "Gegenmodell": [
+   15
+  ],
+  "Hypothese": [
+   17
+  ],
+  "Induktion": [
+   15
+  ],
+  "Satz": [
+   17
+  ],
+  "offen": [
+   7,
+   13,
+   15
+  ]
+ },
+ "COLLATZ_RUNDE36_K6_GLOBALE_KAPAZITAET.md": {
+  "Satz": [
+   11,
+   23
+  ],
+  "notwendig": [
+   3
+  ]
+ },
+ "COLLATZ_RUNDE36_K7_TRANSFER.md": {
+  "Gegenmodell": [
+   3
+  ],
+  "Satz": [
+   3,
+   39
+  ],
+  "hinreichend": [
+   3,
+   39,
+   45,
+   49
+  ],
+  "notwendig": [
+   17,
+   45
+  ],
+  "offen": [
+   27
+  ]
+ },
+ "COLLATZ_RUNDE36_LEAN_PRUEFUNG.md": {
+  "Hypothese": [
+   24
+  ],
+  "Satz": [
+   22
+  ],
+  "Theorem": [
+   7,
+   28,
+   38
+  ],
+  "hinreichend": [
+   24
+  ]
+ },
+ "COLLATZ_RUNDE36_PROTOKOLL.md": {
+  "Satz": [
+   31
+  ],
+  "notwendig": [
+   15
+  ],
+  "offen": [
+   5,
+   15,
+   25
+  ]
+ },
+ "COLLATZ_RUNDE36_RUECKKOPPLUNGEN.md": {
+  "Lemma": [
+   13
+  ]
+ },
+ "COLLATZ_RUNDE36_STRATEGIEVORSCHLAG.md": {
+  "Asymmetrie": [
+   16
+  ],
+  "ChatGPT": [
+   134
+  ],
+  "Dreierfreiheit": [
+   93
+  ],
+  "Gegenmodell": [
+   68,
+   103,
+   125,
+   140
+  ],
+  "Hypothese": [
+   89,
+   110
+  ],
+  "Induktion": [
+   68
+  ],
+  "Lemma": [
+   51,
+   112
+  ],
+  "Satz": [
+   39,
+   62,
+   101,
+   105,
+   110,
+   113,
+   117,
+   141,
+   142
+  ],
+  "Theorem": [
+   7,
+   113
+  ],
+  "Widerleg": [
+   149
+  ],
+  "notwendig": [
+   39,
+   72,
+   79,
+   105
+  ],
+  "offen": [
+   55,
+   62,
+   66,
+   89,
+   105,
+   139,
+   150
+  ]
+ },
+ "COLLATZ_RUNDE37_ABSCHLUSS.md": {
+  "ChatGPT": [
+   13
+  ],
+  "Gegenmodell": [
+   10
+  ],
+  "Hypothese": [
+   12
+  ],
+  "Lemma": [
+   13
+  ],
+  "Theorem": [
+   12
+  ],
+  "Widerleg": [
+   3
+  ],
+  "offen": [
+   3
+  ]
+ },
+ "COLLATZ_RUNDE37_FEHLENDES_LEMMA.md": {
+  "Hypothese": [
+   3
+  ],
+  "hinreichend": [
+   11
+  ],
+  "offen": [
+   9
+  ]
+ },
+ "COLLATZ_RUNDE37_GEGENBELEG_M.md": {
+  "Hypothese": [
+   3
+  ],
+  "Lemma": [
+   3
+  ],
+  "Widerleg": [
+   22
+  ]
+ },
+ "COLLATZ_RUNDE37_GEGENMODELLE.md": {
+  "Gegenmodell": [
+   1
+  ],
+  "Widerleg": [
+   34
+  ]
+ },
+ "COLLATZ_RUNDE37_GITTERWEITEN.md": {
+  "Satz": [
+   5
+  ],
+  "Widerleg": [
+   23
+  ],
+  "hinreichend": [
+   7
+  ],
+  "notwendig": [
+   7
+  ]
+ },
+ "COLLATZ_RUNDE37_HYPOTHESE_H.md": {
+  "Dreierfreiheit": [
+   3
+  ],
+  "Hypothese": [
+   3
+  ],
+  "offen": [
+   17,
+   35
+  ]
+ },
+ "COLLATZ_RUNDE37_LEAN_PRUEFUNG.md": {
+  "Hypothese": [
+   15
+  ],
+  "Satz": [
+   15
+  ],
+  "Theorem": [
+   15,
+   21
+  ]
+ },
+ "COLLATZ_RUNDE37_M1_GEDAECHTNIS.md": {
+  "Satz": [
+   15
+  ],
+  "notwendig": [
+   5,
+   9
+  ],
+  "offen": [
+   11
+  ]
+ },
+ "COLLATZ_RUNDE37_M2_PRODUKTSCHNITT.md": {},
+ "COLLATZ_RUNDE37_M3_TIEFENBINDUNG.md": {
+  "notwendig": [
+   7
+  ],
+  "offen": [
+   13
+  ]
+ },
+ "COLLATZ_RUNDE37_M4_HEBUNG.md": {
+  "Induktion": [
+   3
+  ]
+ },
+ "COLLATZ_RUNDE37_M5_SPRUNGZERTIFIKAT.md": {
+  "Hypothese": [
+   19
+  ],
+  "Satz": [
+   19,
+   21
+  ],
+  "hinreichend": [
+   9
+  ]
+ },
+ "COLLATZ_RUNDE37_MUSTERUEBERDECKUNG.md": {
+  "Satz": [
+   17
+  ],
+  "Widerleg": [
+   25
+  ],
+  "notwendig": [
+   8
+  ],
+  "offen": [
+   25
+  ]
+ },
+ "COLLATZ_RUNDE37_RUECKKOPPLUNGEN.md": {
+  "Gegenmodell": [
+   5
+  ]
+ },
+ "COLLATZ_RUNDE37_STRATEGIEVORSCHLAG.md": {
+  "Gegenmodell": [
+   83
+  ],
+  "Hypothese": [
+   7,
+   99
+  ],
+  "Lemma": [
+   7,
+   85
+  ],
+  "Satz": [
+   111,
+   117,
+   138,
+   140
+  ],
+  "notwendig": [
+   91,
+   103
+  ],
+  "offen": [
+   15,
+   91,
+   97,
+   99,
+   111,
+   127,
+   137,
+   149
+  ]
+ },
+ "COLLATZ_RUNDE38_STRATEGIEVORSCHLAG.md": {
+  "ChatGPT": [
+   115
+  ],
+  "Gegenmodell": [
+   36,
+   133
+  ],
+  "Hypothese": [
+   7
+  ],
+  "Induktion": [
+   92
+  ],
+  "Lemma": [
+   7,
+   39,
+   126
+  ],
+  "Satz": [
+   37,
+   49,
+   57,
+   63,
+   86,
+   99,
+   101,
+   119
+  ],
+  "Theorem": [
+   90
+  ],
+  "Widerleg": [
+   36,
+   77,
+   133
+  ],
+  "hinreichend": [
+   34
+  ],
+  "notwendig": [
+   61,
+   71,
+   73,
+   85,
+   86,
+   93,
+   121
+  ],
+  "offen": [
+   79,
+   83,
+   86,
+   104,
+   107,
+   109,
+   133
+  ]
+ },
+ "COLLATZ_RUNDE39_ABHAENGIGKEITSGRAPH.md": {
+  "Satz": [
+   3
+  ],
+  "hinreichend": [
+   24
+  ],
+  "notwendig": [
+   29
+  ],
+  "offen": [
+   19
+  ],
+  "äquivalent": [
+   29
+  ]
+ },
+ "COLLATZ_RUNDE39_ABSCHLUSS.md": {
+  "2N": [
+   4
+  ],
+  "ChatGPT": [
+   18
+  ],
+  "Gegenmodell": [
+   15
+  ],
+  "Lemma": [
+   14
+  ],
+  "Satz": [
+   11
+  ],
+  "hinreichend": [
+   14
+  ],
+  "offen": [
+   3,
+   13
+  ],
+  "äquivalent": [
+   16
+  ]
+ },
+ "COLLATZ_RUNDE39_EIGENE_ANSATZE.md": {
+  "Dreierfreiheit": [
+   31
+  ],
+  "Satz": [
+   3
+  ]
+ },
+ "COLLATZ_RUNDE39_EXTERNER_ABGLEICH.md": {
+  "4N": [
+   7
+  ],
+  "Lemma": [
+   9
+  ],
+  "Satz": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "Theorem": [
+   8
+  ],
+  "Vermutung": [
+   3
+  ]
+ },
+ "COLLATZ_RUNDE39_FEHLENDES_LEMMA.md": {
+  "Lemma": [
+   1
+  ],
+  "Satz": [
+   15,
+   19
+  ],
+  "hinreichend": [
+   11
+  ],
+  "notwendig": [
+   15
+  ],
+  "offen": [
+   5
+  ],
+  "äquivalent": [
+   9
+  ]
+ },
+ "COLLATZ_RUNDE39_GEGENMODELLE.md": {
+  "Gegenmodell": [
+   1,
+   17
+  ],
+  "Satz": [
+   14
+  ],
+  "Widerleg": [
+   13,
+   14,
+   15
+  ],
+  "hinreichend": [
+   11
+  ],
+  "offen": [
+   15
+  ]
+ },
+ "COLLATZ_RUNDE39_GESAMTAUDIT.md": {
+  "Hypothese": [
+   26
+  ],
+  "Lemma": [
+   9
+  ],
+  "Satz": [
+   19,
+   31
+  ],
+  "Theorem": [
+   9,
+   10,
+   14
+  ],
+  "Widerleg": [
+   17,
+   31
+  ],
+  "notwendig": [
+   17
+  ],
+  "offen": [
+   17,
+   23,
+   31
+  ],
+  "äquivalent": [
+   31
+  ]
+ },
+ "COLLATZ_RUNDE39_KOMPENSATION.md": {
+  "Asymmetrie": [
+   1
+  ],
+  "Satz": [
+   11,
+   23
+  ],
+  "notwendig": [
+   23
+  ],
+  "offen": [
+   5
+  ]
+ },
+ "COLLATZ_RUNDE39_LEAN_PRUEFUNG.md": {
+  "Induktion": [
+   6
+  ],
+  "Satz": [
+   20
+  ],
+  "offen": [
+   20
+  ],
+  "äquivalent": [
+   24
+  ]
+ },
+ "COLLATZ_RUNDE39_NUMERISCHE_PRUEFUNG.md": {
+  "Hypothese": [
+   36
+  ],
+  "Induktion": [
+   36
+  ],
+  "Satz": [
+   20,
+   36
+  ],
+  "notwendig": [
+   28,
+   34
+  ],
+  "offen": [
+   1,
+   5
+  ]
+ },
+ "COLLATZ_RUNDE39_PRIMFAKTORBILANZEN.md": {
+  "Dreierfreiheit": [
+   13
+  ],
+  "Satz": [
+   37
+  ],
+  "Widerleg": [
+   29
+  ],
+  "äquivalent": [
+   5
+  ]
+ },
+ "COLLATZ_RUNDE39_REPRODUKTION.md": {
+  "offen": [
+   34
+  ]
+ },
+ "COLLATZ_RUNDE39_RUECKKOPPLUNGEN.md": {
+  "offen": [
+   25
+  ]
+ },
+ "COLLATZ_RUNDE39_SYNERGIEN.md": {
+  "2N": [
+   21
+  ],
+  "Gegenmodell": [
+   25
+  ]
+ },
+ "COLLATZ_RUNDE39_UEBERDECKUNG.md": {
+  "2N": [
+   9
+  ],
+  "Hypothese": [
+   3
+  ],
+  "hinreichend": [
+   1,
+   13
+  ],
+  "notwendig": [
+   3,
+   19
+  ],
+  "offen": [
+   17
+  ]
+ },
+ "COLLATZ_RUNDE40_25_PROZENT.md": {
+  "4N": [
+   7,
+   9
+  ],
+  "Asymmetrie": [
+   9
+  ]
+ },
+ "COLLATZ_RUNDE40_ABHAENGIGKEITSGRAPH.md": {
+  "Satz": [
+   22
+  ],
+  "Widerleg": [
+   15
+  ]
+ },
+ "COLLATZ_RUNDE40_ABSCHLUSS.md": {
+  "Asymmetrie": [
+   15
+  ],
+  "ChatGPT": [
+   19
+  ],
+  "Gegenmodell": [
+   14
+  ],
+  "Lemma": [
+   13
+  ],
+  "Menicanin": [
+   3
+  ],
+  "Satz": [
+   10
+  ],
+  "Widerleg": [
+   14
+  ],
+  "offen": [
+   5,
+   13
+  ],
+  "äquivalent": [
+   10
+  ]
+ },
+ "COLLATZ_RUNDE40_AUFENTHALTSDAUER.md": {
+  "2N": [
+   21
+  ],
+  "Dreierfreiheit": [
+   15
+  ],
+  "Induktion": [
+   17
+  ],
+  "Vermutung": [
+   17
+  ],
+  "Widerleg": [
+   15
+  ],
+  "notwendig": [
+   23
+  ],
+  "offen": [
+   17
+  ]
+ },
+ "COLLATZ_RUNDE40_DRITTEL_AKKUMULATION.md": {
+  "Satz": [
+   7
+  ]
+ },
+ "COLLATZ_RUNDE40_EIGENE_ANSATZE.md": {
+  "Induktion": [
+   10
+  ],
+  "Satz": [
+   12
+  ],
+  "Widerleg": [
+   12
+  ],
+  "hinreichend": [
+   5
+  ]
+ },
+ "COLLATZ_RUNDE40_FEHLENDES_DRITTEL.md": {
+  "Satz": [
+   9
+  ]
+ },
+ "COLLATZ_RUNDE40_FEHLENDES_LEMMA.md": {
+  "Lemma": [
+   1,
+   10
+  ],
+  "Satz": [
+   10,
+   16
+  ],
+  "offen": [
+   12,
+   16
+  ],
+  "äquivalent": [
+   10
+  ]
+ },
+ "COLLATZ_RUNDE40_FEHLERFORTPFLANZUNG.md": {},
+ "COLLATZ_RUNDE40_GEGENMODELLE.md": {
+  "Asymmetrie": [
+   5
+  ],
+  "Gegenmodell": [
+   3
+  ],
+  "Satz": [
+   7
+  ],
+  "Widerleg": [
+   7
+  ],
+  "äquivalent": [
+   3
+  ]
+ },
+ "COLLATZ_RUNDE40_GRENZWERTE.md": {
+  "2N": [
+   3
+  ],
+  "äquivalent": [
+   11
+  ]
+ },
+ "COLLATZ_RUNDE40_LEAN_PRUEFUNG.md": {
+  "Lemma": [
+   16
+  ],
+  "Satz": [
+   18
+  ],
+  "Theorem": [
+   16
+  ],
+  "offen": [
+   5
+  ],
+  "äquivalent": [
+   16
+  ]
+ },
+ "COLLATZ_RUNDE40_LOGARITHMISCHE_SPIRALE.md": {
+  "Asymmetrie": [
+   7
+  ]
+ },
+ "COLLATZ_RUNDE40_MULTIPLIKATIVE_ASYMMETRIE.md": {
+  "offen": [
+   7
+  ]
+ },
+ "COLLATZ_RUNDE40_PRIMFAKTORPHASEN.md": {
+  "Hypothese": [
+   15
+  ],
+  "Induktion": [
+   23
+  ],
+  "Satz": [
+   27
+  ],
+  "hinreichend": [
+   27
+  ],
+  "äquivalent": [
+   3,
+   7
+  ]
+ },
+ "COLLATZ_RUNDE40_REZIPROKE_DYNAMIK.md": {
+  "Dreierfreiheit": [
+   9
+  ]
+ },
+ "COLLATZ_RUNDE40_RUECKKOPPLUNGEN.md": {
+  "offen": [
+   6
+  ]
+ },
+ "COLLATZ_RUNDE40_SYNERGIEN.md": {
+  "Satz": [
+   17
+  ],
+  "Widerleg": [
+   17
+  ],
+  "offen": [
+   3,
+   15
+  ]
+ },
+ "COLLATZ_RUNDE40_VERTRETERWECHSEL.md": {},
+ "COLLATZ_RUNDE40_WIDERSPRUCHSMATRIX.md": {
+  "Gegenmodell": [
+   20
+  ],
+  "notwendig": [
+   20
+  ]
+ },
+ "COLLATZ_RUNDE40_WINKELABSTAND.md": {
+  "2N": [
+   11
+  ],
+  "Lemma": [
+   3
+  ],
+  "Satz": [
+   17
+  ],
+  "offen": [
+   13,
+   17
+  ]
+ },
+ "COLLATZ_RUNDE41_ABHAENGIGKEITSGRAPH.md": {
+  "Satz": [
+   3,
+   18
+  ]
+ },
+ "COLLATZ_RUNDE41_ABSCHLUSS.md": {
+  "ChatGPT": [
+   16
+  ],
+  "Gegenmodell": [
+   13
+  ],
+  "Lemma": [
+   14
+  ],
+  "Satz": [
+   3
+  ],
+  "Staubkorn": [
+   12
+  ],
+  "Widerleg": [
+   16
+  ],
+  "offen": [
+   3,
+   14,
+   16
+  ],
+  "äquivalent": [
+   7,
+   16
+  ]
+ },
+ "COLLATZ_RUNDE41_BILDPAARE.md": {
+  "Satz": [
+   15
+  ],
+  "hinreichend": [
+   15
+  ],
+  "offen": [
+   13,
+   15
+  ],
+  "äquivalent": [
+   3,
+   9
+  ]
+ },
+ "COLLATZ_RUNDE41_BLOCKMOMENTE.md": {
+  "Satz": [
+   29
+  ]
+ },
+ "COLLATZ_RUNDE41_BLOCKSCHRANKEN.md": {},
+ "COLLATZ_RUNDE41_DOKUMENTATION.zip": {
+  "COLLATZ_BEDINGUNGSKATALOG.md": "other",
+  "COLLATZ_RUNDE28_P3_TEILBARKEIT.md": "other",
+  "COLLATZ_RUNDE29_ABSCHLUSS.md": "other",
+  "COLLATZ_RUNDE38_STRATEGIEVORSCHLAG.md": "other",
+  "COLLATZ_RUNDE39_EIGENE_ANSATZE.md": "other",
+  "COLLATZ_RUNDE39_PRIMFAKTORBILANZEN.md": "other",
+  "COLLATZ_RUNDE40_ABHAENGIGKEITSGRAPH.md": "other",
+  "COLLATZ_RUNDE40_EIGENE_ANSATZE.md": "other",
+  "COLLATZ_RUNDE40_FEHLERFORTPFLANZUNG.md": "other",
+  "COLLATZ_RUNDE40_PRIMFAKTORPHASEN.md": "other",
+  "COLLATZ_RUNDE40_WIDERSPRUCHSMATRIX.md": "other",
+  "COLLATZ_RUNDE41_ABHAENGIGKEITSGRAPH.md": "other",
+  "COLLATZ_RUNDE41_ABSCHLUSS.md": "other",
+  "COLLATZ_RUNDE41_BILDPAARE.md": "other",
+  "COLLATZ_RUNDE41_BLOCKMOMENTE.md": "other",
+  "COLLATZ_RUNDE41_BLOCKSCHRANKEN.md": "other",
+  "COLLATZ_RUNDE41_DRITTELBILANZ.md": "other",
+  "COLLATZ_RUNDE41_FEHLENDES_LEMMA.md": "other",
+  "COLLATZ_RUNDE41_GANZZAHLIGKEIT.md": "other",
+  "COLLATZ_RUNDE41_GEGENMODELLE.md": "other",
+  "COLLATZ_RUNDE41_GESAMTSTRUKTUR.md": "other",
+  "COLLATZ_RUNDE41_GLEICHHEITSFALL.md": "other",
+  "COLLATZ_RUNDE41_KOEFFIZIENTENSCHNITT.md": "other",
+  "COLLATZ_RUNDE41_KOMPENSATION.md": "other",
+  "COLLATZ_RUNDE41_LEAN_PRUEFUNG.md": "other",
+  "COLLATZ_RUNDE41_POTENTIALE.md": "other",
+  "COLLATZ_RUNDE41_RUECKKOPPLUNGEN.md": "other",
+  "COLLATZ_RUNDE41_STAUBKORN.md": "other",
+  "COLLATZ_RUNDE41_STRATEGIEVORSCHLAG.md": "other",
+  "FORSCHUNGSBERATUNG_RUNDE_41.md": "other",
+  "FORSCHUNGSSTATUS.md": "other",
+  "README.md": "other",
+  "SHA256SUMS": "other",
+  "UEBERGABE_AN_CHATGPT_RUNDE_41.md": "other",
+  "audit39.py": "other",
+  "audit41.py": "other",
+  "bundle41.py": "other",
+  "controls41.py": "other",
+  "formal/lean/AXIOMS41.txt": "other",
+  "formal/lean/Audit41.lean": "other",
+  "formal/lean/CollatzFormal.lean": "other",
+  "formal/lean/CollatzFormal/BalanceTest.lean": "other",
+  "formal/lean/CollatzFormal/Balances.lean": "other",
+  "formal/lean/CollatzFormal/Blocks.lean": "other",
+  "formal/lean/CollatzFormal/Bridge39.lean": "other",
+  "formal/lean/CollatzFormal/Budget.lean": "other",
+  "formal/lean/CollatzFormal/Capacity.lean": "other",
+  "formal/lean/CollatzFormal/Conflict39.lean": "other",
+  "formal/lean/CollatzFormal/Counting.lean": "other",
+  "formal/lean/CollatzFormal/Cover36.lean": "other",
+  "formal/lean/CollatzFormal/Cut41.lean": "other",
+  "formal/lean/CollatzFormal/Definitions.lean": "other",
+  "formal/lean/CollatzFormal/Deviation.lean": "other",
+  "formal/lean/CollatzFormal/Distribution.lean": "other",
+  "formal/lean/CollatzFormal/Drop40.lean": "other",
+  "formal/lean/CollatzFormal/Entropy.lean": "other",
+  "formal/lean/CollatzFormal/EscapeTest.lean": "other",
+  "formal/lean/CollatzFormal/Extremes.lean": "other",
+  "formal/lean/CollatzFormal/Families.lean": "other",
+  "formal/lean/CollatzFormal/Flow39.lean": "other",
+  "formal/lean/CollatzFormal/FourMark.lean": "other",
+  "formal/lean/CollatzFormal/Grid.lean": "other",
+  "formal/lean/CollatzFormal/Groups.lean": "other",
+  "formal/lean/CollatzFormal/GrowthMasks.lean": "other",
+  "formal/lean/CollatzFormal/HTable37.lean": "other",
+  "formal/lean/CollatzFormal/Hit.lean": "other",
+  "formal/lean/CollatzFormal/Inner.lean": "other",
+  "formal/lean/CollatzFormal/InnerMask.lean": "other",
+  "formal/lean/CollatzFormal/IntegerClosure.lean": "other",
+  "formal/lean/CollatzFormal/Length39.lean": "other",
+  "formal/lean/CollatzFormal/LengthTest.lean": "other",
+  "formal/lean/CollatzFormal/Lifts.lean": "other",
+  "formal/lean/CollatzFormal/LocalJump.lean": "other",
+  "formal/lean/CollatzFormal/Locations.lean": "other",
+  "formal/lean/CollatzFormal/Logarithms.lean": "other",
+  "formal/lean/CollatzFormal/Longer.lean": "other",
+  "formal/lean/CollatzFormal/Mask.lean": "other",
+  "formal/lean/CollatzFormal/Memory37.lean": "other",
+  "formal/lean/CollatzFormal/MinimumBudget.lean": "other",
+  "formal/lean/CollatzFormal/ModelCheck.lean": "other",
+  "formal/lean/CollatzFormal/Near.lean": "other",
+  "formal/lean/CollatzFormal/Neutral.lean": "other",
+  "formal/lean/CollatzFormal/OffsetMass.lean": "other",
+  "formal/lean/CollatzFormal/OrbitDrift.lean": "other",
+  "formal/lean/CollatzFormal/Pair38.lean": "other",
+  "formal/lean/CollatzFormal/PairBound.lean": "other",
+  "formal/lean/CollatzFormal/PeriodicLift.lean": "other",
+  "formal/lean/CollatzFormal/Phase.lean": "other",
+  "formal/lean/CollatzFormal/Phase40.lean": "other",
+  "formal/lean/CollatzFormal/PhaseBound.lean": "other",
+  "formal/lean/CollatzFormal/Potential41.lean": "other",
+  "formal/lean/CollatzFormal/Potentials.lean": "other",
+  "formal/lean/CollatzFormal/Rational.lean": "other",
+  "formal/lean/CollatzFormal/Recovery.lean": "other",
+  "formal/lean/CollatzFormal/Relative.lean": "other",
+  "formal/lean/CollatzFormal/RelativeGap.lean": "other",
+  "formal/lean/CollatzFormal/Reserve38.lean": "other",
+  "formal/lean/CollatzFormal/Return.lean": "other",
+  "formal/lean/CollatzFormal/Semantic38.lean": "other",
+  "formal/lean/CollatzFormal/ShiftRuns.lean": "other",
+  "formal/lean/CollatzFormal/Signs.lean": "other",
+  "formal/lean/CollatzFormal/Square39.lean": "other",
+  "formal/lean/CollatzFormal/Stronger.lean": "other",
+  "formal/lean/CollatzFormal/Support41.lean": "other",
+  "formal/lean/CollatzFormal/Table37.lean": "other",
+  "formal/lean/CollatzFormal/Tables39.lean": "other",
+  "formal/lean/CollatzFormal/Three.lean": "other",
+  "formal/lean/CollatzFormal/Threshold.lean": "other",
+  "formal/lean/CollatzFormal/VisitCover.lean": "other",
+  "formal/lean/CollatzFormal/Wide37.lean": "other",
+  "formal/lean/CollatzFormal/Width.lean": "other",
+  "formal/lean/CollatzFormal/Windows.lean": "other",
+  "formal/lean/CollatzFormal/Words.lean": "other",
+  "formal/lean/INVENTORY41.tsv": "other",
+  "formal/lean/Inventory35.lean": "other",
+  "formal/lean/lake-manifest.json": "other",
+  "formal/lean/lakefile.toml": "other",
+  "formal/lean/lean-toolchain": "other",
+  "research/round33/core.json": "other",
+  "research/round33/legacy.json": "other",
+  "research/round33/survey.json": "other",
+  "research/round34/catalog.json": "other",
+  "research/round35/catalog.json": "other",
+  "research/round36/catalog.json": "other",
+  "research/round37/catalog.json": "other",
+  "research/round37/pilot.json": "other",
+  "research/round39/catalog.json": "other",
+  "research/round39/collision.json": "other",
+  "research/round39/cores.json": "other",
+  "research/round39/history.json": "other",
+  "research/round39/local38.txt": "other",
+  "research/round40/catalog.json": "other",
+  "research/round41/catalog.json": "other",
+  "research/round41/dependencies.json": "other",
+  "research/round41/replay.json": "other",
+  "research/round41/results.json": "other",
+  "research41.py": "other",
+  "verify41.py": "other"
+ },
+ "COLLATZ_RUNDE41_DRITTELBILANZ.md": {},
+ "COLLATZ_RUNDE41_FEHLENDES_LEMMA.md": {
+  "Lemma": [
+   16
+  ],
+  "Satz": [
+   12,
+   16
+  ],
+  "hinreichend": [
+   3,
+   12
+  ],
+  "notwendig": [
+   10,
+   16
+  ],
+  "offen": [
+   3
+  ]
+ },
+ "COLLATZ_RUNDE41_GANZZAHLIGKEIT.md": {},
+ "COLLATZ_RUNDE41_GEGENMODELLE.md": {
+  "Satz": [
+   15
+  ],
+  "Widerleg": [
+   18
+  ]
+ },
+ "COLLATZ_RUNDE41_GESAMTSTRUKTUR.md": {},
+ "COLLATZ_RUNDE41_GLEICHHEITSFALL.md": {
+  "Dreierfreiheit": [
+   7
+  ],
+  "Satz": [
+   17
+  ],
+  "notwendig": [
+   7
+  ],
+  "offen": [
+   15,
+   21,
+   23
+  ]
+ },
+ "COLLATZ_RUNDE41_KOEFFIZIENTENSCHNITT.md": {
+  "2N": [
+   20
+  ],
+  "Induktion": [
+   3
+  ],
+  "notwendig": [
+   14
+  ]
+ },
+ "COLLATZ_RUNDE41_KOMPENSATION.md": {
+  "2N": [
+   18
+  ],
+  "Satz": [
+   35
+  ],
+  "offen": [
+   19,
+   37
+  ]
+ },
+ "COLLATZ_RUNDE41_LEAN_PRUEFUNG.md": {
+  "Satz": [
+   39
+  ],
+  "offen": [
+   39
+  ]
+ },
+ "COLLATZ_RUNDE41_POTENTIALE.md": {},
+ "COLLATZ_RUNDE41_RUECKKOPPLUNGEN.md": {
+  "Dreierfreiheit": [
+   8
+  ],
+  "Gegenmodell": [
+   23
+  ],
+  "Induktion": [
+   21
+  ],
+  "offen": [
+   13,
+   20
+  ]
+ },
+ "COLLATZ_RUNDE41_STAUBKORN.md": {
+  "Asymmetrie": [
+   1
+  ],
+  "äquivalent": [
+   8
+  ]
+ },
+ "COLLATZ_RUNDE41_STRATEGIEVORSCHLAG.md": {
+  "Dreierfreiheit": [
+   150
+  ],
+  "Gegenmodell": [
+   118,
+   165
+  ],
+  "Hypothese": [
+   55,
+   157
+  ],
+  "Induktion": [
+   128
+  ],
+  "Lemma": [
+   47
+  ],
+  "Satz": [
+   23,
+   59,
+   127,
+   138,
+   157,
+   159,
+   163
+  ],
+  "Widerleg": [
+   59,
+   81,
+   126,
+   150
+  ],
+  "hinreichend": [
+   65,
+   132,
+   138,
+   144
+  ],
+  "notwendig": [
+   59
+  ],
+  "offen": [
+   47,
+   55,
+   95,
+   118,
+   126,
+   128,
+   144
+  ]
+ },
+ "COLLATZ_RUNDE42_ABHAENGIGKEITSGRAPH.md": {
+  "Satz": [
+   3
+  ]
+ },
+ "COLLATZ_RUNDE42_ABSCHLUSS.md": {
+  "Asymmetrie": [
+   15
+  ],
+  "ChatGPT": [
+   19
+  ],
+  "Gegenmodell": [
+   19
+  ],
+  "Lemma": [
+   7,
+   15
+  ],
+  "Vermutung": [
+   3,
+   7
+  ],
+  "Widerleg": [
+   7
+  ],
+  "offen": [
+   3,
+   9,
+   15
+  ],
+  "äquivalent": [
+   7
+  ]
+ },
+ "COLLATZ_RUNDE42_ASYMMETRIE.md": {
+  "Gegenmodell": [
+   11
+  ],
+  "Staubkorn": [
+   5
+  ],
+  "offen": [
+   7
+  ]
+ },
+ "COLLATZ_RUNDE42_AUSNAHMEMENGE.md": {
+  "Satz": [
+   3
+  ],
+  "hinreichend": [
+   15
+  ],
+  "äquivalent": [
+   3
+  ]
+ },
+ "COLLATZ_RUNDE42_BIDIREKTIONAL.md": {
+  "Lemma": [
+   42
+  ],
+  "offen": [
+   23,
+   42
+  ]
+ },
+ "COLLATZ_RUNDE42_DOKUMENTATION.zip": {
+  "COLLATZ_AUSNAHMEMENGE_BESUCHSDICHTE_RUNDE_23.md": "other",
+  "COLLATZ_BEDINGUNGSKATALOG.md": "other",
+  "COLLATZ_PRAEFIXSCHWELLEN_RUNDE_22.md": "other",
+  "COLLATZ_RUNDE39_EIGENE_ANSATZE.md": "other",
+  "COLLATZ_RUNDE40_FEHLERFORTPFLANZUNG.md": "other",
+  "COLLATZ_RUNDE41_ABHAENGIGKEITSGRAPH.md": "other",
+  "COLLATZ_RUNDE41_ABSCHLUSS.md": "other",
+  "COLLATZ_RUNDE41_FEHLENDES_LEMMA.md": "other",
+  "COLLATZ_RUNDE41_KOMPENSATION.md": "other",
+  "COLLATZ_RUNDE41_STAUBKORN.md": "other",
+  "COLLATZ_RUNDE42_ABHAENGIGKEITSGRAPH.md": "other",
+  "COLLATZ_RUNDE42_ABSCHLUSS.md": "other",
+  "COLLATZ_RUNDE42_ASYMMETRIE.md": "other",
+  "COLLATZ_RUNDE42_AUSNAHMEMENGE.md": "other",
+  "COLLATZ_RUNDE42_BIDIREKTIONAL.md": "other",
+  "COLLATZ_RUNDE42_EINMUENDUNGSLEMMA.md": "other",
+  "COLLATZ_RUNDE42_EXPONENTENDEFEKTE.md": "other",
+  "COLLATZ_RUNDE42_FEHLENDES_LEMMA.md": "other",
+  "COLLATZ_RUNDE42_FENSTERZAEHLUNG.md": "other",
+  "COLLATZ_RUNDE42_GEGENMODELLE.md": "other",
+  "COLLATZ_RUNDE42_GLEICHHEITSFALL.md": "other",
+  "COLLATZ_RUNDE42_INVERSE_UEBERDECKUNG.md": "other",
+  "COLLATZ_RUNDE42_KOMPENSATION.md": "other",
+  "COLLATZ_RUNDE42_LEAN_PRUEFUNG.md": "other",
+  "COLLATZ_RUNDE42_LITERATURVERGLEICH.md": "other",
+  "COLLATZ_RUNDE42_RUECKKOPPLUNGEN.md": "other",
+  "COLLATZ_RUNDE42_RUECKWAERTSFAMILIEN.md": "other",
+  "COLLATZ_RUNDE42_SCHALENABSCHAETZUNG.md": "other",
+  "COLLATZ_RUNDE42_STRATEGIEVORSCHLAG.md": "other",
+  "COLLATZ_WACHSTUMSHOEHE_RUNDE_23.md": "other",
+  "COLLATZ_ZWEIADISCHE_REALISIERBARKEIT_RUNDE_23.md": "other",
+  "FORSCHUNGSBERATUNG_RUNDE_42.md": "other",
+  "FORSCHUNGSSTATUS.md": "other",
+  "README.md": "other",
+  "SHA256SUMS": "other",
+  "UEBERGABE_AN_CHATGPT_RUNDE_42.md": "other",
+  "audit39.py": "other",
+  "audit42.py": "other",
+  "bounds42.py": "other",
+  "bundle42.py": "other",
+  "controls41.py": "other",
+  "dual42.py": "other",
+  "formal/lean/AXIOMS42.txt": "other",
+  "formal/lean/Audit42.lean": "other",
+  "formal/lean/CollatzFormal.lean": "other",
+  "formal/lean/CollatzFormal/BalanceTest.lean": "other",
+  "formal/lean/CollatzFormal/Balances.lean": "other",
+  "formal/lean/CollatzFormal/Barrier42.lean": "other",
+  "formal/lean/CollatzFormal/Blocks.lean": "other",
+  "formal/lean/CollatzFormal/Bridge39.lean": "other",
+  "formal/lean/CollatzFormal/Budget.lean": "other",
+  "formal/lean/CollatzFormal/Capacity.lean": "other",
+  "formal/lean/CollatzFormal/Conflict39.lean": "other",
+  "formal/lean/CollatzFormal/Counting.lean": "other",
+  "formal/lean/CollatzFormal/Cover36.lean": "other",
+  "formal/lean/CollatzFormal/Cut41.lean": "other",
+  "formal/lean/CollatzFormal/Definitions.lean": "other",
+  "formal/lean/CollatzFormal/Deviation.lean": "other",
+  "formal/lean/CollatzFormal/Distribution.lean": "other",
+  "formal/lean/CollatzFormal/Drop40.lean": "other",
+  "formal/lean/CollatzFormal/Entropy.lean": "other",
+  "formal/lean/CollatzFormal/EscapeTest.lean": "other",
+  "formal/lean/CollatzFormal/Extremes.lean": "other",
+  "formal/lean/CollatzFormal/Families.lean": "other",
+  "formal/lean/CollatzFormal/Flow39.lean": "other",
+  "formal/lean/CollatzFormal/FourMark.lean": "other",
+  "formal/lean/CollatzFormal/Grid.lean": "other",
+  "formal/lean/CollatzFormal/Groups.lean": "other",
+  "formal/lean/CollatzFormal/GrowthMasks.lean": "other",
+  "formal/lean/CollatzFormal/HTable37.lean": "other",
+  "formal/lean/CollatzFormal/Hit.lean": "other",
+  "formal/lean/CollatzFormal/Inner.lean": "other",
+  "formal/lean/CollatzFormal/InnerMask.lean": "other",
+  "formal/lean/CollatzFormal/IntegerClosure.lean": "other",
+  "formal/lean/CollatzFormal/Inverse42.lean": "other",
+  "formal/lean/CollatzFormal/Length39.lean": "other",
+  "formal/lean/CollatzFormal/LengthTest.lean": "other",
+  "formal/lean/CollatzFormal/Lifts.lean": "other",
+  "formal/lean/CollatzFormal/LocalJump.lean": "other",
+  "formal/lean/CollatzFormal/Locations.lean": "other",
+  "formal/lean/CollatzFormal/Logarithms.lean": "other",
+  "formal/lean/CollatzFormal/Longer.lean": "other",
+  "formal/lean/CollatzFormal/Mask.lean": "other",
+  "formal/lean/CollatzFormal/Memory37.lean": "other",
+  "formal/lean/CollatzFormal/MinimumBudget.lean": "other",
+  "formal/lean/CollatzFormal/ModelCheck.lean": "other",
+  "formal/lean/CollatzFormal/Near.lean": "other",
+  "formal/lean/CollatzFormal/Neutral.lean": "other",
+  "formal/lean/CollatzFormal/OffsetMass.lean": "other",
+  "formal/lean/CollatzFormal/OrbitDrift.lean": "other",
+  "formal/lean/CollatzFormal/Pair38.lean": "other",
+  "formal/lean/CollatzFormal/PairBound.lean": "other",
+  "formal/lean/CollatzFormal/PeriodicLift.lean": "other",
+  "formal/lean/CollatzFormal/Phase.lean": "other",
+  "formal/lean/CollatzFormal/Phase40.lean": "other",
+  "formal/lean/CollatzFormal/PhaseBound.lean": "other",
+  "formal/lean/CollatzFormal/Potential41.lean": "other",
+  "formal/lean/CollatzFormal/Potentials.lean": "other",
+  "formal/lean/CollatzFormal/Rational.lean": "other",
+  "formal/lean/CollatzFormal/Recovery.lean": "other",
+  "formal/lean/CollatzFormal/Relative.lean": "other",
+  "formal/lean/CollatzFormal/RelativeGap.lean": "other",
+  "formal/lean/CollatzFormal/Reserve38.lean": "other",
+  "formal/lean/CollatzFormal/Return.lean": "other",
+  "formal/lean/CollatzFormal/Semantic38.lean": "other",
+  "formal/lean/CollatzFormal/Shell42.lean": "other",
+  "formal/lean/CollatzFormal/ShiftRuns.lean": "other",
+  "formal/lean/CollatzFormal/Signs.lean": "other",
+  "formal/lean/CollatzFormal/Square39.lean": "other",
+  "formal/lean/CollatzFormal/Stronger.lean": "other",
+  "formal/lean/CollatzFormal/Support41.lean": "other",
+  "formal/lean/CollatzFormal/Synthesis42.lean": "other",
+  "formal/lean/CollatzFormal/Table37.lean": "other",
+  "formal/lean/CollatzFormal/Tables39.lean": "other",
+  "formal/lean/CollatzFormal/Three.lean": "other",
+  "formal/lean/CollatzFormal/Threshold.lean": "other",
+  "formal/lean/CollatzFormal/VisitCover.lean": "other",
+  "formal/lean/CollatzFormal/Wide37.lean": "other",
+  "formal/lean/CollatzFormal/Width.lean": "other",
+  "formal/lean/CollatzFormal/Window42.lean": "other",
+  "formal/lean/CollatzFormal/Windows.lean": "other",
+  "formal/lean/CollatzFormal/Words.lean": "other",
+  "formal/lean/INVENTORY42.tsv": "other",
+  "formal/lean/Inventory35.lean": "other",
+  "formal/lean/lake-manifest.json": "other",
+  "formal/lean/lakefile.toml": "other",
+  "formal/lean/lean-toolchain": "other",
+  "research/round33/core.json": "other",
+  "research/round33/legacy.json": "other",
+  "research/round33/survey.json": "other",
+  "research/round34/catalog.json": "other",
+  "research/round35/catalog.json": "other",
+  "research/round36/catalog.json": "other",
+  "research/round37/catalog.json": "other",
+  "research/round37/pilot.json": "other",
+  "research/round39/catalog.json": "other",
+  "research/round39/collision.json": "other",
+  "research/round39/cores.json": "other",
+  "research/round39/history.json": "other",
+  "research/round39/local38.txt": "other",
+  "research/round40/catalog.json": "other",
+  "research/round41/catalog.json": "other",
+  "research/round42/bounds.json": "other",
+  "research/round42/catalog.json": "other",
+  "research/round42/dependencies.json": "other",
+  "research/round42/families.json": "other",
+  "research41.py": "other",
+  "research42.py": "other",
+  "verify42.py": "other"
+ },
+ "COLLATZ_RUNDE42_EINMUENDUNGSLEMMA.md": {
+  "Hypothese": [
+   5
+  ],
+  "Induktion": [
+   5,
+   37
+  ],
+  "Satz": [
+   7,
+   11,
+   15,
+   25,
+   31,
+   37
+  ],
+  "Widerleg": [
+   21
+  ],
+  "hinreichend": [
+   19
+  ],
+  "äquivalent": [
+   5
+  ]
+ },
+ "COLLATZ_RUNDE42_EXPONENTENDEFEKTE.md": {},
+ "COLLATZ_RUNDE42_FEHLENDES_LEMMA.md": {
+  "Hypothese": [
+   17
+  ],
+  "Induktion": [
+   15
+  ],
+  "Satz": [
+   3,
+   5
+  ],
+  "Widerleg": [
+   17
+  ],
+  "offen": [
+   1,
+   5,
+   17
+  ]
+ },
+ "COLLATZ_RUNDE42_FENSTERZAEHLUNG.md": {
+  "Lemma": [
+   26
+  ],
+  "offen": [
+   3
+  ]
+ },
+ "COLLATZ_RUNDE42_GEGENMODELLE.md": {
+  "Satz": [
+   17
+  ]
+ },
+ "COLLATZ_RUNDE42_GLEICHHEITSFALL.md": {
+  "Satz": [
+   3,
+   12,
+   14
+  ],
+  "Theorem": [
+   14
+  ],
+  "notwendig": [
+   6
+  ],
+  "offen": [
+   1
+  ]
+ },
+ "COLLATZ_RUNDE42_INVERSE_UEBERDECKUNG.md": {
+  "Induktion": [
+   9
+  ],
+  "Lemma": [
+   21
+  ],
+  "Satz": [
+   13,
+   19
+  ],
+  "Vermutung": [
+   1
+  ],
+  "offen": [
+   21
+  ],
+  "äquivalent": [
+   21
+  ]
+ },
+ "COLLATZ_RUNDE42_KOMPENSATION.md": {
+  "4N": [
+   16
+  ],
+  "Satz": [
+   3
+  ]
+ },
+ "COLLATZ_RUNDE42_LEAN_PRUEFUNG.md": {
+  "Hypothese": [
+   3
+  ],
+  "Lemma": [
+   3
+  ]
+ },
+ "COLLATZ_RUNDE42_LITERATURVERGLEICH.md": {
+  "Hypothese": [
+   19
+  ],
+  "Induktion": [
+   9,
+   24
+  ],
+  "Lemma": [
+   9
+  ],
+  "Satz": [
+   7,
+   9,
+   15,
+   19,
+   22
+  ],
+  "Vermutung": [
+   7
+  ],
+  "hinreichend": [
+   13
+  ]
+ },
+ "COLLATZ_RUNDE42_RUECKKOPPLUNGEN.md": {
+  "offen": [
+   5
+  ]
+ },
+ "COLLATZ_RUNDE42_RUECKWAERTSFAMILIEN.md": {
+  "2N": [
+   19
+  ],
+  "Induktion": [
+   19
+  ],
+  "offen": [
+   13
+  ]
+ },
+ "COLLATZ_RUNDE42_SCHALENABSCHAETZUNG.md": {
+  "Induktion": [
+   7,
+   28
+  ]
+ },
+ "COLLATZ_RUNDE42_STRATEGIEVORSCHLAG.md": {
+  "4N": [
+   29
+  ],
+  "Dreierfreiheit": [
+   74
+  ],
+  "Gegenmodell": [
+   152
+  ],
+  "Hypothese": [
+   145,
+   153
+  ],
+  "Induktion": [
+   110,
+   121,
+   123
+  ],
+  "Lemma": [
+   33,
+   47,
+   98,
+   110,
+   116,
+   157
+  ],
+  "Satz": [
+   15,
+   80,
+   89,
+   136,
+   142,
+   150
+  ],
+  "Vermutung": [
+   15,
+   157
+  ],
+  "Widerleg": [
+   135,
+   157
+  ],
+  "hinreichend": [
+   123
+  ],
+  "notwendig": [
+   76
+  ],
+  "offen": [
+   91,
+   149,
+   150,
+   153
+  ]
+ },
+ "COLLATZ_RUNDE43_ABHAENGIGKEITSGRAPH.md": {
+  "Satz": [
+   3,
+   14
+  ],
+  "offen": [
+   12
+  ]
+ },
+ "COLLATZ_RUNDE43_ABSCHLUSS.md": {
+  "ChatGPT": [
+   15
+  ],
+  "Dreierfreiheit": [
+   9
+  ],
+  "Gegenmodell": [
+   15
+  ],
+  "Induktion": [
+   1,
+   10
+  ],
+  "Lemma": [
+   15
+  ],
+  "Vermutung": [
+   10,
+   17
+  ],
+  "Widerleg": [
+   3,
+   17
+  ],
+  "notwendig": [
+   11
+  ],
+  "offen": [
+   3,
+   8
+  ],
+  "äquivalent": [
+   10
+  ]
+ },
+ "COLLATZ_RUNDE43_ADAPTIVE_LAENGEN.md": {
+  "Satz": [
+   3,
+   15,
+   68
+  ],
+  "Widerleg": [
+   7
+  ],
+  "hinreichend": [
+   66
+  ],
+  "notwendig": [
+   66
+  ]
+ },
+ "COLLATZ_RUNDE43_AUSSCHLUSSREGELN.md": {
+  "2N": [
+   5
+  ],
+  "4N": [
+   6
+  ],
+  "Induktion": [
+   13,
+   15
+  ]
+ },
+ "COLLATZ_RUNDE43_DOKUMENTATION.zip": {
+  "COLLATZ_BEDINGUNGSKATALOG.md": "other",
+  "COLLATZ_RUNDE41_ABSCHLUSS.md": "other",
+  "COLLATZ_RUNDE42_ABHAENGIGKEITSGRAPH.md": "other",
+  "COLLATZ_RUNDE42_ABSCHLUSS.md": "other",
+  "COLLATZ_RUNDE42_ASYMMETRIE.md": "other",
+  "COLLATZ_RUNDE42_AUSNAHMEMENGE.md": "other",
+  "COLLATZ_RUNDE42_BIDIREKTIONAL.md": "other",
+  "COLLATZ_RUNDE42_EINMUENDUNGSLEMMA.md": "other",
+  "COLLATZ_RUNDE42_EXPONENTENDEFEKTE.md": "other",
+  "COLLATZ_RUNDE42_FEHLENDES_LEMMA.md": "other",
+  "COLLATZ_RUNDE42_FENSTERZAEHLUNG.md": "other",
+  "COLLATZ_RUNDE42_GEGENMODELLE.md": "other",
+  "COLLATZ_RUNDE42_GLEICHHEITSFALL.md": "other",
+  "COLLATZ_RUNDE42_INVERSE_UEBERDECKUNG.md": "other",
+  "COLLATZ_RUNDE42_KOMPENSATION.md": "other",
+  "COLLATZ_RUNDE42_LEAN_PRUEFUNG.md": "other",
+  "COLLATZ_RUNDE42_LITERATURVERGLEICH.md": "other",
+  "COLLATZ_RUNDE42_RUECKKOPPLUNGEN.md": "other",
+  "COLLATZ_RUNDE42_RUECKWAERTSFAMILIEN.md": "other",
+  "COLLATZ_RUNDE42_SCHALENABSCHAETZUNG.md": "other",
+  "COLLATZ_RUNDE42_STRATEGIEVORSCHLAG.md": "other",
+  "COLLATZ_RUNDE43_ABHAENGIGKEITSGRAPH.md": "other",
+  "COLLATZ_RUNDE43_ABSCHLUSS.md": "other",
+  "COLLATZ_RUNDE43_ADAPTIVE_LAENGEN.md": "other",
+  "COLLATZ_RUNDE43_AUSSCHLUSSREGELN.md": "other",
+  "COLLATZ_RUNDE43_DREIERFREIHEIT.md": "other",
+  "COLLATZ_RUNDE43_EINMUENDUNG.md": "other",
+  "COLLATZ_RUNDE43_FEHLENDES_LEMMA.md": "other",
+  "COLLATZ_RUNDE43_GEGENMODELLE.md": "other",
+  "COLLATZ_RUNDE43_INDUKTION.md": "other",
+  "COLLATZ_RUNDE43_KANDIDATENMENGEN.md": "other",
+  "COLLATZ_RUNDE43_LEAN_PRUEFUNG.md": "other",
+  "COLLATZ_RUNDE43_RESTKLASSEN.md": "other",
+  "COLLATZ_RUNDE43_SYNERGIEN.md": "other",
+  "FORSCHUNGSSTATUS.md": "other",
+  "README.md": "other",
+  "SHA256SUMS": "other",
+  "UEBERGABE_AN_CHATGPT_RUNDE_43.md": "other",
+  "audit39.py": "other",
+  "audit42.py": "other",
+  "audit43.py": "other",
+  "bounds42.py": "other",
+  "bundle43.py": "other",
+  "controls41.py": "other",
+  "dual42.py": "other",
+  "formal/lean/AXIOMS43.txt": "other",
+  "formal/lean/Audit43.lean": "other",
+  "formal/lean/CollatzFormal.lean": "other",
+  "formal/lean/CollatzFormal/BalanceTest.lean": "other",
+  "formal/lean/CollatzFormal/Balances.lean": "other",
+  "formal/lean/CollatzFormal/Barrier42.lean": "other",
+  "formal/lean/CollatzFormal/Blocks.lean": "other",
+  "formal/lean/CollatzFormal/Bridge39.lean": "other",
+  "formal/lean/CollatzFormal/Budget.lean": "other",
+  "formal/lean/CollatzFormal/Capacity.lean": "other",
+  "formal/lean/CollatzFormal/Conflict39.lean": "other",
+  "formal/lean/CollatzFormal/Counting.lean": "other",
+  "formal/lean/CollatzFormal/Cover36.lean": "other",
+  "formal/lean/CollatzFormal/Cut41.lean": "other",
+  "formal/lean/CollatzFormal/Definitions.lean": "other",
+  "formal/lean/CollatzFormal/Deviation.lean": "other",
+  "formal/lean/CollatzFormal/Distribution.lean": "other",
+  "formal/lean/CollatzFormal/Drop40.lean": "other",
+  "formal/lean/CollatzFormal/Elimination43.lean": "other",
+  "formal/lean/CollatzFormal/Entropy.lean": "other",
+  "formal/lean/CollatzFormal/EscapeTest.lean": "other",
+  "formal/lean/CollatzFormal/Extremes.lean": "other",
+  "formal/lean/CollatzFormal/Families.lean": "other",
+  "formal/lean/CollatzFormal/Flow39.lean": "other",
+  "formal/lean/CollatzFormal/FourMark.lean": "other",
+  "formal/lean/CollatzFormal/Grid.lean": "other",
+  "formal/lean/CollatzFormal/Groups.lean": "other",
+  "formal/lean/CollatzFormal/GrowthMasks.lean": "other",
+  "formal/lean/CollatzFormal/HTable37.lean": "other",
+  "formal/lean/CollatzFormal/Hit.lean": "other",
+  "formal/lean/CollatzFormal/Inner.lean": "other",
+  "formal/lean/CollatzFormal/InnerMask.lean": "other",
+  "formal/lean/CollatzFormal/IntegerClosure.lean": "other",
+  "formal/lean/CollatzFormal/Inverse42.lean": "other",
+  "formal/lean/CollatzFormal/Length39.lean": "other",
+  "formal/lean/CollatzFormal/LengthTest.lean": "other",
+  "formal/lean/CollatzFormal/Lifts.lean": "other",
+  "formal/lean/CollatzFormal/LocalJump.lean": "other",
+  "formal/lean/CollatzFormal/Locations.lean": "other",
+  "formal/lean/CollatzFormal/Logarithms.lean": "other",
+  "formal/lean/CollatzFormal/Longer.lean": "other",
+  "formal/lean/CollatzFormal/Mask.lean": "other",
+  "formal/lean/CollatzFormal/Memory37.lean": "other",
+  "formal/lean/CollatzFormal/MinimumBudget.lean": "other",
+  "formal/lean/CollatzFormal/ModelCheck.lean": "other",
+  "formal/lean/CollatzFormal/Near.lean": "other",
+  "formal/lean/CollatzFormal/Neutral.lean": "other",
+  "formal/lean/CollatzFormal/OffsetMass.lean": "other",
+  "formal/lean/CollatzFormal/OrbitDrift.lean": "other",
+  "formal/lean/CollatzFormal/Pair38.lean": "other",
+  "formal/lean/CollatzFormal/PairBound.lean": "other",
+  "formal/lean/CollatzFormal/PeriodicLift.lean": "other",
+  "formal/lean/CollatzFormal/Phase.lean": "other",
+  "formal/lean/CollatzFormal/Phase40.lean": "other",
+  "formal/lean/CollatzFormal/PhaseBound.lean": "other",
+  "formal/lean/CollatzFormal/Potential41.lean": "other",
+  "formal/lean/CollatzFormal/Potentials.lean": "other",
+  "formal/lean/CollatzFormal/Rational.lean": "other",
+  "formal/lean/CollatzFormal/Recovery.lean": "other",
+  "formal/lean/CollatzFormal/Relative.lean": "other",
+  "formal/lean/CollatzFormal/RelativeGap.lean": "other",
+  "formal/lean/CollatzFormal/Reserve38.lean": "other",
+  "formal/lean/CollatzFormal/Return.lean": "other",
+  "formal/lean/CollatzFormal/Semantic38.lean": "other",
+  "formal/lean/CollatzFormal/Shell42.lean": "other",
+  "formal/lean/CollatzFormal/ShiftRuns.lean": "other",
+  "formal/lean/CollatzFormal/Signs.lean": "other",
+  "formal/lean/CollatzFormal/Square39.lean": "other",
+  "formal/lean/CollatzFormal/Stronger.lean": "other",
+  "formal/lean/CollatzFormal/Support41.lean": "other",
+  "formal/lean/CollatzFormal/Synthesis42.lean": "other",
+  "formal/lean/CollatzFormal/Table37.lean": "other",
+  "formal/lean/CollatzFormal/Tables39.lean": "other",
+  "formal/lean/CollatzFormal/Three.lean": "other",
+  "formal/lean/CollatzFormal/Threshold.lean": "other",
+  "formal/lean/CollatzFormal/VisitCover.lean": "other",
+  "formal/lean/CollatzFormal/Wide37.lean": "other",
+  "formal/lean/CollatzFormal/Width.lean": "other",
+  "formal/lean/CollatzFormal/Window42.lean": "other",
+  "formal/lean/CollatzFormal/Windows.lean": "other",
+  "formal/lean/CollatzFormal/Words.lean": "other",
+  "formal/lean/INVENTORY43.tsv": "other",
+  "formal/lean/Inventory35.lean": "other",
+  "formal/lean/lake-manifest.json": "other",
+  "formal/lean/lakefile.toml": "other",
+  "formal/lean/lean-toolchain": "other",
+  "research/round33/core.json": "other",
+  "research/round33/legacy.json": "other",
+  "research/round33/survey.json": "other",
+  "research/round34/catalog.json": "other",
+  "research/round35/catalog.json": "other",
+  "research/round36/catalog.json": "other",
+  "research/round37/catalog.json": "other",
+  "research/round37/pilot.json": "other",
+  "research/round39/catalog.json": "other",
+  "research/round39/collision.json": "other",
+  "research/round39/cores.json": "other",
+  "research/round39/history.json": "other",
+  "research/round39/local38.txt": "other",
+  "research/round40/catalog.json": "other",
+  "research/round41/catalog.json": "other",
+  "research/round42/bounds.json": "other",
+  "research/round42/catalog.json": "other",
+  "research/round42/dependencies.json": "other",
+  "research/round42/families.json": "other",
+  "research/round43/catalog.json": "other",
+  "research/round43/dependencies.json": "other",
+  "research/round43/results.json": "other",
+  "research41.py": "other",
+  "research42.py": "other",
+  "research43.py": "other",
+  "verify42.py": "other",
+  "verify43.py": "other"
+ },
+ "COLLATZ_RUNDE43_DREIERFREIHEIT.md": {
+  "Dreierfreiheit": [
+   3,
+   7
+  ]
+ },
+ "COLLATZ_RUNDE43_EINMUENDUNG.md": {
+  "2N": [
+   24
+  ],
+  "Induktion": [
+   7
+  ],
+  "Satz": [
+   16
+  ],
+  "offen": [
+   26
+  ]
+ },
+ "COLLATZ_RUNDE43_FEHLENDES_LEMMA.md": {
+  "Satz": [
+   9
+  ],
+  "offen": [
+   11
+  ]
+ },
+ "COLLATZ_RUNDE43_GEGENMODELLE.md": {
+  "Vermutung": [
+   18
+  ],
+  "Widerleg": [
+   18
+  ],
+  "offen": [
+   9,
+   18
+  ]
+ },
+ "COLLATZ_RUNDE43_INDUKTION.md": {
+  "Induktion": [
+   1,
+   17
+  ],
+  "Satz": [
+   15
+  ]
+ },
+ "COLLATZ_RUNDE43_KANDIDATENMENGEN.md": {
+  "Gegenmodell": [
+   17
+  ]
+ },
+ "COLLATZ_RUNDE43_LEAN_PRUEFUNG.md": {
+  "Dreierfreiheit": [
+   9
+  ],
+  "Induktion": [
+   3
+  ],
+  "hinreichend": [
+   11
+  ]
+ },
+ "COLLATZ_RUNDE43_RESTKLASSEN.md": {
+  "offen": [
+   26,
+   31,
+   34,
+   41,
+   43
+  ]
+ },
+ "COLLATZ_RUNDE43_SYNERGIEN.md": {
+  "Dreierfreiheit": [
+   7,
+   20
+  ],
+  "Widerleg": [
+   26
+  ],
+  "hinreichend": [
+   19
+  ],
+  "notwendig": [
+   9,
+   20
+  ]
+ },
+ "COLLATZ_SPIRALEN_VERGLEICH_RUNDE_24.md": {},
+ "COLLATZ_STRUKTURELLE_KOMPENSATION_RUNDE_25.md": {
+  "Satz": [
+   47
+  ],
+  "hinreichend": [
+   21,
+   31
+  ],
+  "notwendig": [
+   1
+  ],
+  "offen": [
+   45
+  ]
+ },
+ "COLLATZ_SYNERGIEN_ABHAENGIGKEITEN_RUNDE_10.md": {
+  "2N": [
+   9,
+   71,
+   209
+  ],
+  "4N": [
+   25
+  ],
+  "Induktion": [
+   31
+  ],
+  "Satz": [
+   5,
+   39,
+   45,
+   52,
+   132,
+   134,
+   139,
+   167,
+   175,
+   177,
+   188,
+   207,
+   208,
+   215
+  ],
+  "Theorem": [
+   45
+  ],
+  "Widerleg": [
+   192
+  ],
+  "hinreichend": [
+   192
+  ],
+  "notwendig": [
+   9,
+   21,
+   23,
+   45,
+   95,
+   165,
+   194
+  ],
+  "offen": [
+   173,
+   196
+  ],
+  "äquivalent": [
+   19,
+   39,
+   122
+  ]
+ },
+ "COLLATZ_SYNERGIEN_ABHAENGIGKEITEN_RUNDE_13.md": {
+  "Hypothese": [
+   75
+  ],
+  "Satz": [
+   26,
+   44
+  ],
+  "Widerleg": [
+   36
+  ],
+  "notwendig": [
+   3,
+   36
+  ],
+  "offen": [
+   13,
+   75
+  ],
+  "äquivalent": [
+   61
+  ]
+ },
+ "COLLATZ_SYNERGIEN_GESAMTSYSTEM_RUNDE_11.md": {
+  "2N": [
+   24,
+   132
+  ],
+  "4N": [
+   9
+  ],
+  "Induktion": [
+   56
+  ],
+  "Satz": [
+   7,
+   9,
+   34,
+   107,
+   134,
+   168
+  ],
+  "Theorem": [
+   9
+  ],
+  "hinreichend": [
+   132,
+   182
+  ],
+  "offen": [
+   125,
+   228,
+   230
+  ],
+  "äquivalent": [
+   142,
+   226
+  ]
+ },
+ "COLLATZ_SYNERGIEN_RUNDE_14.md": {
+  "2N": [
+   55,
+   62
+  ],
+  "Vermutung": [
+   28
+  ],
+  "notwendig": [
+   16,
+   93
+  ],
+  "offen": [
+   88,
+   91
+  ],
+  "äquivalent": [
+   91
+  ]
+ },
+ "COLLATZ_SYNERGIEN_RUNDE_15.md": {
+  "Hypothese": [
+   125
+  ],
+  "Satz": [
+   64,
+   119,
+   124,
+   137
+  ],
+  "Widerleg": [
+   127
+  ],
+  "offen": [
+   111,
+   119,
+   124,
+   127,
+   131,
+   133,
+   139
+  ],
+  "äquivalent": [
+   139
+  ]
+ },
+ "COLLATZ_SYNERGIEN_RUNDE_16.md": {
+  "2N": [
+   1,
+   104,
+   107
+  ],
+  "Satz": [
+   54,
+   72,
+   107,
+   136
+  ],
+  "Theorem": [
+   54
+  ],
+  "hinreichend": [
+   79
+  ],
+  "offen": [
+   30
+  ]
+ },
+ "COLLATZ_SYNERGIEN_RUNDE_18.md": {
+  "2N": [
+   6,
+   12,
+   14,
+   75,
+   94
+  ],
+  "4N": [
+   12,
+   25
+  ],
+  "Dreierfreiheit": [
+   76
+  ],
+  "Hypothese": [
+   82
+  ],
+  "Satz": [
+   63
+  ],
+  "Vermutung": [
+   81
+  ],
+  "Widerleg": [
+   81,
+   98
+  ],
+  "hinreichend": [
+   67
+  ],
+  "notwendig": [
+   48,
+   63
+  ],
+  "offen": [
+   71,
+   81,
+   83,
+   98
+  ],
+  "äquivalent": [
+   67
+  ]
+ },
+ "COLLATZ_SYNERGIEN_RUNDE_19.md": {
+  "2N": [
+   9,
+   46
+  ],
+  "Dreierfreiheit": [
+   21
+  ],
+  "Hypothese": [
+   58
+  ],
+  "Satz": [
+   37,
+   39,
+   58
+  ],
+  "Widerleg": [
+   26
+  ],
+  "hinreichend": [
+   12
+  ],
+  "notwendig": [
+   9,
+   12
+  ],
+  "offen": [
+   3,
+   26,
+   28,
+   54
+  ]
+ },
+ "COLLATZ_SYNERGIEN_RUNDE_20.md": {
+  "2N": [
+   34,
+   53
+  ],
+  "Dreierfreiheit": [
+   43
+  ],
+  "Induktion": [
+   9
+  ],
+  "Satz": [
+   24,
+   51,
+   55,
+   59,
+   63
+  ],
+  "Widerleg": [
+   48
+  ],
+  "hinreichend": [
+   26
+  ],
+  "offen": [
+   48,
+   61,
+   63
+  ],
+  "äquivalent": [
+   3
+  ]
+ },
+ "COLLATZ_SYNERGIEN_RUNDE_21.md": {
+  "2N": [
+   32
+  ],
+  "Gegenmodell": [
+   44
+  ],
+  "hinreichend": [
+   21,
+   49
+  ],
+  "notwendig": [
+   21,
+   49
+  ],
+  "offen": [
+   23,
+   47,
+   49
+  ]
+ },
+ "COLLATZ_SYNERGIEN_RUNDE_22.md": {
+  "Satz": [
+   22
+  ],
+  "hinreichend": [
+   9,
+   13,
+   30,
+   32
+  ],
+  "offen": [
+   56
+  ]
+ },
+ "COLLATZ_SYNERGIEN_RUNDE_24.md": {
+  "Satz": [
+   11
+  ],
+  "notwendig": [
+   11
+  ],
+  "offen": [
+   5
+  ]
+ },
+ "COLLATZ_SYNERGIEN_RUNDE_9.md": {
+  "2N": [
+   13,
+   17,
+   19
+  ],
+  "Asymmetrie": [
+   11
+  ],
+  "ChatGPT": [
+   9
+  ],
+  "Satz": [
+   29,
+   31,
+   37
+  ],
+  "Widerleg": [
+   61
+  ],
+  "notwendig": [
+   25,
+   57
+  ],
+  "offen": [
+   57,
+   65
+  ]
+ },
+ "COLLATZ_TEILBARKEIT_RUNDE_27.md": {
+  "2N": [
+   51,
+   60,
+   62,
+   73,
+   77
+  ],
+  "Satz": [
+   46,
+   51,
+   75,
+   82
+  ],
+  "notwendig": [
+   35
+  ],
+  "äquivalent": [
+   5
+  ]
+ },
+ "COLLATZ_UNENDLICHES_WACHSTUM_RUNDE_21.md": {
+  "hinreichend": [
+   41
+  ],
+  "notwendig": [
+   1
+  ],
+  "offen": [
+   12,
+   43
+  ],
+  "äquivalent": [
+   41
+  ]
+ },
+ "COLLATZ_UNIVERSALITAET_RUNDE_16.md": {
+  "ChatGPT": [
+   3
+  ],
+  "Widerleg": [
+   28,
+   30,
+   50
+  ],
+  "notwendig": [
+   24
+  ],
+  "offen": [
+   7,
+   28,
+   30,
+   48,
+   50
+  ],
+  "äquivalent": [
+   50
+  ]
+ },
+ "COLLATZ_VERSCHACHTELTE_RESTKLASSEN_RUNDE_22.md": {
+  "hinreichend": [
+   41
+  ],
+  "offen": [
+   26,
+   41
+  ],
+  "äquivalent": [
+   13
+  ]
+ },
+ "COLLATZ_VIERFACHABSTAND_RUNDE_26.md": {
+  "4N": [
+   3,
+   7
+  ]
+ },
+ "COLLATZ_VORHERSAGEFORMEL_RUNDE_26.md": {
+  "4N": [
+   38,
+   42,
+   54
+  ],
+  "Asymmetrie": [
+   7
+  ],
+  "offen": [
+   32,
+   50
+  ]
+ },
+ "COLLATZ_WACHSTUMSBEDINGUNGEN_RUNDE_23.md": {
+  "2N": [
+   66
+  ],
+  "Hypothese": [
+   69
+  ],
+  "Satz": [
+   9,
+   71
+  ],
+  "notwendig": [
+   15,
+   36,
+   62
+  ],
+  "offen": [
+   5,
+   9
+  ],
+  "äquivalent": [
+   11
+  ]
+ },
+ "COLLATZ_WACHSTUMSHOEHE_RUNDE_23.md": {
+  "Satz": [
+   3
+  ],
+  "hinreichend": [
+   43
+  ]
+ },
+ "COLLATZ_WACHSTUMSSERIEN_RUNDE_26.md": {
+  "4N": [
+   21,
+   23
+  ],
+  "hinreichend": [
+   15,
+   33
+  ],
+  "notwendig": [
+   15
+  ],
+  "äquivalent": [
+   19
+  ]
+ },
+ "COLLATZ_WACHSTUMSSPIRALE_RUNDE_24.md": {},
+ "COLLATZ_WACHSTUM_KOMPENSATION_RUNDE_23.md": {
+  "Widerleg": [
+   19
+  ],
+  "hinreichend": [
+   41
+  ],
+  "notwendig": [
+   41
+  ],
+  "offen": [
+   49
+  ],
+  "äquivalent": [
+   44
+  ]
+ },
+ "COLLATZ_WACHSTUM_UND_MINIMA_RUNDE_23.md": {
+  "Satz": [
+   34
+  ]
+ },
+ "COLLATZ_WACHSTUM_UND_RESTKLASSEN_RUNDE_23.md": {
+  "notwendig": [
+   17
+  ],
+  "offen": [
+   9
+  ]
+ },
+ "COLLATZ_WIDERSPRUCHSMATRIX_RUNDE_23.md": {
+  "Satz": [
+   3,
+   18,
+   38,
+   48
+  ],
+  "Theorem": [
+   47
+  ],
+  "Widerleg": [
+   19,
+   50
+  ],
+  "offen": [
+   9,
+   20,
+   33,
+   39,
+   48
+  ],
+  "äquivalent": [
+   44,
+   50
+  ]
+ },
+ "COLLATZ_WIDERSPRUCHSPRUEFUNG_RUNDE_25.md": {
+  "2N": [
+   27
+  ],
+  "ChatGPT": [
+   27
+  ],
+  "Satz": [
+   3,
+   18,
+   29,
+   36
+  ],
+  "Widerleg": [
+   3
+  ],
+  "notwendig": [
+   12
+  ],
+  "offen": [
+   3,
+   8
+  ],
+  "äquivalent": [
+   27,
+   34
+  ]
+ },
+ "COLLATZ_WIDERSPRUCHSPRUEFUNG_RUNDE_26.md": {
+  "Widerleg": [
+   3,
+   12
+  ],
+  "offen": [
+   3
+  ],
+  "äquivalent": [
+   13,
+   23
+  ]
+ },
+ "COLLATZ_WIPPE_SYMMETRIEBRUCH_RUNDE_22.md": {
+  "Widerleg": [
+   31
+  ]
+ },
+ "COLLATZ_ZWEIADISCHE_HEBUNGEN_RUNDE_22.md": {
+  "Hypothese": [
+   19
+  ],
+  "Lemma": [
+   23
+  ],
+  "Vermutung": [
+   19
+  ],
+  "Widerleg": [
+   23,
+   29
+  ],
+  "hinreichend": [
+   11
+  ],
+  "offen": [
+   37
+  ],
+  "äquivalent": [
+   19
+  ]
+ },
+ "COLLATZ_ZWEIADISCHE_REALISIERBARKEIT_RUNDE_23.md": {
+  "Hypothese": [
+   17
+  ],
+  "Satz": [
+   17,
+   19
+  ],
+  "offen": [
+   29,
+   49
+  ],
+  "äquivalent": [
+   45
+  ]
+ },
+ "COLLATZ_ZYKLENFILTER_RUNDE_26.md": {
+  "2N": [
+   29
+  ],
+  "4N": [
+   11,
+   13,
+   17
+  ],
+  "Satz": [
+   7,
+   36
+  ],
+  "notwendig": [
+   36
+  ],
+  "offen": [
+   13,
+   34,
+   36
+  ]
+ },
+ "COLLATZ_ZYKLEN_100_PROZENT_RUNDE_25.md": {
+  "2N": [
+   33,
+   34
+  ],
+  "4N": [
+   34
+  ],
+  "offen": [
+   38
+  ],
+  "äquivalent": [
+   35
+  ]
+ },
+ "COLLATZ_ZYKLEN_2N_RUNDE_22.md": {
+  "2N": [
+   51,
+   53
+  ],
+  "4N": [
+   51
+  ],
+  "hinreichend": [
+   39
+  ],
+  "offen": [
+   3
+  ]
+ },
+ "COLLATZ_ZYKLEN_SYNERGIEN_RUNDE_23.md": {
+  "2N": [
+   31
+  ],
+  "4N": [
+   31
+  ],
+  "Satz": [
+   5
+  ],
+  "hinreichend": [
+   22
+  ],
+  "offen": [
+   33
+  ]
+ },
+ "COLLATZ_ZYKLEN_UND_DRIFT_RUNDE_21.md": {
+  "2N": [
+   1,
+   5,
+   31,
+   35,
+   39
+  ],
+  "4N": [
+   39
+  ],
+  "Hypothese": [
+   43
+  ],
+  "Satz": [
+   31
+  ],
+  "offen": [
+   17,
+   25,
+   31,
+   39,
+   41,
+   43
+  ]
+ },
+ "DAS_PARADOXON_DER_EINS.md": {
+  "2N": [
+   155,
+   158,
+   168
+  ],
+  "4N": [
+   8
+  ],
+  "Asymmetrie": [
+   3,
+   150,
+   182
+  ],
+  "Induktion": [
+   203,
+   309
+  ],
+  "Lemma": [
+   142,
+   225,
+   283,
+   362
+  ],
+  "Menicanin": [
+   5,
+   14,
+   150,
+   186,
+   223,
+   367
+  ],
+  "Satz": [
+   195,
+   207,
+   209,
+   213,
+   259,
+   261,
+   350,
+   354,
+   356
+  ],
+  "Theorem": [
+   209,
+   365
+  ],
+  "Vermutung": [
+   1,
+   8,
+   10,
+   16,
+   38,
+   172,
+   186,
+   207,
+   225,
+   257,
+   350,
+   367
+  ],
+  "Widerleg": [
+   8,
+   146,
+   170,
+   176,
+   180,
+   225,
+   322
+  ],
+  "hinreichend": [
+   180,
+   233,
+   275
+  ],
+  "notwendig": [
+   144,
+   233,
+   281
+  ],
+  "offen": [
+   178,
+   193,
+   207,
+   259,
+   283,
+   303,
+   342
+  ],
+  "äquivalent": [
+   261
+  ]
+ },
+ "Das_Paradoxon_der_Eins_DE.pdf": [
+  {
+   "chars": 344,
+   "page": 1,
+   "terms": [
+    "Vermutung",
+    "Menicanin",
+    "Asymmetrie"
+   ]
+  },
+  {
+   "chars": 1560,
+   "page": 2,
+   "terms": [
+    "Vermutung",
+    "Widerleg",
+    "Menicanin",
+    "4N"
+   ]
+  },
+  {
+   "chars": 2797,
+   "page": 3,
+   "terms": [
+    "Vermutung",
+    "Menicanin"
+   ]
+  },
+  {
+   "chars": 2054,
+   "page": 4,
+   "terms": [
+    "Vermutung",
+    "Menicanin"
+   ]
+  },
+  {
+   "chars": 3066,
+   "page": 5,
+   "terms": [
+    "Menicanin"
+   ]
+  },
+  {
+   "chars": 2534,
+   "page": 6,
+   "terms": [
+    "Menicanin"
+   ]
+  },
+  {
+   "chars": 2962,
+   "page": 7,
+   "terms": [
+    "Lemma",
+    "Widerleg",
+    "notwendig",
+    "Menicanin",
+    "2N",
+    "Asymmetrie"
+   ]
+  },
+  {
+   "chars": 3229,
+   "page": 8,
+   "terms": [
+    "Vermutung",
+    "Widerleg",
+    "offen",
+    "hinreichend",
+    "Menicanin",
+    "Asymmetrie"
+   ]
+  },
+  {
+   "chars": 3332,
+   "page": 9,
+   "terms": [
+    "Vermutung",
+    "Satz",
+    "Theorem",
+    "offen",
+    "Induktion",
+    "Menicanin"
+   ]
+  },
+  {
+   "chars": 3734,
+   "page": 10,
+   "terms": [
+    "Vermutung",
+    "Lemma",
+    "Satz",
+    "Widerleg",
+    "Menicanin"
+   ]
+  },
+  {
+   "chars": 3118,
+   "page": 11,
+   "terms": [
+    "Vermutung",
+    "hinreichend",
+    "notwendig",
+    "Menicanin"
+   ]
+  },
+  {
+   "chars": 2484,
+   "page": 12,
+   "terms": [
+    "Lemma",
+    "Satz",
+    "offen",
+    "hinreichend",
+    "notwendig",
+    "äquivalent",
+    "Menicanin"
+   ]
+  },
+  {
+   "chars": 1798,
+   "page": 13,
+   "terms": [
+    "offen",
+    "Induktion",
+    "Menicanin"
+   ]
+  },
+  {
+   "chars": 2674,
+   "page": 14,
+   "terms": [
+    "Widerleg",
+    "offen",
+    "Menicanin"
+   ]
+  },
+  {
+   "chars": 2299,
+   "page": 15,
+   "terms": [
+    "Vermutung",
+    "Satz",
+    "Menicanin"
+   ]
+  },
+  {
+   "chars": 1334,
+   "page": 16,
+   "terms": [
+    "Vermutung",
+    "Lemma",
+    "Theorem",
+    "Menicanin"
+   ]
+  }
+ ],
+ "Das_Paradoxon_der_Eins_DE.tex": {
+  "2N": [
+   228,
+   231,
+   240
+  ],
+  "4N": [
+   77
+  ],
+  "Asymmetrie": [
+   17,
+   53,
+   224,
+   255
+  ],
+  "Induktion": [
+   277,
+   384
+  ],
+  "Lemma": [
+   216,
+   300,
+   355,
+   438
+  ],
+  "Menicanin": [
+   16,
+   34,
+   69,
+   93,
+   224,
+   259,
+   298,
+   448
+  ],
+  "Satz": [
+   269,
+   281,
+   283,
+   288,
+   333,
+   335,
+   424,
+   428,
+   430
+  ],
+  "Theorem": [
+   283,
+   444
+  ],
+  "Vermutung": [
+   16,
+   51,
+   77,
+   89,
+   95,
+   117,
+   245,
+   259,
+   281,
+   300,
+   330,
+   424,
+   448
+  ],
+  "Widerleg": [
+   77,
+   220,
+   242,
+   249,
+   253,
+   300,
+   397
+  ],
+  "hinreichend": [
+   253,
+   308,
+   348
+  ],
+  "notwendig": [
+   218,
+   308,
+   353
+  ],
+  "offen": [
+   251,
+   267,
+   281,
+   333,
+   355,
+   379,
+   415
+  ],
+  "äquivalent": [
+   335
+  ]
+ },
+ "FALSIFIKATION_EXTREMWERTSATZ_RUNDE_12.md": {
+  "2N": [
+   3,
+   17,
+   29,
+   65,
+   69,
+   92
+  ],
+  "Satz": [
+   1,
+   43,
+   84
+  ],
+  "Widerleg": [
+   17,
+   88
+  ],
+  "offen": [
+   92
+  ]
+ },
+ "FALSIFIKATION_T3_RUNDE_12.md": {
+  "2N": [
+   41,
+   94,
+   109,
+   110
+  ],
+  "4N": [
+   80
+  ],
+  "Satz": [
+   3,
+   5,
+   50
+  ],
+  "Widerleg": [
+   5
+  ],
+  "offen": [
+   64
+  ]
+ },
+ "FORSCHUNGSBERATUNG_RUNDE_28.md": {
+  "2N": [
+   15,
+   96,
+   98
+  ],
+  "4N": [
+   125
+  ],
+  "ChatGPT": [
+   3,
+   11,
+   15
+  ],
+  "Lemma": [
+   25,
+   31,
+   74
+  ],
+  "Satz": [
+   5,
+   15,
+   23,
+   108
+  ],
+  "notwendig": [
+   110
+  ],
+  "äquivalent": [
+   13
+  ]
+ },
+ "FORSCHUNGSBERATUNG_RUNDE_29.md": {
+  "2N": [
+   29,
+   52,
+   79,
+   82,
+   86,
+   111
+  ],
+  "4N": [
+   90,
+   136,
+   148
+  ],
+  "ChatGPT": [
+   11
+  ],
+  "Lemma": [
+   22,
+   148
+  ],
+  "Satz": [
+   5,
+   7,
+   97,
+   107,
+   132
+  ],
+  "Widerleg": [
+   142
+  ],
+  "hinreichend": [
+   122
+  ],
+  "notwendig": [
+   15
+  ],
+  "offen": [
+   140
+  ]
+ },
+ "FORSCHUNGSBERATUNG_RUNDE_30.md": {
+  "2N": [
+   35,
+   38,
+   40,
+   42,
+   58,
+   74
+  ],
+  "Asymmetrie": [
+   27
+  ],
+  "ChatGPT": [
+   3
+  ],
+  "Gegenmodell": [
+   84
+  ],
+  "Lemma": [
+   65,
+   90,
+   129
+  ],
+  "Satz": [
+   19,
+   23,
+   27,
+   29,
+   62,
+   72,
+   92,
+   129,
+   143,
+   153,
+   157,
+   163
+  ],
+  "Vermutung": [
+   92
+  ],
+  "Widerleg": [
+   78,
+   84,
+   153
+  ],
+  "notwendig": [
+   92,
+   149,
+   155,
+   157
+  ],
+  "offen": [
+   62,
+   92,
+   129,
+   155,
+   166
+  ]
+ },
+ "FORSCHUNGSBERATUNG_RUNDE_31.md": {
+  "ChatGPT": [
+   3
+  ],
+  "Gegenmodell": [
+   23
+  ],
+  "Lemma": [
+   7,
+   29,
+   60,
+   72,
+   74,
+   80,
+   82
+  ],
+  "Satz": [
+   11,
+   42,
+   62
+  ],
+  "Widerleg": [
+   50
+  ],
+  "notwendig": [
+   87
+  ],
+  "offen": [
+   87
+  ]
+ },
+ "FORSCHUNGSBERATUNG_RUNDE_33.md": {
+  "Asymmetrie": [
+   87
+  ],
+  "Gegenmodell": [
+   64,
+   111,
+   113
+  ],
+  "Hypothese": [
+   93
+  ],
+  "Induktion": [
+   60
+  ],
+  "Lemma": [
+   53
+  ],
+  "Menicanin": [
+   3
+  ],
+  "Satz": [
+   13,
+   25,
+   51,
+   66,
+   93,
+   106
+  ],
+  "Staubkorn": [
+   87
+  ],
+  "Theorem": [
+   80
+  ],
+  "Vermutung": [
+   97
+  ],
+  "Widerleg": [
+   35,
+   53
+  ],
+  "notwendig": [
+   11,
+   13
+  ],
+  "offen": [
+   42,
+   106,
+   116
+  ],
+  "äquivalent": [
+   93
+  ]
+ },
+ "FORSCHUNGSBERATUNG_RUNDE_35.md": {
+  "4N": [
+   43,
+   124
+  ],
+  "Asymmetrie": [
+   11,
+   36,
+   52
+  ],
+  "Dreierfreiheit": [
+   25,
+   60
+  ],
+  "Gegenmodell": [
+   92,
+   136,
+   179
+  ],
+  "Hypothese": [
+   90
+  ],
+  "Menicanin": [
+   3
+  ],
+  "Satz": [
+   33,
+   50,
+   58,
+   64,
+   86,
+   118,
+   128,
+   132,
+   136,
+   160,
+   171,
+   181
+  ],
+  "Theorem": [
+   100
+  ],
+  "Vermutung": [
+   33
+  ],
+  "Widerleg": [
+   92
+  ],
+  "hinreichend": [
+   13,
+   100
+  ],
+  "notwendig": [
+   25,
+   120,
+   179
+  ],
+  "offen": [
+   7,
+   26,
+   112,
+   148,
+   152,
+   156,
+   176
+  ]
+ },
+ "FORSCHUNGSBERATUNG_RUNDE_36.md": {
+  "ChatGPT": [
+   3
+  ],
+  "Gegenmodell": [
+   47,
+   71,
+   96
+  ],
+  "Hypothese": [
+   75
+  ],
+  "Lemma": [
+   7,
+   54
+  ],
+  "Menicanin": [
+   3
+  ],
+  "Satz": [
+   45,
+   83
+  ],
+  "Staubkorn": [
+   75
+  ],
+  "notwendig": [
+   61
+  ],
+  "offen": [
+   47,
+   94,
+   100
+  ]
+ },
+ "FORSCHUNGSBERATUNG_RUNDE_37.md": {
+  "ChatGPT": [
+   3
+  ],
+  "Codex": [
+   3
+  ],
+  "Dreierfreiheit": [
+   89
+  ],
+  "Hypothese": [
+   97
+  ],
+  "Induktion": [
+   43
+  ],
+  "Lemma": [
+   5,
+   53
+  ],
+  "Menicanin": [
+   3
+  ],
+  "Satz": [
+   47,
+   89,
+   98
+  ],
+  "Widerleg": [
+   5
+  ],
+  "notwendig": [
+   68
+  ],
+  "offen": [
+   97
+  ],
+  "äquivalent": [
+   81
+  ]
+ },
+ "FORSCHUNGSBERATUNG_RUNDE_38.md": {
+  "100 Prozent": [
+   82
+  ],
+  "ChatGPT": [
+   3
+  ],
+  "Codex": [
+   3
+  ],
+  "Dreierfreiheit": [
+   88
+  ],
+  "Gegenmodell": [
+   11
+  ],
+  "Lemma": [
+   7
+  ],
+  "Menicanin": [
+   3
+  ],
+  "Satz": [
+   27
+  ],
+  "notwendig": [
+   13,
+   62,
+   64,
+   70,
+   82
+  ],
+  "offen": [
+   5,
+   90
+  ],
+  "äquivalent": [
+   90
+  ]
+ },
+ "FORSCHUNGSBERATUNG_RUNDE_41.md": {
+  "Asymmetrie": [
+   76
+  ],
+  "Hypothese": [
+   9
+  ],
+  "Lemma": [
+   96
+  ],
+  "Menicanin": [
+   3
+  ],
+  "Satz": [
+   21,
+   27,
+   38,
+   57,
+   68,
+   92,
+   112
+  ],
+  "Theorem": [
+   118
+  ],
+  "Widerleg": [
+   66
+  ],
+  "notwendig": [
+   13,
+   52,
+   57
+  ],
+  "offen": [
+   92,
+   102,
+   118,
+   122
+  ],
+  "äquivalent": [
+   15,
+   32
+  ]
+ },
+ "FORSCHUNGSBERATUNG_RUNDE_42.md": {
+  "Asymmetrie": [
+   66
+  ],
+  "Dreierfreiheit": [
+   52
+  ],
+  "Hypothese": [
+   89
+  ],
+  "Induktion": [
+   15,
+   64,
+   109
+  ],
+  "Lemma": [
+   107
+  ],
+  "Menicanin": [
+   3
+  ],
+  "Satz": [
+   9,
+   37,
+   66,
+   82,
+   84,
+   87,
+   89,
+   112
+  ],
+  "Staubkorn": [
+   70
+  ],
+  "Theorem": [
+   88
+  ],
+  "Vermutung": [
+   7,
+   15,
+   89
+  ],
+  "Widerleg": [
+   64
+  ],
+  "hinreichend": [
+   60,
+   83,
+   91
+  ],
+  "notwendig": [
+   101
+  ],
+  "offen": [
+   112
+  ]
+ },
+ "FORSCHUNGSSTATUS.md": {
+  "2N": [
+   23
+  ],
+  "4N": [
+   59
+  ],
+  "ChatGPT": [
+   23,
+   25,
+   27,
+   29,
+   31,
+   33,
+   51,
+   109,
+   131
+  ],
+  "Gegenmodell": [
+   23
+  ],
+  "Hypothese": [
+   5,
+   25,
+   27,
+   47
+  ],
+  "Induktion": [
+   62
+  ],
+  "Lemma": [
+   5,
+   9,
+   11,
+   15,
+   19,
+   23,
+   63,
+   105
+  ],
+  "Menicanin": [
+   47
+  ],
+  "Satz": [
+   41,
+   103,
+   133,
+   143
+  ],
+  "Theorem": [
+   25,
+   27,
+   29,
+   31,
+   33
+  ],
+  "Vermutung": [
+   9,
+   62
+  ],
+  "Widerleg": [
+   19,
+   23,
+   25,
+   152
+  ],
+  "hinreichend": [
+   81,
+   101
+  ],
+  "notwendig": [
+   45,
+   81,
+   161
+  ],
+  "offen": [
+   5,
+   9,
+   15,
+   19,
+   23,
+   25,
+   27,
+   29,
+   35,
+   37,
+   39,
+   41,
+   43,
+   45,
+   60,
+   61,
+   62,
+   83,
+   105,
+   127,
+   156
+  ],
+  "äquivalent": [
+   9,
+   19,
+   61,
+   62,
+   95
+  ]
+ },
+ "FORSCHUNG_BRUCHREKONSTRUKTION_COLLATZ.md": {
+  "100 Prozent": [
+   105
+  ],
+  "2N": [
+   156,
+   184,
+   193,
+   217,
+   225
+  ],
+  "4N": [
+   171,
+   177,
+   178
+  ],
+  "ChatGPT": [
+   141
+  ],
+  "Menicanin": [
+   217
+  ],
+  "Satz": [
+   62,
+   153,
+   202,
+   217,
+   241,
+   247
+  ],
+  "Vermutung": [
+   217
+  ],
+  "Widerleg": [
+   7,
+   143,
+   227
+  ],
+  "notwendig": [
+   9,
+   37
+  ],
+  "offen": [
+   9,
+   47,
+   60,
+   106,
+   107,
+   119,
+   237
+  ],
+  "äquivalent": [
+   68,
+   247
+  ]
+ },
+ "FORSCHUNG_ERZWUNGENE_BRUCHREKONSTRUKTION.md": {
+  "2N": [
+   76,
+   79,
+   91
+  ],
+  "Asymmetrie": [
+   3,
+   68
+  ],
+  "Satz": [
+   43,
+   121,
+   146,
+   178
+  ],
+  "Widerleg": [
+   7,
+   89,
+   111,
+   172
+  ],
+  "hinreichend": [
+   146
+  ],
+  "notwendig": [
+   146
+  ],
+  "offen": [
+   9,
+   89,
+   117,
+   176
+  ]
+ },
+ "FORSCHUNG_GLOBALE_ZYKLUSDIFFERENZEN.md": {
+  "2N": [
+   21
+  ],
+  "ChatGPT": [
+   3
+  ],
+  "Satz": [
+   114
+  ],
+  "Vermutung": [
+   51
+  ],
+  "Widerleg": [
+   51
+  ],
+  "hinreichend": [
+   133,
+   153,
+   159
+  ],
+  "notwendig": [
+   5
+  ],
+  "offen": [
+   5,
+   47,
+   149,
+   159
+  ],
+  "äquivalent": [
+   159
+  ]
+ },
+ "FORSCHUNG_HYPOTHETISCHER_ZYKLUS_THESE_ANTITHESE.md": {
+  "2N": [
+   15,
+   192,
+   195,
+   220,
+   239
+  ],
+  "Asymmetrie": [
+   237
+  ],
+  "ChatGPT": [
+   3
+  ],
+  "Satz": [
+   35,
+   100,
+   126,
+   205,
+   246
+  ],
+  "Widerleg": [
+   72,
+   74,
+   225,
+   246
+  ],
+  "hinreichend": [
+   60,
+   118,
+   241
+  ],
+  "notwendig": [
+   108,
+   167
+  ],
+  "offen": [
+   27,
+   60,
+   70,
+   118,
+   153,
+   167,
+   195,
+   246
+  ]
+ },
+ "FORSCHUNG_NICHTREKONSTRUIERBARKEIT_AUSGANGSBRUCH.md": {
+  "2N": [
+   118,
+   230
+  ],
+  "Asymmetrie": [
+   89,
+   230
+  ],
+  "ChatGPT": [
+   3
+  ],
+  "Satz": [
+   157,
+   174,
+   199
+  ],
+  "Vermutung": [
+   222
+  ],
+  "Widerleg": [
+   87,
+   100
+  ],
+  "notwendig": [
+   191
+  ],
+  "offen": [
+   7,
+   85,
+   189,
+   220,
+   230
+  ],
+  "äquivalent": [
+   85,
+   172,
+   230
+  ]
+ },
+ "FORSCHUNG_STRUKTURELLE_BRUCHASYMMETRIE.md": {
+  "2N": [
+   198
+  ],
+  "Asymmetrie": [
+   1
+  ],
+  "Satz": [
+   41,
+   86,
+   120,
+   138
+  ],
+  "Vermutung": [
+   7
+  ],
+  "Widerleg": [
+   7,
+   49,
+   127
+  ],
+  "hinreichend": [
+   29,
+   125,
+   194,
+   204
+  ],
+  "notwendig": [
+   29
+  ],
+  "offen": [
+   9,
+   210
+  ]
+ },
+ "FORSCHUNG_WIEDERHERSTELLBARKEIT_TEILBARKEIT.md": {
+  "Asymmetrie": [
+   3,
+   170
+  ],
+  "Satz": [
+   58,
+   64,
+   88,
+   141,
+   153,
+   159,
+   178,
+   193
+  ],
+  "Vermutung": [
+   7
+  ],
+  "Widerleg": [
+   7,
+   193
+  ],
+  "hinreichend": [
+   184,
+   193
+  ],
+  "notwendig": [
+   115,
+   186
+  ],
+  "offen": [
+   9,
+   182,
+   195
+  ]
+ },
+ "KONSTRUKTIONSVERSUCHE_COLLATZ.md": {
+  "Satz": [
+   76,
+   146
+  ],
+  "Widerleg": [
+   144
+  ],
+  "hinreichend": [
+   171
+  ],
+  "notwendig": [
+   87,
+   155
+  ]
+ },
+ "LOGISCHE_REICHWEITE_COLLATZ_RUNDE_12.md": {
+  "2N": [
+   14,
+   31
+  ],
+  "Satz": [
+   3,
+   53
+  ],
+  "Widerleg": [
+   22,
+   51
+  ],
+  "hinreichend": [
+   49
+  ],
+  "notwendig": [
+   25
+  ],
+  "offen": [
+   25
+  ],
+  "äquivalent": [
+   51
+  ]
+ },
+ "PRUEFBERICHT_PLUS_EINS.md": {
+  "2N": [
+   33,
+   163,
+   168,
+   170,
+   172,
+   173,
+   174,
+   176,
+   178,
+   188,
+   221,
+   227,
+   291,
+   297
+  ],
+  "Asymmetrie": [
+   33
+  ],
+  "Induktion": [
+   75,
+   310
+  ],
+  "Lemma": [
+   23,
+   27,
+   99,
+   154,
+   256,
+   316,
+   342
+  ],
+  "Menicanin": [
+   3
+  ],
+  "Satz": [
+   31,
+   197,
+   319
+  ],
+  "Theorem": [
+   343
+  ],
+  "Vermutung": [
+   10,
+   31,
+   117,
+   306,
+   310
+  ],
+  "Widerleg": [
+   29,
+   117,
+   227,
+   238,
+   318
+  ],
+  "hinreichend": [
+   99
+  ],
+  "notwendig": [
+   99
+  ],
+  "offen": [
+   10,
+   27,
+   28,
+   183,
+   291
+  ],
+  "äquivalent": [
+   56,
+   178
+  ]
+ },
+ "README.md": {
+  "2N": [
+   105,
+   110,
+   166,
+   175,
+   179
+  ],
+  "4N": [
+   63
+  ],
+  "ChatGPT": [
+   17,
+   21,
+   23,
+   25,
+   27,
+   29,
+   31,
+   33,
+   51,
+   53,
+   55,
+   57
+  ],
+  "Hypothese": [
+   25,
+   27
+  ],
+  "Lemma": [
+   13
+  ],
+  "Menicanin": [
+   41,
+   90,
+   93,
+   192
+  ],
+  "Satz": [
+   19,
+   23
+  ],
+  "Theorem": [
+   25,
+   27,
+   29,
+   31,
+   33
+  ],
+  "Vermutung": [
+   5,
+   11,
+   49,
+   94
+  ],
+  "Widerleg": [
+   5,
+   21,
+   25
+  ],
+  "offen": [
+   5,
+   11,
+   13,
+   19,
+   21,
+   23,
+   25,
+   27,
+   29,
+   35,
+   37,
+   49,
+   87
+  ],
+  "äquivalent": [
+   21
+  ]
+ },
+ "THESE_ANTITHESE_ZYKLUSSTRUKTUR.md": {
+  "ChatGPT": [
+   3
+  ],
+  "Satz": [
+   11
+  ],
+  "Widerleg": [
+   89,
+   128
+  ],
+  "hinreichend": [
+   28,
+   30,
+   53,
+   76,
+   126,
+   130
+  ],
+  "notwendig": [
+   93,
+   102,
+   106,
+   130
+  ],
+  "offen": [
+   28,
+   130
+  ]
+ },
+ "The_Paradox_of_One_EN.pdf": [
+  {
+   "chars": 318,
+   "page": 1,
+   "terms": [
+    "Menicanin"
+   ]
+  },
+  {
+   "chars": 1362,
+   "page": 2,
+   "terms": [
+    "Menicanin",
+    "4N"
+   ]
+  },
+  {
+   "chars": 2616,
+   "page": 3,
+   "terms": [
+    "Menicanin"
+   ]
+  },
+  {
+   "chars": 1959,
+   "page": 4,
+   "terms": [
+    "Menicanin"
+   ]
+  },
+  {
+   "chars": 3001,
+   "page": 5,
+   "terms": [
+    "Menicanin"
+   ]
+  },
+  {
+   "chars": 2293,
+   "page": 6,
+   "terms": [
+    "Menicanin"
+   ]
+  },
+  {
+   "chars": 2920,
+   "page": 7,
+   "terms": [
+    "Lemma",
+    "Menicanin",
+    "2N"
+   ]
+  },
+  {
+   "chars": 3160,
+   "page": 8,
+   "terms": [
+    "Menicanin"
+   ]
+  },
+  {
+   "chars": 3310,
+   "page": 9,
+   "terms": [
+    "Theorem",
+    "Menicanin"
+   ]
+  },
+  {
+   "chars": 3568,
+   "page": 10,
+   "terms": [
+    "Lemma",
+    "Menicanin"
+   ]
+  },
+  {
+   "chars": 2984,
+   "page": 11,
+   "terms": [
+    "Menicanin"
+   ]
+  },
+  {
+   "chars": 2399,
+   "page": 12,
+   "terms": [
+    "Lemma",
+    "Menicanin"
+   ]
+  },
+  {
+   "chars": 1722,
+   "page": 13,
+   "terms": [
+    "Menicanin"
+   ]
+  },
+  {
+   "chars": 2463,
+   "page": 14,
+   "terms": [
+    "Menicanin"
+   ]
+  },
+  {
+   "chars": 2140,
+   "page": 15,
+   "terms": [
+    "Theorem",
+    "Menicanin"
+   ]
+  },
+  {
+   "chars": 1282,
+   "page": 16,
+   "terms": [
+    "Vermutung",
+    "Lemma",
+    "Theorem",
+    "Menicanin"
+   ]
+  }
+ ],
+ "The_Paradox_of_One_EN.tex": {
+  "2N": [
+   229,
+   232,
+   241
+  ],
+  "4N": [
+   77
+  ],
+  "Lemma": [
+   217,
+   302,
+   357,
+   440
+  ],
+  "Menicanin": [
+   16,
+   34,
+   69,
+   93,
+   225,
+   260,
+   300,
+   450
+  ],
+  "Theorem": [
+   285,
+   430,
+   446
+  ],
+  "Vermutung": [
+   450
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_BEDINGUNGSFORSCHUNG.md": {
+  "2N": [
+   17
+  ],
+  "Widerleg": [
+   19
+  ],
+  "notwendig": [
+   5
+  ],
+  "offen": [
+   21,
+   38
+  ],
+  "äquivalent": [
+   8
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_BRUCHREKONSTRUKTION.md": {
+  "100 Prozent": [
+   14
+  ],
+  "2N": [
+   16,
+   19
+  ],
+  "ChatGPT": [
+   1
+  ],
+  "Satz": [
+   26
+  ],
+  "Widerleg": [
+   24
+  ],
+  "offen": [
+   26
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_COLLATZ.md": {
+  "Asymmetrie": [
+   11
+  ],
+  "ChatGPT": [
+   1,
+   298,
+   308
+  ],
+  "Hypothese": [
+   3
+  ],
+  "Induktion": [
+   28,
+   43,
+   180,
+   197
+  ],
+  "Lemma": [
+   178,
+   247
+  ],
+  "Menicanin": [
+   3,
+   11
+  ],
+  "Satz": [
+   32,
+   101,
+   138,
+   151,
+   153,
+   189,
+   197,
+   205,
+   209,
+   225,
+   227,
+   259,
+   279,
+   283,
+   289
+  ],
+  "Vermutung": [
+   28,
+   269
+  ],
+  "Widerleg": [
+   241
+  ],
+  "notwendig": [
+   76,
+   255
+  ],
+  "offen": [
+   23,
+   24,
+   25,
+   26,
+   80,
+   123,
+   129,
+   255,
+   269,
+   297
+  ],
+  "äquivalent": [
+   11,
+   129,
+   225,
+   227,
+   255
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_COLLATZ_03.md": {
+  "ChatGPT": [
+   181,
+   191
+  ],
+  "Codex": [
+   7
+  ],
+  "Hypothese": [
+   5
+  ],
+  "Induktion": [
+   164
+  ],
+  "Menicanin": [
+   5,
+   11
+  ],
+  "Satz": [
+   11,
+   164
+  ],
+  "Vermutung": [
+   164
+  ],
+  "hinreichend": [
+   45
+  ],
+  "notwendig": [
+   45,
+   148
+  ],
+  "offen": [
+   51,
+   152,
+   164
+  ],
+  "äquivalent": [
+   110,
+   164
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_COLLATZ_04.md": {
+  "2N": [
+   26,
+   87,
+   177
+  ],
+  "4N": [
+   66
+  ],
+  "Asymmetrie": [
+   46
+  ],
+  "ChatGPT": [
+   236,
+   246
+  ],
+  "Codex": [
+   7
+  ],
+  "Hypothese": [
+   3,
+   66
+  ],
+  "Lemma": [
+   133
+  ],
+  "Menicanin": [
+   3
+  ],
+  "Satz": [
+   98,
+   183,
+   189,
+   212,
+   214,
+   229
+  ],
+  "Widerleg": [
+   198
+  ],
+  "hinreichend": [
+   44,
+   56
+  ],
+  "notwendig": [
+   13,
+   44,
+   123
+  ],
+  "offen": [
+   44,
+   216,
+   218
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_ERZWUNGENE_BRUCHREKONSTRUKTION.md": {
+  "2N": [
+   11
+  ],
+  "Widerleg": [
+   17,
+   19
+  ],
+  "offen": [
+   17,
+   21,
+   31
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_GLOBALE_ZYKLUSSTRUKTUR.md": {
+  "Widerleg": [
+   16
+  ],
+  "hinreichend": [
+   19,
+   23,
+   27
+  ],
+  "notwendig": [
+   27
+  ],
+  "offen": [
+   7,
+   21,
+   27,
+   33
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_NICHTREKONSTRUIERBARKEIT.md": {
+  "2N": [
+   14
+  ],
+  "Satz": [
+   20,
+   32
+  ],
+  "Widerleg": [
+   22,
+   24
+  ],
+  "offen": [
+   14,
+   22,
+   26,
+   34
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_10.md": {
+  "2N": [
+   7
+  ],
+  "ChatGPT": [
+   1
+  ],
+  "Satz": [
+   13,
+   32,
+   37,
+   56
+  ],
+  "Theorem": [
+   13
+  ],
+  "Widerleg": [
+   41
+  ],
+  "notwendig": [
+   45
+  ],
+  "offen": [
+   49,
+   66
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_11.md": {
+  "2N": [
+   11,
+   32
+  ],
+  "ChatGPT": [
+   1
+  ],
+  "Hypothese": [
+   36
+  ],
+  "Satz": [
+   18,
+   23,
+   32,
+   38,
+   43
+  ],
+  "Theorem": [
+   38
+  ],
+  "Widerleg": [
+   36
+  ],
+  "hinreichend": [
+   32,
+   36
+  ],
+  "notwendig": [
+   36
+  ],
+  "offen": [
+   7,
+   30,
+   36,
+   40,
+   55
+  ],
+  "äquivalent": [
+   7,
+   26
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_12.md": {
+  "2N": [
+   9,
+   11,
+   13,
+   23
+  ],
+  "ChatGPT": [
+   1
+  ],
+  "Satz": [
+   3,
+   13,
+   17,
+   29,
+   35
+  ],
+  "Widerleg": [
+   19,
+   27
+  ],
+  "notwendig": [
+   9,
+   17,
+   27
+  ],
+  "offen": [
+   31,
+   43
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_13.md": {
+  "Satz": [
+   11
+  ],
+  "Widerleg": [
+   15
+  ],
+  "hinreichend": [
+   11
+  ],
+  "notwendig": [
+   11,
+   15
+  ],
+  "offen": [
+   3,
+   15,
+   17,
+   25
+  ],
+  "äquivalent": [
+   3,
+   15
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_14.md": {
+  "Widerleg": [
+   11
+  ],
+  "offen": [
+   3,
+   10,
+   13,
+   21
+  ],
+  "äquivalent": [
+   8
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_15.md": {
+  "Satz": [
+   9,
+   29
+  ],
+  "offen": [
+   3,
+   23,
+   29,
+   35
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_16.md": {
+  "Satz": [
+   3,
+   10,
+   14
+  ],
+  "Theorem": [
+   10
+  ],
+  "Widerleg": [
+   14
+  ],
+  "hinreichend": [
+   16
+  ],
+  "notwendig": [
+   3,
+   18
+  ],
+  "offen": [
+   3,
+   14,
+   15,
+   17,
+   24
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_17.md": {
+  "2N": [
+   11
+  ],
+  "Induktion": [
+   11
+  ],
+  "Lemma": [
+   18
+  ],
+  "Satz": [
+   18,
+   27
+  ],
+  "Widerleg": [
+   19
+  ],
+  "offen": [
+   3,
+   8,
+   19
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_18.md": {
+  "2N": [
+   1,
+   5,
+   9,
+   13,
+   16
+  ],
+  "Satz": [
+   21
+  ],
+  "Widerleg": [
+   15
+  ],
+  "notwendig": [
+   15
+  ],
+  "offen": [
+   3,
+   18,
+   20
+  ],
+  "äquivalent": [
+   21
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_19.md": {
+  "2N": [
+   16,
+   17
+  ],
+  "4N": [
+   17
+  ],
+  "Satz": [
+   3
+  ],
+  "Widerleg": [
+   18
+  ],
+  "notwendig": [
+   13
+  ],
+  "offen": [
+   20
+  ],
+  "äquivalent": [
+   19,
+   22
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_20.md": {
+  "2N": [
+   14,
+   16,
+   21,
+   22
+  ],
+  "4N": [
+   21,
+   22
+  ],
+  "Satz": [
+   3,
+   13,
+   27
+  ],
+  "Theorem": [
+   13
+  ],
+  "Widerleg": [
+   10
+  ],
+  "hinreichend": [
+   13
+  ],
+  "offen": [
+   3,
+   25
+  ],
+  "äquivalent": [
+   20,
+   27
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_21.md": {
+  "2N": [
+   25
+  ],
+  "Hypothese": [
+   29
+  ],
+  "Satz": [
+   37
+  ],
+  "offen": [
+   23,
+   25,
+   31,
+   39
+  ],
+  "äquivalent": [
+   23,
+   39
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_22.md": {
+  "2N": [
+   25
+  ],
+  "Hypothese": [
+   45
+  ],
+  "Satz": [
+   3,
+   15,
+   39
+  ],
+  "Vermutung": [
+   3
+  ],
+  "Widerleg": [
+   13
+  ],
+  "offen": [
+   3,
+   13,
+   37
+  ],
+  "äquivalent": [
+   12,
+   19
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_23.md": {
+  "2N": [
+   34
+  ],
+  "4N": [
+   34
+  ],
+  "Hypothese": [
+   32
+  ],
+  "Satz": [
+   31
+  ],
+  "Widerleg": [
+   30
+  ],
+  "notwendig": [
+   14
+  ],
+  "offen": [
+   3,
+   18,
+   35
+  ],
+  "äquivalent": [
+   15,
+   31
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_24.md": {
+  "Satz": [
+   22,
+   25
+  ],
+  "Widerleg": [
+   26
+  ],
+  "offen": [
+   3
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_25.md": {
+  "Asymmetrie": [
+   35
+  ],
+  "Satz": [
+   15,
+   29
+  ],
+  "offen": [
+   27
+  ],
+  "äquivalent": [
+   17
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_26.md": {
+  "4N": [
+   3,
+   7,
+   8,
+   15
+  ],
+  "Asymmetrie": [
+   13
+  ],
+  "ChatGPT": [
+   1
+  ],
+  "Satz": [
+   8
+  ],
+  "offen": [
+   17
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_27.md": {
+  "ChatGPT": [
+   1
+  ],
+  "Satz": [
+   15
+  ],
+  "offen": [
+   5
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_28.md": {
+  "4N": [
+   17
+  ],
+  "ChatGPT": [
+   1
+  ],
+  "Satz": [
+   11
+  ],
+  "offen": [
+   3
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_29.md": {
+  "2N": [
+   9
+  ],
+  "4N": [
+   9
+  ],
+  "ChatGPT": [
+   1
+  ],
+  "Satz": [
+   5
+  ],
+  "offen": [
+   16
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_30.md": {
+  "ChatGPT": [
+   1
+  ],
+  "Satz": [
+   17,
+   21
+  ],
+  "offen": [
+   21
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_31.md": {
+  "100 Prozent": [
+   17
+  ],
+  "2N": [
+   11
+  ],
+  "ChatGPT": [
+   1
+  ],
+  "Lemma": [
+   7,
+   25
+  ],
+  "Menicanin": [
+   3
+  ],
+  "hinreichend": [
+   27
+  ],
+  "offen": [
+   23,
+   27
+  ],
+  "äquivalent": [
+   19
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_32.md": {
+  "4N": [
+   13
+  ],
+  "Asymmetrie": [
+   7,
+   9
+  ],
+  "ChatGPT": [
+   1,
+   55
+  ],
+  "Gegenmodell": [
+   41
+  ],
+  "Hypothese": [
+   5
+  ],
+  "Lemma": [
+   35,
+   37
+  ],
+  "Menicanin": [
+   3
+  ],
+  "Staubkorn": [
+   9
+  ],
+  "Theorem": [
+   49
+  ],
+  "Widerleg": [
+   5
+  ],
+  "notwendig": [
+   33
+  ],
+  "offen": [
+   29,
+   41
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_33.md": {
+  "ChatGPT": [
+   1
+  ],
+  "Hypothese": [
+   45
+  ],
+  "Lemma": [
+   3,
+   45
+  ],
+  "Menicanin": [
+   1
+  ],
+  "Satz": [
+   25
+  ],
+  "Theorem": [
+   37
+  ],
+  "Widerleg": [
+   17,
+   33
+  ],
+  "hinreichend": [
+   25
+  ],
+  "notwendig": [
+   9,
+   13,
+   33
+  ],
+  "offen": [
+   33,
+   41,
+   45
+  ],
+  "äquivalent": [
+   33
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_34.md": {
+  "ChatGPT": [
+   1
+  ],
+  "Lemma": [
+   18
+  ],
+  "Menicanin": [
+   3
+  ],
+  "Theorem": [
+   16
+  ],
+  "Widerleg": [
+   17
+  ],
+  "notwendig": [
+   9
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_35.md": {
+  "ChatGPT": [
+   1
+  ],
+  "Hypothese": [
+   5
+  ],
+  "Lemma": [
+   13
+  ],
+  "Menicanin": [
+   1
+  ],
+  "Satz": [
+   13
+  ],
+  "Theorem": [
+   14
+  ],
+  "Vermutung": [
+   7
+  ],
+  "Widerleg": [
+   7
+  ],
+  "hinreichend": [
+   8
+  ],
+  "offen": [
+   11
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_36.md": {
+  "ChatGPT": [
+   1
+  ],
+  "Gegenmodell": [
+   10,
+   11
+  ],
+  "Hypothese": [
+   10
+  ],
+  "Lemma": [
+   13,
+   15
+  ],
+  "Menicanin": [
+   1
+  ],
+  "Theorem": [
+   13
+  ],
+  "Widerleg": [
+   15
+  ],
+  "offen": [
+   6,
+   10,
+   14
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_37.md": {
+  "ChatGPT": [
+   1
+  ],
+  "Gegenmodell": [
+   8,
+   12,
+   14
+  ],
+  "Hypothese": [
+   12
+  ],
+  "Lemma": [
+   16
+  ],
+  "Menicanin": [
+   1
+  ],
+  "Satz": [
+   6,
+   11
+  ],
+  "Widerleg": [
+   13
+  ],
+  "notwendig": [
+   6
+  ],
+  "offen": [
+   12,
+   15
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_39.md": {
+  "ChatGPT": [
+   1
+  ],
+  "Hypothese": [
+   7
+  ],
+  "Lemma": [
+   15
+  ],
+  "Menicanin": [
+   1
+  ],
+  "Satz": [
+   6
+  ],
+  "Widerleg": [
+   7
+  ],
+  "hinreichend": [
+   5
+  ],
+  "offen": [
+   3,
+   11
+  ],
+  "äquivalent": [
+   12
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_40.md": {
+  "ChatGPT": [
+   1
+  ],
+  "Gegenmodell": [
+   18
+  ],
+  "Lemma": [
+   22
+  ],
+  "Menicanin": [
+   1
+  ],
+  "Widerleg": [
+   3
+  ],
+  "hinreichend": [
+   23
+  ],
+  "offen": [
+   3,
+   13,
+   21,
+   23
+  ],
+  "äquivalent": [
+   16,
+   22
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_41.md": {
+  "ChatGPT": [
+   1
+  ],
+  "Lemma": [
+   12
+  ],
+  "offen": [
+   5
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_42.md": {
+  "ChatGPT": [
+   1
+  ],
+  "Gegenmodell": [
+   20
+  ],
+  "Induktion": [
+   7,
+   9
+  ],
+  "Lemma": [
+   9,
+   20
+  ],
+  "Menicanin": [
+   3
+  ],
+  "offen": [
+   16
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_43.md": {
+  "ChatGPT": [
+   1
+  ],
+  "Induktion": [
+   5
+  ],
+  "Lemma": [
+   7
+  ],
+  "Menicanin": [
+   3
+  ],
+  "offen": [
+   7
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_RUNDE_9.md": {
+  "2N": [
+   9,
+   15
+  ],
+  "ChatGPT": [
+   1
+  ],
+  "Satz": [
+   15,
+   19,
+   24,
+   34
+  ],
+  "Widerleg": [
+   30
+  ],
+  "offen": [
+   36,
+   38,
+   54
+  ],
+  "äquivalent": [
+   30
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_STRUKTURELLE_BRUCHASYMMETRIE.md": {
+  "2N": [
+   7
+  ],
+  "Asymmetrie": [
+   1,
+   3
+  ],
+  "ChatGPT": [
+   1
+  ],
+  "Satz": [
+   21
+  ],
+  "Widerleg": [
+   11
+  ],
+  "offen": [
+   15
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_WIEDERHERSTELLBARKEIT.md": {
+  "Widerleg": [
+   11
+  ],
+  "hinreichend": [
+   7
+  ],
+  "notwendig": [
+   7
+  ],
+  "offen": [
+   21,
+   23,
+   31
+  ]
+ },
+ "UEBERGABE_AN_CHATGPT_ZYKLUSFORSCHUNG.md": {
+  "Widerleg": [
+   9,
+   21,
+   46
+  ],
+  "offen": [
+   50
+  ]
+ },
+ "anker_runde36.py": {},
+ "audit39.py": {
+  "Lemma": [
+   30
+  ],
+  "Theorem": [
+   30
+  ]
+ },
+ "audit40.py": {},
+ "audit41.py": {},
+ "audit42.py": {},
+ "audit43.py": {},
+ "audit_runde32.py": {
+  "Lemma": [
+   25,
+   27
+  ],
+  "Theorem": [
+   25,
+   27
+  ]
+ },
+ "audit_runde33.py": {
+  "2N": [
+   142,
+   144
+  ],
+  "4N": [
+   131,
+   144,
+   150
+  ],
+  "ChatGPT": [
+   138
+  ],
+  "Lemma": [
+   25,
+   27,
+   44
+  ],
+  "Satz": [
+   74,
+   133
+  ],
+  "Theorem": [
+   25,
+   27,
+   44
+  ],
+  "notwendig": [
+   96
+  ]
+ },
+ "audit_runde34.py": {
+  "Lemma": [
+   25,
+   27,
+   44
+  ],
+  "Theorem": [
+   25,
+   27,
+   44
+  ],
+  "Widerleg": [
+   75
+  ],
+  "offen": [
+   76
+  ]
+ },
+ "audit_runde35.py": {
+  "Asymmetrie": [
+   66
+  ],
+  "Lemma": [
+   25,
+   27,
+   44
+  ],
+  "Theorem": [
+   25,
+   27,
+   44
+  ],
+  "Widerleg": [
+   80
+  ],
+  "offen": [
+   82
+  ]
+ },
+ "audit_runde36.py": {
+  "Hypothese": [
+   83
+  ],
+  "Lemma": [
+   25,
+   27,
+   44
+  ],
+  "Theorem": [
+   25,
+   27,
+   44
+  ],
+  "hinreichend": [
+   82
+  ],
+  "notwendig": [
+   81
+  ],
+  "offen": [
+   83
+  ]
+ },
+ "audit_runde37.py": {
+  "Lemma": [
+   25,
+   27,
+   44
+  ],
+  "Theorem": [
+   25,
+   27,
+   44
+  ]
+ },
+ "bounds42.py": {},
+ "bundle41.py": {
+  "ChatGPT": [
+   12
+  ]
+ },
+ "bundle42.py": {
+  "ChatGPT": [
+   12
+  ]
+ },
+ "bundle43.py": {
+  "ChatGPT": [
+   12,
+   23
+  ]
+ },
+ "check39.py": {
+  "Theorem": [
+   31
+  ]
+ },
+ "collision39.py": {},
+ "controls41.py": {},
+ "deckung_runde36.py": {},
+ "dual42.py": {},
+ "dynamik_runde36.py": {},
+ "elimination_runde36.py": {},
+ "entdecke_runde31.py": {},
+ "familie_runde34.py": {},
+ "formal/lean/Audit.lean": {},
+ "formal/lean/Audit18.lean": {},
+ "formal/lean/Audit19.lean": {},
+ "formal/lean/Audit20.lean": {},
+ "formal/lean/Audit21.lean": {},
+ "formal/lean/Audit22.lean": {},
+ "formal/lean/Audit23.lean": {},
+ "formal/lean/Audit24.lean": {},
+ "formal/lean/Audit25.lean": {},
+ "formal/lean/Audit26.lean": {},
+ "formal/lean/Audit27.lean": {},
+ "formal/lean/Audit28.lean": {
+  "Lemma": [
+   11,
+   12,
+   17,
+   18,
+   23,
+   24
+  ]
+ },
+ "formal/lean/Audit29.lean": {},
+ "formal/lean/Audit30.lean": {},
+ "formal/lean/Audit31.lean": {},
+ "formal/lean/Audit32.lean": {},
+ "formal/lean/Audit33.lean": {},
+ "formal/lean/Audit34.lean": {},
+ "formal/lean/Audit35.lean": {},
+ "formal/lean/Audit36.lean": {},
+ "formal/lean/Audit37.lean": {},
+ "formal/lean/Audit39.lean": {
+  "Lemma": [
+   68,
+   69,
+   70
+  ]
+ },
+ "formal/lean/Audit40.lean": {
+  "Lemma": [
+   68,
+   69,
+   70
+  ]
+ },
+ "formal/lean/Audit41.lean": {
+  "Lemma": [
+   68,
+   69,
+   70
+  ]
+ },
+ "formal/lean/Audit42.lean": {
+  "Lemma": [
+   68,
+   69,
+   70
+  ]
+ },
+ "formal/lean/Audit43.lean": {
+  "Lemma": [
+   68,
+   69,
+   70
+  ]
+ },
+ "formal/lean/CollatzFormal.lean": {
+  "Theorem": [
+   62,
+   79,
+   92,
+   99
+  ]
+ },
+ "formal/lean/CollatzFormal/BalanceTest.lean": {
+  "Theorem": [
+   10,
+   16,
+   21,
+   24,
+   29,
+   34,
+   62,
+   82,
+   89
+  ]
+ },
+ "formal/lean/CollatzFormal/Balances.lean": {
+  "Theorem": [
+   6,
+   31,
+   54
+  ]
+ },
+ "formal/lean/CollatzFormal/Barrier42.lean": {
+  "Theorem": [
+   7,
+   21,
+   50,
+   94,
+   99,
+   117
+  ]
+ },
+ "formal/lean/CollatzFormal/Blocks.lean": {
+  "Theorem": [
+   7,
+   22,
+   31,
+   42,
+   45,
+   52,
+   62,
+   71,
+   84,
+   100,
+   113,
+   119,
+   128,
+   152,
+   162
+  ]
+ },
+ "formal/lean/CollatzFormal/Bridge39.lean": {
+  "Theorem": [
+   11,
+   20,
+   43,
+   51,
+   73,
+   92
+  ]
+ },
+ "formal/lean/CollatzFormal/Budget.lean": {
+  "Theorem": [
+   16,
+   27,
+   32,
+   39,
+   62,
+   102
+  ]
+ },
+ "formal/lean/CollatzFormal/Capacity.lean": {
+  "Theorem": [
+   6,
+   15,
+   31,
+   50,
+   62,
+   76,
+   83,
+   93,
+   105,
+   111,
+   128,
+   131,
+   134,
+   145,
+   150,
+   163,
+   166,
+   170,
+   182,
+   195,
+   207,
+   220,
+   227,
+   238,
+   242,
+   245,
+   250,
+   258,
+   279
+  ]
+ },
+ "formal/lean/CollatzFormal/Conflict39.lean": {
+  "Theorem": [
+   10,
+   22,
+   35,
+   39,
+   46,
+   53,
+   65,
+   75
+  ]
+ },
+ "formal/lean/CollatzFormal/Counting.lean": {
+  "Theorem": [
+   11,
+   27,
+   39,
+   53
+  ]
+ },
+ "formal/lean/CollatzFormal/Cover36.lean": {
+  "Theorem": [
+   13,
+   73,
+   91,
+   145,
+   154,
+   161,
+   176
+  ]
+ },
+ "formal/lean/CollatzFormal/Cut41.lean": {
+  "Theorem": [
+   12,
+   47,
+   75,
+   84,
+   91,
+   125,
+   136,
+   145,
+   149,
+   167,
+   175,
+   180,
+   185,
+   194,
+   199,
+   203,
+   207,
+   214,
+   225,
+   252,
+   259,
+   262,
+   276,
+   282,
+   288,
+   296,
+   383,
+   396,
+   404,
+   421,
+   429,
+   437
+  ]
+ },
+ "formal/lean/CollatzFormal/Definitions.lean": {
+  "Theorem": [
+   16,
+   19,
+   28,
+   36,
+   51,
+   85
+  ]
+ },
+ "formal/lean/CollatzFormal/Deviation.lean": {
+  "Theorem": [
+   11,
+   48,
+   60,
+   78,
+   88,
+   104,
+   118,
+   132
+  ]
+ },
+ "formal/lean/CollatzFormal/Distribution.lean": {
+  "Theorem": [
+   12,
+   17,
+   38,
+   52,
+   100,
+   122,
+   144,
+   149,
+   156,
+   160
+  ]
+ },
+ "formal/lean/CollatzFormal/Drop40.lean": {
+  "Theorem": [
+   11,
+   590
+  ]
+ },
+ "formal/lean/CollatzFormal/Elimination43.lean": {
+  "Theorem": [
+   10,
+   16,
+   22,
+   26,
+   32,
+   33,
+   35,
+   50,
+   58,
+   63,
+   84,
+   88,
+   92,
+   102,
+   111,
+   118,
+   123,
+   137
+  ]
+ },
+ "formal/lean/CollatzFormal/Entropy.lean": {
+  "Theorem": [
+   6,
+   25,
+   62,
+   74
+  ]
+ },
+ "formal/lean/CollatzFormal/EscapeTest.lean": {
+  "Theorem": [
+   11,
+   22,
+   29,
+   40,
+   52,
+   70,
+   74,
+   86,
+   98
+  ]
+ },
+ "formal/lean/CollatzFormal/Extremes.lean": {
+  "Theorem": [
+   7,
+   11,
+   25,
+   45
+  ]
+ },
+ "formal/lean/CollatzFormal/Families.lean": {
+  "Theorem": [
+   19,
+   21,
+   73,
+   80,
+   167
+  ]
+ },
+ "formal/lean/CollatzFormal/Flow39.lean": {
+  "Theorem": [
+   16,
+   26,
+   38
+  ]
+ },
+ "formal/lean/CollatzFormal/FourMark.lean": {
+  "Theorem": [
+   11,
+   15,
+   21,
+   27,
+   36,
+   45,
+   60,
+   64,
+   83,
+   93,
+   100,
+   106,
+   120,
+   126,
+   140,
+   159,
+   173,
+   202,
+   229,
+   245
+  ]
+ },
+ "formal/lean/CollatzFormal/Grid.lean": {
+  "Theorem": [
+   7
+  ]
+ },
+ "formal/lean/CollatzFormal/Groups.lean": {
+  "Theorem": [
+   7
+  ]
+ },
+ "formal/lean/CollatzFormal/GrowthMasks.lean": {
+  "Theorem": [
+   10,
+   19,
+   26,
+   31,
+   47,
+   68,
+   80,
+   91,
+   101
+  ]
+ },
+ "formal/lean/CollatzFormal/HTable37.lean": {
+  "Theorem": [
+   59,
+   62,
+   84
+  ]
+ },
+ "formal/lean/CollatzFormal/Hit.lean": {
+  "Theorem": [
+   7,
+   13,
+   18,
+   22,
+   31,
+   40,
+   48,
+   54,
+   78,
+   113
+  ]
+ },
+ "formal/lean/CollatzFormal/Inner.lean": {
+  "Theorem": [
+   5,
+   9,
+   12,
+   17,
+   27,
+   34,
+   39,
+   44,
+   56,
+   65,
+   69,
+   75,
+   82,
+   89,
+   97,
+   105,
+   112,
+   120,
+   124,
+   131,
+   133,
+   136,
+   156,
+   183,
+   193,
+   199,
+   204,
+   207,
+   217,
+   223
+  ]
+ },
+ "formal/lean/CollatzFormal/InnerMask.lean": {
+  "Theorem": [
+   9,
+   37,
+   47,
+   58,
+   68
+  ]
+ },
+ "formal/lean/CollatzFormal/IntegerClosure.lean": {
+  "Theorem": [
+   7,
+   10,
+   18,
+   36,
+   37,
+   39,
+   41,
+   52,
+   57,
+   62,
+   90
+  ]
+ },
+ "formal/lean/CollatzFormal/Inverse42.lean": {
+  "Theorem": [
+   18,
+   47,
+   55,
+   67,
+   78,
+   84,
+   89,
+   94,
+   115,
+   122,
+   127,
+   137,
+   143,
+   149
+  ]
+ },
+ "formal/lean/CollatzFormal/Length39.lean": {
+  "Theorem": [
+   7,
+   29,
+   34,
+   54,
+   110,
+   115,
+   125,
+   147,
+   153
+  ]
+ },
+ "formal/lean/CollatzFormal/LengthTest.lean": {
+  "Theorem": [
+   9,
+   19,
+   52,
+   69,
+   79,
+   112
+  ]
+ },
+ "formal/lean/CollatzFormal/Lifts.lean": {
+  "Theorem": [
+   21,
+   29,
+   35,
+   52,
+   57,
+   62,
+   67,
+   80,
+   95,
+   103,
+   116,
+   133,
+   139
+  ]
+ },
+ "formal/lean/CollatzFormal/LocalJump.lean": {
+  "Theorem": [
+   9,
+   23,
+   42
+  ]
+ },
+ "formal/lean/CollatzFormal/Locations.lean": {
+  "Theorem": [
+   12
+  ]
+ },
+ "formal/lean/CollatzFormal/Logarithms.lean": {
+  "Theorem": [
+   10,
+   15
+  ]
+ },
+ "formal/lean/CollatzFormal/Longer.lean": {
+  "Theorem": [
+   10,
+   21,
+   31,
+   40,
+   54,
+   62,
+   71,
+   87,
+   99,
+   114,
+   117,
+   142,
+   150,
+   159
+  ]
+ },
+ "formal/lean/CollatzFormal/Mask.lean": {
+  "Theorem": [
+   7,
+   46
+  ]
+ },
+ "formal/lean/CollatzFormal/Memory37.lean": {
+  "Theorem": [
+   88,
+   89,
+   90,
+   92,
+   98,
+   107,
+   111,
+   117,
+   120,
+   125,
+   133,
+   150,
+   167,
+   170,
+   175,
+   178,
+   184,
+   194,
+   208,
+   216
+  ]
+ },
+ "formal/lean/CollatzFormal/MinimumBudget.lean": {
+  "Theorem": [
+   8,
+   15,
+   32,
+   37,
+   48,
+   55,
+   81,
+   101
+  ]
+ },
+ "formal/lean/CollatzFormal/ModelCheck.lean": {
+  "Lemma": [
+   2
+  ],
+  "Theorem": [
+   7,
+   14,
+   24,
+   25,
+   26,
+   34,
+   36,
+   92,
+   102,
+   114,
+   122
+  ]
+ },
+ "formal/lean/CollatzFormal/Near.lean": {
+  "Theorem": [
+   8,
+   22,
+   38,
+   60,
+   64
+  ]
+ },
+ "formal/lean/CollatzFormal/Neutral.lean": {
+  "Theorem": [
+   15,
+   22,
+   59,
+   92,
+   111,
+   116,
+   121,
+   159,
+   170,
+   183,
+   197,
+   229,
+   262
+  ]
+ },
+ "formal/lean/CollatzFormal/OffsetMass.lean": {
+  "Lemma": [
+   138,
+   226,
+   288,
+   800
+  ],
+  "Theorem": [
+   21,
+   72,
+   104,
+   119,
+   138,
+   146,
+   209,
+   226,
+   264,
+   279,
+   288,
+   350,
+   359,
+   371,
+   381,
+   402,
+   417,
+   430,
+   459,
+   493,
+   536,
+   575,
+   600,
+   627,
+   704,
+   711,
+   761,
+   775,
+   793,
+   825
+  ]
+ },
+ "formal/lean/CollatzFormal/OrbitDrift.lean": {
+  "Theorem": [
+   11,
+   14,
+   28,
+   39,
+   50,
+   66,
+   83
+  ]
+ },
+ "formal/lean/CollatzFormal/Pair38.lean": {
+  "Theorem": [
+   24,
+   29,
+   37,
+   54,
+   58,
+   63,
+   67,
+   72,
+   80,
+   88,
+   118,
+   151,
+   162,
+   180,
+   189,
+   195
+  ]
+ },
+ "formal/lean/CollatzFormal/PairBound.lean": {
+  "Theorem": [
+   13,
+   28,
+   37,
+   50,
+   84,
+   122,
+   138
+  ]
+ },
+ "formal/lean/CollatzFormal/PeriodicLift.lean": {
+  "Theorem": [
+   7,
+   27,
+   63,
+   98
+  ]
+ },
+ "formal/lean/CollatzFormal/Phase.lean": {
+  "Theorem": [
+   6,
+   15,
+   26,
+   32,
+   40,
+   54,
+   72,
+   75,
+   92,
+   109,
+   228
+  ]
+ },
+ "formal/lean/CollatzFormal/Phase40.lean": {
+  "Theorem": [
+   19,
+   23,
+   29,
+   35,
+   39,
+   54,
+   70,
+   94,
+   109,
+   142,
+   154,
+   185,
+   217,
+   241
+  ]
+ },
+ "formal/lean/CollatzFormal/PhaseBound.lean": {
+  "Theorem": [
+   11
+  ]
+ },
+ "formal/lean/CollatzFormal/Potential41.lean": {
+  "Theorem": [
+   10,
+   28,
+   40,
+   80
+  ]
+ },
+ "formal/lean/CollatzFormal/Potentials.lean": {
+  "Lemma": [
+   2
+  ],
+  "Theorem": [
+   12,
+   16,
+   20,
+   44,
+   52,
+   71,
+   79,
+   115,
+   119,
+   137,
+   148,
+   163,
+   175,
+   183,
+   192,
+   198,
+   213,
+   219,
+   226,
+   233
+  ]
+ },
+ "formal/lean/CollatzFormal/Rational.lean": {
+  "Theorem": [
+   7,
+   13,
+   17,
+   28,
+   52
+  ]
+ },
+ "formal/lean/CollatzFormal/Recovery.lean": {
+  "Theorem": [
+   7,
+   13,
+   16,
+   19,
+   24,
+   29,
+   36,
+   41,
+   44,
+   50,
+   54,
+   58,
+   63,
+   74,
+   81,
+   86,
+   95,
+   102,
+   107,
+   111,
+   115,
+   122,
+   134,
+   138,
+   148,
+   158,
+   175,
+   180,
+   185,
+   193,
+   200,
+   208,
+   215,
+   218,
+   252,
+   280,
+   287,
+   299
+  ]
+ },
+ "formal/lean/CollatzFormal/Relative.lean": {
+  "Theorem": [
+   11,
+   16,
+   24,
+   31,
+   37,
+   50,
+   59,
+   65,
+   70,
+   75,
+   84,
+   98,
+   107,
+   116,
+   128,
+   136,
+   142,
+   151,
+   165,
+   193,
+   207,
+   218,
+   236,
+   244,
+   275,
+   283,
+   291,
+   304
+  ]
+ },
+ "formal/lean/CollatzFormal/RelativeGap.lean": {
+  "Theorem": [
+   10,
+   11,
+   13,
+   22,
+   29,
+   64,
+   94
+  ]
+ },
+ "formal/lean/CollatzFormal/Reserve38.lean": {
+  "Theorem": [
+   16,
+   24,
+   39,
+   47
+  ]
+ },
+ "formal/lean/CollatzFormal/Return.lean": {
+  "Theorem": [
+   8,
+   31,
+   47,
+   59,
+   69,
+   84,
+   123,
+   158,
+   172,
+   193,
+   205,
+   226,
+   247,
+   254,
+   262
+  ]
+ },
+ "formal/lean/CollatzFormal/Semantic38.lean": {
+  "Theorem": [
+   36,
+   51,
+   118,
+   142,
+   168,
+   184,
+   233,
+   257
+  ]
+ },
+ "formal/lean/CollatzFormal/Shell42.lean": {
+  "Theorem": [
+   19,
+   37,
+   44,
+   55,
+   73,
+   81,
+   108,
+   173,
+   178,
+   214,
+   220,
+   232,
+   247,
+   288,
+   296,
+   329,
+   351,
+   382,
+   385,
+   394
+  ]
+ },
+ "formal/lean/CollatzFormal/ShiftRuns.lean": {
+  "Theorem": [
+   6,
+   19,
+   46,
+   51,
+   71,
+   80,
+   85,
+   93
+  ]
+ },
+ "formal/lean/CollatzFormal/Signs.lean": {
+  "Theorem": [
+   5,
+   12,
+   17,
+   25,
+   31,
+   38,
+   50,
+   58,
+   75,
+   81,
+   97,
+   111,
+   114,
+   120,
+   134,
+   147,
+   152,
+   158,
+   177,
+   195,
+   202,
+   205,
+   210,
+   319,
+   333,
+   346
+  ]
+ },
+ "formal/lean/CollatzFormal/Square39.lean": {
+  "Theorem": [
+   9,
+   17
+  ]
+ },
+ "formal/lean/CollatzFormal/Stronger.lean": {
+  "Theorem": [
+   6,
+   20,
+   27,
+   69
+  ]
+ },
+ "formal/lean/CollatzFormal/Support41.lean": {
+  "Theorem": [
+   8,
+   63,
+   106
+  ]
+ },
+ "formal/lean/CollatzFormal/Synthesis42.lean": {
+  "Theorem": [
+   12,
+   24,
+   66,
+   110,
+   114,
+   148
+  ]
+ },
+ "formal/lean/CollatzFormal/Table37.lean": {
+  "Theorem": [
+   11,
+   16,
+   23,
+   28,
+   38,
+   41,
+   60
+  ]
+ },
+ "formal/lean/CollatzFormal/Tables39.lean": {
+  "Theorem": [
+   7,
+   9,
+   11,
+   13,
+   15,
+   17,
+   19,
+   21,
+   23,
+   25,
+   27,
+   29,
+   31,
+   33,
+   35,
+   37,
+   39,
+   41,
+   43,
+   45,
+   47,
+   49,
+   51,
+   53,
+   55,
+   57,
+   59,
+   61,
+   63,
+   65,
+   67,
+   69,
+   71
+  ]
+ },
+ "formal/lean/CollatzFormal/Three.lean": {
+  "Theorem": [
+   16,
+   21,
+   41,
+   53,
+   67,
+   86,
+   103,
+   121,
+   149,
+   171,
+   193
+  ]
+ },
+ "formal/lean/CollatzFormal/Threshold.lean": {
+  "Theorem": [
+   7,
+   22,
+   34
+  ]
+ },
+ "formal/lean/CollatzFormal/VisitCover.lean": {
+  "Theorem": [
+   11,
+   18,
+   28,
+   36,
+   44,
+   67,
+   82,
+   108
+  ]
+ },
+ "formal/lean/CollatzFormal/Wide37.lean": {
+  "Theorem": [
+   11,
+   28,
+   147
+  ]
+ },
+ "formal/lean/CollatzFormal/Width.lean": {
+  "Theorem": [
+   9,
+   14,
+   20
+  ]
+ },
+ "formal/lean/CollatzFormal/Window42.lean": {
+  "Theorem": [
+   13,
+   24,
+   48,
+   57,
+   75,
+   82,
+   114,
+   148
+  ]
+ },
+ "formal/lean/CollatzFormal/Windows.lean": {
+  "Theorem": [
+   7,
+   53
+  ]
+ },
+ "formal/lean/CollatzFormal/Words.lean": {
+  "Theorem": [
+   9,
+   22,
+   35,
+   52,
+   56,
+   65,
+   73,
+   80,
+   91
+  ]
+ },
+ "formal/lean/Inventory32.lean": {},
+ "formal/lean/Inventory35.lean": {},
+ "formal/lean/README.md": {
+  "Satz": [
+   29
+  ],
+  "Theorem": [
+   23
+  ]
+ },
+ "forward39.py": {},
+ "kapazitaet_runde35.py": {},
+ "kapazitaet_runde36.py": {},
+ "kette_runde36.py": {},
+ "matrix32.py": {},
+ "memory37.py": {},
+ "modelle_runde35.py": {},
+ "naht_runde36.py": {},
+ "pilot37.py": {},
+ "pilot39.py": {},
+ "prefix39.py": {},
+ "primes39.py": {},
+ "pruefe_h36.py": {},
+ "pruefe_kernel36.py": {},
+ "pruefe_operations_rhythmus.py": {
+  "notwendig": [
+   42
+  ]
+ },
+ "pruefe_plus_eins.py": {
+  "2N": [
+   47,
+   72,
+   84
+  ]
+ },
+ "pruefe_runde29.py": {},
+ "pruefe_runde30.py": {},
+ "pruefe_runde31.py": {},
+ "pruefe_runde32.py": {},
+ "pruefe_runde33.py": {},
+ "pruefe_runde34.py": {},
+ "pruefe_runde35.py": {},
+ "pruefe_runde36.py": {},
+ "quellen_runde32.py": {
+  "Lemma": [
+   79
+  ],
+  "Theorem": [
+   73,
+   79
+  ]
+ },
+ "research/visualizations/round24/figures.py": {},
+ "research/visualizations/round24/study.py": {},
+ "research/visualizations/round24/verify.py": {},
+ "research/visualizations/round25/study.py": {},
+ "research/visualizations/round26/study.py": {
+  "4N": [
+   111,
+   139,
+   140,
+   146,
+   167
+  ]
+ },
+ "research/visualizations/round26/tables.md": {
+  "4N": [
+   3
+  ]
+ },
+ "research40.py": {},
+ "research41.py": {},
+ "research42.py": {},
+ "research43.py": {},
+ "rest37.py": {},
+ "schnitt_runde36.py": {},
+ "search39.py": {},
+ "stark_runde36.py": {},
+ "streifen_runde35.py": {},
+ "suche_runde31.py": {},
+ "suche_runde34.py": {},
+ "suche_runde35.py": {},
+ "verify37.py": {},
+ "verify39.py": {},
+ "verify41.py": {},
+ "verify42.py": {},
+ "verify43.py": {},
+ "wort_runde34.py": {},
+ "zertifikate_runde31.py": {},
+ "zuordnung_runde35.py": {}
+}

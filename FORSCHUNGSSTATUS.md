@@ -1,5 +1,11 @@
 # Forschungsstatus · Collatz
 
+## Runde 44 · Gesamtprüfung vom 21. Dezember 2026
+
+Der geprüfte Referenzstand enthält 764 öffentliche und 20 private Sätze. Der Neuaufbau aller 79 eigenen Bibliotheksmodule und der Axiomabgleich sind abgeschlossen. Zwei ergänzende Sätze zu den Kandidatenstufen wurden separat geprüft. Weder der Ausschluss zusätzlicher positiver Zyklen noch der Ausschluss unbeschränkter Bahnen ist bewiesen. Die adaptive Einmündungssperre liegt als Papierbeweis vor.
+
+[Gutachten](COLLATZ_RUNDE44_GESAMTAUDIT.md) · [Widerlegungen](COLLATZ_RUNDE44_WIDERLEGUNGSPRUEFUNG.md) · [Offene Schritte](COLLATZ_RUNDE44_FORSCHUNGSLUECKEN.md) · [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_44.md)
+
 ## Runde 43 · 784 benannte Lean-Sätze in 79 Modulen
 
 Der [Abschluss](COLLATZ_RUNDE43_ABSCHLUSS.md) trennt den analytischen Gegenbeweis zur adaptiven Längenhypothese von 18 neuen Lean-Sätzen und der endlichen Fensterprüfung. Für ungerade n≥7000 bleiben 188 244 von 4 478 976 Klassen im Fenster i,b≤7 offen. Offen bleiben auch der Ausschluss zusätzlicher Zyklen und injektiver Bahnen. [Nächstes Lemma](COLLATZ_RUNDE43_FEHLENDES_LEMMA.md).

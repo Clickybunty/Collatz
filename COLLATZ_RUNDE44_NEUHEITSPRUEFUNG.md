@@ -1,0 +1,25 @@
+# Neuheitsprüfung nach Ergebnisfamilie
+
+Die Nummern verweisen auf den [Satzindex](COLLATZ_RUNDE44_SATZINDEX.md), die Kürzel auf den [Literaturvergleich](COLLATZ_RUNDE44_LITERATURVERGLEICH.md). „Kandidat“ bedeutet, dass die genaue Formulierung einen spezialisierten Review rechtfertigt. Keine Zeile ist eine bestätigte internationale Priorität. Ein eigener Beweis im Repository belegt eine Ausarbeitung. Ob er ohne Kenntnis der Vorarbeit entstanden ist, lässt sich daraus allein nicht ableiten.
+
+| Nr. | Resultat und Reichweite | Nächster Vergleich, Gewinn und Publikationsurteil |
+|---|---|---|
+| 1 | T18–20, T35, T41. Uniformer Produktpreis und obere Schranke an hohen Quellen | GT99 impliziert qualitative Summierbarkeit. NFB nennt stärkere absolute Zahlen. Als Beitrag bleiben ein expliziter höhenabhängiger Rest, der endliche Rand und die Lean-Kette. Keine allgemeine Erstbehauptung. |
+| 2 | T16–17. Exponent 1/9 und 3/32 bei injektiven Bildfasern | Elementare harmonische Summation, verwandt mit Eli93 und RT. Die Verbesserung ist innerhalb definierter Mengenmodelle exakt nachvollziehbar. Echte Bahnen erlauben stärkere Schranken. Kurzes Lemma im Artikel. |
+| 3 | T18–19. Aufteilung nach Paritätsanzahl und Injektivität | GT99, MO und NFB sind direkte Nachbarn. MO wurde bereits in Runde 42 konsultiert. Die explizite endliche Ausführung und Formalisierung verdienen Prüfung. Der Zusatz aus Runde 44 verbessert nur die geometrische Variante. |
+| 4 | T26–29, X06–08. Projektionen mit und ohne gemeinsame Werte | Handfeste Gegenbeispiele im Projektmodell. Keine Aussage über die Existenz eines Zyklus. Wert als öffentlich nachvollziehbare Testinstanzen für diskrete Suchverfahren. |
+| 5 | T25 und X05. Diskret leer bei konvexem Treffer | Der konvexe Mechanismus folgt schon aus der Definition der konvexen Hülle. Interessant sind die vollständig realisierten diskreten Listen und die Lean-Zertifikate. Kein neuer Trennungssatz. |
+| 6 | T27–30, O04, O08. Paarreservierung und universeller Test | Der zusätzliche Konflikt betrifft identische Kandidatenlisten und dieselben Koordinaten. H und H2 bleiben unbewiesen. Allgemeine Priorität bei Zuordnungs- und Optimierungsverfahren wurde nicht festgestellt. |
+| 7 | T36, T39, X12. Unbeschränkte Suchzeiten | Mon06 und Mon12 erlauben größere Partner. Die Forderung z<n und die beiden Zeitschranken ändern die Aussage. R42.unbounded ist ein guter formaler Teilbeitrag. Der interne Progressionsfall bedarf separater Begutachtung. |
+| 8 | T37, X10. Feste Anfangsbewertungen und beliebige Gegenschranken | Stärker als der bloße Fensterausschluss. Die Rückübertragung auf kleine positive Quellen ist der aussichtsreichste Beweisbaustein. Für die genaue Quantorenfolge kein identischer geprüfter Satz im Vergleichskorpus. Papierbeweis, prioritäres Formalisierungsziel. |
+| 9 | T32–34, T40, T42, F01–08. Explizite Progressionen | Mon06 erklärt die Reichweite, die Wortformel ist klassisch. Die einzelnen Familien sind elementar nachprüfbar. Die zusätzliche Siebenerdeckung ist ein interner numerischer Fortschritt. Kein Beweis der globalen Überdeckung. |
+| 10 | T38. Verbot beider Monotonierichtungen | YAH behandelt eine andere Klasse von Terminierungsbeweisen. Die exakte Klasse −1 modulo m mit striktem Fallen auf hohen U-Kanten ist als abgegrenztes negatives Resultat interessant. Lean vorhanden. |
+| 11 | E01–12, O01–03. Brücken und Hebungen | Funktionale Graphen, BS78, Wir98, Mon06 und YAH zeigen den breiten Vorbestand. Gleichwertige Ziele sind keine Lösungen. Die Verbindung von Schedule, Cycle, U und C in Lean ist als Softwarebeitrag plausibel. |
+| 12 | T01–15, X01–04. Fehler, Asymmetrie und Schließung | BS78, Cra78, BM98, Eli93, LeanH. Die Identitäten und rationale Schließung sind als elementar oder vorbekannt einzuordnen. Der Wert liegt in der präzisen Fehlerdiagnose zu d=1. |
+| 13 | T21–24, X09, O05–07. Länge am ersten Schnitt, innere Abstände, Modellschranken | SdW und Her23 sind für vollständige Perioden weitreichender. RT erfasst echte paradoxe Abschnitte. Der abstrakte Wortbereich und die formale Ableitung einschließlich Matveev sind der interessante Unterschied. Die Verallgemeinerung auf Abstiegszeiten scheitert. |
+
+## Formale Konkurrenz und Restunsicherheit
+
+LeanH hat die Produktformel, LeanE arbeitet an Eliahous Längensätzen, LeanM liefert den importierten logarithmischen Baustein. Für jeden weiteren Eintrag ist der Status einer mathematisch gleichwertigen externen Formalisierung **ungeklärt**. Die Suche nach Namen, Theoremformulierungen und Repositorien ist keine semantische Volltextsuche über alle Lean-Bibliotheken. Weder ein neuer Bezeichner noch die Zahl der Beweise begründet Priorität.
+
+Der stärkste Publikationsfall ist eine gemeinsame Untersuchung von Einmündungsbarrieren mit zugehöriger Formalisierung. Ein zweiter Kandidat ist eine geprüfte Schnittstelle zwischen expliziten Summenschranken und dem formalen Zyklusmodell, sofern die Unterschiede zu GT99, NFB und RT im Manuskript bewiesen und sichtbar bleiben.

@@ -1,0 +1,51 @@
+{
+ "reserve38.py": {
+  "sha256": "95573be99202860e01c520b0ee13f0d25ed7cfd0448d2389a2c48c03044f3a7e",
+  "exit": 0
+ },
+ "matching38.py": {
+  "sha256": "477c1be245098b77331503e44be2bb03dfae18604f27c2a172a9a03ddbbaca22",
+  "exit": 0
+ },
+ "minimum38.py": {
+  "sha256": "d1d7fef6f4528cdd6f7627377bbb555f75ed43c8136f9e12bafb2aae74de2a56",
+  "exit": 0
+ },
+ "phases38.py": {
+  "sha256": "0aa3555a8b34148625afc58194d56f096bfeea1891eed857ef0581e51c7e4f65",
+  "exit": 0
+ },
+ "compare38.py": {
+  "sha256": "4484d16dccbcbf9d9a8e5bd352e1c93975f1d31e641d9c7f9ecebb22821dcb13",
+  "exit": 0
+ },
+ "verify38.py": {
+  "sha256": "0418c26c48a9642252831bdf169b3d1a5158cbe26a99062e87f7cafa32733a94",
+  "exit": 0
+ },
+ "pilot38.py": {
+  "sha256": "4f36c0a660a70feabb110a875894f0fc98a6e90554f9e744e10740aa5f1426dc",
+  "exit": 0
+ },
+ "research/round38/comparison.json": {
+  "sha256": "f02afb98571fd52729f363789a2824d8f510d3575cb66d4d72bf3b17e76c1428",
+  "equal": true
+ },
+ "research/round38/controls.json": {
+  "sha256": "524419840471afd3838287313f67d78cde76f4d6ea1ffb713d4a0d0f245acc47",
+  "equal": true
+ },
+ "research/round38/minimum.json": {
+  "sha256": "23acd3ec1195fe35723508efbba561ac6b1ebcc0b35109c3c585980d3fe4f8ee",
+  "equal": true
+ },
+ "research/round38/pilot.json": {
+  "sha256": "7d4eff633364d943dc6caea64a0e6ec81177eafd22d2540f1f17349565c79151",
+  "equal": false,
+  "equalExceptMs": true
+ },
+ "research/round38/propagation.json": {
+  "sha256": "c3e65459389944312f6bb0170717d18c0a2cd7bcc9764b85f1de58336b3f2fdd",
+  "equal": true
+ }
+}

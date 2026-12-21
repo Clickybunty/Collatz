@@ -1,0 +1,7 @@
+{
+ "formal/lean/CollatzFormal/LengthTest.lean:111": "/-- A finite obstruction. No external irrationality measure is an axiom. -/",
+ "formal/lean/CollatzFormal/LengthTest.lean:51": "/-- A finite obstruction. No external irrationality measure is an axiom. -/",
+ "formal/lean/CollatzFormal/OrbitDrift.lean:65": "/-- The arithmetic input is an explicit hypothesis, not a new axiom. -/",
+ "formal/lean/Inventory32.lean:15": "      | .axiomInfo _ => \"axiom\"",
+ "formal/lean/Inventory35.lean:15": "      | .axiomInfo _ => \"axiom\""
+}

@@ -1,5 +1,13 @@
 # The Paradox of One | Das Paradoxon der Eins
 
+## Runde 44 · Wissenschaftliches Gesamtaudit
+
+**Die Collatz-Vermutung bleibt offen.** Der saubere Neuaufbau des Stands von Runde 43 bestätigt 784 benannte Lean-Sätze in 79 Modulen. Das Audit trennt formale Beweise, Papierargumente, endliche Zertifikate und offene Ziele. Der frühe vollständige Beweisanspruch aus 2025 ist zurückgenommen.
+
+**Research audit.** The conjecture remains open. The strongest publication candidate concerns lower bounds on the search for a smaller merging witness. The audit makes no claim of international priority.
+
+[Gesamtaudit](COLLATZ_RUNDE44_GESAMTAUDIT.md) · [Hauptsätze](COLLATZ_RUNDE44_HAUPTSAETZE.md) · [Literatur](COLLATZ_RUNDE44_LITERATURVERGLEICH.md) · [Reproduktion](COLLATZ_RUNDE44_REPRODUZIERBARKEIT.md) · [ZIP](COLLATZ_RUNDE44_DOKUMENTATION.zip)
+
 ## Runde 43 · Kleinere Einmündungszeugen
 
 Selbst bei festen Werten v₂(n+1)=2 und v₃(n)=0 reichen keine festen Suchfenster. Die [Gegenfamilie](COLLATZ_RUNDE43_ADAPTIVE_LAENGEN.md) widerlegt die vorgeschlagene adaptive Schranke. Das erweiterte [Siebenerfenster](COLLATZ_RUNDE43_RESTKLASSEN.md) erfasst 52 884 weitere Klassen auf dem gemeinsamen Modul. Die Collatz-Vermutung bleibt offen.

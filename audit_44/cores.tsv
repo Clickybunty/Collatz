@@ -1,0 +1,83 @@
+id	topic	role	basis	proposition	source
+T01	A	identity	Lean	2^a U(x)=3x+1 mit exakter Tiefe bei ungeradem x	Definitions
+T02	B	identity	Lean	Affine Wortgleichung mit rekursivem Offset	Words
+T03	C	criterion	Lean	Exakte Wortmaske bedeutet dasselbe wie ungerades Endbild mit Wortgleichung	Mask
+T04	I	identity	paper	4x−(3x+1)=x−1, Gleichheit zur Vervierfachung nur bei 1	R42 Asymmetrie
+T05	J	identity	paper	Relative Ergänzung zu 3x ist 1/(3x), fehlender Anteil (1−1/x)/3	R41 Staubkorn
+T06	K	identity	paper	Gewichtete Fehlerbilanz liefert 2^A(x_j−N)=B−DN	R42 Asymmetrie
+T07	L	identity	paper	Logarithmische Korrektur ist der Logarithmus des positiven Faktorprodukts	R41 Kompensation
+T08	N	criterion	paper	Positive rationale Schließung bei D>0 hat genau den Start B/D	R03
+T09	N	criterion	paper	Unter positiver Wortschließung ist Ganzzahligkeit äquivalent zu D teilt B	R03
+T10	F	necessary	paper	Zusatzzyklus mit k ungeraden Quellen erfordert 3^k<2^A<4^k	R03
+T11	E	necessary	Lean	Jedes positive Zyklusglied ist dreierfrei	Elimination43
+T12	G	necessary	paper	Das ungerade Zusatzzyklusminimum liegt bei 3 modulo 4	R41
+T13	H	necessary	paper	Im klassischen Umlauf vor dem ungeraden Minimum N>1 steht 2N	R18
+T14	H	necessary	paper	Im selben Umlauf wird 4N vor 2N erreicht, da der ungerade Vorgänger größer als N ist	R26
+T15	O	necessary	paper	Für jede Primzahl ist die Bewertungsbilanz der wahren Schrittprodukte exakt	R39
+T16	M	necessary	paper	Rangprodukt mit Exponent 1/9 für verschiedene dreierfreie ungerade Quellen ab N>3	R41
+T17	M	necessary	paper	Faserauswahl mit injektivem U verbessert den asymptotischen Logkoeffizienten auf 3/32	R42
+T18	M	necessary	Lean	Schalenmajorante H für Mengen mit injektiven Kurzschrittbildern	Shell42
+T19	M	necessary	Lean	Endlicher injektiver U-Abschnitt kostet höchstens H+E	Shell42
+T20	M	necessary	Lean	Bei Masse höchstens 2 ist am positiven nicht abgestiegenen Schnitt nur der nächste Exponent möglich	Synthesis42
+T21	F	necessary	Lean	Die ungerade Periode k übertrifft zehn Bitlängen des Minimums	Length39
+T22	F	necessary	Lean	Erster positiver Schnitt mit Rest ≥0 über n≥7000 übertrifft zehn Bitlängen	Cut41
+T23	G	necessary	Lean	Innerer Schnitt am Minimum hat mindestens zwei Einheiten Endabstand	Cut41
+T24	M	necessary	Lean	Fenstergrenze bei injektiven Quellen unter gemeinsamer Maximalstellenhöhe	Window42
+T25	D	separation	Lean	Zwei diskrete Fehlervektoren fehlen gemeinsam im positiven Orthanten trotz konvexer Verträglichkeit	Signs
+T26	D	separation	finite	Drei projizierte Wörter passieren L4 und scheitern am Teilmoment	R35 V5
+T27	M	separation	Lean	Gemeinsame Fixierung in der konkreten 46er Liste erzwingt Produktüberschuss	Pair38
+T28	O	separation	finite	Die 17 Prüfwörter verlangen in den ursprünglichen Listen je zwei bis vier Primtests	R38 lokal / R39
+T29	D	separation	finite	H ist bis k=60 im geprüften Modell abgedeckt	R39
+T30	R	sufficient	Lean	Universelles JointCover schließt alle Cycle-Zeugen aus	Reserve38
+T31	R	sufficient	Lean	Flucht der Kandidaten über jede feste Schranke impliziert volle Rückkehr	Elimination43
+T32	Q	sufficient	Lean	Kleinere Einmündung zusammen mit P(n−1) beweist Rückkehr des ungeraden n	Elimination43
+T33	P	criterion	Lean	Inverse Stufe j bedeutet Erreichen von 1 binnen j klassischen Schritten	Inverse42
+T34	E	necessary	Lean	Klassischer Rest 2 modulo 3 erzwingt Rest 1	Elimination43
+T35	S	necessary	Lean	Freie ungerade Bahn besitzt beschränkte Korrektur	Shell42
+T36	U	limit	Lean	Feste i- und b−i-Grenzen versagen	Barrier42
+T37	U	limit	paper	Fenster aus u und r versagen selbst bei u=2 und r=0	R43
+T38	U	limit	Lean	Keine eventual monotone Restklassenfunktion bei striktem Fallen auf allen hohen U-Kanten	Potential41
+T39	U	limit	paper	Keine feste interne Einmündungszeit in einer ungeraden Progression	R42 Einmündungslemma
+T40	Q	separation	finite	52884 zusätzliche offene Hebungen aus dem Sechserfenster besitzen Siebenerzeugnisse	R43
+T41	M	necessary	finite	Gemeinsame Schalenrechnung ergibt W<2 für einen Zyklusumlauf mit Minimum ≥2^62	R42
+T42	D	separation	Lean	Die fünf Grundfilter lassen 15 von 144 Resten übrig	Elimination43
+F01	D	family	Lean	2k für k≥1 durch Halbieren	Elimination43
+F02	D	family	Lean	4k+1 für k≥1 durch drei klassische Schritte	Elimination43
+F03	P	family	Lean	Ungerade 2 modulo 3 durch kleineren Vorgänger	Inverse42
+F04	P	family	Lean	Ungerade 4 modulo 9 durch zwei Rückkanten	Inverse42
+F05	D	family	Lean	16k+3 durch sechs klassische Schritte	Elimination43
+F06	Q	family	paper	79 modulo 128 durch Einmündung (4,1)	R42
+F07	Q	family	paper	1731 modulo 2916 durch Einmündung (1,7)	R43
+F08	Q	family	paper	7 modulo 4096 durch gleichsteile Einmündung z=n−4	R42
+X01	J	refuted	paper	Absolute positive Untergrenze der relativen Wiederannäherung	Prüfbericht Plus eins
+X02	N	refuted	paper	Strikter Verlust gegen 4x schließt schon rationale Rückkehr aus	R40
+X03	F	refuted	paper	Das Summenbudget beschränkt alle Einzelexponenten absolut	R12 O01
+X04	G	refuted	paper	Beschränkte Einzeltiefen begrenzen M/N bei rationalen Schleifen	R12 O02
+X05	D	refuted	Lean	Ein einziges nichtnegatives Gewicht erkennt jede diskrete Unverträglichkeit	Signs
+X06	M	refuted	finite	Produktintervallhülle trennt alle geprüften Geschichten gemeinsam	R37 k=29
+X07	M	refuted	finite	Schon die wortweise Produktintervallprüfung trennt stets	R37 k=46
+X08	N	refuted	finite	Die beiden Minimumsränder müssen stets verschiedene Kandidaten liefern	R39 k=306
+X09	B	refuted	Lean	Erster Abstieg binnen 10 Bitlängen plus eins	R40 record
+X10	U	refuted	paper	Absolute Konstante C genügt in i≤u+C und b≤i+r+C	R43
+X11	U	refuted	paper	Gleiche Kinderzahlen und verschwindende Dichte erzwingen leeren natürlichen Schnitt	R43
+X12	U	refuted	Lean	Ein universelles festes Einmündungsfenster reicht	Barrier42
+O01	R	open	goal	Volle positive Rückkehr	global
+O02	F	open	goal	Kein positiver Zusatzzyklus	global
+O03	S	open	goal	Keine unbeschränkte Bahn	global
+O04	D	open	goal	Universelle Überdeckung H im angegebenen Relaxationsmodell	R36
+O05	F	open	goal	Weites L1 unter den angegebenen Nebenbedingungen	R41
+O06	F	open	goal	Enges L1 mit Ergänzbarkeit	R41
+O07	G	open	goal	Existenz einer Familie echter Zusatzperioden mit unbeschränktem Extremverhältnis	R12 O04
+O08	M	open	goal	Universelle gemeinsame Überdeckung nach dem Reservierungstest H2	R38
+E01	R	equiv	Lean	Alle positiven Zahlen in der inversen Vereinigung	O01 Inverse42.cover
+E02	Q	equiv	Lean	Jedes ungerade n>1 hat einen kleineren Einmündungszeugen	O01 Inverse42.joinIff
+E03	T	equiv	Lean	Leerer Schnitt der Fensterkandidaten	O01 Elimination43.intersection
+E04	S	equiv	Lean	Wortziel und universelle Light-Hebung zusammen	O01 Synthesis42.inverseSplit
+E05	F	equiv	Lean	Kein ungerader periodischer Punkt über eins	O02 Bridge39.classicalIff
+E06	F	equiv	Lean	Kein primitiver Cycle-Zeuge	O02 Bridge39.target
+E07	T	equiv	Lean	Keine nichtleere endliche vorwärts abgeschlossene ungerade Menge über eins	O02 Cut41.targets
+E08	T	equiv	Lean	Keine solche Menge mit Bildgleichheit	O02 Cut41.targets
+E09	O	equiv	Lean	Ausschluss gemeinsamer modularer Bildträger mit Höhenbedingungen	O02 Support41.supportTarget
+E10	S	equiv	Lean	Jedes Light-Wort hat beliebig späte strikte Hebungen	O03 Shell42.jumps
+E11	O	equiv	paper	Universeller H3-Ausschluss	O02 R40 Primfaktorphasen
+E12	R	equiv	paper	Unbeschränkt wachsende Stufenminima	O01 R43 Kandidatenmengen
