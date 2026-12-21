@@ -23,3 +23,10 @@ Der vollständige [Auftrag](COLLATZ_RUNDE45_FORSCHUNGSAUFTRAG.md) ist gesichert.
 | P14 | offen | Entscheidungsfragen |
 | P0 | überprüft | Elf Pflichttexte, Auditkatalog und vorhandene Definitionen abgeglichen. Die anfängliche Graphlöschung bleibt unberührt. |
 | P3 | begonnen | Alternativer Rückwärtsschritt mit ganzzahliger Restschranke. |
+| P3 | abgeschlossen | Copy45, Prefix45, Adaptive45 und Link45 einzeln akzeptiert. Zusatztreiber Bridge für E12 im Gesamtlauf. |
+| P4 | begonnen | Isolierter Neubau mit externen Paketständen. |
+| P5 | begonnen | Eng verwandte Vorarbeiten zu first meetings gefunden. |
+| P1 | überprüft | Intervallbeweis und Original abgeglichen |
+| P2 | überprüft | 18 Prüfstellen, Negativkontrollen |
+| P4 | begonnen | Minimalprojekt und 14 Axiomausgaben erfolgreich |
+| P6 | begonnen | Abstand zwischen Zweierstellen und Anker 3,9 |
