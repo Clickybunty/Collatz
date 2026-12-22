@@ -1,0 +1,42 @@
+{
+  "base": "5305b9055f345f2b9fb880378f03127bccf4a887",
+  "commits": 180,
+  "entries": 6243,
+  "unique": 2728,
+  "areas": {
+    "Basis": 1470,
+    "Archiv": 4423,
+    "Historie": 300,
+    "Lokal": 50
+  },
+  "types": {
+    ".tex": 48,
+    ".pdf": 48,
+    ".md": 2387,
+    ".zip": 29,
+    ".json": 655,
+    ".lean": 1952,
+    ".log": 2,
+    ".py": 610,
+    ".svg": 23,
+    ".bib": 10,
+    ".csv": 44,
+    ".sha256": 16,
+    ".zip!sha256sums": 8,
+    ".txt": 131,
+    ".toml": 25,
+    "": 38,
+    ".tsv": 69,
+    ".gz": 4,
+    ".cjs": 2,
+    ".html": 6,
+    ".png": 129,
+    ".pyc": 6,
+    ".tmp": 1
+  },
+  "pages": 241,
+  "hits": 7605,
+  "links": 1821,
+  "risk": 6339,
+  "errors": 0
+}

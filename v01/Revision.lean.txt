@@ -1,0 +1,10 @@
+'Revision.back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revision.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revision.noThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revision.oddImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Revision.lastDepth' depends on axioms: [propext, Quot.sound]
+'Revision.fall' depends on axioms: [propext, Quot.sound]
+'Revision.four' depends on axioms: [propext, Quot.sound]
+'Revision.newPredecessor' depends on axioms: [propext, Quot.sound]
+'Revision.knownFour' does not depend on any axioms
+'Revision.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]

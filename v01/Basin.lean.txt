@@ -1,0 +1,9 @@
+'Basin.lift' depends on axioms: [propext]
+'Basin.family' depends on axioms: [propext, Quot.sound]
+'Basin.compatible' does not depend on any axioms
+'Basin.pulled' depends on axioms: [propext, Quot.sound]
+'Basin.separate' depends on axioms: [propext, Quot.sound]
+'Basin.twoBack' depends on axioms: [propext, Quot.sound]
+'Basin.minimal' depends on axioms: [propext, Quot.sound]
+'Basin.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Basin.oneSided' depends on axioms: [propext, Classical.choice, Quot.sound]

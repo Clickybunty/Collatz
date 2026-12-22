@@ -1,0 +1,29 @@
+{
+  "audit_44/checks": [
+    0,
+    "72 {'A': 72, 'B': 36, 'C': 24, 'D': 8, 'E': 9, 'AB': 108, 'AC': 96, 'AD': 80, 'AE': 81, 'BC': 48, 'BD': 40, 'BE': 45, 'CD': 32, 'CE': 30, 'DE': 16, 'ABC': 120, 'ABD': 112, 'ABE': 117, 'ACD': 104, 'ACE': 102, 'ADE': 88, 'BCD': 52, 'BCE': 54, 'BDE': 48, 'CDE': 37, 'ABCD': 124, 'ABCE': 126, 'ABDE': 120, 'ACDE': 109, 'BCDE': 57, 'ABCDE': 129}\r\n"
+  ],
+  "methodM01/replay_numeric": [
+    0,
+    "pruefe_plus_eins.py OK\r\ncheck39.py OK\r\ntools48/phase.py OK\r\ntools49/bounds.py OK\r\ntools47/check.py OK\r\ntools48/cost.py OK\r\n"
+  ],
+  "tools50/residue": [
+    0,
+    "'R': 925, 'tests': {1: (211, 3889, 180), 8: (341, 3133, 50), 9: (259, 1249, 20), 72: (421, 925, 6)}, 'joint': {565: (2, 1, 1, 4, 4), 421: (2, 1, 2, 1, 6), 709: (2, 1, 3, 2, 4), 493: (2, 2, 1, 1, 6), 781: (2, 2, 2, 2, 4), 925: (2, 3, 1, 2, 4)}, 'chain': [565, 421, 709, 493, 781, 925], 'delta': 0, 'full': 0, 'actual': [721, 541, 203, 305, 229, 43]}\r\n"
+  ],
+  "tools50/chains": [
+    0,
+    "{227: ['8024/8019', '4012/4011', False], 731: ['896/891', '22400/22011', True], 875: ['896/891', '22400/21877', True], 1451: ['896/891', '1600/1569', True]}\r\n"
+  ],
+  "tools51/audit": [
+    0,
+    "OK 35 required documents, 40 answers, 8 PDF pages, 108 modules, 1000 axiom reports, 14 kernel roots\r\n"
+  ],
+  "research/visualizations/round24/verify": [
+    0,
+    ": 6, 7: 4, 8: 3, 9: 3, 10: 1, 11: 1})\r\n10000 Counter({1: 787, 2: 250, 3: 98, 4: 42, 5: 16, 6: 11, 7: 8, 8: 5, 9: 5, 10: 4, 11: 2})\r\n100000 Counter({1: 6971, 2: 1773, 3: 531, 4: 186, 5: 65, 6: 29, 7: 15, 9: 6, 10: 5, 8: 5, 11: 4, 12: 1})\r\nMinima [0, 2, 3, 4, 8, 10, 11, 18, 19, 21, 23, 24, 25, 29, 30, 31, 32]\r\n3331 words checked\r\n51 identical files\r\n"
+  ],
+  "audit_44/data/checks.json": true,
+  "methodM01/replay_numeric.json": true,
+  "research/round50/chains.json": true
+}

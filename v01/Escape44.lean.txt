@@ -1,0 +1,2 @@
+'Collatz.R44.escapeIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.R44.stageUnbounded' depends on axioms: [propext, Classical.choice, Quot.sound]

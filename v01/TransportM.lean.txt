@@ -1,0 +1,8 @@
+'MethodM.shortExact' depends on axioms: [propext, Quot.sound]
+'MethodM.shortClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MethodM.distinctBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MethodM.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MethodM.coarea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MethodM.dual' depends on axioms: [propext, Quot.sound]
+'MethodM.signedBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MethodM.forcedOne' depends on axioms: [propext, Quot.sound]

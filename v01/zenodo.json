@@ -1,0 +1,13 @@
+{
+  "date": "2026-02-10",
+  "version": "1.0",
+  "title": "The End of Every Hailstone: A Formally Verified Structural Parity Proof of the Collatz Conjecture",
+  "authors": [
+    "Reed, Jonathan \u0192(n)"
+  ],
+  "latest": "https://zenodo.org/api/records/18601487/versions/latest",
+  "files": {
+    "The End of Every Hailstone.pdf": "937834529d53043379494c6c440b6907f4b9e4ada07ef2f2fd10dcb0e4d26a15",
+    "Collatz_#1.lean": "6ce5f8684e1438cd282334398e9a8fb191c4989a25c7e1a1a31a5ffdac46a374"
+  }
+}
