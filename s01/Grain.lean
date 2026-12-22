@@ -307,4 +307,30 @@ theorem minimumResidue (w : Tape) (h : 0 < d w) (i : ℕ) :
   obtain ⟨e,f,_⟩ := reduced w h i
   rw [← e,← f,Nat.mul_mod_mul_left]
 
+-- A repeated block at two consecutive positions forces a large price.
+theorem pairGap (s r c q x y z L H : ℕ) (cop : Nat.Coprime s r)
+    (ne : x ≠ y)
+    (first : s*y = r*x+c*q) (second : s*z = r*y+c*q)
+    (lo : L ≤ c) (hi : c ≤ H)
+    (low : r*x+L*q ≤ s*x) (high : s*x ≤ r*x+H*q) :
+    s*s ≤ (H-L)*q := by
+  have gap : s*x+s*s ≤ s*y ∨ s*y+s*s ≤ s*x := by
+    rcases lt_or_gt_of_ne ne with a|a
+    · have h : s ∣ r*(y-x) := by
+        rw [Nat.mul_sub]
+        have e : r*y-r*x = s*z-s*y := by omega
+        rw [e]
+        exact Nat.dvd_sub (dvd_mul_right ..) (dvd_mul_right ..)
+      left; rw [← Nat.mul_add]; exact Nat.mul_le_mul_left s (by have := Nat.le_of_dvd (show 0<y-x by omega) (cop.dvd_of_dvd_mul_left h); omega)
+    · have h : s ∣ r*(x-y) := by
+        rw [Nat.mul_sub]
+        have e : r*x-r*y = s*y-s*z := by omega
+        rw [e]
+        exact Nat.dvd_sub (dvd_mul_right ..) (dvd_mul_right ..)
+      right; rw [← Nat.mul_add]; exact Nat.mul_le_mul_left s (by have := Nat.le_of_dvd (show 0<x-y by omega) (cop.dvd_of_dvd_mul_left h); omega)
+  rw [Nat.sub_mul]
+  have := Nat.mul_le_mul_right q lo
+  have := Nat.mul_le_mul_right q hi
+  omega
+
 end Collatz.Grain
