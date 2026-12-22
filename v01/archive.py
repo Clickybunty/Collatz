@@ -3,9 +3,15 @@ import subprocess as sp,io,zipfile,hashlib,sys,json,re
 assert __debug__ and sys.argv[1] in ('build','check')
 z=Path('COLLATZ_V01_DOKUMENTATION.zip')
 sha=lambda b:hashlib.sha256(b).hexdigest()
-raw=sp.check_output(['git','archive','--format=zip','-0','HEAD','--','v01','COLLATZ_V01_*.md','UEBERGABE_AN_CHATGPT_V01.md'])
-with zipfile.ZipFile(io.BytesIO(raw)) as a:
-    data={n:a.read(n) for n in a.namelist() if not n.endswith('/') and n!='v01/AUSLIEFERUNG.md'}
+paths=sp.check_output(['git','ls-files','--','v01','COLLATZ_V01_*.md','UEBERGABE_AN_CHATGPT_V01.md']).decode().splitlines()
+paths=[n for n in paths if n!='v01/AUSLIEFERUNG.md']
+raw=io.BytesIO(sp.check_output(['git','cat-file','--batch'],input=''.join('HEAD:'+n+'\n' for n in paths).encode()))
+data={}
+for n in paths:
+    oid,kind,size=raw.readline().split()
+    assert kind==b'blob'
+    data[n]=raw.read(int(size))
+    assert raw.read(1)==b'\n'
 def read(s):return data[s].decode('utf-8-sig')
 docs=re.findall(r'^\d\d\. (\S+\.md)$',read('COLLATZ_V01_PRUEFAUFTRAG.md'),re.M)
 assert len(docs)==30 and all(n in data for n in docs)
