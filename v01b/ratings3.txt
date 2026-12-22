@@ -1,0 +1,79 @@
+244 14 8 Der Anstieg bleibt über M. Das Potential wächst entlang der segmentierten Einsenfolge nicht.
+245 15 8 Potenz von zwei mit Rest eins für jeden ungeraden Modul, keine Rückkehraussage.
+246 14 1 Für jedes positive m und jeden Boden liefert Falls ein absteigendes Paar in der Klasse −1.
+247 14 1 In genau der Klasse −1 modulo m weder monoton noch antiton. Verbot betrifft klassenweise monotone Familien, nicht jede Klasse einzeln.
+248 19 8 Höhe aus Boxen plus bereits vorausgesetzter Bitlängenbarriere. Kein Beweis der Barriere.
+249 19 1 Aus Boxen, Höhe, Länge und gemeinsamer Restdeckung folgt ein Gegenbeispiel zum Zyklusziel.
+250 20 1 Äquivalenz zum Ausschluss dieser speziellen Restträger. Keine universelle Ablehnung bewiesen.
+251 21 1 Stufe j bedeutet Besuch der Eins bis einschließlich j, auch j=0.
+252 21 1 Vereinigung der Stufen ist genau Erreichbarkeit.
+253 21 1 Abdeckung aller positiven Starts ist äquivalent zur vollen Vermutung.
+254 21 1 Volle Kante in beiden Richtungen, einschließlich der Rückkehr aus 1.
+255 12 1 Ausnahmemenge F ist entlang C invariant, keine Existenz einer Ausnahme.
+256 21 1 Beliebige volle Schrittzahl erhält Erreichbarkeit.
+257 21 1 Entsprechung für U verlangt ungeraden Start.
+258 12 1 Kleinere Partner für jeden ungeraden Start über eins sind äquivalent zur Vermutung.
+259 12 1 Ein kleinstes Element der Ausnahmemenge kann keinen kleineren Partner besitzen. Keine Gleichsetzung mit einem Zyklusminimum.
+260 14 1 Rest zwei modulo drei liefert eine kleinere Einmündung.
+261 14 1 Zweistufige Einmündung bei ungeradem Rest vier modulo neun.
+262 16 1 Ungerades Ziel und a positiv sind explizit, also keine Lücke gemäß V01-01.
+263 16 2 Nachfolgergleichheit und Tiefenzuwachs gelten in der technischen U-Definition sogar ohne Odd x.
+264 16 1 Ganzzahlige Wortgleichung zu einem ungeraden Ziel erzwingt alle exakten Bewertungen, auch für leere Liste.
+265 15 8 Elimination eines Zwischenwerts mittels positivem A. Keine kleineren Partner allein daraus.
+266 14 1 Strikte Intervallgrenzen sichern positive kleinere Lösung, Teilbarkeit sichert Ganzzahligkeit.
+267 14 8 Rücktransport einer halboffenen Schale braucht einfache Tiefe an x und ungerades y.
+268 14 8 Teilbarkeit von K durch 3^r und beide strikten Grenzen sind erforderlich.
+269 14 1 Sperre unter Einserpräfix und 3^(b−i) mit abgeschnittener natürlicher Differenz.
+270 14 1 Kein kleinerer Partner zu genau den gebundenen Zeiten i und b.
+271 14 8 Anfangseinsen aus 2^(i+1) als Teiler von n+1.
+272 14 1 Für jedes feste I,R,L existiert ein passender Start, keine einheitliche Ausnahme für alle Fenster.
+273 14 1 Verkürzte Zeit m und ungerade Teilzahl count sind verschiedene Exponenten.
+274 14 8 Additiver Teil im Bereich von null bis 3^m−2^m.
+275 14 8 Gleicher Code liefert gleiche Summanden und Exponenten. Keine Startgleichheit ohne Blockinformation.
+276 14 4 Gleicher ganzzahliger Quotient durch 2^m zusätzlich nötig, etwa 1 und 3 haben denselben ersten Code.
+277 14 8 Codegewicht wird zu (3/2)^count.
+278 19 1 Endliche Menge im Band von 2^m bis exklusiv 32·2^m, keine Beschränkung auf eine einzelne Periode.
+279 19 1 Bildinjektivität genau nach 5t verkürzten Schritten erforderlich, nicht Injektivität der Startliste allein.
+280 18 8 Zerlegung der geometrischen Majorante in Anfang und Rest.
+281 19 8 Aggregation verlangt die Schalenabschätzung für alle passenden Teilmengen und einen nichtnegativen Rest.
+282 18 1 tail konvergiert gegen null, keine Aussage zum zeitlichen Verlauf einer konkreten Bahn.
+283 19 1 Einheitliche Kehrwertschranke für endliche Mengen über dem Boden unter allen geforderten Bildinjektionen.
+284 19 1 Produkt aus denselben Faktoren nach exponentieller Majorisierung. Keine zweite unabhängige Ressource.
+285 16 8 Umrechnung einer U-Kante in a verkürzte Schritte.
+286 4 1 Die Periode besitzt die erforderliche Injektivität, 32^J ist der zusätzliche Boden.
+287 14 8 Kurzzeit budgetAt entspricht dem Index der ungeraden Bahn.
+288 14 8 Jede ungerade Zwischenstelle vor dem Budget gehört zur Präfixliste.
+289 14 8 Bildkollision erzwingt Wiederholung spätestens am vorgegebenen späteren Index.
+290 14 1 Für injektives endliches Stück Reduktion nur mit edgeCost. Kein unendlicher Orbit vorausgesetzt.
+291 14 1 Randkosten im Exponentialfaktor bleiben bestehen, der Offset ist auf 3^k n bezogen.
+292 13 1 Injektive U-Bahn impliziert beschränkte kumulierte Korrektur. Keine Schranke ihrer Zustände.
+293 13 1 Äquivalenz von Fluchtfreiheit und Sprungbedingung auf leichten Plänen, nicht deren Erfüllung.
+294 13 1 Volle Vermutung erfordert Zyklusziel und Sprungbedingung gemeinsam.
+295 21 1 Dasselbe für inverse Abdeckung und Wortziel. Wiederum zwei Konjunkte.
+296 15 8 Vor dem Schnitt bedeutet Nichtunterschreitung die obere dyadische Zelle.
+297 15 1 Ordnung der Anfangsquotienten bindet alle Teilspannweiten auf eine Einheit.
+298 15 1 Scores zweier maximaler Läufe differieren höchstens um b.
+299 15 1 Gleicher Score unter beiden Laufbedingungen erzwingt gleiche Teilspannen.
+300 15 8 Folgedifferenz liest die nächste Tiefe aus.
+301 16 4 Höhengrenze für die Startstellen und Injektivität werden vorausgesetzt. Nur dann höchstens b+1 Plätze.
+302 16 4 Höhenprämisse an allen vollen Zellen und Injektivität über den Präfix nötig.
+303 16 4 Explizite Höhenwahl und Injektivität nötig, kein allgemeiner positiver Mindestpreis.
+304 14 1 Eindeutige nächste Zweierpotenz verlangt echten Faktorüberschuss und Kehrwertsumme höchstens zwei.
+305 21 8 Induktion um einen Schritt unter bereits gesicherter Erreichbarkeit des nächsten Starts.
+306 14 1 Kleinerer Partner und bestätigter kleinerer Bereich reichen per Determinismus.
+307 14 1 Gerade Zahl fällt nach genau einem vollen Schritt.
+308 14 1 Bei 4k+1 und k positiv ist der dritte volle Wert 3k+1 kleiner.
+309 14 1 Wiederverwendung des Einmündungstests Rest zwei, identischer Typ zu 260.
+310 14 1 Wiederverwendung des Tests Rest vier modulo neun, identischer Typ zu 261.
+311 14 1 Für 16k+3 nach sechs vollen Schritten bei 9k+2, auch für k=0.
+312 12 4 Rückkehr außerhalb left5 unter Induktionshypothese für alle kleineren Starts. Kein universeller Schluss aus fünf Regeln.
+313 19 1 Fünf Klassen modulo 36 für left4 vor der fünften Regel.
+314 19 1 Zählung modulo 144, keine Aussage über reale Gegenbeispiele.
+315 14 1 Dreierfreiheit bleibt unter einem vollen Schritt erhalten.
+316 14 1 Rest zwei wechselt auf eins sowohl gerade als auch ungerade.
+317 14 1 Dreierteilbares Ende erzwingt reine Halbierungskette. Kein Ausschluss dreierteilbarer Vorfahren eines dreierfreien Endes.
+318 20 1 Alle zeitlichen Stellen jeder positiven echten Rückkehr sind dreierfrei.
+319 15 1 Affine Ungleichung äquivalent zum Größenvergleich bei schon erfüllter Gleichung und positivem a.
+320 12 8 Größere Fenster haben weniger Kandidaten. Keine endliche Leerheit gezeigt.
+321 12 1 Leerer Durchschnitt aller Kandidatenmengen genau bei voller Rückkehr.
+322 12 3 Gezeigte Richtung von der Flucht des Kandidatenminimums zur Vermutung. Umkehr auf Papier durch Maximum endlich vieler Zeugentiefen.

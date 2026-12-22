@@ -1,0 +1,103 @@
+1 4 1 Die beiden Hüllen benutzen den Boden an Index null und gelten für jedes i einschließlich null. Profil B verlangt separat Fehlerfreiheit.
+2 4 1 Die exakte Cycle-Kante liefert nach Übertragung nach ℤ Fehler null unabhängig vom Minimum.
+3 19 8 Subtraktion mit gleichem e ergibt die erste Teilbarkeit unter Koprimheit, noch kein kgV.
+4 19 1 h muss zusätzlich z−x teilen. Dann greifen beide Teiler an derselben Differenz.
+5 19 8 Runden verlangt q positiv und die vorab bewiesene Gitterbindung.
+6 19 8 Für D≤3 ist der Koeffizient von x nichtpositiv, daher genügt der untere Rand.
+7 19 8 Für D≥3 wird z oben eingesetzt. Gleichheit ist nicht Teil dieser Schranke.
+8 19 3 Konstruktion auf dem D+3-Gitter, kein Beweis aller zusätzlichen Boxbedingungen. Schärfe verlangt Wahl des Extremalrandes und eines passenden t.
+9 19 1 Die zwei Randreste und die Schranken erzwingen e≤−12, kein Minimum eines wirklichen Zyklus vorausgesetzt.
+10 19 1 Andere Voraussetzungen als short77, insbesondere die enge mittlere Box. Schluss ist Unvereinbarkeit.
+11 19 8 Abschwächung des Anfangsbodens erhält einen Pfad. Die Umkehr folgt daraus nicht.
+12 19 1 Äquivalenz Greedy und Path für genau die gegebene endliche Liste.
+13 19 1 Der einzelne Summand kostet bei positiver ganzzahliger Multiplizität mindestens seine Stufe. Nullgewicht erlaubt Kosten null.
+14 19 1 Rationales nichtnegatives Gewicht und strikt negative Summe liefern eine negative Komponente.
+15 19 1 Normierte nichtnegative Mischung schließt nur simultan strikt trennende nichtnegative Gewichte aus.
+16 19 1 Fenster 1313 liefert in seinen konkreten Randbereichen e+g≤−24, keine Aussage außerhalb.
+17 19 1 Parametrisierte 1221-Box hat nur die beiden Fehlerpaare unter Kopplung.
+18 19 1 Abstrakte BoxB und symmetrischer Fehlervektor sind erforderlich.
+19 19 8 Zeugen verhindern Vakuosität beider Zweige, keine echten U-Listen.
+20 19 8 Jede der beiden Alternativen hat ein negatives Glied.
+21 19 1 Addition der zwei strikten Preisforderungen mit passender Gewichtung verhindert einen gemeinsamen Preis. Kein Widerspruch zur diskreten Trennung.
+22 4 1 Minimum 16367, Präfixsumme bei 80 und sechs fest vorgegebene Tiefen, nicht alle Minima.
+23 19 8 Fehler bleibt nur bei homogener Verschiebung unverändert.
+24 19 8 Beide Boxränder verschieben sich, die Restklasse nur bei Teilbarkeit.
+25 19 8 Abrundung hat zwei mögliche Ausgänge. Keine allgemeine Bodenstabilität.
+26 19 1 Gleiche Endböden klemmen den Zwischenboden ein, Translation ganzzahlig.
+27 18 8 Intervall mindestens eine Gitterweite liefert einen rational parametrisierten Gitterpunkt.
+28 18 4 Die späte Wahl benötigt sämtliche T-, R- und U-Hüllen und die Schwelle mit Summand sechs.
+29 18 3 Nur die eindimensionale Auswahl bis i/3 bei kleinerer Schwelle, nicht die vollständige simultane Bedingung.
+30 18 3 Verschiedene Steigungen erlauben höchstens eine Kollision pro Paar. Für endlich viele Paare braucht man mehr Gitterpunkte als Paare.
+31 4 1 Wiederverankerung bei beliebigem p und Länge d mit uniformem Boden N.
+32 19 1 Konkrete A-Box erzwingt Summenpreis höchstens −48.
+33 19 1 B-Box verbietet gleichzeitige Nichtnegativität diskret.
+34 19 8 Bezieht sich nur auf zwei Preisvektoren, ihre Realisierung muss aus der Box stammen.
+35 19 3 Reduktion des Schnitts auf ein Intervall unter Randordnung. Kein Existenzquantor über unbeschränkt viele h.
+36 19 3 Erhält Gitterzugehörigkeit bei mitverschobenen Grenzen. Konstruktion der h-Familie fehlt im Typ.
+37 18 1 Normierungen unterscheiden sich um 4/3 bei x>1. Keine Rückkehrbehauptung.
+38 4 8 Exakter Verlust eines Schritts nach Gewichtung, keine Monotonie von C.x.
+39 4 1 Summenform für jeden Präfix einschließlich k=0. Bei Rückkehr ändert sich der Faktor vor dem Start.
+40 19 1 Periodisches rationales Potential widerspricht striktem Fallen auf jeder Kante. Keine Aussage zu nichtstriktem Fall.
+41 19 4 Benötigt bereits sortierte Rangschranken N+2j. Injektivität und ungerade Werte liefern diese erst nach Sortierung.
+42 19 1 Injektion und zulässige Dualpreise liefern eine obere Kostenschranke, keine Existenz einer Zuordnung.
+43 19 8 Endliche Spezialisierung mit x≠y. Keine universelle Dualität.
+44 4 1 Summieren der Kanten über genau w.k tilgt den Rand.
+45 19 1 Gewichtete offene Bilanz enthält den vollständigen Differenzterm, kein freies Teleskop bei variablen Gewichten.
+46 19 8 Ungewichtete Fassung mit Endpunktterm. Bei verschiedenen Enden bleibt ein Rest.
+47 19 8 Algebra einer fehlerbehafteten Einzelkante.
+48 19 1 Exaktheit benötigt einseitige Fehler und Summengleichheit. Gegensinnige Fehler könnten sich sonst aufheben.
+49 19 1 Preis im ersten konkreten Fenster strikt negativ.
+50 19 1 Zweite Box gibt lediglich Ungleichheit zu null, kein Vorzeichen.
+51 19 8 Vier gekoppelte Gleichungen reduzieren den Preis auf −2(e+g).
+52 19 3 Skalierung verändert zugleich c zu tc. Keine Selbstähnlichkeit für unverändertes c.
+53 19 8 Subtraktion allgemeiner affiner Operatoren behält den Term (c−d)P.
+54 19 8 Differenzgesetz für zwei Konstanten. Bei c=d entfällt nur der konstante Term.
+55 19 1 Positive ganze Konstante in der angegebenen Restklasse ist mindestens fünf.
+56 19 1 Allgemeiner gekoppelter Fehler ergibt Kongruenz modulo 48, keine Lösungsgarantie.
+57 19 1 Spezialisierte Konstanten geben Phase modulo 24.
+58 19 1 Nullsumme und enges Differenzintervall schließen die erforderliche Phase aus.
+59 15 8 Präfixdaten bestimmen nur enthaltene Blöcke bis 306.
+60 4 8 Zwei erzwungene Zustände am fixierten Start, ohne Minimumsbehauptung.
+61 4 1 Konkretes 306-Wort bei 66943 am Minimum verworfen, keine Längenklassifikation.
+62 19 1 Kongruenz einer gewichteten Zeilenkombination bleibt bei Gleichheit erhalten.
+63 19 4 Zählargument verlangt eine endliche Kandidatenmenge und höchstens einen schlechten Punkt je Index. CRT-Konstruktion separat.
+64 19 1 Disjunkte Mengen schließen gemeinsame Randwerte aus. Die Disjunktheit ist Eingabe.
+65 19 1 Nur für die angegebenen linearen Gleichungen und beidseitige Schranke an 2b−d.
+66 19 8 Liefert zwei notwendige gekoppelte Reste, noch keine Unvereinbarkeit.
+67 19 1 Drei konkrete Indexintervalle schließen beide Reste gemeinsam aus.
+68 19 1 Fehlende Anschlussmöglichkeit an jeder mittleren Kante verhindert die Dreierkette.
+69 19 1 Multiplikative Preisgrenze erfordert Injektion und geeignete Vorzeichen auch für ungenutzte Plätze.
+70 19 3 Invarianz einer einzelnen Fehlerzeile. Gemeinsame Parameter beider Fenster sind gesondert nachzuweisen.
+71 4 1 Periodizität reduziert jeden Index modulo positiver Wortlänge.
+72 4 1 Budget für wirklichen Cycle am Minimum, nicht hinreichend für Existenz.
+73 4 1 Cover ist die hinreichende globale Zusatzannahme, nicht bewiesen.
+74-75 19 8 Zwei Auswertungen der Zulässigkeit, je eine Seite der Gegenkonstruktion.
+76 19 8 Entgegengesetzte Randlagen der zugelassenen Datensätze.
+77 19 1 Widerlegt M als konkrete Endklassenbehauptung, M ist hier keine Zahl.
+78 19 4 Schwelle folgt aus einem bereits maximalen Gegenpaar, die Maximierung ist Voraussetzung.
+79 19 1 Genau bis acht gleiche rückwärts gelesene Stellen für das benannte Paar.
+80 18 1 Positive Nenner rechtfertigen beide gerichteten Multiplikationen.
+81 19 8 Zwei gleiche ganze Fehler mit Summe null verschwinden.
+82 19 1 Nichtleere des Blocks ist wesentlich, sonst gilt jede leere Summe.
+83 19 8 Beide Beispielwörter haben die beiden Einsen, aber keine zulässige Dreierbelegung.
+84 19 1 Nur die zwei Datensätze mit Gitterzugehörigkeit und beiden Fehlergleichungen.
+85 19 8 Konkreter gültiger Einzelzeuge ohne eine der zwei Randlagen.
+86 19 1 Widerlegt die disjunktive Einzeldatenforderung.
+87 19 8 Endlicher arithmetischer Ausschluss der projizierten Gleichung.
+88 19 1 Gemischter Block nur im angegebenen Datensatz, nicht für jedes 12-Wort.
+89 19 8 Fixierung und Listenwerte der konkreten Instanz.
+90 19 1 Verbleibende Belegung verlangt x=1055 unter beiden Fehlerbindungen.
+91 16 1 Homogene Richtungsbedingung erhält die Gleichung. Exakte Bewertung braucht ungerades Ziel.
+92 15 1 Unbeschränkt viele echte Sprünge unter der Zeitfolge schließen einen natürlichen Realisierer aus.
+93-95 14 8 Zerlegung der verkürzten Uhr in Addition, Halbierungsstrecke und ungeraden Block. Kein Schluss auf Rückkehr.
+96 4 1 Verkürzte Zeit S entspricht i ungeraden Schritten, volle Zeit wäre S+i.
+97 19 8 Endliche Tabelle N=3 bis 386 und A=46 bis 50.
+98 4 8 Produktbedingungen reduzieren k=29 auf den Tabellenbereich.
+99 4 1 Kein Cycle der Länge 29 am Minimum. Rotation deckt alle Startlagen.
+100 19 8 Explizite Zeilentabelle für zwei Exponentenwerte.
+101 19 1 Unter den genannten Produkt- und Restbedingungen besteht der Zeilentest, Semantik des Tests separat.
+102 19 8 Positiv- und Negativkontrolle für dead, keine universelle Soundness.
+103 15 8 Breites Wort nur bis zur Grenze 306 ausgelesen.
+104 4 8 Erzwingt zwei konkrete Werte beim Start 25727.
+105 4 1 Ausschluss nur des gebundenen Wortes mit diesem Minimum.
+106 19 1 Teilbarkeit durch 48 für den angegebenen 1212-Ausdruck und dessen Gitter.

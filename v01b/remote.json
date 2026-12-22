@@ -1,0 +1,23 @@
+{
+ "date": "2026-04-03T00:56:46Z",
+ "2ef8e6d495043274e052cb05bb2608dc5d5ef003": {
+  "sha256": "c6a0f4db2e2cf620163f5f6b5bc9593ab2a696fc66134eac455fbb9621b9bc72",
+  "lines": 284,
+  "uses": [
+   255,
+   275,
+   279
+  ]
+ },
+ "pages": {
+  "sha256": "1d466a73c6ae4fb100cd45b2e7181e1f5b7438198ff7152d6aec8729e8a2ffae",
+  "hits": {
+   "zur\u00fcckgenommen": 1,
+   "withdrawn": 0,
+   "open": 3,
+   "offen": 19,
+   "runde 49": 1,
+   "0.00418": 1
+  }
+ }
+}

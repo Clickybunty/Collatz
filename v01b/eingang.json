@@ -1,0 +1,434 @@
+{
+ "v01/archive.py": [
+  "a026e370ab1f80c60d65e40728e88f0dd8080c796ae2e67462f3082da46920fa",
+  39
+ ],
+ "v01/AUSLIEFERUNG.md": [
+  "10c26a4fddb47277da2c4ba5e3e66c5756663b63d0d7422b20f1b8e0335eed47",
+  7
+ ],
+ "v01/ausschluss.csv": [
+  "39049150fc70dea3561977f29a3e8ceeaff6ae6296ef07e6ea91f387682b7203",
+  9
+ ],
+ "v01/ausschluss.json": [
+  "dd7f05c7552bbbf6f6af66278d61d652a309d593b90c5c0ec0d4c97ce97d59af",
+  9
+ ],
+ "v01/axioms.txt": [
+  "73ff08a88a1b0db12e6abe8677ad294d5bff5786f43afd861436c02d74ee7e00",
+  1000
+ ],
+ "v01/base.py": [
+  "7058c16b8becee2873fa92762c9fce5e333af1b12be49cd8114502d6830ea943",
+  64
+ ],
+ "v01/Basin.lean.txt": [
+  "878ce9035ffd22c31712204b63c704f244614df68e196bcb1d476aca461dd403",
+  9
+ ],
+ "v01/bedingungen.csv": [
+  "421551f6bc601fa7027feeb70f767453f48229dfe3e300fd1315f2993f008121",
+  27
+ ],
+ "v01/bedingungen.json": [
+  "8c20de7fb39f7e61146b5a4c11511ecbcb7567b05d08350439bddb6c26b7eef8",
+  27
+ ],
+ "v01/befunde.csv": [
+  "39f05fa6c157e73ad6def053f01bbf56537ad37f7f9c7b9da7c68c91b9ac23e8",
+  8
+ ],
+ "v01/befunde.json": [
+  "959457c808ee5efd1484ba93158a0150b0799ae646ab7180a03c370e61dafa54",
+  8
+ ],
+ "v01/befunde.txt": [
+  "e1d5642fca9e575eecf198f03accd92a07afc0af42457ec98aad61fde7fe9e78",
+  8
+ ],
+ "v01/beitraege.txt": [
+  "20d84cf2d669cbf1b3289afa3a31b094eaf37b8efea01714955fd768d9c43917",
+  13
+ ],
+ "v01/Bridge.lean.txt": [
+  "d28d5524e5b1b60b0dcd05086d6c2caa6f73aaf2e493ca736ac65103fdb050de",
+  1
+ ],
+ "v01/bridges.json": [
+  "5f6b5440ef7b5e2ade9b63a05dfca62a6d29306e27b7dc9cd60a7cade29ce8cd",
+  7
+ ],
+ "v01/build.json": [
+  "f010278eb1a93d26f83bc975cb5fc6ac55cf98e5d9ae3ccdcb80f952bda5ac31",
+  4
+ ],
+ "v01/build.py": [
+  "ee3714b1688d4808797ad85d69f7e931cef9b94da85552f03ed8b90d5217db7f",
+  6
+ ],
+ "v01/catalog.py": [
+  "f5b889a043ce20009f2bcdc5b6f78bb24adc233ff0512f0d7540dea18fcbdcc6",
+  62
+ ],
+ "v01/count.json": [
+  "1b66b691597f62b19d5a5513a3d122424da8af38cc78ef82841440062bba124d",
+  3
+ ],
+ "v01/count.py": [
+  "f9ddef3d964675fa36d29944cc253b0d7bd9b2c30a7998398968b512497a11d5",
+  28
+ ],
+ "v01/declarations.json": [
+  "f0e6ae83ece9229adc78e0bed308228ca3c3d739fc88edaed1ad8884e34d0277",
+  1311
+ ],
+ "v01/descent.json": [
+  "71242a5c744d28095066d9fababb5dc243b8f5e2a1918e0c8d67ed8dbcfdcfc8",
+  6
+ ],
+ "v01/descent.py": [
+  "3894aaadc372de65a0f21226e56bdb0bbc05e50896d80ab82e8ef04c7d97bef9",
+  46
+ ],
+ "v01/drivers.json": [
+  "dc702cafc671b85e807b5220be49b9db9acf3f26f7e39e073cfb494531aacbe3",
+  28
+ ],
+ "v01/early.json": [
+  "b44779b7dea8f50c2cdc63e3610e9309b3cb786ff82f934800dad154de9a4547",
+  4
+ ],
+ "v01/early.py": [
+  "94fda1039343252a922a95713a73964d6bb43d99b504464660058e6372d8aae9",
+  28
+ ],
+ "v01/errors.csv": [
+  "749cdf860a61bd9447fae5cc1ee294076194ebdfa0dd3b3373ecfe427d00ae15",
+  0
+ ],
+ "v01/Escape44.lean.txt": [
+  "3b74d612792aad6c15e98659cd58be4603ba67779046dba053de072e31128025",
+  2
+ ],
+ "v01/external.json": [
+  "16e33d69bb95bba2daafaa732c87038fd734a8c7e575b4bb04289fa7ea9dcdea",
+  35
+ ],
+ "v01/external.py": [
+  "d5107a9d6cf923eebc29a6a6a121dedbe4334744d819bde5c5b5329ae1536fc9",
+  46
+ ],
+ "v01/extra.json": [
+  "3928de05b4f942510493ce45648c39b97ba834ecf2aa7bbe0911b6bcbe621142",
+  9
+ ],
+ "v01/extra.py": [
+  "d1002cbd5dfbffd8ef00fb0f764e7fdc0127cc5acb204bb2f139a696e60df654",
+  17
+ ],
+ "v01/full.json": [
+  "b6d135dd141c7d77fadcce49d89c7515bd4872ac5b86c81ecaee04bf3ea344bb",
+  7
+ ],
+ "v01/graph.dot": [
+  "8d4d60f3b8d4812888e5645cf7e4e1c354c2710e5610a619d87496b409119c25",
+  49
+ ],
+ "v01/historisch.csv": [
+  "13487179c3bfa47cb537a7970b709866c1deee56fa34ca814a30b3356f86b25c",
+  718
+ ],
+ "v01/historisch.json": [
+  "78a24a75c79037285184815da5e36452de95354f1cd6090a0b0f83feb1f8ec5f",
+  718
+ ],
+ "v01/initial.txt": [
+  "8a2e2468d3af0620f49025b88acf63b253e47b10a05d353fae8f8d25459ec6f6",
+  51
+ ],
+ "v01/inventory.csv": [
+  "a69472399eadffeb10cf75c9cfbae7a72e58b5b2631b485a13137f9defb1b75e",
+  6243
+ ],
+ "v01/inventory.py": [
+  "fbc1a17fedbc52508d075a4cc9d317e06d1d7a27ec717770351269b07f4e4eed",
+  101
+ ],
+ "v01/inventory.tsv": [
+  "227c26d7a658d2c688ed67064b101ae99c4750defa2093d71731f95efbe62bdc",
+  4042
+ ],
+ "v01/kern.txt": [
+  "88deb01831ef22b6b6ca5858c1ea561bdbc5d7049a9da27a4d213b2ae447c44d",
+  27
+ ],
+ "v01/kernel.py": [
+  "ff6c8eba52884cfda2b64ac56482d36eff65aad3d200573a5d5c08ffe523db7d",
+  52
+ ],
+ "v01/lean.tsv": [
+  "763e1384b712b09162b6f9d40f05895cf4e9a288f77fd0580577df44d6008efc",
+  13493
+ ],
+ "v01/leanversionen.csv": [
+  "4af2085c68a0ead6a6724b833261addf24d23bc8ed699832f91209b6ae56f053",
+  1952
+ ],
+ "v01/links.csv": [
+  "7bf069a6c323a85e30ac5f77241253620822c27e1e0a91bf906ae07af42af4db",
+  1802
+ ],
+ "v01/literatur.bib": [
+  "3fc8e04621d7e3b54f534840f6ee6e338962dabc9fcbf268fe9a59abb113224f",
+  521
+ ],
+ "v01/local.json": [
+  "da8b6faae2c28fdec4b69a58aa38f079e406f404867ec73aa21c2165c0a1fdcb",
+  7
+ ],
+ "v01/package.txt": [
+  "92d7eeef3cfc0235154c2b8d3eb6eb78995ab08149454705b51074f9afe19f15",
+  32
+ ],
+ "v01/pages.csv": [
+  "f76b11e5649933189d7208c5aff3a15820e764dfd827cd901e67b32546734383",
+  241
+ ],
+ "v01/passages.csv": [
+  "2f9defe0e2448893b1b963756ddb090966f10ae0e0d796fb0763b2a57a124cf8",
+  7605
+ ],
+ "v01/pruefliste.csv": [
+  "4f0318eee37f403ae4862407020a6b121ca08204f919d93f0b66324246a1a291",
+  6243
+ ],
+ "v01/pruefliste.json": [
+  "e29ed9920ddc9e14028eee7a460a71324dc611b3161773807a357a6e9ffe466e",
+  6243
+ ],
+ "v01/quellen.csv": [
+  "53733c1343b1fcf4523bff6b58aa3ff3eff0b45d55180f0c5bf0d4b10211c673",
+  74
+ ],
+ "v01/quellen.json": [
+  "7eccb373726f838ffd669791d4734ead35f5d65b117a8c7460042633a463dfaa",
+  74
+ ],
+ "v01/redundanz.csv": [
+  "48b73916684c242895c15cfe6115f601ba7ef8aee3f481b95cf45d7b25a34412",
+  8
+ ],
+ "v01/redundanz.json": [
+  "381b754bf94babc1fe355b9128e9d4ead1fb87d4b0c352e30109d6c0aa8b899f",
+  8
+ ],
+ "v01/register.py": [
+  "9f4f4ab39e0b7971c3de5225f7cd034ce32b5cb5400aa7474ef5f8aed2febdf2",
+  35
+ ],
+ "v01/release.py": [
+  "2480a196ae62742011725ca84100811ac5eced8d9baa8672da6a304e8bd8c291",
+  12
+ ],
+ "v01/replay.json": [
+  "7b1bb4e2b4f706dd910ee3283a1502391f7b708f33cc5c677d981090aa0bbac1",
+  39
+ ],
+ "v01/replay.py": [
+  "6e458bdb2e9a9a0f59940e491f97ff51dd75561ee3d7ea7eb1c18f3ea3b144e6",
+  35
+ ],
+ "v01/REPRODUKTION.md": [
+  "1d52beeb323f85e512dab352282d549ec3406d0f08d7fdff97426f4bcd83ca4a",
+  9
+ ],
+ "v01/Revision.lean": [
+  "e12f8fd3c93bb56afe9971a2603127211a0a7d240528be82fde241bb291c5273",
+  92
+ ],
+ "v01/Revision.lean.txt": [
+  "93eefdcc6be6e14dcebf8be6ed1dd33f7ebc4798d3f180016a6c63027729fd9a",
+  10
+ ],
+ "v01/risks.csv": [
+  "1d649909433619fe23413a81055867645f836432e05e495996cf072b8d595a75",
+  6339
+ ],
+ "v01/runden.csv": [
+  "68830cb5339d3d632cc6f672630c0f989e6cb8e21f6b0880db028e9177afd7ce",
+  1265
+ ],
+ "v01/stats.json": [
+  "56f5affc465c1520abc67223ef9e20b695caa4fafe28cc879ae28e6d030e87e5",
+  11
+ ],
+ "v01/STATUS.md": [
+  "c466ce688cd97d9ca668c29f038a75a7ae88ee95afa3ffb2d44eac3ff4976fd3",
+  10
+ ],
+ "v01/test.json": [
+  "932fbcdd1dfcde47809001ac9b0db4fbf7dd63ada31ef758d12e59f5ff0240c2",
+  8
+ ],
+ "v01/test.py": [
+  "feb9868824c448b0b8383379df69cd322d6848c0b477ec92338204f7b488e438",
+  73
+ ],
+ "v01/trace.py": [
+  "ca66b6a96e32d6e5e64d53b7546fbfa70c68a6cb531c55b5f9bad34165f4561e",
+  37
+ ],
+ "v01/TransportM.lean.txt": [
+  "6509d54b7bc6c69c02762ceaa52e62d4fd1e93fe06e961507f63e588d58c63ff",
+  8
+ ],
+ "v01/versions.csv": [
+  "44e2231f2f075f96e351aa13f5e3f90ca896cf369b1c45f3922d8f7956ce7a9d",
+  1771
+ ],
+ "v01/vertraeglichkeit.csv": [
+  "4c6d1804f43011188a967f44fae0770c5d09fbce33136f32afe4386ab7141cb7",
+  8
+ ],
+ "v01/vertraeglichkeit.json": [
+  "53775079a1100047a027b7fe8403d6494566f48308be91bb242a0f1c9f9aa3ec",
+  8
+ ],
+ "v01/zenodo.json": [
+  "b6f209fc53e203e2b2ced02cf553d784e0642ae6c86fdd166609ad44403c0ff2",
+  6
+ ],
+ "v01/zuordnung.csv": [
+  "8527967e059f7e16436cef40da40172aa749ecb7ac130777f88daba830b60c4f",
+  585
+ ],
+ "COLLATZ_V01_ABHAENGIGKEITEN.md": [
+  "3b4a71bd082d8f48a9fd881ca4870271fb52533cd4193855676ed9d08755a220",
+  7
+ ],
+ "COLLATZ_V01_ALLGEMEINVERSTAENDLICH.md": [
+  "d2f3b9c6eff6893b31babb0cfda4429070e73cc8f85a4dafcadc36a1d3f35a71",
+  7
+ ],
+ "COLLATZ_V01_BEDINGUNGSKATALOG.md": [
+  "9295a9717b08804142246b282b07962422f0ed5fbd2610e364614abb9ce93af0",
+  33
+ ],
+ "COLLATZ_V01_BESTANDSAUFNAHME.md": [
+  "c6920339eec3fef4215429a6892dac818e75bae4829e7edcd5441c6c3f51c4bc",
+  21
+ ],
+ "COLLATZ_V01_DEDUPLIZIERUNG.md": [
+  "20ac9c4a4bded2067768417021f4d1eb332a9138e7bd07c4816729fc8a98cbd1",
+  7
+ ],
+ "COLLATZ_V01_DEFINITIONEN.md": [
+  "3400d9a7a5b0cf748a0d30791f5cf7b35b7cfa4fb7af55bc1d26174e93748680",
+  34
+ ],
+ "COLLATZ_V01_DREIERFREIHEIT.md": [
+  "f57a4f5cb0d96026cb87ea44291e74909868936004513c520f89bd43c56b5401",
+  30
+ ],
+ "COLLATZ_V01_EIGENSTAENDIGKEIT.md": [
+  "0d15dac705e6288c0b3de1a258d62db64f2fdce31805d39a2fda61c598db2088",
+  7
+ ],
+ "COLLATZ_V01_EINZUGSGEBIETE.md": [
+  "31e8da311fb7f6cf8dd695b50e90a397e6eb75e5004e4d1ab7718a40613ccda0",
+  12
+ ],
+ "COLLATZ_V01_ENTSCHEIDUNGSFRAGEN.md": [
+  "44ee45c69de52a58409f8bd7263308efe46d1a0cb2952c1421a57ff06175c2b4",
+  44
+ ],
+ "COLLATZ_V01_ERRATA.md": [
+  "be6a7c97608c5599ecc3cbb18b70370616910e010dd0b466c498ab703900080a",
+  12
+ ],
+ "COLLATZ_V01_EXTERNE_FORSCHUNG.md": [
+  "ee2fe48856efc7bad11d4cfb28265a70e607bc3407d672547a1ad292bd8c8335",
+  13
+ ],
+ "COLLATZ_V01_FEHLERREGISTER.md": [
+  "e1a149dbef4c5c9ac470ff8b4c9194e222480cbfcfe67ced37ae18a303930d6a",
+  14
+ ],
+ "COLLATZ_V01_FRUEHFASSUNGEN.md": [
+  "8121441efd7a160aabbad99153415bc38b45fdfc39456c2c1fa82d87d1453a08",
+  27
+ ],
+ "COLLATZ_V01_GEGENMODELLE.md": [
+  "fc768c57e61a8b8936bf833020afd58e2f103e368ef322b605b3857606036969",
+  16
+ ],
+ "COLLATZ_V01_GEMEINSAME_VERTRAEGLICHKEIT.md": [
+  "b40196e01d350d8354aea45e60f1a09f375308e0c7ba151471eb76226785b766",
+  15
+ ],
+ "COLLATZ_V01_GESAMTAUDIT.md": [
+  "1bddd8beb0450f97b5d1bee998370b70816159d4f4bd27767d8baf21347da983",
+  13
+ ],
+ "COLLATZ_V01_HYPOTHETISCHE_ZYKLEN.md": [
+  "0b93c49125436f5e26aca3c6bdce0ae688fbd35c5fa7bba8687b0f15a9198b4c",
+  7
+ ],
+ "COLLATZ_V01_KORREKTURFOLGEN.md": [
+  "6994d8c0268be14f126caa5ce416501f1d2d5fc3b8b0028f00e8d1593ee31c9d",
+  13
+ ],
+ "COLLATZ_V01_LEAN_GESAMTPRUEFUNG.md": [
+  "25d5377cc863d4ff2dada3a11f07530e94a2a17a750be3e0c21b6d623d45e1af",
+  26
+ ],
+ "COLLATZ_V01_LITERATURVERGLEICH.md": [
+  "8767b375403a4f73850dd475bfdf4535378c6d69506dac1e00acc04a7b75dbfc",
+  20
+ ],
+ "COLLATZ_V01_NANODA_PRUEFUNG.md": [
+  "401b542ab193b481286517a4e72dd5a0ee19a9f59028cf25548fa1f6404560c3",
+  13
+ ],
+ "COLLATZ_V01_NUMERISCHE_INTEGRITAET.md": [
+  "e7085ab3bb36f0cecd27de42e9be6bd1402fcd2cf747f7920b7d512ad6ce6832",
+  13
+ ],
+ "COLLATZ_V01_OFFENE_MATHEMATIK.md": [
+  "9a5de303d40cee3dca7805a5d5cf7eed6ce6f26ce138fb89f4bcd4867b3bc991",
+  7
+ ],
+ "COLLATZ_V01_PRUEFAUFTRAG.md": [
+  "39dd876bab61aa87a8113794322c6c1e56c2f33a5b13254eafe9fe8e814642f1",
+  1536
+ ],
+ "COLLATZ_V01_PUBLIKATIONSREIFE.md": [
+  "3f349a4d2b02999ddd9c6174c13622c5c92a4e5244ce8a1617fb1c4c6f6170be",
+  18
+ ],
+ "COLLATZ_V01_RUECKKEHR_4N.md": [
+  "08bfe032ee6631ebc11457d61c15fbd85f4e1aef8c95403c263f6f02c7c0cd91",
+  13
+ ],
+ "COLLATZ_V01_STAUBKORN_HYPOTHESE.md": [
+  "d8af2073cbd2197266eaf451d1d43570bce47def06a176ff8faf1d6cf8991262",
+  11
+ ],
+ "COLLATZ_V01_WIDERLEGUNGSPRUEFUNG.md": [
+  "a5f4bee0040d3e724f4a5a35e98691c1c3fa511a3113162a4893ff9b3c242507",
+  19
+ ],
+ "COLLATZ_V01_WISSENSCHAFTLICHER_BEITRAG.md": [
+  "71d40683e2e62c59b332bb34b07b3a7e73137fbaef3f4b461e7cb967a6e761fa",
+  9
+ ],
+ "COLLATZ_V01_ZYKLUSGLEICHUNG.md": [
+  "63dd81a8cac7e18fc52d1cbe12d0aadea6b9fb5f0f590faec06917b14067cde0",
+  14
+ ],
+ "UEBERGABE_AN_CHATGPT_V01.md": [
+  "bd5a28f3c819078a380bb2cc502aee6d0151e8a3ca08ad4b1ef073c5468e08d6",
+  15
+ ]
+}

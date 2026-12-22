@@ -1,0 +1,104 @@
+107 14 8 Volle Zeit enthält neben den Halbierungen k ungerade Schritte.
+108 14 8 Kompression setzt ungerades Ende voraus, positive Zeit bleibt positiv.
+109 1 8 Vorwärtsabschluss der drei kleinen Werte, keine Aussage über weitere Perioden.
+110 20 1 Vergleich aller positiven periodischen Punkte mit dem ungeraden Ziel. Keine Konvergenzaussage.
+111 4 1 Die primitive Wortform ist äquivalent zum Ausschluss ungerader Rückkehr oberhalb eins.
+112 20 1 Verknüpft klassisches und Wortziel durch die gemeinsame ungerade Fassung.
+113 19 8 Untere Schranke aus Zeugen mit disjunkten Konfliktmöglichkeiten.
+114 19 1 Konflikt und kleinste Kardinalität unter der Zeugenbedingung für alle kleineren Q.
+115 19 1 Vier Bilanzen widersprechen den drei angegebenen Randungleichungen. Zeilenzuordnung extern.
+116 19 8 1121 trifft 3t+1=3364=4·841 und 1145 ist 5·229, also keine zulässige Zelle.
+117 19 8 Geprüfte Liste mit 105 Zellen und beiden gerichteten Nichtteilungen. Keine allgemeine Umkehrung.
+118 19 1 Minimale Größe zwei für conflictBad9 mit Moduln 229 und 841.
+119 4 2 Alle ganzzahligen Testfunktionen sind erlaubt, Restindikatoren sind ein Spezialfall.
+120 4 1 Summen von Restindikatoren zählen exakt die Häufigkeiten.
+121 19 8 Einseitiges Restintervall ordnet x und y ohne obere Grenze für y.
+122 19 1 Punktweise Ordnung und umgekehrte Summengrenze erzwingen Gleichheit jeder Position.
+123 19 8 Untere Schranke auf jeder belegten Zelle, Mitgliedschaft verlangt.
+124 19 8 Addiert Preisuntergrenzen bei wirklicher Tiefe. Zyklische Summenaufhebung fehlt noch.
+125 4 1 Positiver Score verbietet genau passende Zyklen mit Gitterbindung und übereinstimmenden Tiefen.
+126-158 19 8 Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste.
+159 18 4 Matveev-Abschätzung für log N ist als Ungleichung Eingabe. Liefert nur k<10^16 unter kleiner Bitlänge.
+160 19 8 Testet genau 1750 Startwerte 4i+3 mit Budget 200.
+161 4 1 Minimum darf an jeder Position u liegen, der Boden 7000 ist Ergebnis.
+162 4 1 k übersteigt zehnmal die Bitlänge, keine obere Periodenschranke.
+163 4 8 Potenzfolge der Bitlängenschranke, Rückrichtung im Allgemeinen schwächer.
+164 4 8 Abgeschwächte Höhenschranke mit abgerundetem Achtel.
+165 19 8 Eindeutigkeit kleinster nichtnegativer Repräsentanten bei invertierbarem Koeffizienten.
+166 4 1 Zweiter Kandidat muss unter der Achtelhöhe liegen. Jede der beiden Randkongruenzen reicht bei den angegebenen Parametern.
+167 4 1 Gezählt werden 12-Paare ab dem Minimum, nicht alle Vorkommen des Musters.
+168-169 19 8 Jeweils konkretes Paar von Listen als Preiszertifikat, kein Cycle.
+170 19 8 Übersetzt die Zertifikatsprüfung in NoPrice nur bei fixierter Stelle und Wert.
+171 19 1 Beide Einzelfixierungen erlauben keine Trennung der definierten Preisart.
+172 19 8 122 Listenwerte, zwei mögliche Nachbarpaare nach der Kantenprüfung.
+173 19 8 Ganzzahlig skalierte Untergrenze für die konkreten Extremallisten.
+174 19 8 Teilbarkeitstest auf der vollständigen vorgegebenen Werteliste.
+175 19 8 Primelementargument für Listenprodukte, keine solche Aussage für zusammengesetzte Teiler.
+176 19 8 Gültige Liste verwendet nur geprüfte Zellen.
+177 19 1 Jede der beiden angegebenen Fixierungen sperrt Produktabschluss durch Primkonflikt.
+178 19 1 Alternative Fixierung an 38 verhindert Abschluss in derselben Relaxation.
+179 19 8 Produktvergleich unter komponentenweiser positiver Ordnung.
+180 19 8 Überträgt strikte Überschreitung vom größeren Vektor zurück.
+181 19 8 Alle zulässigen Nachbarpaare bestehen den oberen Test.
+182 19 8 Positive Einträge sichern positives Produkt.
+183 19 1 Gemeinsames Nachbarpaar erzwingt echte Produktüberschreitung in jeder gültigen Liste.
+184 4 1 Zyklus am Minimum mit X-Belegung liefert Reservierungsbedingung für beliebige Grenzen.
+185 19 8 Leere gelockerte Suche bleibt leer unter Reservierung.
+186 19 1 Cover impliziert JointCover, keine Behauptung ihrer Erfüllung.
+187 4 1 JointCover wäre hinreichend. Die globale Überdeckung bleibt offen.
+188 19 8 Rekonstruktion einer Zelle aus einem kongruenten Wert, positive Schrittweite nötig.
+189 19 8 Bei erhaltener innerer Belegung kann dead keinen Ausschluss melden.
+190 19 8 Bindung der Rückwärtsrekursion an einen realisierbaren Restabschnitt.
+191 19 8 Widerspruch unter Interior und Tail bei vorgegebenen Randdaten, kein allgemeiner Suchalgorithmus.
+192 16 8 Beschränkte Bewertung ist exakt, wenn die wirkliche Tiefe unter der Schranke liegt und das Ziel ungerade ist.
+193 19 8 Lokale Bedingungen geben eine Zweischrittkette bei gleichen Tiefen, nicht einen ganzen Pfad.
+194 19 8 Die 23er-Hülle folgt aus bracket.
+195 19 1 Ausschluss der lokalen Verfeinerung unter den expliziten Daten der 29er-Prüfung.
+196 17 1 Algebra der reziproken Normierung bei positiven rationalen Werten, keine Bewertung vorausgesetzt.
+197 17 1 Abstand von x/(3x+1) zu 1/4 liegt strikt zwischen null und 1/12. Keine universelle 25-Prozent-Lücke.
+198 18 1 Lokaler Verlust d und Faktor q sind über 3/4 gekoppelt, x>1 nötig.
+199 18 8 Positiver Einzelwinkel bei x>1.
+200 14 1 Striktheit für F, theta und Q verlangt aktuellen Wert über eins, nicht bloß Start über eins.
+201 14 1 Exakte Produktform des skalierten Endwerts für jedes k.
+202 14 1 Logarithmische Form mit Endquotient. Bei offener Bahn entfällt dieser Term nicht.
+203 16 8 Ein nichtnegativer ganzzahliger Zweierlogarithmus zweier ungerader Zahlen erzwingt Gleichheit.
+204 14 1 Ganzzahlabstand der Phase null genau bei Rückkehr, kein Beweis positiver Distanz.
+205 16 1 Ungleiche ungerade Enden vorausgesetzt. Absoluter Abstand mindestens zwei vor Division.
+206 14 2 Die propagierte Identität verlangt nur positiven Start, nicht Periodizität oder ungeraden Start.
+207 19 1 Endliche Rekonstruktion braucht Höhenbindung, Zweierprodukt und alle ungeraden Primzahlbedingungen. Zeugenindizes dürfen variieren.
+208 19 4 Odd, Werte über eins und die vollständige Restträgerdeckung mit Größenbindung erforderlich. Kein bloßer Abschluss beliebiger Mengen.
+209 14 1 Boden entlang der ersten k Werte liefert die beiden additiven Untergrenzen.
+210 14 8 Soundness des Listenchecks einschließlich aller vorherigen Stellen.
+211 14 1 Dreierfreier konkreter Start bleibt bis vor 559 über dem Boden, Schwelle 501 überschritten. Keine beliebig lange Familie.
+212 20 1 Kein endlicher abgeschlossener Träger ist äquivalent zum ungeraden Zyklusziel im definierten Bereich.
+213 20 1 Keine zulässige Permutation genau beim Wortziel.
+214 20 1 Verbindet beide endlichen Ziele mit ClassicalGoal. Flucht bleibt davon getrennt.
+215 16 1 Gerichtete Differenz nach exakten Kanten, weder Positivität noch Nichtnull garantiert.
+216 4 1 Erster Schnitt besteht bei minimaler Rotation. Rückkehr am Periodenende oder echter ganzzahliger Abstand davor.
+217 15 1 Drittelgewicht für alle Präfixlängen, auch null.
+218 15 1 Ergänzung zur Länge durch Defektterm. Vorzeichen der Einzeldefekte benötigt zusätzliche Schranken.
+219 15 1 Binäre Oberhülle vor dem ersten Koeffizientenschnitt.
+220 15 8 Einzelgrenze vor l durch die Schnittdefinition.
+221 15 8 Zwei benachbarte Werte unter der 7/4-Grenze.
+222 15 8 Summiert nur disjunkte Paare bis 2m≤l.
+223 15 1 Gerade Schnittlänge liefert den Faktor 7/24.
+224 15 1 Ungerade Länge braucht zusätzlich ein Drittel.
+225 19 8 Zerlegung in gleich lange vollständige Blöcke.
+226 15 8 Exakter Quotient zweier Präfixfaktoren.
+227 15 8 Oberdach relativ zum gewählten größeren Faktor.
+228 15 1 Endliche nichtleere Auswahl besitzt eine gemeinsame Dachposition.
+229 15 8 Verschiebung beider Dachindizes lässt das Dach unverändert.
+230 15 1 Überträgt eine vorgegebene endliche Dachschranke auf den ganzen Block vor dem Schnitt.
+231 15 1 Dreierfenster bis einschließlich l begrenzt durch 23/9.
+232 15 1 Viererfenster bis einschließlich l begrenzt durch 119/36.
+233 15 8 Sektor und lineare Restgrenze mit N≥7000 geben Bitbarriere.
+234 15 4 Nichtnegativer Rest am Schnitt und n≥7000 sind erforderlich. Keine allgemeine Präfixlänge.
+235 4 1 Cycle am Minimum liefert einen Schnitt j≤k oberhalb der Bitgrenze.
+236 15 8 Der lokale Verlust von mindestens 1/4 betrifft den ungedrittelten Summanden bei verfehlter Oberzelle.
+237 15 1 Nach Drittelgewicht mindestens 1/12 je Defekt ohne Doppelzählung.
+238 18 1 Affiner Momententransport multipliziert die zentrierte Varianz mit r².
+239 18 8 Invarianz unter echter Kontraktion erzwingt Varianz null.
+240 19 8 Nur Stellen mit strikt positivem Gewicht werden durch die verschwindende Summe festgelegt.
+241 18 8 Quadratische Einzelidentität ohne Positivitätsbehauptung für beliebige Mischparameter.
+242 19 1 Nach vorgegebener gewichteter Gleichheit verschwindet der gemeinsame Rand. Vorzeichen erfordert eigene Parametergrenzen.
+243 19 1 Kürzung genau einer gemeinsamen Multimengenstelle, mit Vielfachheiten.
