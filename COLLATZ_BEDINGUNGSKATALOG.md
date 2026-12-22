@@ -1,5 +1,18 @@
 # Collatz – Bedingungskatalog für zusätzliche positive Zyklen
 
+## Nachtrag 48
+
+Notation und Normalisierung wie in [P1](COLLATZ_RUNDE48_GEMEINSAME_BELEGUNG.md), g Hochlaufanfänge. Die Einträge ergänzen den historischen Katalog ohne Neunummerierung.
+
+|ID|Aussage und Geltung|Nachweis|
+|---|---|---|
+|R48.1|Auf vollständigen Niedriglisten mit Fensterlänge b≤k gilt br≥Σdₛ.|[P2, Lean](COLLATZ_RUNDE48_BELEGUNGSDEFIZIT.md)|
+|R48.2|Gleicher Nachfolger bei x<y verlangt y≥4x+1. Offene Wege im 21/20-Startband mit Boden N≥4000000 sind bis 20 injektiv.|[P3](COLLATZ_RUNDE48_INJEKTIVITAET.md), [P4 mit endlicher Prüfung](COLLATZ_RUNDE48_MEHRSTUFIGE_NACHFOLGER.md)|
+|R48.3|Bei überlappenden offenen Masken teilt das gemeinsame Gitter den Kantendefekt.|[P7, Lean](COLLATZ_RUNDE48_KANTENDEFEKTE.md)|
+|R48.4|u≤27g+29r und u≤15g+17r+12c. Zwölf Einsen ab N≥4000000 erzwingen r≥1.|[P15](COLLATZ_RUNDE48_ERZWUNGENE_ERWEITERUNG.md), [P9](COLLATZ_RUNDE48_PHASENVERSCHIEBUNG.md)|
+|R48.5|Bei N≥4000000 höchstens 33 Werte in [2.9N,3N) pro 665er-Fenster. Daraus verschärfter Q-Preis.|[P14 mit formalem Kern](COLLATZ_RUNDE48_KOMPENSATIONSVERLUST.md)|
+|R48.6|Schwellenpreis der Wortvielfalt bei bewiesenen Kapazitäten.|[P12](COLLATZ_RUNDE48_MUSTERVIELFALT.md)|
+
 ## Nachtrag 47
 
 Für primitive positive Zusatzperioden am Minimum gemäß [Definitionen](COLLATZ_RUNDE47_ZERLEGUNG.md) gelten folgende notwendige Bedingungen.

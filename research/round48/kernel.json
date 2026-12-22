@@ -8,6 +8,13 @@
     "Collatz.R48.masks",
     "Collatz.R48.defect",
     "Collatz.R48.forced",
+    "Collatz.R48.adaptive",
+    "Collatz.R48.gapCharge",
+    "Collatz.R48.gapsAux",
+    "Collatz.R48.highGaps",
+    "Collatz.R48.anchor",
+    "Collatz.R48.transport",
+    "Collatz.R48.variety",
     "Collatz.R48.topCount",
     "Collatz.R48.runCover",
     "Collatz.R48.charge",
@@ -33,7 +40,7 @@
     "string_extension": true
   },
   "nanoda": "a76bed8bc1091842ea7f85996464687ca3945edc6f8194237bf6963503d2d31b",
-  "exportBytes": 35052559,
+  "exportBytes": 38342467,
   "positive": [
     0,
     ""

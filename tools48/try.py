@@ -1,6 +1,6 @@
 from base import *
 tmp=Path(sys.argv[1])
-modules='Band Occupy Edge Load'.split()
+modules='Band Occupy Edge Load Gaps'.split()
 for mod in modules:
     path=src/'CollatzFormal'/(mod+'48.lean')
     f='CollatzFormal/'+path.name

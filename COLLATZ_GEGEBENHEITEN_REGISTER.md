@@ -1,5 +1,9 @@
 # Gegebenheitenregister
 
+## Nachtrag 48
+
+G-R48.1 bis G-R48.6 verweisen auf die gleichnamigen [Katalogbedingungen](COLLATZ_BEDINGUNGSKATALOG.md). Unmittelbar festgelegt sind die Mindestkosten einer gegebenen Defizitdeckung, lokale Injektivität, Defektgitter und notwendige Hochlaufzahlen. Mittelbar folgt eine strengere analytische Kostenregion. Nicht festgelegt sind ein positives r für alle Minima, eindeutige Höhen aus bloßen Phasenintervallen oder der Ausschluss jeder geschlossenen Bahn. [Beweisabhängigkeiten](COLLATZ_ABHAENGIGKEITSGRAPH_RUNDE_48.md) · [Kontrollen](COLLATZ_RUNDE48_WIDERLEGUNGSPRUEFUNG.md)
+
 [Einzelprüfungen](COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md) · [Katalog](COLLATZ_BEDINGUNGSKATALOG.md) · [Neue Beweise](COLLATZ_SYNERGIEN_ABHAENGIGKEITEN_RUNDE_10.md)
 
 Die Kennung G-ID ist eine Sicht auf dieselbe ID im Katalog und im Prüfregister. Sie wird nicht erneut als Bedingung gezählt. Die zugehörige Ausgangsaussage und die genannten Nachweise sind gemeinsam zu lesen. „Unmittelbar“ meint die durch den Ausgangssatz festgelegte Größe oder Einschränkung. „Mittelbar“ verwendet zusätzlich die genannten Satzvoraussetzungen. Die jeweilige Tabelle nennt die Beweiskette, das Prüfregister die Grenzen der Umkehr. Keine Zeile setzt die Existenz einer weiteren Periode als bewiesen voraus.

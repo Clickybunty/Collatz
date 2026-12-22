@@ -1,5 +1,11 @@
 # Forschungsstatus · Collatz
 
+## Runde 48 · Gemeinsame Listen und Phasenkosten
+
+[Abschluss](COLLATZ_RUNDE48_ABSCHLUSS.md) · [Graphnachtrag](COLLATZ_ABHAENGIGKEITSGRAPH_RUNDE_48.md) · [Offenes Lemma](COLLATZ_RUNDE48_FEHLENDES_LEMMA.md)
+
+Die allgemeine Defizitregel, zwei Hochlaufgrenzen und die Schranke von 33 günstigen Phasenplätzen sind formal geprüft. Unter Mindesthöhe ist die erste offene Zusammenführung bei 21 Schritten möglich, gestützt auf zwei endliche Rechnungen. Die absolute Untergrenze bleibt r≥0. Der neue Phasenpreis senkt die analytische Vergleichsschwelle, die vollständige formale Verkettung der absoluten R47-Grenzen bleibt separat.
+
 ## Runde 47 · Höhenkosten und Wortgitter
 
 [Entscheidungsmatrix](COLLATZ_RUNDE47_ABSCHLUSS.md). E=c+r und E≥35 sind in Lean bewiesen. Die kombinierte Rechnung liefert E≥358 unter Einbezug eines separaten endlichen Nachweises und der analytischen Kapazitätsgrenze. Die unbedingte Formalisierung von E≥141 bleibt offen. [Graphnachtrag](COLLATZ_ABHAENGIGKEITSGRAPH_RUNDE_47.md)

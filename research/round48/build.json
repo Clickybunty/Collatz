@@ -108,6 +108,12 @@
     "CollatzFormal/Width.lean",
     "CollatzFormal/Window42.lean",
     "CollatzFormal/Windows.lean",
-    "CollatzFormal/Words.lean"
+    "CollatzFormal/Words.lean",
+    "CollatzFormal/Band48.lean",
+    "CollatzFormal/Occupy48.lean",
+    "CollatzFormal/Edge48.lean",
+    "CollatzFormal/Load48.lean",
+    "CollatzFormal.lean",
+    "CollatzFormal/Gaps48.lean"
   ]
 }

@@ -1,0 +1,13 @@
+# P15 · Wie oft kann derselbe Hochlauf eine Störung tragen?
+
+**Neue bedingte Untergrenzen, formal an Cycle angebunden.** Unter der Indexwahl $x_0=N$ gilt mit g Hochlaufanfängen und den Bezeichnungen aus P1
+$$u\le27g+29r,\qquad u\le15g+17r+12c.$$
+[highGaps](formal/lean/CollatzFormal/Gaps48.lean) zerlegt die volle Periode durch starke Induktion über den Abstand bis zur letzten Grenze. Jeder halboffene virtuelle Abschnitt hat Länge 12, 17 oder 29. Beginnt er erhöht, genügen 29 beziehungsweise 17 plus 12 beim 29er. Beginnt er echt, sind der Start und sein direkter Nachfolger niedrig, denn $(3\lambda N+1)/2<2N$. Bei jedem späteren hohen Punkt im Abschnitt gibt es mindestens einen Hochlaufanfang in ihm. Damit genügen 27 beziehungsweise 15 plus 12 beim 29er. Jede ausgehende Kante wird nur einmal gezählt. Gaps48 benutzt keine als Voraussetzung vorgegebene vollständige Besuchsliste.
+
+Daraus folgt
+$$r\ge\max\left(0,\lceil(u-27g)/29\rceil,\lceil(u-15g-12c)/17\rceil\right).$$
+Dies verwirft bei r=0 alle Profile mit $u>27g$ oder $u>15g+12c$. Zusätzlich muss jeder zusammenhängende Hochlauf der Länge L mindestens $\lfloor L/29\rfloor$ erhöhte Treffer enthalten, denn kein Block von 29 Quellen kann ohne virtuellen Treffer bleiben. Die disjunkten Blöcke über alle Läufe summieren. Bei r=0 hat jeder Hochlauf sogar höchstens 27 Quellen, weil auch die Stelle nach dem echten Treffer niedrig ist. Die vorigen Grenzen können stärker als die bloße 29er-Teilung sein.
+
+**Verknüpfung.** Wenn unabhängig $u\ge U$, $g\le G$ und $c\le C$ feststehen, setze die ungünstigen Endpunkte ein. Mit $J$ als Zahl echter Abschnitte mit $8d-5S\ge2$ gilt zusätzlich [R47](COLLATZ_RUNDE47_ERZWUNGENE_ERWEITERUNG.md) $J\ge c-\lfloor r/3\rfloor$ unter der dort geprüften Anschlussliste. Der kombinierte Mindestwert ist das Maximum einschließlich $3(c-J)$, P2 und P9. Oben gilt $r\le\min(u,v-1)$ und $10r/21<C_{\max}$. Ein tatsächlicher Konflikt dieser Seiten für jede Periode fehlt. Beispielsweise lassen viele kurze Hochläufe g groß werden, ohne r zu erzwingen.
+
+**Grenze der Kettenreaktion.** Eine echte zusätzliche Ressource ist ein nachweislich verschiedener Zustand oder ein disjunkter Übergang. Wiederverwendung ist zulässig, wenn eine Kante mehrere Fensterbedingungen erfüllt. Eine endliche nichtleere abgeschlossene Menge ungerader Zahlen größer eins enthält durch Iteration einen Zyklus. Umgekehrt ist der Wertebereich eines Zyklus eine solche Menge. Die Aussage, jede solche Kandidatenmenge verlange stets ein weiteres Element, ist ohne zusätzliche Struktur bereits äquivalent zum angestrebten Ausschluss. Ein strikter Rang darf deshalb nicht aus vorausgesetzter Kreisfreiheit gewonnen werden.

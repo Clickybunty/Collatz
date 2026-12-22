@@ -1,3 +1,4 @@
+import CollatzFormal.Gaps48
 import CollatzFormal.Band48
 import CollatzFormal.Occupy48
 import CollatzFormal.Edge48

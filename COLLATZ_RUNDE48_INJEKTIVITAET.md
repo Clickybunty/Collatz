@@ -1,0 +1,10 @@
+# P3 · Unmittelbare Nachfolger
+
+**Bewiesen, Lean und Nanoda.** Für $x<y$ mit $U(x)=U(y)$ folgt aus
+$3y+1=2^{b-a}(3x+1)$ erst $b>a$, dann $2^{b-a}\equiv1\bmod3$. Die Differenz ist gerade und mindestens zwei. Daher $y\ge4x+1$. Die Grenze ist scharf, weil $U(4x+1)=U(x)$. Die Lean-Fassung schließt die Differenz eins durch die lineare Gleichung direkt aus und braucht nicht einmal Ungeradheit der Eingänge. Siehe [Band48](formal/lean/CollatzFormal/Band48.lean), siblingGap, narrow und bandImage. Die Verwandtschaft $4x+1$ ist bereits C05 und in [Inverse42](formal/lean/CollatzFormal/Inverse42.lean) als sibling enthalten.
+
+Auf jedem ganzzahligen Intervall $[L,H]$ mit $H\le4L$ ist U injektiv, auch nach Einschränkung auf beliebige Listen. Daher bleibt die Größe der Vereinigung jeder Teilfamilie beim Bild erhalten. Dasselbe gilt für eine kostentreue Umbenennung der Plätze. Eine zusätzliche Zielauflage, ein bereits reservierter Nachfolger oder die Identifikation mit der Folgezeile ist eine echte neue Bedingung. Die freie Bildprüfung allein bringt im Niedrigband nichts. Verschiedene Exponenten erlauben hier keine Kollision. Bei gleichem Exponenten ist die lineare Karte sogar global injektiv.
+
+Für eine feste Schale gilt das Argument stets, für zwei benachbarte volle Schalen ebenfalls. Über größere Stufenunterschiede können 7 und 29 mit gemeinsamem Ziel 11 auftreten. Ein enger Bereich der reduzierten y allein beschränkt das Verhältnis der wirklichen x nicht entsprechend, zum Beispiel $x$ und $4x+1$ reduzieren sich relativ zum Minimum x auf $x,x+1/4$. Für $x\ge5$ sind beide virtuelle Treffer.
+
+**Mehrstufige allgemeine Fassung.** Sind bei jedem Zeitversatz vor d alle betrachteten Werte paarweise innerhalb Faktor vier, bleibt $U^d$ injektiv durch Rückwärtsinduktion (pathInj). Bei Boden N und Startband $[N,\lambda N]$ genügt $(3/2)^{d-1}(\lambda N+1)-1\le4N$. Schärfer ist das Resteverfahren P4 mit $m_j=\lfloor\log_2(\lambda(3+1/N)^j)\rfloor$ und eindeutiger Gesamtsumme, solange $\lambda(1+1/(3N))^d<2$. Das liefert eine berechenbare, bandabhängige garantierte Tiefe. Die Zahl 20 ist keine obere Grenze für ein einzelnes N oder engere Klassen.
