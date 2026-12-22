@@ -68,5 +68,67 @@ theorem cycleBracket {w : Word} (C : Cycle w) (W : Finset ℤ)
 theorem translated (N x t s j : ℤ) :
     s*(N+t*j)-t*(x+s*j) = s*N-t*x := by ring
 
+def gap : ℕ → ℕ → ℕ → ℕ
+  | 0,d,c => 3 + 2^d*c
+  | n+1,d,c => 3^(n+2)+4*gap n d c
+
+theorem strip {a b x y : ℕ} (u : Odd x) (v : Odd y) (e : 2^a*x=2^b*y) :
+    x=y := by
+  have cmp {m n i j : ℕ} (o : Odd m) (t : 2^i*m=2^j*n) : j≤i := by
+    by_contra! h
+    obtain ⟨z,l⟩ := Nat.exists_eq_add_of_le (show i+1≤j by omega)
+    rw [l,pow_add,pow_succ,mul_assoc,mul_assoc] at t
+    have := Nat.mul_left_cancel (by positivity) t
+    rw [Nat.odd_iff] at o
+    omega
+  have q := le_antisymm (cmp v e.symm) (cmp u e)
+  subst b
+  exact Nat.mul_left_cancel (by positivity) e
+
+theorem oddOffset (w : Word) (i n : ℕ) : Odd (B (w.rot i) (n+1)) := by
+  rw [w.headB]
+  have z : 2 ∣ 2^w.a i*B (w.rot (i+1)) n :=
+    dvd_mul_of_dvd_left (dvd_pow_self _ (w.pos i).ne') _
+  have := Nat.odd_iff.mp (show Odd ((3:ℕ)^n) from (show Odd (3:ℕ) by decide).pow)
+  rw [Nat.odd_iff]
+  omega
+
+theorem oddGap (n d c : ℕ) (pd : 0<d) : Odd (gap n d c) := by
+  rw [Nat.odd_iff]
+  cases n with
+  | zero =>
+    have : 2 ∣ 2^d*c := dvd_mul_of_dvd_left (dvd_pow_self _ pd.ne') _
+    rw [gap]; omega
+  | succ n =>
+    have := Nat.odd_iff.mp (show Odd ((3:ℕ)^(n+2)) from (show Odd (3:ℕ) by decide).pow)
+    rw [gap]; omega
+
+theorem hole (w : Word) (i n d c : ℕ) (pd : 0<d) (oc : Odd c) (nc : 1<c) :
+    B (w.rot i) (n+2) ≠ gap n d c := by
+  induction n generalizing i with
+  | zero =>
+    intro h
+    rw [w.headB,gap] at h
+    have e : 2^w.a i*1=2^d*c := by
+      have g : B (w.rot (i+1)) 1 = 1 := by simp [B,S]
+      rw [g] at h
+      omega
+    have := strip (by decide : Odd 1) oc e
+    omega
+  | succ n ih =>
+    intro h
+    rw [w.headB,gap] at h
+    apply ih (i+1)
+    apply strip (a:=w.a i) (b:=2) (oddOffset w (i+1) (n+1)) (oddGap n d c pd)
+    exact Nat.add_left_cancel h
+
+theorem gapSlope (n d c : ℕ) :
+    gap n d c + 2^(2*n+d) = gap n d 1 + 2^(2*n+d)*c := by
+  induction n with
+  | zero => rw [gap,gap]; ring
+  | succ n ih =>
+    rw [gap,gap,show 2*(n+1)+d=2*n+d+2 by omega,pow_add 2 (2*n+d) 2]
+    nlinarith only [ih]
+
 end
 end Collatz.R50

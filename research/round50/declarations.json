@@ -1610,6 +1610,48 @@
   "private": false
  },
  {
+  "name": "Collatz.R50.gap",
+  "kind": "def",
+  "line": 71,
+  "module": "CollatzFormal.Dust50",
+  "private": false
+ },
+ {
+  "name": "Collatz.R50.strip",
+  "kind": "theorem",
+  "line": 75,
+  "module": "CollatzFormal.Dust50",
+  "private": false
+ },
+ {
+  "name": "Collatz.R50.oddOffset",
+  "kind": "theorem",
+  "line": 88,
+  "module": "CollatzFormal.Dust50",
+  "private": false
+ },
+ {
+  "name": "Collatz.R50.oddGap",
+  "kind": "theorem",
+  "line": 96,
+  "module": "CollatzFormal.Dust50",
+  "private": false
+ },
+ {
+  "name": "Collatz.R50.hole",
+  "kind": "theorem",
+  "line": 106,
+  "module": "CollatzFormal.Dust50",
+  "private": false
+ },
+ {
+  "name": "Collatz.R50.gapSlope",
+  "kind": "theorem",
+  "line": 125,
+  "module": "CollatzFormal.Dust50",
+  "private": false
+ },
+ {
   "name": "Collatz.R48.cop",
   "kind": "theorem",
   "line": 5,

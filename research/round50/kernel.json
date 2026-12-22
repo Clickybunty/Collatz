@@ -9,6 +9,11 @@
     "Collatz.R50.thin",
     "Collatz.R50.cycleBracket",
     "Collatz.R50.translated",
+    "Collatz.R50.strip",
+    "Collatz.R50.oddOffset",
+    "Collatz.R50.oddGap",
+    "Collatz.R50.hole",
+    "Collatz.R50.gapSlope",
     "Collatz.R50.energyStep",
     "Collatz.R50.balance",
     "Collatz.R50.moreLoss",
@@ -38,7 +43,7 @@
     "string_extension": true
   },
   "nanoda": "a76bed8bc1091842ea7f85996464687ca3945edc6f8194237bf6963503d2d31b",
-  "exportBytes": 82401579,
+  "exportBytes": 82791988,
   "positive": [
     0,
     ""
