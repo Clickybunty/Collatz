@@ -1,0 +1,5 @@
+# Der Quotient ist eine bekannte Teilabbildung
+
+Auf den positiven ungeraden Zahlen O sei x∼z genau bei Ux=Uz. Gleichheit der Bilder ist eine Äquivalenzrelation. Die Vorschrift [x]↦[Ux] ist wohldefiniert durch erneutes Anwenden von U. Die Bijektion [x]↦Ux auf O ohne Dreiermultipla (Surjektivität durch die Faserformel) konjugiert die Vorschrift zu U auf genau dieser Teilmenge. Jede Periode des Quotienten hebt sich daher zu einer wirklichen Periode gleicher Länge. Ein beliebiger Repräsentant der Klasse braucht nicht periodisch zu sein.
+
+Verloren gehen die erste Tiefe, der Startwert und die Entscheidung, ob der Start selbst bereits zur Periode gehört. 7 und 117 zeigen sogar den Verlust der Dreierfreiheit. Auch die induzierte Abbildung ist nicht injektiv, da 7 und 29 beide dreierfreie Bildwerte mit gleichem Nachfolger sind. Der Quotient kann also Listen verkleinern, löst die globale Frage aber durch Konjugation wieder auf derselben periodischen Dynamik ein. Die weitere Identifikation nach j Schritten entspricht dem Bild von U^j. Jedes dreierfreie Ziel hat wieder einen dreierfreien Vorgänger, daher stabilisiert das Bild schon nach einem Schritt.

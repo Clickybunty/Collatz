@@ -1,0 +1,23 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "roots": [
+    "Basin.lift",
+    "Basin.family",
+    "Basin.compatible",
+    "Basin.pulled",
+    "Basin.separate",
+    "Basin.twoBack",
+    "Basin.minimal",
+    "Basin.unique"
+  ],
+  "axioms": "'Basin.lift' depends on axioms: [propext]\n'Basin.family' depends on axioms: [propext, Quot.sound]\n'Basin.compatible' does not depend on any axioms\n'Basin.pulled' depends on axioms: [propext, Quot.sound]\n'Basin.separate' depends on axioms: [propext, Quot.sound]\n'Basin.twoBack' depends on axioms: [propext, Quot.sound]\n'Basin.minimal' depends on axioms: [propext, Quot.sound]\n'Basin.unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "nanoda": "a76bed8bc1091842ea7f85996464687ca3945edc6f8194237bf6963503d2d31b",
+  "positive": [
+    0,
+    ""
+  ],
+  "negative": [
+    1,
+    "Error: export file declares unpermitted axiom \"propext\"\n\nrun with `-h` or `--help` for help\n"
+  ]
+}

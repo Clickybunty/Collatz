@@ -1,0 +1,19 @@
+# P1 · Positive Anteile in jeder Progression
+
+Schreibe T(n)=n/2 für gerade n und (3n+1)/2 sonst. Ein periodisches Einzugsgebiet B der klassischen Abbildung C erfüllt n∈B genau dann, wenn C(n)∈B, ebenso für T. Die Zwischenhalbierung verändert die Komponente nicht. Zwei verschiedene Zyklen haben disjunkte Gebiete durch Eindeutigkeit aller späteren Schritte. Verdopplung bleibt im Gebiet. Auch die gemeinsame Zukunftsklasse eines beliebigen Starts ist vollständig invariant.
+
+## Transferlemma
+
+Sei B nichtleer und vollständig invariant für C. Zu jeder Restklasse a modulo d gibt es Konstanten K,L≥1, nur abhängig von a,d, mit
+     
+    # {n≤KX in B, n≡a mod d} ≥ # {x≤X in B, 3∤x} / L.
+
+Beweis nach Monks et al., Satz 4.1 (Literatur MM). Für T gibt es von jedem dreierfreien x eine Rückfolge zur Klasse mit beschränkter Zahl h von inversen ungeraden Schritten. Die Zahl der Verdopplungen ist dabei zunächst unkontrolliert. Für jede dreierfreie Klasse modulo d·3^h wähle den kleinsten positiven Vertreter und ein solches Wort. Für d=1 genügt die Identität. Für den Nullrest kann man auch einen positiven Rest d modulo 2d wählen. Nach j inversen ungeraden Schritten und insgesamt t Schritten ändert eine Erhöhung des Vertreters um qd·3^h den Zwischenwert um 2^t qd·3^(h−j). Also bleiben bei (2y−1)/3 Teilbarkeit, Positivität und ungerades Ergebnis erhalten. Jedes Wort funktioniert auf seiner ganzen Klasse. Die endlich vielen Wörter sind streng wachsend als Funktionen des Starts und erhöhen ihn höchstens um den Faktor K=2^max(t). Maximal L, die Zahl der Klassen, können zum selben Wert führen. Das beweist die Behauptung. Bei einem verfeinerten Modul verwendet man dessen d im Beweis.
+
+Jedes B enthält einen dreierfreien Wert, nämlich 3m+1 für einen ungeraden Kern m eines Elements. Seine Verdopplungen liefern unendlich viele. Also trifft B jede Progression unendlich oft, sogar jeden ihrer Endabschnitte. Enthält B eine ganze unendliche Progression mit positiver Differenz, muss B alle positiven Zahlen enthalten, denn sonst träfe auch sein invariantes Komplement diese Progression. Umgekehrt ist der volle Raum hinreichend. Für B₁ ist schon die Existenz einer solchen Progression äquivalent zur Vermutung.
+
+## Bedingte Verstärkung mit externem Satz
+
+Sei b(X)=#(B∩[1,X])≥cX für alle großen X. Entferne Vielfache von 2^J mit 2^(−J)<c/2. Die übrigen liefern mindestens cX/(2J) verschiedene ungerade Kerne m≤X. Die verschiedenen 3m+1 sind dreierfrei und ≤4X. Das Lemma liefert für jede Progression eine untere natürliche Dichte ≥c/(8JKL), durch Abrunden von X=Y/(4K) und Grenzübergang. Nach dem Manuskript von Mazur (MZ, hier externe Prämisse) ist die Eingangsschranke für jedes B erfüllt, weil B alle Vorgänger eines festen dreierfreien Elements enthält. Damit genügte bereits **obere relative Dichte eins auf einer einzigen Progression** für B₁. Der fehlende Beweis dieser Dichte ist genauso entscheidend wie der ursprüngliche Ausschluss. Ohne MZ bleibt das Transferlemma gültig. Mit der älteren Potenzschranke KL erhält man durch höchstens 1+log₂ X Kerneinträge je m zumindest Größenordnung X^0,84/log X je fester Klasse.
+
+Untere und obere natürliche Dichte sind liminf und limsup von b(X)/X, bei Gleichheit existiert die natürliche Dichte. Logarithmisch benutzt man Σ1/n über die Treffer geteilt durch log X. Partielle Summation schreibt dies bis o(1) als logarithmisches Mittel von b(t)/t, also zwischen den natürlichen Grenzextremen. Zwei positive Untergrenzen können zusammen ≤1 bleiben. Eine einheitliche Konstante über alle Ziele folgt aus MZ nicht. Gemeinsame Reste sind bei disjunkten Gebieten zwingend. Für einen unabhängig verifizierten Bereich [1,H] gilt M>H für jedes weitere Gebiet. Weder Wachstum für große X noch KX als Obergrenze eines Rückwegs garantiert einen Treffer unter H. Ein solches Resultat für alle Zusatzzyklen würde diese bereits ausschließen.
