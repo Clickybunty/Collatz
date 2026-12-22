@@ -1,0 +1,22 @@
+{
+  "search39.py": {
+    "exit": 0,
+    "tail": ", 0, 17, 0, 0, 0, 65, 0, 14, 2, 0, 3, 0, 0, 0, 24, 0, 0, 2, 0, 64, 0, 0, 0, 26, 0, 0, 17, 0, 3, 0, 0, 0, 48, 0, 0, 14, 0, 15, 0, 0, 0, 24, 0, 15, 2, 0, 39, 0, 0, 0, 41, 0, 0, 17, 0, 42, 0, 0, 0, 89]\r\n",
+    "different": []
+  },
+  "streifen_runde35.py": {
+    "exit": 0,
+    "tail": "55485]\r\n20Bplus 101404 101499 [2852, 11372, 55485]\r\ncost_plain 134728 134853 [2852, 11373, 55485]\r\ncost_strictlink 451164 451283 [2852, 11372, 55486]\r\ncost_gaplink 318715 318838 [2852, 11373, 55486]\r\n",
+    "different": []
+  },
+  "tools51/moment.py": {
+    "exit": 0,
+    "tail": "(HiGHS Status 13: model_status is Time limit reached; primal_status is None)\r\n1 181 Optimization terminated successfully. (HiGHS Status 7: Optimal)\r\n[7, 73, 737, 1027, 1265] [11, 55, 553, 1541, 949]\r\n",
+    "different": []
+  },
+  "tools46/children.py": {
+    "exit": "Zeitlimit 240s",
+    "tail": "",
+    "different": []
+  }
+}

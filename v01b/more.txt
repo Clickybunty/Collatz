@@ -1,0 +1,38 @@
+overlap O19 B7 L1 Zwei gemeinsame Offsets und ungerade Enden erzwingen 3^p und 2^(s+1) als Teiler der Ankerdifferenz. u≠v macht diese ungleich null. In [L,2L) folgt die strikte Schranke. Keine Existenz einer Maske.
+lifted O19 B6 L1 Kürzen von 2^s ist zulässig. e>s liefert Faktor mindestens zwei. Die obere Schranke ist inklusive, n=0 erzwingt x=0.
+pair O15 B6 L2 Multiplikation der zweiten Kante mit 2^a und Einsetzen der ersten genügt auch bei formalen Tiefen null. Keine Exaktheit der Bewertungen im Typ.
+split O15 B6 L2 Ganzzahlige Differenz mit neunfachem Präfix und positivem Zusatz 2^d(2^a+3). q,d,x frei. Die Realisierung der vorherigen Kanten wird nicht gebraucht.
+shift O19 B6 L8 Nur Endgleichheit, beliebige additive kommutative Gruppe. Auch k=0. Kein Periodizitätsschluss.
+cyclePrice O04 B5 L1 Für Cycle liefert Teleskopieren Null bei jedem ganzzahligen Preis. Ein einzelner beliebiger Preis liefert keine Umkehrung.
+oddCost O19 B6 L1 Summe gerader Beträge ist gerade, d darf null sein. Endliche ungerade Listen müssen außerhalb des Bereichs ungerade fortgesetzt werden. Positivität separat.
+edge O14 B6 L1 Bei Tiefe eins ist 3/y−2/x negativ und der zweite Faktor negativ. Ab zwei sind beide nichtnegativ dank x≥N>1. Keine untere Schranke für y vorausgesetzt.
+spread O18 B6 L1 Rationales Summenlemma mit Endgleichheit. Kantenprämisse für alle Indizes, durch periodische Fortsetzung für positive Länge erreichbar. k=0 gibt keine Streuung.
+cycleSpread O04 B1 L1 Die Streuung ist eine Summe von Quadraten um das angegebene Mittel. Für die Varianz pro Zustand durch k teilen. N ist eine untere Schranke.
+area O19 B6 L8 Der Schnitt ab x bis H exklusiv hat H−x Zellen, auch bei x=H. Ohne obere Schranke keine solche ganzzahlige Differenz.
+modulus O19 B6 L8 Die Disjunktion für alle geordneten Paare verbietet gemischte strikte Vorzeichen. Gilt auch auf leerer Menge.
+sortedArea O19 B7 L1 Globale Monotonie beider Folgen, endliche Listen konstant fortsetzen. Flächengleichheit für sortierte Paarung ohne Division durch k. Kein eigenständiger Optimierungssatz.
+hallLoss O19 B7 L1 Injektivität auf der gesamten Auswahl und Bildinklusion nötig. Kein Beweis der hinreichenden Richtung von Hall.
+tangent O18 B6 L1 Positives x und m bis B und x≠m liefern echte Verbesserung. Bei Gleichheit verschwindet der gesamte Rest.
+jensen O18 B6 L1 Existenz einer abweichenden Stelle erzwingt k>0. Mittelgleichung beseitigt lineare Summe. Striktheit fällt bei konstanter Liste weg.
+windowBalance O15 B6 L8 Periodische Folge natürlicher Zahlen. Umsummieren liefert l-faches Budget, Differenz der Nachbarfenster hebt innere Summanden auf. Auch l=0. Mittelbildung erfordert k>0.
+product O04 B5 L1 Produkte der echten Kanten kürzen sich bei Endgleichheit, Positivität erlaubt Division. Gilt als notwendige Bedingung, Produkt allein entscheidet keine Rückkehr einer ungeordneten Liste.
+G01 O04 B1 L1 Die beiden Indizes müssen im ersten Umlauf liegen und Extremwerte realisieren. Injektivität und Länge größer eins machen die Produktschranken strikt. Beim Fixpunkt bricht die Striktheit weg.
+nextBudget O14 B6 L8 Rekursion der Bewertungssumme. Für alle natürlichen n definiert, kein eigenständiger Nachweis echter positiver Bahnen.
+pullback O21 B12 L8 Zeiten addieren bei C. Der Vorgänger muss kein periodischer Punkt sein.
+doubles O21 B12 L1 r Halbierungen liefern n. Die Potenzfamilie belegt keine positive Dichte.
+oddParent O21 B12 L1 Die Kante 3x+1=n geht unter C zu n. Für U fehlte hier das Entfernen der Zweier.
+oddAt O14 B6 L8 Iteration erhält ungerade Werte auch bei Index null.
+oddReach O21 B12 L1 Zusammenfassen vollständiger Halbierungsblöcke bis zum ungeraden Ende. Keine Gleichsetzung der Zeiten. n=1 hat Zeuge null.
+noHitBudget O14 B2 L1 Kein Treffer vor k impliziert x≥3 an allen Quellen, daher 3(3x+1)≤10x. Der letzte Zustand darf eins sein.
+prefixTest O14 B4 L1 Striktes Überschreiten liefert per Kontraposition einen früheren Treffer, keinen Zyklusausschluss. Endwert positiv durch Ungeradheit.
+reachTest O21 B5 L1 Die Umkehr nutzt nach Treffer den festen Schwanz an eins. Pro Schritt wächst die Testquote um 12/10. Kein einheitliches k für alle Starts.
+append O19 B6 L2 Leg verlangt nur zwei Produktungleichungen und d≤s. Multiplikation verkettet sie ohne Annahme eines wirklichen Weges.
+path O04 B2 L1 Wirklicher Weg erfordert in diesem Satz durchgehend mindestens 20000. Auch leeres Segment, beliebig viele Umläufe.
+limits O19 B7 L1 N>0 und beide Enden im geschlossenen Band liefern nach Kürzen die beiden Potenztests. Kein Bandzwang für jeden Zwischenwert.
+cone O19 B7 L1 Positive Länge und beide Potenztests liefern inklusive rationale Steigungsgrenzen. Kein Existenzschluss auf ein Wort.
+price O19 B6 L1 Beide nichtnegativen Koeffizienten entstehen aus Determinante 12·27−17·19=1. Positive Länge gibt mindestens eine Einheit Kosten.
+depth O19 B7 L1 Die Schranke benutzt neben den Kegelgrenzen das Einzelbudget und a+d≤s+1. Kein universelles E vorausgesetzt.
+siblingGap O21 B6 L2 Die formal totalisierte Funktion erlaubt auch gerade Eingaben. Gleiches Bild erzwingt positive gerade Differenz der Bewertungen durch Reduktion modulo drei.
+narrow O21 B6 L1 Bei H≤4L verletzt das größere von zwei verschiedenen Urbildern die obere Grenze. Der Gleichheitsrand ist eingeschlossen.
+bandImage O19 B7 L1 Injektiv auf einem endlichen Band, keine Aussage über Bildgleichheit mit der Quelle.
+pathInj O14 B2 L1 Bei gemeinsamem Endwert wird schrittweise rückwärts Eindeutigkeit verwendet. Nähe bis ausschließlich d ist für jede Zwischenlage gefordert. Bei d=0 schon die Prämisse.

@@ -19,6 +19,9 @@ for r,(o,b) in zip(json.loads(read('v01/bedingungen.json')),[(20,1),(14,6),(10,1
  record(r['ID'],f'O{o:02}',f'B{b}',r['Aussage'],r['Fundstelle'],r['Voraussetzungen']+' / '+r['Beweis']+' / '+r['Grenze'])
 for r in links:
  b='B6' if r['Klasse']=='L8' else {'O04':'B2','O13':'B13','O19':'B7','O21':'B12'}.get(r['Objekt'],'B14')
+ i=int(r['PrüfID'][1:])
+ if r['Objekt']=='O04' and r['Klasse']!='L8':
+    b='B'+str({22:3,61:4,73:4,99:4,105:4,111:5,125:4,166:2,167:2,184:2,187:4,286:2,2:5,71:6,96:6,120:6}.get(i,1))
  record(r['PrüfID'],r['Objekt'],b,r['Typ'],r['Datei']+':'+str(r['Zeile']),r['Grund'])
 dump('bedingungen',merged)
 print('Alt',collections.Counter(x['Kategorie'] for x in early))

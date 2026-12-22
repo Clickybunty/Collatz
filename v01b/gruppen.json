@@ -1,0 +1,2522 @@
+[
+ {
+  "SHA256": "4d3e5bfb2c502f8a0fe719b905ca4d16dbe6e691d8c3eee6f5ac7b2b82cdf219",
+  "LF": "4d3e5bfb2c502f8a0fe719b905ca4d16dbe6e691d8c3eee6f5ac7b2b82cdf219",
+  "Anzahl": 2,
+  "Quelle": "methodM01/TransportM.lean",
+  "Imports": "Mathlib.Data.Nat.ModEq | Mathlib.Data.Finset.Card | Mathlib.Logic.Function.Iterate | Mathlib.Tactic.Linarith | Mathlib.Tactic.Ring",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "982dac67e4ee8e67fea2e43aaa88aa99a48be0f7fab85e26b70af7649351692b",
+  "LF": "982dac67e4ee8e67fea2e43aaa88aa99a48be0f7fab85e26b70af7649351692b",
+  "Anzahl": 2,
+  "Quelle": "methodM02/Basin.lean",
+  "Imports": "Mathlib.Tactic.Ring | Mathlib.Logic.Function.Iterate",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "2dde1e4b74e7dc877018515d51951330f8d62e1a79404bc5246e0f5599b88cfc",
+  "LF": "2dde1e4b74e7dc877018515d51951330f8d62e1a79404bc5246e0f5599b88cfc",
+  "Anzahl": 5,
+  "Quelle": "formal/lean/Audit41.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "55675606eb768f1405183ec05ce7f2098b6b8f5b5f3b96e6fae05086b6aaf143",
+  "LF": "55675606eb768f1405183ec05ce7f2098b6b8f5b5f3b96e6fae05086b6aaf143",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Cut41 | CollatzFormal.Support41 | CollatzFormal.Potential41 | CollatzFormal.Pair38 | CollatzFormal.Reserve38 | CollatzFormal.Semantic38 | CollatzFormal.Phase40 | CollatzFormal.Drop40 | CollatzFormal.Bridge39 | CollatzFormal.Conflict39 | CollatzFormal.Tables39 | CollatzFormal.Length39 | CollatzFormal.Square39 | CollatzFormal.HTable37 | CollatzFormal.Memory37 | CollatzFormal.Wide37 | CollatzFormal.Table37 | CollatzFormal.Cover36 | CollatzFormal.Phase | CollatzFormal.Capacity | CollatzFormal.Signs | CollatzFormal.Inner | CollatzFormal.Potentials | CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral | CollatzFormal.ShiftRuns | CollatzFormal.Three",
+  "Umfang": "Archiv Historie"
+ },
+ {
+  "SHA256": "c3f7ea2e0244e9e15dcf7cababc885c5b08a16156b1f0e74125a51c6959d433f",
+  "LF": "c3f7ea2e0244e9e15dcf7cababc885c5b08a16156b1f0e74125a51c6959d433f",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/BalanceTest.lean",
+  "Imports": "CollatzFormal.Hit | Mathlib.Analysis.SpecificLimits.Normed | Mathlib.Tactic.NormNum",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "cf58b8e7976c306d582114b3965295054b45a5fa3e2508aeb86b4b1ac82f7d95",
+  "LF": "cf58b8e7976c306d582114b3965295054b45a5fa3e2508aeb86b4b1ac82f7d95",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Balances.lean",
+  "Imports": "CollatzFormal.ModelCheck",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "9f5e07a70f3aa469bbe86b4a21ebbb08d71939cc5d2883d3a4dfd5390088c43d",
+  "LF": "9f5e07a70f3aa469bbe86b4a21ebbb08d71939cc5d2883d3a4dfd5390088c43d",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Blocks.lean",
+  "Imports": "CollatzFormal.GrowthMasks | Mathlib.Data.Nat.Fib.Basic",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "33731a9d94b5a415d2f16508f7c14c4462d3d6d5a96e2cbff0eaef5bf64dcbc5",
+  "LF": "33731a9d94b5a415d2f16508f7c14c4462d3d6d5a96e2cbff0eaef5bf64dcbc5",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Bridge39.lean",
+  "Imports": "CollatzFormal.BalanceTest | CollatzFormal.Cover36",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "16adc601d65fb12eeb538ee71272be8a37b314ab4baf7de28cd5e02eff849464",
+  "LF": "16adc601d65fb12eeb538ee71272be8a37b314ab4baf7de28cd5e02eff849464",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Budget.lean",
+  "Imports": "CollatzFormal.PhaseBound | CollatzFormal.Extremes | Mathlib.Analysis.Convex.SpecificFunctions.Basic",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "aa0b2f9c99565e47e14b8e0d84c9b448c2e290440698f8d820b76cf70aa9790d",
+  "LF": "aa0b2f9c99565e47e14b8e0d84c9b448c2e290440698f8d820b76cf70aa9790d",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean",
+  "Imports": "CollatzFormal.Signs",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "12341744cba478f10cbfae247466588e1137cbc0bb24eabd19dc6fcd15c7fbc2",
+  "LF": "12341744cba478f10cbfae247466588e1137cbc0bb24eabd19dc6fcd15c7fbc2",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Conflict39.lean",
+  "Imports": "CollatzFormal.Bridge39",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "45595170472266e4638d1dc052ae878b7daffd080f7de73934279d0b947db83f",
+  "LF": "45595170472266e4638d1dc052ae878b7daffd080f7de73934279d0b947db83f",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Counting.lean",
+  "Imports": "CollatzFormal.Windows | Mathlib.Analysis.SpecialFunctions.Log.Base | Mathlib.Analysis.SpecialFunctions.Pow.Real | Mathlib.Tactic.GCongr",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "1171e8e7a9b15f66bc28319e60ef1ecd0f15c2719bfc0ea53d3b409b2346d89b",
+  "LF": "1171e8e7a9b15f66bc28319e60ef1ecd0f15c2719bfc0ea53d3b409b2346d89b",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Cover36.lean",
+  "Imports": "CollatzFormal.Balances | CollatzFormal.Phase",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "0ed72e60262aca1a69666625e362399e9af775914e506ef594df3c0e6d97838f",
+  "LF": "0ed72e60262aca1a69666625e362399e9af775914e506ef594df3c0e6d97838f",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean",
+  "Imports": "CollatzFormal.Phase40 | CollatzFormal.Length39",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "4e5b7b943ea762219a225faee7f2170bef118a99649144267dbfaa0ea22f6cb4",
+  "LF": "4e5b7b943ea762219a225faee7f2170bef118a99649144267dbfaa0ea22f6cb4",
+  "Anzahl": 20,
+  "Quelle": "formal/lean/CollatzFormal/Definitions.lean",
+  "Imports": "Mathlib.NumberTheory.Padics.PadicVal.Basic | Mathlib.Tactic.Linarith | Mathlib.Tactic.Ring | Mathlib.Tactic.Positivity | Mathlib.Data.Nat.Log | Mathlib.Data.Finset.Max | Mathlib.Algebra.BigOperators.Ring.Finset",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "fdfb1af9d51075eb9cbee4a444f553ae23831e3791de8ab099056ef3de8f9956",
+  "LF": "fdfb1af9d51075eb9cbee4a444f553ae23831e3791de8ab099056ef3de8f9956",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Deviation.lean",
+  "Imports": "CollatzFormal.Return",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "48f9b61290325ab1a0075aa43cd2f7ff08af878220b1f33c09c0dc9d90415943",
+  "LF": "48f9b61290325ab1a0075aa43cd2f7ff08af878220b1f33c09c0dc9d90415943",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Distribution.lean",
+  "Imports": "CollatzFormal.Mask | Mathlib.Analysis.SpecificLimits.Normed | Mathlib.Data.Nat.ModEq | Mathlib.Tactic.FieldSimp",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "3521e902043d3bcf5766a21fba752099bdd8f546aa9c073a2c890512f9427ecb",
+  "LF": "3521e902043d3bcf5766a21fba752099bdd8f546aa9c073a2c890512f9427ecb",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Drop40.lean",
+  "Imports": "CollatzFormal.Definitions",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "53a2dc787e25393b6d6bec78d41b17c63dc462fc7ab5b6c9a6de6bbee6e197de",
+  "LF": "53a2dc787e25393b6d6bec78d41b17c63dc462fc7ab5b6c9a6de6bbee6e197de",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Entropy.lean",
+  "Imports": "CollatzFormal.Counting",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "8fa7374cc6cfb00efb5eda0fb412e8c418b5bb26490befe3ee8202a1e47787b8",
+  "LF": "8fa7374cc6cfb00efb5eda0fb412e8c418b5bb26490befe3ee8202a1e47787b8",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/EscapeTest.lean",
+  "Imports": "CollatzFormal.MinimumBudget",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "4df91e4e98ab2609b1d45e7fa7be93d24c3d4b52fe76bf284f98c8a322b360b2",
+  "LF": "4df91e4e98ab2609b1d45e7fa7be93d24c3d4b52fe76bf284f98c8a322b360b2",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Extremes.lean",
+  "Imports": "CollatzFormal.Words",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "1a50c01208255da53031c3d459f84a3b00a6f8c68421f548fb5a73ebe28a8212",
+  "LF": "1a50c01208255da53031c3d459f84a3b00a6f8c68421f548fb5a73ebe28a8212",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Families.lean",
+  "Imports": "CollatzFormal.RelativeGap | Mathlib.Data.EReal.Basic",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "b1b2dc5874ca6291e26fc3a9c60b594ddfafbe5d009eb7046c452e9da05bc733",
+  "LF": "b1b2dc5874ca6291e26fc3a9c60b594ddfafbe5d009eb7046c452e9da05bc733",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Flow39.lean",
+  "Imports": "CollatzFormal.Conflict39 | CollatzFormal.Memory37",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "b15713952ee4708987515637331143927df9d849154373e030b576eecdb6c10d",
+  "LF": "b15713952ee4708987515637331143927df9d849154373e030b576eecdb6c10d",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/FourMark.lean",
+  "Imports": "CollatzFormal.Relative",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "f8217bb2e7e4c1230f48529ab9fa3cb5aa5337a575112636292b152f5564da6d",
+  "LF": "f8217bb2e7e4c1230f48529ab9fa3cb5aa5337a575112636292b152f5564da6d",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Grid.lean",
+  "Imports": "CollatzFormal.Counting | Mathlib.Data.Int.Interval",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "ff0a7be700902d85f4252379f4fa5e87cff77c2e8aa97505a00cf9983ecbf393",
+  "LF": "ff0a7be700902d85f4252379f4fa5e87cff77c2e8aa97505a00cf9983ecbf393",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Groups.lean",
+  "Imports": "CollatzFormal.Grid",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "b525383504db16b4e05244c1b8894cb9787b1bd72d3aa4037bb6fd252258e139",
+  "LF": "b525383504db16b4e05244c1b8894cb9787b1bd72d3aa4037bb6fd252258e139",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/GrowthMasks.lean",
+  "Imports": "CollatzFormal.EscapeTest",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "9050196ac8b6acb8ac11bc941d28220bb3ca7ab0153d02c155af10e7bdeeb398",
+  "LF": "9050196ac8b6acb8ac11bc941d28220bb3ca7ab0153d02c155af10e7bdeeb398",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/HTable37.lean",
+  "Imports": "CollatzFormal.Memory37 | CollatzFormal.Table37",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "c57d59107c202f7b737e7987f7f306a6206b2fb83b8b98b6b19334e75cf75f29",
+  "LF": "c57d59107c202f7b737e7987f7f306a6206b2fb83b8b98b6b19334e75cf75f29",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Hit.lean",
+  "Imports": "CollatzFormal.Return",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "791ec64f25223b10210bf96be6c83ab7bf00dc1d4189993eba4ff43ddfeab17c",
+  "LF": "791ec64f25223b10210bf96be6c83ab7bf00dc1d4189993eba4ff43ddfeab17c",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Inner.lean",
+  "Imports": "CollatzFormal.Recovery",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "3710ab9267b1cef53232f2484abff9199300a6dce74ed05409703d63168cfbc6",
+  "LF": "3710ab9267b1cef53232f2484abff9199300a6dce74ed05409703d63168cfbc6",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/InnerMask.lean",
+  "Imports": "CollatzFormal.Longer",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "9f1e9e068e215d3fedfc577f50ddcc47a4514935ca071baaa0c91e8b81045cb6",
+  "LF": "9f1e9e068e215d3fedfc577f50ddcc47a4514935ca071baaa0c91e8b81045cb6",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/IntegerClosure.lean",
+  "Imports": "CollatzFormal.Words",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "ec13b2ac4f036a82dde527c75aa41f327fdd7c5996674875d62be89c4c095b6b",
+  "LF": "ec13b2ac4f036a82dde527c75aa41f327fdd7c5996674875d62be89c4c095b6b",
+  "Anzahl": 14,
+  "Quelle": "formal/lean/CollatzFormal/Length39.lean",
+  "Imports": "CollatzFormal.Three",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "d2055663b970ecab3f741a9f8546b52f9394552c2081a5ee4066d26bebf5fa69",
+  "LF": "d2055663b970ecab3f741a9f8546b52f9394552c2081a5ee4066d26bebf5fa69",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/LengthTest.lean",
+  "Imports": "CollatzFormal.Longer",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "85c8ff7933807322f1db7b8e080cfa9a67cf61ae197664efd464d9d711006be7",
+  "LF": "85c8ff7933807322f1db7b8e080cfa9a67cf61ae197664efd464d9d711006be7",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Lifts.lean",
+  "Imports": "CollatzFormal.Distribution | CollatzFormal.OrbitDrift",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "294100a06d9020ff8b9663ba9ef73593ca61d019d2089f885169e4c07b6e7fe6",
+  "LF": "294100a06d9020ff8b9663ba9ef73593ca61d019d2089f885169e4c07b6e7fe6",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/LocalJump.lean",
+  "Imports": "CollatzFormal.Mask | CollatzFormal.Deviation",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "ff836d7124ce1297e068ab1a848eabf5d1e212c192e89edd3f2fc73293364893",
+  "LF": "ff836d7124ce1297e068ab1a848eabf5d1e212c192e89edd3f2fc73293364893",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Locations.lean",
+  "Imports": "CollatzFormal.Width",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "716d96dc6a6056f8dfd45bd24e8155790d45cd78f19f3457bb4f63e455448d59",
+  "LF": "716d96dc6a6056f8dfd45bd24e8155790d45cd78f19f3457bb4f63e455448d59",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Logarithms.lean",
+  "Imports": "Matveev.Statement | Mathlib.Tactic.FinCases | Mathlib.Tactic.FieldSimp",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "d5ee05827ef0a34d2f94d5b6669ee37438ee79b488e58f52199dd63eb5614ad0",
+  "LF": "d5ee05827ef0a34d2f94d5b6669ee37438ee79b488e58f52199dd63eb5614ad0",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Longer.lean",
+  "Imports": "CollatzFormal.Return",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "a151d09aa3deadf8e085169a5859a5256ecb65c8277f228b5498e12fe73095b8",
+  "LF": "a151d09aa3deadf8e085169a5859a5256ecb65c8277f228b5498e12fe73095b8",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Mask.lean",
+  "Imports": "CollatzFormal.Hit",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "96861786380006abc1b17dd7f99f39bfee3b2e2214370f52cd8c015ebd3aee99",
+  "LF": "96861786380006abc1b17dd7f99f39bfee3b2e2214370f52cd8c015ebd3aee99",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Memory37.lean",
+  "Imports": "CollatzFormal.Cover36 | CollatzFormal.Lifts",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "441e980d98e5765b0e70b9f5c6217909fbdf02c7f6f0a425fd2d5a55b70b4a17",
+  "LF": "441e980d98e5765b0e70b9f5c6217909fbdf02c7f6f0a425fd2d5a55b70b4a17",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/MinimumBudget.lean",
+  "Imports": "CollatzFormal.Lifts",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "b1a03307f119baaa322b0f16e864f78b40d5b422af50dfe6367bc5e258d66096",
+  "LF": "b1a03307f119baaa322b0f16e864f78b40d5b422af50dfe6367bc5e258d66096",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/ModelCheck.lean",
+  "Imports": "CollatzFormal.Budget | Mathlib.Data.Rat.Lemmas",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "05b39e384be4bb53cd4532df9465c7934011583c9a8ff5d0da2a64de0a4ea925",
+  "LF": "05b39e384be4bb53cd4532df9465c7934011583c9a8ff5d0da2a64de0a4ea925",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Near.lean",
+  "Imports": "CollatzFormal.Logarithms | CollatzFormal.Threshold | CollatzFormal.Budget",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "d302af85a16b8275f766049f59da1e533c06acf726c82fe1ece21ad2cdfa83d8",
+  "LF": "d302af85a16b8275f766049f59da1e533c06acf726c82fe1ece21ad2cdfa83d8",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Neutral.lean",
+  "Imports": "CollatzFormal.OffsetMass | CollatzFormal.Stronger",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "fd0c72df39d787d8e8541984ccdcfcb0736b5618a5ad47377782ea7b35f92927",
+  "LF": "fd0c72df39d787d8e8541984ccdcfcb0736b5618a5ad47377782ea7b35f92927",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/OffsetMass.lean",
+  "Imports": "CollatzFormal.PairBound",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "ea51d184dfde3241b45c59e8e9fa8b47c9d9a8fdfdea9b572729927c0d707cb9",
+  "LF": "ea51d184dfde3241b45c59e8e9fa8b47c9d9a8fdfdea9b572729927c0d707cb9",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/OrbitDrift.lean",
+  "Imports": "CollatzFormal.BalanceTest | CollatzFormal.LengthTest | Mathlib.Analysis.Asymptotics.SpecificAsymptotics",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "bc18059c2bb166d53945e04961858c0f079416f26c94e7cf9fbfe31748e46332",
+  "LF": "bc18059c2bb166d53945e04961858c0f079416f26c94e7cf9fbfe31748e46332",
+  "Anzahl": 14,
+  "Quelle": "formal/lean/CollatzFormal/Pair38.lean",
+  "Imports": "CollatzFormal.Memory37 | Mathlib.Tactic.NormNum.Prime",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "c09a1bffef49e770942a3077607c54ad5fcffe82ea80a2d24ee6a0c326310060",
+  "LF": "c09a1bffef49e770942a3077607c54ad5fcffe82ea80a2d24ee6a0c326310060",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/PairBound.lean",
+  "Imports": "CollatzFormal.FourMark | CollatzFormal.Balances | CollatzFormal.MinimumBudget",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "5dedb85a9244b48153e0cf8c558152489a6147eba4e8e3cc610061d3d3321bdf",
+  "LF": "5dedb85a9244b48153e0cf8c558152489a6147eba4e8e3cc610061d3d3321bdf",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/PeriodicLift.lean",
+  "Imports": "CollatzFormal.Lifts | CollatzFormal.LocalJump",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "f938ca7b19a1550b3e33069e3f3decd662c2e64eb129b4760a69a106a952e34c",
+  "LF": "f938ca7b19a1550b3e33069e3f3decd662c2e64eb129b4760a69a106a952e34c",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Phase.lean",
+  "Imports": "CollatzFormal.Capacity",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "870e23612049c42020d1b5de2085d943900a4586266714fe8e69dc12505c53bf",
+  "LF": "870e23612049c42020d1b5de2085d943900a4586266714fe8e69dc12505c53bf",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Phase40.lean",
+  "Imports": "CollatzFormal.FourMark | CollatzFormal.Bridge39 | Mathlib.Algebra.Order.Round | Mathlib.NumberTheory.Chebyshev",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "e3458f645fadc2c79bf11523f75e6d5dd47d14c5c2a150ebb417b7f5c6e58957",
+  "LF": "e3458f645fadc2c79bf11523f75e6d5dd47d14c5c2a150ebb417b7f5c6e58957",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/PhaseBound.lean",
+  "Imports": "CollatzFormal.Groups | CollatzFormal.Locations",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "17ce78c13ca94c5f6b662b52dba8a1262b35a5f5c0f440da7175718487fb1baa",
+  "LF": "17ce78c13ca94c5f6b662b52dba8a1262b35a5f5c0f440da7175718487fb1baa",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Potential41.lean",
+  "Imports": "CollatzFormal.FourMark | Mathlib.FieldTheory.Finite.Basic",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "f3ad58fa82e68c5a680c7dc438829ddaf766ceb19cccb944c247147da3528c76",
+  "LF": "f3ad58fa82e68c5a680c7dc438829ddaf766ceb19cccb944c247147da3528c76",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Potentials.lean",
+  "Imports": "CollatzFormal.ShiftRuns | Mathlib.LinearAlgebra.FiniteDimensional.Lemmas | Mathlib.LinearAlgebra.Dimension.Constructions | Mathlib.Data.ZMod.Basic",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "61ba184d7961db8905d0d9ae5e4d91808591585624d32b304839780ead5be06f",
+  "LF": "61ba184d7961db8905d0d9ae5e4d91808591585624d32b304839780ead5be06f",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Rational.lean",
+  "Imports": "CollatzFormal.IntegerClosure | Mathlib.Tactic.FieldSimp",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "997dcfa78996931018f7fa12f36c948112834a0c274b6d20561111117c200c39",
+  "LF": "997dcfa78996931018f7fa12f36c948112834a0c274b6d20561111117c200c39",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Recovery.lean",
+  "Imports": "CollatzFormal.Relative",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "f6d2cd23f6b9f85f7b3c9d53d2e9af90e5360a6bdf245dfbd3e16670993809a9",
+  "LF": "f6d2cd23f6b9f85f7b3c9d53d2e9af90e5360a6bdf245dfbd3e16670993809a9",
+  "Anzahl": 14,
+  "Quelle": "formal/lean/CollatzFormal/Relative.lean",
+  "Imports": "CollatzFormal.Blocks",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "3aa2298fa1c6dba2eb62347a5c7208a2ce6577edc17dbfd9911c097e75901e8c",
+  "LF": "3aa2298fa1c6dba2eb62347a5c7208a2ce6577edc17dbfd9911c097e75901e8c",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/RelativeGap.lean",
+  "Imports": "CollatzFormal.Near",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "38003a7740f03d5358240f47054bc238f2a707616621d1dfa44fe02fbf928760",
+  "LF": "38003a7740f03d5358240f47054bc238f2a707616621d1dfa44fe02fbf928760",
+  "Anzahl": 14,
+  "Quelle": "formal/lean/CollatzFormal/Reserve38.lean",
+  "Imports": "CollatzFormal.Cover36",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "f915778191544f050f795209ce9644a59a4329b7dd4a0523a23673eb669ea348",
+  "LF": "f915778191544f050f795209ce9644a59a4329b7dd4a0523a23673eb669ea348",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Return.lean",
+  "Imports": "CollatzFormal.RelativeGap | CollatzFormal.ModelCheck",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "dce53b4ad94c102f2947788d6e3ab12559edca848ddaa4a55c6ca1b108f4dc57",
+  "LF": "dce53b4ad94c102f2947788d6e3ab12559edca848ddaa4a55c6ca1b108f4dc57",
+  "Anzahl": 14,
+  "Quelle": "formal/lean/CollatzFormal/Semantic38.lean",
+  "Imports": "CollatzFormal.HTable37",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "80919c86dddd4be820301d422f6f9547bfbe0ca6f90f23307cc9e88e1fdf4eb9",
+  "LF": "80919c86dddd4be820301d422f6f9547bfbe0ca6f90f23307cc9e88e1fdf4eb9",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/ShiftRuns.lean",
+  "Imports": "CollatzFormal.Neutral",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "15cb78ff6c3580e855bb9517943f1d4b560e7d1ea1a2f63bde73fce57c83d12d",
+  "LF": "15cb78ff6c3580e855bb9517943f1d4b560e7d1ea1a2f63bde73fce57c83d12d",
+  "Anzahl": 14,
+  "Quelle": "formal/lean/CollatzFormal/Signs.lean",
+  "Imports": "CollatzFormal.Inner",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "7cfbc822b03cbbe06ea8c0b56385ebc27d897346f5602ea18a2a722c4fb1f2ef",
+  "LF": "7cfbc822b03cbbe06ea8c0b56385ebc27d897346f5602ea18a2a722c4fb1f2ef",
+  "Anzahl": 14,
+  "Quelle": "formal/lean/CollatzFormal/Square39.lean",
+  "Imports": "CollatzFormal.Tables39",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "96e7ad52ae601528529096286612f98a864cc43299f0395535608d0a84ea77da",
+  "LF": "96e7ad52ae601528529096286612f98a864cc43299f0395535608d0a84ea77da",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Stronger.lean",
+  "Imports": "CollatzFormal.Longer",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "176b72a8d0b87b55254c798ef69bc44260291b5961bfa09b97320cb518cab374",
+  "LF": "176b72a8d0b87b55254c798ef69bc44260291b5961bfa09b97320cb518cab374",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Support41.lean",
+  "Imports": "CollatzFormal.Phase40 | CollatzFormal.Length39",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "b35dc3f420ef70f9c680fc8a1cbdf3377190262d6e6103250e7528696d29ca84",
+  "LF": "b35dc3f420ef70f9c680fc8a1cbdf3377190262d6e6103250e7528696d29ca84",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Table37.lean",
+  "Imports": "CollatzFormal.Cover36",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "6f992d692663a2b0976b181feaad60b3978e7764bc731aa154d6172c3a493814",
+  "LF": "6f992d692663a2b0976b181feaad60b3978e7764bc731aa154d6172c3a493814",
+  "Anzahl": 14,
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean",
+  "Imports": "CollatzFormal.Flow39",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "4c3b9f8f44a24064e3f6e7cf8ad1500ec30d0d8327f352da9c43100f5e2a60d6",
+  "LF": "4c3b9f8f44a24064e3f6e7cf8ad1500ec30d0d8327f352da9c43100f5e2a60d6",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Three.lean",
+  "Imports": "CollatzFormal.Neutral | CollatzFormal.Return | Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "f1760d5f8f0617088dfeb26b5c8ce8603c5a4e6e2e5bdcfc8bdbdfce75a9891d",
+  "LF": "f1760d5f8f0617088dfeb26b5c8ce8603c5a4e6e2e5bdcfc8bdbdfce75a9891d",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Threshold.lean",
+  "Imports": "CollatzFormal.PhaseBound",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "b5fddd7e2fe5da18bb1ccc3079fbc01e15c9b8fc955d0676f6aa067339183a29",
+  "LF": "b5fddd7e2fe5da18bb1ccc3079fbc01e15c9b8fc955d0676f6aa067339183a29",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/VisitCover.lean",
+  "Imports": "CollatzFormal.Lifts | Mathlib.Data.Finset.Card",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "075d3d7407a03bb1e9f64089511a73a40d75f6a22940a0b7a59dc4f120655590",
+  "LF": "075d3d7407a03bb1e9f64089511a73a40d75f6a22940a0b7a59dc4f120655590",
+  "Anzahl": 14,
+  "Quelle": "formal/lean/CollatzFormal/Wide37.lean",
+  "Imports": "CollatzFormal.Cover36",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "8a968943698dfd740eb0cac33851ad45e3ebe696ba0979074910e6fc045d9418",
+  "LF": "8a968943698dfd740eb0cac33851ad45e3ebe696ba0979074910e6fc045d9418",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Width.lean",
+  "Imports": "CollatzFormal.Entropy",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "36a057467df59530eeb4c0afdb6bcb1316a1420513ab4bde256775c1e5e456da",
+  "LF": "36a057467df59530eeb4c0afdb6bcb1316a1420513ab4bde256775c1e5e456da",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Windows.lean",
+  "Imports": "CollatzFormal.Rational",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "a7b8f702ff0eb69106adf22705a0272e4b413c38633b1a5be000b1c8f65ec54e",
+  "LF": "a7b8f702ff0eb69106adf22705a0272e4b413c38633b1a5be000b1c8f65ec54e",
+  "Anzahl": 16,
+  "Quelle": "formal/lean/CollatzFormal/Words.lean",
+  "Imports": "CollatzFormal.Definitions",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "0b772da53d26677a39fa8e4147edbd3716704e53a4cfc3d280a02994151810fe",
+  "LF": "0b772da53d26677a39fa8e4147edbd3716704e53a4cfc3d280a02994151810fe",
+  "Anzahl": 9,
+  "Quelle": "formal/lean/Inventory35.lean",
+  "Imports": "CollatzFormal | Lean",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "26174ae270db9a7aa1791ebe33473d0825b688a62f9c1c77a818194c05e03b84",
+  "LF": "26174ae270db9a7aa1791ebe33473d0825b688a62f9c1c77a818194c05e03b84",
+  "Anzahl": 5,
+  "Quelle": "formal/lean/Audit42.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "900b40a0f10097cd90a22d2f57bc77ce868cf5c9cabc8d68224a8a95b1d378ee",
+  "LF": "900b40a0f10097cd90a22d2f57bc77ce868cf5c9cabc8d68224a8a95b1d378ee",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Synthesis42 | CollatzFormal.Inverse42 | CollatzFormal.Barrier42 | CollatzFormal.Shell42 | CollatzFormal.Window42 | CollatzFormal.Cut41 | CollatzFormal.Support41 | CollatzFormal.Potential41 | CollatzFormal.Pair38 | CollatzFormal.Reserve38 | CollatzFormal.Semantic38 | CollatzFormal.Phase40 | CollatzFormal.Drop40 | CollatzFormal.Bridge39 | CollatzFormal.Conflict39 | CollatzFormal.Tables39 | CollatzFormal.Length39 | CollatzFormal.Square39 | CollatzFormal.HTable37 | CollatzFormal.Memory37 | CollatzFormal.Wide37 | CollatzFormal.Table37 | CollatzFormal.Cover36 | CollatzFormal.Phase | CollatzFormal.Capacity | CollatzFormal.Signs | CollatzFormal.Inner | CollatzFormal.Potentials | CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral | CollatzFormal.ShiftRuns | CollatzFormal.Three",
+  "Umfang": "Archiv Historie"
+ },
+ {
+  "SHA256": "cc7abad3b47e3c25addf85ea7423f8864974d3528dc3f814cbcbb272aecc4ba0",
+  "LF": "cc7abad3b47e3c25addf85ea7423f8864974d3528dc3f814cbcbb272aecc4ba0",
+  "Anzahl": 14,
+  "Quelle": "formal/lean/CollatzFormal/Barrier42.lean",
+  "Imports": "CollatzFormal.Potential41 | CollatzFormal.BalanceTest",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "d3d79a5a713496571dbfe2d799f7322b99e7294c9bb983602a3c27a5b0e170ad",
+  "LF": "d3d79a5a713496571dbfe2d799f7322b99e7294c9bb983602a3c27a5b0e170ad",
+  "Anzahl": 14,
+  "Quelle": "formal/lean/CollatzFormal/Inverse42.lean",
+  "Imports": "CollatzFormal.Bridge39 | CollatzFormal.Mask",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "c0c7c190a47360acbe02073cec122523a0a4bd2fb168b93a544b3fe2fbde535a",
+  "LF": "c0c7c190a47360acbe02073cec122523a0a4bd2fb168b93a544b3fe2fbde535a",
+  "Anzahl": 14,
+  "Quelle": "formal/lean/CollatzFormal/Shell42.lean",
+  "Imports": "CollatzFormal.GrowthMasks | CollatzFormal.Balances | CollatzFormal.Entropy | CollatzFormal.Length39",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "bfef21ac21e10fecd74ec12375b5e73d5d01d6547a01957a4297e2c79c2efc2c",
+  "LF": "bfef21ac21e10fecd74ec12375b5e73d5d01d6547a01957a4297e2c79c2efc2c",
+  "Anzahl": 14,
+  "Quelle": "formal/lean/CollatzFormal/Synthesis42.lean",
+  "Imports": "CollatzFormal.Inverse42 | CollatzFormal.Barrier42 | CollatzFormal.Window42 | CollatzFormal.Shell42 | CollatzFormal.Relative",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "0a5ef9cb6f34e95327f29eb7e594d6f1ba1f73ebf7be97b8cbfddab2b1e0a932",
+  "LF": "0a5ef9cb6f34e95327f29eb7e594d6f1ba1f73ebf7be97b8cbfddab2b1e0a932",
+  "Anzahl": 14,
+  "Quelle": "formal/lean/CollatzFormal/Window42.lean",
+  "Imports": "CollatzFormal.Cut41",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "1eed7edd56c7da2273350bc4408d07bf7d8ba3250c14b31961b5e1a901c7f0f2",
+  "LF": "1eed7edd56c7da2273350bc4408d07bf7d8ba3250c14b31961b5e1a901c7f0f2",
+  "Anzahl": 5,
+  "Quelle": "formal/lean/Audit43.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "b997f95c233feee04635fe8ffc318e78f51a0e83a5790d7acd6e88e2b35519f0",
+  "LF": "b997f95c233feee04635fe8ffc318e78f51a0e83a5790d7acd6e88e2b35519f0",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Elimination43 | CollatzFormal.Synthesis42 | CollatzFormal.Inverse42 | CollatzFormal.Barrier42 | CollatzFormal.Shell42 | CollatzFormal.Window42 | CollatzFormal.Cut41 | CollatzFormal.Support41 | CollatzFormal.Potential41 | CollatzFormal.Pair38 | CollatzFormal.Reserve38 | CollatzFormal.Semantic38 | CollatzFormal.Phase40 | CollatzFormal.Drop40 | CollatzFormal.Bridge39 | CollatzFormal.Conflict39 | CollatzFormal.Tables39 | CollatzFormal.Length39 | CollatzFormal.Square39 | CollatzFormal.HTable37 | CollatzFormal.Memory37 | CollatzFormal.Wide37 | CollatzFormal.Table37 | CollatzFormal.Cover36 | CollatzFormal.Phase | CollatzFormal.Capacity | CollatzFormal.Signs | CollatzFormal.Inner | CollatzFormal.Potentials | CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral | CollatzFormal.ShiftRuns | CollatzFormal.Three",
+  "Umfang": "Archiv Historie"
+ },
+ {
+  "SHA256": "9e13c0e2a26f0be5936f811deb274d461c172585b56f81753afed0e44df9a3a9",
+  "LF": "9e13c0e2a26f0be5936f811deb274d461c172585b56f81753afed0e44df9a3a9",
+  "Anzahl": 12,
+  "Quelle": "formal/lean/CollatzFormal/Elimination43.lean",
+  "Imports": "CollatzFormal.Synthesis42",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "6b94ef44b479dea72d66956742c20d2e022a8a92ccb976a6d9907c9a1981ccd3",
+  "LF": "6b94ef44b479dea72d66956742c20d2e022a8a92ccb976a6d9907c9a1981ccd3",
+  "Anzahl": 4,
+  "Quelle": "audit_44/Escape44.lean",
+  "Imports": "CollatzFormal.Elimination43",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "070d5e34a85ec1189beca00d25a78de8f8ab44a3ff1a02519096c98d8ef02c7c",
+  "LF": "070d5e34a85ec1189beca00d25a78de8f8ab44a3ff1a02519096c98d8ef02c7c",
+  "Anzahl": 12,
+  "Quelle": "audit_44/Inventory44.lean",
+  "Imports": "CollatzFormal | Lean",
+  "Umfang": "Archiv Basis Lokal"
+ },
+ {
+  "SHA256": "47bd5526cd2f35c56414787de73ebec412d413d5aec3551c26627d2fbff3b0a8",
+  "LF": "b625aeb1eaeea571a1b50a84131d176d2a631a632c70a6edca2909422f39e201",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Audit.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "213031ba9d020060301ef1cf59d69f75a41c69b96d7be40e0bba8bcb0ba72aa9",
+  "LF": "9e8685c98418d0fa0887b770c0dc70e41b4d9c9982367c3326573c351c9d8f5d",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Audit18.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "dbb06c38fdd8120cb7adb4a8e3985de2ca6d9c845786ebfba24082287ce5f6c5",
+  "LF": "9b60d314c74d419ebf1f529c7c057cfc89e840d403d7c79d536fcfd7d4b13c0e",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Audit19.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "e9c40a39a3a29c5221c11eda8b78764dd210a6b3540f39aec3928e5800870215",
+  "LF": "afc1fa61d00d18e857e21490d9698c642eb926791878e21e9f8015375a572c00",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Audit20.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "848d853cdce56cd2c2b77d0d69ba8ab0ca36d1540e16e90391d1e057d2484b7d",
+  "LF": "6c0dd6f1d2818cbbd80d48ce28266b27bd41e137e13e1d4c263064a77ac4346e",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Audit21.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "dd641255c7f04182443a08ceb68fa8f74637fad8f6af166939af07e0d69ce6b7",
+  "LF": "e32e570a4c66bf7f76923b4fbdbbedc002a2690c0fa69f3a3b85e4fa1aa15567",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Audit22.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "6f56fe7fd5b9b046ec7be46204bbcf443d4e5ee6b6df589cd281fc46f1f18c3c",
+  "LF": "6ba9ec4e1532d59eb16dbe27200b916d49182f3b87a520aae0a244e23b60b59d",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Audit23.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "9dedfabe3011a238fb5767d6a7f6dddf9586fab7f2849fa1d96b80e9ba20555b",
+  "LF": "85bffc0469a8cf1be999522f2640d9d88b8efb97274c93e13968dd4ab950389a",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Audit24.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "790b5a38aaae28e4b7a52018ef459bada58035a2e4cf05da1ecb00d0db0512c0",
+  "LF": "1b4478ca846bc125cab892f0fd58f7feebcd1cff306644fc8d851203e184dcc7",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Audit25.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "ef280f22bb00845ccc93e55f9d06ad0714aedb8d70181b9c6ce6d29977319775",
+  "LF": "4f3ab77fd964b3d9cb31b94f053075ba1a1e58c508e179e995bf624aac6ce9a4",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Audit26.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "1934dbd710676e48b91aa33205ea3fb3689212afd4495cb91e48ac8f1794172e",
+  "LF": "c64ab56758cf72c4f7c7cbedea4f00f5bd77cfaaa4daa0bbca4c10a65b82f6e6",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Audit27.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "1d4cc774b3acde3392489b579e394e2a43a9cb8cbdb143af3e0c822f3add7cd6",
+  "LF": "377d8896b3eb6b6bc077c15648f4923a6daf9ccd76406882b3b3ac14e6307502",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Audit28.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "b1de06e91f94dc978bf55a1e543b8f5374f87ac240eb636ec207271fe74fbb55",
+  "LF": "e46042e43de43282d1a446e13973b106d501fba4c89af667967787b233a0c87f",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Audit29.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "f7bbc6a762f5dd61e471546940a881ddafea900195bdb4a3176a4788b88b555c",
+  "LF": "7f4af8393ead2525b77659c353033e717cc30bb55b6c03ee6f6cf3d55352b990",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Audit30.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "9b6ff795caec7ea688cf21ff6453640a22cc44b7d9437b8a5bc6ab776c737161",
+  "LF": "5d5236e5faf8dea501ab96aeebaf0d1d98b0d06e70575397e92473b667f0bab8",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Audit31.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "938acee12f1a05f41d696925f8de525ec550123a355258859b6e58fdbceb6deb",
+  "LF": "d92d8b692b34b64d88d205c71ed8ba3770334da2391439ecfb7efdef9311774c",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Audit32.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "09079e4a8a0307da3b589751f9f30cb68ce82182e7185ee955ce951e4c281ded",
+  "LF": "392f0d3437f7f23a0484c4597ae276fc4c3c5e18c30b92e60c4558281f0025b4",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Audit33.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "b0da6714661c59a875da52181df23b32187542dc9d6c1367b681c6147e865b7d",
+  "LF": "eb1be39a93358a8479ebb16cc0264b9b5a9b4a4721a8cc05ae9dec562e306cd3",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Audit34.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "c1bb303d9a7cdcf985e89b30038705dcfb25364164f592efe59bb1dfa012b111",
+  "LF": "12b1331a223cc70b83cbd3419b24528cb2583b0ae6de457a96a65be1fea9a0a0",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Audit35.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "09f41588f4cd3467bb98bc5b015dca8c6a90ac40a52e1cb23a53ade35c0ed0f3",
+  "LF": "492670498039bf3428cdac6ae650cb0f299aee091bcade0d8ddff3774e9d9db3",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Audit36.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "3c9dd37af2e34356f166f47dc60fc688fa841605aa6e3aa739343dfc03a877ca",
+  "LF": "55121032fb8e2d521f9f1028c0125fbe00e3dfe6f6decf90c6c9130fe34302d5",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Audit37.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "2dabf516df0bea3c823aa219d86cdd3c55125ba2a53d7bd7f90e343adc23df54",
+  "LF": "f4de64f6a164d34f2534978324ca02b991c7951d6bb9722e275fce9a34075b1a",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Audit39.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "adbd3db918ad4f2a374dea8b0622f337a0f71b08819a0faff448cf25683d1a21",
+  "LF": "c1cbcf547fd74cd58044c4b59dbe506b4449aa9805e7a3de769df0c3fb9e5452",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Audit40.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "6738091f57d21f5ac1030149beae1e99f547532bde381f211ebc7fb207da97e8",
+  "LF": "2dde1e4b74e7dc877018515d51951330f8d62e1a79404bc5246e0f5599b88cfc",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Audit41.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "a019491746fc112a31719ec1417c1173bafa03a37d2f2989e0d60c59297cecb4",
+  "LF": "26174ae270db9a7aa1791ebe33473d0825b688a62f9c1c77a818194c05e03b84",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Audit42.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "78f012b3b7393fefa148a7d8079f02484ae7a57572b47b026ff274c32733b528",
+  "LF": "1eed7edd56c7da2273350bc4408d07bf7d8ba3250c14b31961b5e1a901c7f0f2",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Audit43.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "50b058bee00be62312da2d87e9697fb0aeb4a45d1ba238dfaf44b9b8c373e1e8",
+  "LF": "b997f95c233feee04635fe8ffc318e78f51a0e83a5790d7acd6e88e2b35519f0",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Elimination43 | CollatzFormal.Synthesis42 | CollatzFormal.Inverse42 | CollatzFormal.Barrier42 | CollatzFormal.Shell42 | CollatzFormal.Window42 | CollatzFormal.Cut41 | CollatzFormal.Support41 | CollatzFormal.Potential41 | CollatzFormal.Pair38 | CollatzFormal.Reserve38 | CollatzFormal.Semantic38 | CollatzFormal.Phase40 | CollatzFormal.Drop40 | CollatzFormal.Bridge39 | CollatzFormal.Conflict39 | CollatzFormal.Tables39 | CollatzFormal.Length39 | CollatzFormal.Square39 | CollatzFormal.HTable37 | CollatzFormal.Memory37 | CollatzFormal.Wide37 | CollatzFormal.Table37 | CollatzFormal.Cover36 | CollatzFormal.Phase | CollatzFormal.Capacity | CollatzFormal.Signs | CollatzFormal.Inner | CollatzFormal.Potentials | CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral | CollatzFormal.ShiftRuns | CollatzFormal.Three",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "eb930aec13c2f7423d4f545ad33079dbdb1660a6a5dcf92bb8bf4e9d10048fb5",
+  "LF": "c3f7ea2e0244e9e15dcf7cababc885c5b08a16156b1f0e74125a51c6959d433f",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/BalanceTest.lean",
+  "Imports": "CollatzFormal.Hit | Mathlib.Analysis.SpecificLimits.Normed | Mathlib.Tactic.NormNum",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "dc5db4de50c6f4cac9cfb16ac68765998e1e76a46586d2f9e7c856429f6a75bd",
+  "LF": "cf58b8e7976c306d582114b3965295054b45a5fa3e2508aeb86b4b1ac82f7d95",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Balances.lean",
+  "Imports": "CollatzFormal.ModelCheck",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "27b619da24c0eca3d68265ff03827698d0275048dc7b386ac18cb4114d6a7b4c",
+  "LF": "cc7abad3b47e3c25addf85ea7423f8864974d3528dc3f814cbcbb272aecc4ba0",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Barrier42.lean",
+  "Imports": "CollatzFormal.Potential41 | CollatzFormal.BalanceTest",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "dce1e955b951b83c7b9b4581bee4cbeb4f4799b4f3b60ffc12c8a260e92466d6",
+  "LF": "9f5e07a70f3aa469bbe86b4a21ebbb08d71939cc5d2883d3a4dfd5390088c43d",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Blocks.lean",
+  "Imports": "CollatzFormal.GrowthMasks | Mathlib.Data.Nat.Fib.Basic",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "d396c3d4b80f534a629080f992fc8b057d43d20b799169790442c4b3f4c391a5",
+  "LF": "33731a9d94b5a415d2f16508f7c14c4462d3d6d5a96e2cbff0eaef5bf64dcbc5",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Bridge39.lean",
+  "Imports": "CollatzFormal.BalanceTest | CollatzFormal.Cover36",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "799838461c7878721db545b6f883d8071a2ada9d5a87392e71f869f82f5c21b0",
+  "LF": "16adc601d65fb12eeb538ee71272be8a37b314ab4baf7de28cd5e02eff849464",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Budget.lean",
+  "Imports": "CollatzFormal.PhaseBound | CollatzFormal.Extremes | Mathlib.Analysis.Convex.SpecificFunctions.Basic",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "452928bc1b0df58c91625c5ca43512adeb830b3346f1b0de50baa8cd94de1e2a",
+  "LF": "aa0b2f9c99565e47e14b8e0d84c9b448c2e290440698f8d820b76cf70aa9790d",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Capacity.lean",
+  "Imports": "CollatzFormal.Signs",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "c48967853ca6b1b29229fec0ad85f070268b03934dba9c4644498882208ec02e",
+  "LF": "12341744cba478f10cbfae247466588e1137cbc0bb24eabd19dc6fcd15c7fbc2",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Conflict39.lean",
+  "Imports": "CollatzFormal.Bridge39",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "320c813fe00b2fdf201ea483815c78473ddc71e079f4d0e112195fa728e5328f",
+  "LF": "45595170472266e4638d1dc052ae878b7daffd080f7de73934279d0b947db83f",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Counting.lean",
+  "Imports": "CollatzFormal.Windows | Mathlib.Analysis.SpecialFunctions.Log.Base | Mathlib.Analysis.SpecialFunctions.Pow.Real | Mathlib.Tactic.GCongr",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "6cd6af105f2174f0f6e441d2ca523f131e21aaf2941d6b1dfc472997d4188212",
+  "LF": "1171e8e7a9b15f66bc28319e60ef1ecd0f15c2719bfc0ea53d3b409b2346d89b",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Cover36.lean",
+  "Imports": "CollatzFormal.Balances | CollatzFormal.Phase",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "b32ddfb1b184d2015996ce4d7c5339d8930ce13169a2aea6a980bffb443a72ae",
+  "LF": "0ed72e60262aca1a69666625e362399e9af775914e506ef594df3c0e6d97838f",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Cut41.lean",
+  "Imports": "CollatzFormal.Phase40 | CollatzFormal.Length39",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "9ac8b01742349f9b2fde7c018b36cdb5ea1464a0ce58f9e3e413c91bc9304de6",
+  "LF": "4e5b7b943ea762219a225faee7f2170bef118a99649144267dbfaa0ea22f6cb4",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Definitions.lean",
+  "Imports": "Mathlib.NumberTheory.Padics.PadicVal.Basic | Mathlib.Tactic.Linarith | Mathlib.Tactic.Ring | Mathlib.Tactic.Positivity | Mathlib.Data.Nat.Log | Mathlib.Data.Finset.Max | Mathlib.Algebra.BigOperators.Ring.Finset",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "1bef7d18530eec6ca67abf45d907be59cd421b8cd7aa039a0dfdceb763e7df29",
+  "LF": "fdfb1af9d51075eb9cbee4a444f553ae23831e3791de8ab099056ef3de8f9956",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Deviation.lean",
+  "Imports": "CollatzFormal.Return",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "980b4f9e0038043d0447e66f7f9e4d73df8d918f8365bdd32415e86f10c62b79",
+  "LF": "48f9b61290325ab1a0075aa43cd2f7ff08af878220b1f33c09c0dc9d90415943",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Distribution.lean",
+  "Imports": "CollatzFormal.Mask | Mathlib.Analysis.SpecificLimits.Normed | Mathlib.Data.Nat.ModEq | Mathlib.Tactic.FieldSimp",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "d744641d535e653227576e16034bfca65852fb355e900059dc8c3b5c12ae1a74",
+  "LF": "3521e902043d3bcf5766a21fba752099bdd8f546aa9c073a2c890512f9427ecb",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Drop40.lean",
+  "Imports": "CollatzFormal.Definitions",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "1b831ec0ac8158399c4ce30aa28354a63f5905000f4189769037b8a62f96c00d",
+  "LF": "9e13c0e2a26f0be5936f811deb274d461c172585b56f81753afed0e44df9a3a9",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Elimination43.lean",
+  "Imports": "CollatzFormal.Synthesis42",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "2819902e7d157884ef74b3e002a5c9fa8fc4f042b2de73ba721ea5f1fa502ad1",
+  "LF": "53a2dc787e25393b6d6bec78d41b17c63dc462fc7ab5b6c9a6de6bbee6e197de",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Entropy.lean",
+  "Imports": "CollatzFormal.Counting",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "a4b11a0be4b7dbb1fd7bc448dd284a8f106f16499dc756b275066a0b91e9863f",
+  "LF": "8fa7374cc6cfb00efb5eda0fb412e8c418b5bb26490befe3ee8202a1e47787b8",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/EscapeTest.lean",
+  "Imports": "CollatzFormal.MinimumBudget",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "7067a6f75fe55b04fa675e6a003c6f213813cf3d56928bc246a50cf27301ad9c",
+  "LF": "4df91e4e98ab2609b1d45e7fa7be93d24c3d4b52fe76bf284f98c8a322b360b2",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Extremes.lean",
+  "Imports": "CollatzFormal.Words",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "a7b6c5ad569764e852007994b1d229aca1c82a68763a79993609bb85536753e1",
+  "LF": "1a50c01208255da53031c3d459f84a3b00a6f8c68421f548fb5a73ebe28a8212",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Families.lean",
+  "Imports": "CollatzFormal.RelativeGap | Mathlib.Data.EReal.Basic",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "4609be5cc4b5de45cedeb6531d4a37db10d8e2f21eb5b82d2a30ec24a8e537b8",
+  "LF": "b1b2dc5874ca6291e26fc3a9c60b594ddfafbe5d009eb7046c452e9da05bc733",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Flow39.lean",
+  "Imports": "CollatzFormal.Conflict39 | CollatzFormal.Memory37",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "36f9f9be6be512fdb57e8b4d3f312aa7d9ad3cb6c70baec4a6346b74c0d602d6",
+  "LF": "b15713952ee4708987515637331143927df9d849154373e030b576eecdb6c10d",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/FourMark.lean",
+  "Imports": "CollatzFormal.Relative",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "5b2a8bd3535a1309dbbc1334a041d461ff70e57f57ab101eb2a58a8ebd0e35c2",
+  "LF": "f8217bb2e7e4c1230f48529ab9fa3cb5aa5337a575112636292b152f5564da6d",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Grid.lean",
+  "Imports": "CollatzFormal.Counting | Mathlib.Data.Int.Interval",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "a223dde8422b22d2cdd441ea6a50544c59489eeb878a1ad154493bcee7b66bf9",
+  "LF": "ff0a7be700902d85f4252379f4fa5e87cff77c2e8aa97505a00cf9983ecbf393",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Groups.lean",
+  "Imports": "CollatzFormal.Grid",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "0f35c5999ca7ff03de5c9b17ea79d8e3adcf94c4bf107568d7a1e245e6f93ada",
+  "LF": "b525383504db16b4e05244c1b8894cb9787b1bd72d3aa4037bb6fd252258e139",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/GrowthMasks.lean",
+  "Imports": "CollatzFormal.EscapeTest",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "d6b952392bc476818d8cf049f3b9a826b6a6f3d4edf8065cd124dbc0c2223bed",
+  "LF": "9050196ac8b6acb8ac11bc941d28220bb3ca7ab0153d02c155af10e7bdeeb398",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/HTable37.lean",
+  "Imports": "CollatzFormal.Memory37 | CollatzFormal.Table37",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "c7d6e1403d17b00cbe3014c426f35595a90af0fbe44df36e899346aaed22c453",
+  "LF": "c57d59107c202f7b737e7987f7f306a6206b2fb83b8b98b6b19334e75cf75f29",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Hit.lean",
+  "Imports": "CollatzFormal.Return",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "a44e06964ce411459f579fdefa666e68372b6abf10cf2432e216d8d81b0e1e0e",
+  "LF": "791ec64f25223b10210bf96be6c83ab7bf00dc1d4189993eba4ff43ddfeab17c",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Inner.lean",
+  "Imports": "CollatzFormal.Recovery",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "daf03ca1ad75065a767bdd0695d3fafa51b218a4c77db7fdcb6ec0fda5fb1dd8",
+  "LF": "3710ab9267b1cef53232f2484abff9199300a6dce74ed05409703d63168cfbc6",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/InnerMask.lean",
+  "Imports": "CollatzFormal.Longer",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "7e4ae280b920ee7e4fa36530a4f132c92dd41f422f36e7857f3b6e9f756e91b2",
+  "LF": "9f1e9e068e215d3fedfc577f50ddcc47a4514935ca071baaa0c91e8b81045cb6",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/IntegerClosure.lean",
+  "Imports": "CollatzFormal.Words",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "2efe64cfa82a30745fcbd0ddd2e0f1b4a008ee5162092ee0021d1ce78c69aa82",
+  "LF": "d3d79a5a713496571dbfe2d799f7322b99e7294c9bb983602a3c27a5b0e170ad",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Inverse42.lean",
+  "Imports": "CollatzFormal.Bridge39 | CollatzFormal.Mask",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "42ccf2786f86a35e5eb128b7c70597424084c1860287fdc89c224e94e37529a6",
+  "LF": "ec13b2ac4f036a82dde527c75aa41f327fdd7c5996674875d62be89c4c095b6b",
+  "Anzahl": 5,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Length39.lean",
+  "Imports": "CollatzFormal.Three",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "cdcf4bcf94da81efa28fe9a15e67867316cf202a7d792d8d2fc549dcf2349271",
+  "LF": "d2055663b970ecab3f741a9f8546b52f9394552c2081a5ee4066d26bebf5fa69",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/LengthTest.lean",
+  "Imports": "CollatzFormal.Longer",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "bea4c2bcd24d343b389525456bd0a917523adf4f13b64b4b4830e23028954e4d",
+  "LF": "85c8ff7933807322f1db7b8e080cfa9a67cf61ae197664efd464d9d711006be7",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Lifts.lean",
+  "Imports": "CollatzFormal.Distribution | CollatzFormal.OrbitDrift",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "edc89096ba2359c3b31a2c10260a6f580827b73d2ac8fd7560e849b9d8bc2d8f",
+  "LF": "294100a06d9020ff8b9663ba9ef73593ca61d019d2089f885169e4c07b6e7fe6",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/LocalJump.lean",
+  "Imports": "CollatzFormal.Mask | CollatzFormal.Deviation",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "b6f7c56bd697064db6e9ddd2ec8dcb27dcdde8d34002b216d0764ba7fa179687",
+  "LF": "ff836d7124ce1297e068ab1a848eabf5d1e212c192e89edd3f2fc73293364893",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Locations.lean",
+  "Imports": "CollatzFormal.Width",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "f940aa258bf3f327f0a931815fadb9f879568c8e0b0ad23b198752aeff248a9e",
+  "LF": "716d96dc6a6056f8dfd45bd24e8155790d45cd78f19f3457bb4f63e455448d59",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Logarithms.lean",
+  "Imports": "Matveev.Statement | Mathlib.Tactic.FinCases | Mathlib.Tactic.FieldSimp",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "f61bd584ec3dc841a55e31292cbfca98f99d448d386f6af0ce1aaee1f30da7d4",
+  "LF": "d5ee05827ef0a34d2f94d5b6669ee37438ee79b488e58f52199dd63eb5614ad0",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Longer.lean",
+  "Imports": "CollatzFormal.Return",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "6340f958957266d1568f081a3d2c5ccaf6918c00caa050e572611464526ecfd0",
+  "LF": "a151d09aa3deadf8e085169a5859a5256ecb65c8277f228b5498e12fe73095b8",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Mask.lean",
+  "Imports": "CollatzFormal.Hit",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "b5d37245f0c6a8988f498268457e9ab3e37f70af047432b5fe0bc51e341696f5",
+  "LF": "96861786380006abc1b17dd7f99f39bfee3b2e2214370f52cd8c015ebd3aee99",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Memory37.lean",
+  "Imports": "CollatzFormal.Cover36 | CollatzFormal.Lifts",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "5fb1967b5ecda97781faa19639535916918deba5dcbb2ca7f4b2d8ca19e46955",
+  "LF": "441e980d98e5765b0e70b9f5c6217909fbdf02c7f6f0a425fd2d5a55b70b4a17",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/MinimumBudget.lean",
+  "Imports": "CollatzFormal.Lifts",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "b4dbef61865410495435fcd954ec7b12135ce2a9b2334ff5ccb80b30f67ac302",
+  "LF": "b1a03307f119baaa322b0f16e864f78b40d5b422af50dfe6367bc5e258d66096",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/ModelCheck.lean",
+  "Imports": "CollatzFormal.Budget | Mathlib.Data.Rat.Lemmas",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "3d9e245d49b6178c143f9dbfefe70a5572269a76120e70b24114d4059ec15331",
+  "LF": "05b39e384be4bb53cd4532df9465c7934011583c9a8ff5d0da2a64de0a4ea925",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Near.lean",
+  "Imports": "CollatzFormal.Logarithms | CollatzFormal.Threshold | CollatzFormal.Budget",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "ec3bb4f19490e58fee9b0f7e1862519448ce75d9675d894e794e440d3e339b8a",
+  "LF": "d302af85a16b8275f766049f59da1e533c06acf726c82fe1ece21ad2cdfa83d8",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Neutral.lean",
+  "Imports": "CollatzFormal.OffsetMass | CollatzFormal.Stronger",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "a9f2d940689a50775a1121f8556cf2dbde115c0302d1550ba3b4389cea19738b",
+  "LF": "fd0c72df39d787d8e8541984ccdcfcb0736b5618a5ad47377782ea7b35f92927",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/OffsetMass.lean",
+  "Imports": "CollatzFormal.PairBound",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "6b32bb83590b7b3f977f8a93036791831ca2c1085414ae40dbef75907d4bc618",
+  "LF": "ea51d184dfde3241b45c59e8e9fa8b47c9d9a8fdfdea9b572729927c0d707cb9",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/OrbitDrift.lean",
+  "Imports": "CollatzFormal.BalanceTest | CollatzFormal.LengthTest | Mathlib.Analysis.Asymptotics.SpecificAsymptotics",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "775aaeb810c054301885da23527521ff7d7a88f3b6f7203aa7a109b15ac27f3e",
+  "LF": "bc18059c2bb166d53945e04961858c0f079416f26c94e7cf9fbfe31748e46332",
+  "Anzahl": 5,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Pair38.lean",
+  "Imports": "CollatzFormal.Memory37 | Mathlib.Tactic.NormNum.Prime",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "1d57f8d14474c5dee52a7f1b2863eb25c70d252b05b23826a18ae15baca51596",
+  "LF": "c09a1bffef49e770942a3077607c54ad5fcffe82ea80a2d24ee6a0c326310060",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/PairBound.lean",
+  "Imports": "CollatzFormal.FourMark | CollatzFormal.Balances | CollatzFormal.MinimumBudget",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "73d9a9303498421560add9e1da36794e787ce82e0852e19f3bb7a8b8360152c5",
+  "LF": "5dedb85a9244b48153e0cf8c558152489a6147eba4e8e3cc610061d3d3321bdf",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/PeriodicLift.lean",
+  "Imports": "CollatzFormal.Lifts | CollatzFormal.LocalJump",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "dfa607b69d892a89a9880f8869fdd1cce28060e2a9b0b059c6d6a8c2030d5f0b",
+  "LF": "f938ca7b19a1550b3e33069e3f3decd662c2e64eb129b4760a69a106a952e34c",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Phase.lean",
+  "Imports": "CollatzFormal.Capacity",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "deaf8b2abe9de649b0e1a1c48bdb108de87df2fc4c662a67db3a8c734d6b93cc",
+  "LF": "870e23612049c42020d1b5de2085d943900a4586266714fe8e69dc12505c53bf",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Phase40.lean",
+  "Imports": "CollatzFormal.FourMark | CollatzFormal.Bridge39 | Mathlib.Algebra.Order.Round | Mathlib.NumberTheory.Chebyshev",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "393c796646cf11018900c5162077abd9a29888f2cd8bb8eba1e51b65ae13229d",
+  "LF": "e3458f645fadc2c79bf11523f75e6d5dd47d14c5c2a150ebb417b7f5c6e58957",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/PhaseBound.lean",
+  "Imports": "CollatzFormal.Groups | CollatzFormal.Locations",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "d33f31f7bc53b8daeae5103785dab91a83cec7a2dcf2d2c116edd969851623a6",
+  "LF": "17ce78c13ca94c5f6b662b52dba8a1262b35a5f5c0f440da7175718487fb1baa",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Potential41.lean",
+  "Imports": "CollatzFormal.FourMark | Mathlib.FieldTheory.Finite.Basic",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "1b6fe8f34d89c87f7dc83afeb627d70b48f3dbfef3f39074a1b645e33561873f",
+  "LF": "f3ad58fa82e68c5a680c7dc438829ddaf766ceb19cccb944c247147da3528c76",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Potentials.lean",
+  "Imports": "CollatzFormal.ShiftRuns | Mathlib.LinearAlgebra.FiniteDimensional.Lemmas | Mathlib.LinearAlgebra.Dimension.Constructions | Mathlib.Data.ZMod.Basic",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "18f1ebf022b56a18a5ddef6147ad3c79e4a22762ef25f7025414e7793d5d9249",
+  "LF": "61ba184d7961db8905d0d9ae5e4d91808591585624d32b304839780ead5be06f",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Rational.lean",
+  "Imports": "CollatzFormal.IntegerClosure | Mathlib.Tactic.FieldSimp",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "f3f625d62f76f36aff3b49b59aa795af18d1be973938987dc51426935019e2bc",
+  "LF": "997dcfa78996931018f7fa12f36c948112834a0c274b6d20561111117c200c39",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Recovery.lean",
+  "Imports": "CollatzFormal.Relative",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "b3db5147dc9854f942390fcf5f389cc01814cc99f47935505a69aa56c36718b7",
+  "LF": "f6d2cd23f6b9f85f7b3c9d53d2e9af90e5360a6bdf245dfbd3e16670993809a9",
+  "Anzahl": 5,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Relative.lean",
+  "Imports": "CollatzFormal.Blocks",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "4a5b90e50b2d168e7d1d07994d7025debcec166f85f49bc602a6d65d13ed3128",
+  "LF": "3aa2298fa1c6dba2eb62347a5c7208a2ce6577edc17dbfd9911c097e75901e8c",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/RelativeGap.lean",
+  "Imports": "CollatzFormal.Near",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "dd4d97d899af4f8536a19f4205374755de93c5bd0107759b4c31b67015757339",
+  "LF": "38003a7740f03d5358240f47054bc238f2a707616621d1dfa44fe02fbf928760",
+  "Anzahl": 5,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Reserve38.lean",
+  "Imports": "CollatzFormal.Cover36",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "1443002d5a82514708e4377b39b08ce776e8b392ca300b9df69ae83124b3c1a0",
+  "LF": "f915778191544f050f795209ce9644a59a4329b7dd4a0523a23673eb669ea348",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Return.lean",
+  "Imports": "CollatzFormal.RelativeGap | CollatzFormal.ModelCheck",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "9fcfd3419a3e412a04d97f4b9489e02b2b544e0a9c10ff932274764afa9725e6",
+  "LF": "dce53b4ad94c102f2947788d6e3ab12559edca848ddaa4a55c6ca1b108f4dc57",
+  "Anzahl": 5,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Semantic38.lean",
+  "Imports": "CollatzFormal.HTable37",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "2e34fdaeb717e281e6ae0a886ffc5b7ab169653aa5e3fcd698d77b47c0572b83",
+  "LF": "c0c7c190a47360acbe02073cec122523a0a4bd2fb168b93a544b3fe2fbde535a",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Shell42.lean",
+  "Imports": "CollatzFormal.GrowthMasks | CollatzFormal.Balances | CollatzFormal.Entropy | CollatzFormal.Length39",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "e3e43c97f88908bd2944086005324717dd3c30ccbe5b75b92c63904235969cb5",
+  "LF": "80919c86dddd4be820301d422f6f9547bfbe0ca6f90f23307cc9e88e1fdf4eb9",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/ShiftRuns.lean",
+  "Imports": "CollatzFormal.Neutral",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "01ed6911edbe6ecd3caea7ba01e0f1023ece0fa566f9baf7a122f54d3bb2acc2",
+  "LF": "15cb78ff6c3580e855bb9517943f1d4b560e7d1ea1a2f63bde73fce57c83d12d",
+  "Anzahl": 5,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Signs.lean",
+  "Imports": "CollatzFormal.Inner",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "63f9d36545615741c0fb6d78a224b2c3d31558f85e0923af16155439fecb9f51",
+  "LF": "7cfbc822b03cbbe06ea8c0b56385ebc27d897346f5602ea18a2a722c4fb1f2ef",
+  "Anzahl": 5,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Square39.lean",
+  "Imports": "CollatzFormal.Tables39",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "320c8f561d94f83819dfe3d859cda89ed8be5c74383d4f55513b22a1fe4dff55",
+  "LF": "96e7ad52ae601528529096286612f98a864cc43299f0395535608d0a84ea77da",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Stronger.lean",
+  "Imports": "CollatzFormal.Longer",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "b7705df61f4446ffe00e99d944ab883201adbb5b4e439b9b4ebbfe30bceb1608",
+  "LF": "176b72a8d0b87b55254c798ef69bc44260291b5961bfa09b97320cb518cab374",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Support41.lean",
+  "Imports": "CollatzFormal.Phase40 | CollatzFormal.Length39",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "a1700de581af77947ea442fc91cdf6e5625c5817160e1c59f554419ab02a87c9",
+  "LF": "bfef21ac21e10fecd74ec12375b5e73d5d01d6547a01957a4297e2c79c2efc2c",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Synthesis42.lean",
+  "Imports": "CollatzFormal.Inverse42 | CollatzFormal.Barrier42 | CollatzFormal.Window42 | CollatzFormal.Shell42 | CollatzFormal.Relative",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "056e9802dabc4bf6bc0aa5d65f65f60bc32cea07a780705a4f119e3e030eb96a",
+  "LF": "b35dc3f420ef70f9c680fc8a1cbdf3377190262d6e6103250e7528696d29ca84",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Table37.lean",
+  "Imports": "CollatzFormal.Cover36",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "aae50e6f9f11e4bcdfee5d65b6b223c65f17cce68a81764957b85faab3df2bb9",
+  "LF": "6f992d692663a2b0976b181feaad60b3978e7764bc731aa154d6172c3a493814",
+  "Anzahl": 5,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Tables39.lean",
+  "Imports": "CollatzFormal.Flow39",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "a39c455f888352bd86572c53aa71ed0d3226b55b467f19ba279c7b7e4ba69130",
+  "LF": "4c3b9f8f44a24064e3f6e7cf8ad1500ec30d0d8327f352da9c43100f5e2a60d6",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Three.lean",
+  "Imports": "CollatzFormal.Neutral | CollatzFormal.Return | Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "f0703b44ce70c4c770cd4845724099bf73c2326105a95dda7d767cf0344e2fd8",
+  "LF": "f1760d5f8f0617088dfeb26b5c8ce8603c5a4e6e2e5bdcfc8bdbdfce75a9891d",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Threshold.lean",
+  "Imports": "CollatzFormal.PhaseBound",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "f5e39e816cd3c07d1ce590fae8e7e2d9e6eb46ba0362cb7b5bfac360cb7f26c4",
+  "LF": "b5fddd7e2fe5da18bb1ccc3079fbc01e15c9b8fc955d0676f6aa067339183a29",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/VisitCover.lean",
+  "Imports": "CollatzFormal.Lifts | Mathlib.Data.Finset.Card",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "22758c4bfb43cb01438fda032f5adb140850e48d88e674f6fefcb2b4948ead50",
+  "LF": "075d3d7407a03bb1e9f64089511a73a40d75f6a22940a0b7a59dc4f120655590",
+  "Anzahl": 5,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Wide37.lean",
+  "Imports": "CollatzFormal.Cover36",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "f3514da0e1cfe8c80bff36549f3609d44331cab95dabcffb8c90a78f9d35931f",
+  "LF": "8a968943698dfd740eb0cac33851ad45e3ebe696ba0979074910e6fc045d9418",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Width.lean",
+  "Imports": "CollatzFormal.Entropy",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "d663665fd2a4adb5b95426f83c5fa74a38f8b6934ad5d24f729353213e785a6d",
+  "LF": "0a5ef9cb6f34e95327f29eb7e594d6f1ba1f73ebf7be97b8cbfddab2b1e0a932",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Window42.lean",
+  "Imports": "CollatzFormal.Cut41",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "69689335dee46befebb98dd4d27c2a39879c02cd28bbdc7563d103da9fe8cc12",
+  "LF": "36a057467df59530eeb4c0afdb6bcb1316a1420513ab4bde256775c1e5e456da",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Windows.lean",
+  "Imports": "CollatzFormal.Rational",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "8050f03e35803d20eb235610703b925d6b9ae0b88b42c605f468a7abdbdb20ae",
+  "LF": "a7b8f702ff0eb69106adf22705a0272e4b413c38633b1a5be000b1c8f65ec54e",
+  "Anzahl": 3,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/CollatzFormal/Words.lean",
+  "Imports": "CollatzFormal.Definitions",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "ef6ac207b37c711f68f9adc95ba786384141c0a1128450dae0ed0fe0d3466e6b",
+  "LF": "6720a867eacf9e73a65e3b01f4467d993e4ad634699229d7738fd08df2c09ea8",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Inventory32.lean",
+  "Imports": "CollatzFormal | Lean",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "2ccc4160ebacd7f0116fc5b39031e825afdcf47f7492a20deff246a3def75fd8",
+  "LF": "0b772da53d26677a39fa8e4147edbd3716704e53a4cfc3d280a02994151810fe",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE44_DOKUMENTATION.zip!formal/lean/Inventory35.lean",
+  "Imports": "CollatzFormal | Lean",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "4be748dec26caee75a253b38b38f081787f822c27b0513e6b3b8dc0fae40c2eb",
+  "LF": "4be748dec26caee75a253b38b38f081787f822c27b0513e6b3b8dc0fae40c2eb",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Link45 | CollatzFormal.Elimination43 | CollatzFormal.Synthesis42 | CollatzFormal.Inverse42 | CollatzFormal.Barrier42 | CollatzFormal.Shell42 | CollatzFormal.Window42 | CollatzFormal.Cut41 | CollatzFormal.Support41 | CollatzFormal.Potential41 | CollatzFormal.Pair38 | CollatzFormal.Reserve38 | CollatzFormal.Semantic38 | CollatzFormal.Phase40 | CollatzFormal.Drop40 | CollatzFormal.Bridge39 | CollatzFormal.Conflict39 | CollatzFormal.Tables39 | CollatzFormal.Length39 | CollatzFormal.Square39 | CollatzFormal.HTable37 | CollatzFormal.Memory37 | CollatzFormal.Wide37 | CollatzFormal.Table37 | CollatzFormal.Cover36 | CollatzFormal.Phase | CollatzFormal.Capacity | CollatzFormal.Signs | CollatzFormal.Inner | CollatzFormal.Potentials | CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral | CollatzFormal.ShiftRuns | CollatzFormal.Three",
+  "Umfang": "Archiv Historie"
+ },
+ {
+  "SHA256": "758b3a72054aaed378889b96433cf55ea998ed54c911fcf250ec8e6763a8c6b1",
+  "LF": "758b3a72054aaed378889b96433cf55ea998ed54c911fcf250ec8e6763a8c6b1",
+  "Anzahl": 14,
+  "Quelle": "formal/lean/CollatzFormal/Adaptive45.lean",
+  "Imports": "CollatzFormal.Copy45 | CollatzFormal.Prefix45",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "246a9ec4876b31a83f0d8a5c5b1d2e3eb50bcc872729b562600e829f1adf01bd",
+  "LF": "246a9ec4876b31a83f0d8a5c5b1d2e3eb50bcc872729b562600e829f1adf01bd",
+  "Anzahl": 14,
+  "Quelle": "formal/lean/CollatzFormal/Copy45.lean",
+  "Imports": "CollatzFormal.Definitions",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "9404bd2b31fa8312fbcd42d5255080d4b68e24351cf72fb980c8c7a843d8421e",
+  "LF": "9404bd2b31fa8312fbcd42d5255080d4b68e24351cf72fb980c8c7a843d8421e",
+  "Anzahl": 10,
+  "Quelle": "formal/lean/CollatzFormal/Link45.lean",
+  "Imports": "CollatzFormal.Adaptive45 | CollatzFormal.Elimination43",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "cd3b26347f82e924fe1f0dd3807eeeb5877d008fc3d2ac5e8717afa2e39e951d",
+  "LF": "cd3b26347f82e924fe1f0dd3807eeeb5877d008fc3d2ac5e8717afa2e39e951d",
+  "Anzahl": 14,
+  "Quelle": "formal/lean/CollatzFormal/Prefix45.lean",
+  "Imports": "CollatzFormal.Definitions | Mathlib.Data.Nat.ModEq",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "22a6bc4f643e8d934e55b615b080aac0d0918466687588bcfd70b5804cbad502",
+  "LF": "99325f55f571d20a36fb5a7a1192a672e497d84ed40b70b24b24eb8ff6eb14b8",
+  "Anzahl": 4,
+  "Quelle": "research/round45/package/lean/Audit.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "445a1df9a247098e75aefb90e3855935879600811c24b44c3e1b7e30bc851720",
+  "LF": "d8b16ec07db56d71d029ef29c71a41510b569dd11db44a33b2f182c85588067b",
+  "Anzahl": 4,
+  "Quelle": "research/round45/package/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Adaptive45",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "ce82fd77552f363d545f748e6ff0f41ae3aa4105e841dc7f9640d863960a8907",
+  "LF": "ce82fd77552f363d545f748e6ff0f41ae3aa4105e841dc7f9640d863960a8907",
+  "Anzahl": 3,
+  "Quelle": "tools45/Bridge.lean",
+  "Imports": "Escape44 | CollatzFormal.Link45",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "40788f8f0a3eb3d6dcdb284996a9b825596c4efef4d60c153a8d79b7d378d709",
+  "LF": "070d5e34a85ec1189beca00d25a78de8f8ab44a3ff1a02519096c98d8ef02c7c",
+  "Anzahl": 2,
+  "Quelle": "COLLATZ_RUNDE46_DOKUMENTATION.zip!audit_44/Inventory44.lean",
+  "Imports": "CollatzFormal | Lean",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "8c0a8d768a006d26a4d79ecd86bbe0d6950205697bc4c7e4d7d8136ae2b200bc",
+  "LF": "4333a2774b93bfeb563346362133d9cfbed1140371d9dccd1987f886b5dd0661",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE46_DOKUMENTATION.zip!formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Link45 | CollatzFormal.Run46 | CollatzFormal.Elimination43 | CollatzFormal.Synthesis42 | CollatzFormal.Inverse42 | CollatzFormal.Barrier42 | CollatzFormal.Shell42 | CollatzFormal.Window42 | CollatzFormal.Cut41 | CollatzFormal.Support41 | CollatzFormal.Potential41 | CollatzFormal.Pair38 | CollatzFormal.Reserve38 | CollatzFormal.Semantic38 | CollatzFormal.Phase40 | CollatzFormal.Drop40 | CollatzFormal.Bridge39 | CollatzFormal.Conflict39 | CollatzFormal.Tables39 | CollatzFormal.Length39 | CollatzFormal.Square39 | CollatzFormal.HTable37 | CollatzFormal.Memory37 | CollatzFormal.Wide37 | CollatzFormal.Table37 | CollatzFormal.Cover36 | CollatzFormal.Phase | CollatzFormal.Capacity | CollatzFormal.Signs | CollatzFormal.Inner | CollatzFormal.Potentials | CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral | CollatzFormal.ShiftRuns | CollatzFormal.Three",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "15fea91d01d0f341a672d3d2eaeb9300cf42a3f5202dd7597055c7bfd1dbfe01",
+  "LF": "758b3a72054aaed378889b96433cf55ea998ed54c911fcf250ec8e6763a8c6b1",
+  "Anzahl": 2,
+  "Quelle": "COLLATZ_RUNDE46_DOKUMENTATION.zip!formal/lean/CollatzFormal/Adaptive45.lean",
+  "Imports": "CollatzFormal.Copy45 | CollatzFormal.Prefix45",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "561fdd29689a233d3c6aa3528a1f0729e33e9690f906df7281d3cacb32a493a6",
+  "LF": "c1c7995196f67c10d4294129f35018f9ba6d749627487ba54d8260c5ea675114",
+  "Anzahl": 2,
+  "Quelle": "COLLATZ_RUNDE46_DOKUMENTATION.zip!formal/lean/CollatzFormal/Band46.lean",
+  "Imports": "CollatzFormal.Definitions",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "aa9371676902e05fc81b15db81e2d2cc82a1edddbe682850cf54769d17b4dadb",
+  "LF": "246a9ec4876b31a83f0d8a5c5b1d2e3eb50bcc872729b562600e829f1adf01bd",
+  "Anzahl": 2,
+  "Quelle": "COLLATZ_RUNDE46_DOKUMENTATION.zip!formal/lean/CollatzFormal/Copy45.lean",
+  "Imports": "CollatzFormal.Definitions",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "c8f7ec222eb4ba0e60228565b4ed33ca7d332e5bac78096891c4c95aef7f1906",
+  "LF": "9404bd2b31fa8312fbcd42d5255080d4b68e24351cf72fb980c8c7a843d8421e",
+  "Anzahl": 2,
+  "Quelle": "COLLATZ_RUNDE46_DOKUMENTATION.zip!formal/lean/CollatzFormal/Link45.lean",
+  "Imports": "CollatzFormal.Adaptive45 | CollatzFormal.Elimination43",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "a6152f506f533b920dee17df58398f27de90b3646bf7fe529b2c87f6ce3d6ce0",
+  "LF": "cd3b26347f82e924fe1f0dd3807eeeb5877d008fc3d2ac5e8717afa2e39e951d",
+  "Anzahl": 2,
+  "Quelle": "COLLATZ_RUNDE46_DOKUMENTATION.zip!formal/lean/CollatzFormal/Prefix45.lean",
+  "Imports": "CollatzFormal.Definitions | Mathlib.Data.Nat.ModEq",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "712bc986ecb46788a0ae4ffc234e77e08fce9b8a112c60af76c1764f786228f8",
+  "LF": "db6f26510e0854aae211d0ab65e90d5df8e729c42f7e1831562bd215c916c89e",
+  "Anzahl": 2,
+  "Quelle": "COLLATZ_RUNDE46_DOKUMENTATION.zip!formal/lean/CollatzFormal/Run46.lean",
+  "Imports": "CollatzFormal.Visits46",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "c3043fbab487c36706e34bf0b88f5f7c7525c8722f7be18446afae3e4cf5912d",
+  "LF": "32a71761978051b1f82c3b636acbe7244038afe154cc87db9eb6399e217a5d55",
+  "Anzahl": 2,
+  "Quelle": "COLLATZ_RUNDE46_DOKUMENTATION.zip!formal/lean/CollatzFormal/Visits46.lean",
+  "Imports": "CollatzFormal.Band46",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "6b022881be18b8acf4ddb998d38bb20f0b121744cc3340048df4b8ff593e00f6",
+  "LF": "e266ab58a306744bbcabd8ab26d0544781f569fd495fc6b57079550a3cf4cc87",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE47_DOKUMENTATION.zip!formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Interval47 | CollatzFormal.Jump47 | CollatzFormal.Rank47 | CollatzFormal.ThirtyFive47 | CollatzFormal.Link45 | CollatzFormal.Run46 | CollatzFormal.Elimination43 | CollatzFormal.Synthesis42 | CollatzFormal.Inverse42 | CollatzFormal.Barrier42 | CollatzFormal.Shell42 | CollatzFormal.Window42 | CollatzFormal.Cut41 | CollatzFormal.Support41 | CollatzFormal.Potential41 | CollatzFormal.Pair38 | CollatzFormal.Reserve38 | CollatzFormal.Semantic38 | CollatzFormal.Phase40 | CollatzFormal.Drop40 | CollatzFormal.Bridge39 | CollatzFormal.Conflict39 | CollatzFormal.Tables39 | CollatzFormal.Length39 | CollatzFormal.Square39 | CollatzFormal.HTable37 | CollatzFormal.Memory37 | CollatzFormal.Wide37 | CollatzFormal.Table37 | CollatzFormal.Cover36 | CollatzFormal.Phase | CollatzFormal.Capacity | CollatzFormal.Signs | CollatzFormal.Inner | CollatzFormal.Potentials | CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral | CollatzFormal.ShiftRuns | CollatzFormal.Three",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "6d7700eca52fbfec73401adee69989c77a692476cfa8ef590353769ebe9166c0",
+  "LF": "efa6d728f6356ecdb9dd8f6851bbd075dbb397b778fa396238e465c24abb5744",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE47_DOKUMENTATION.zip!formal/lean/CollatzFormal/Height47.lean",
+  "Imports": "CollatzFormal.Band46",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "2f357a58eabfa5e45796d6f43045a5ff1f91219dd78e98c605a96b6a0c05bdb3",
+  "LF": "d4a75475b67594e8f8a3a324aaa4c663bbcad3af33f972fa2d182df6bd57d581",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE47_DOKUMENTATION.zip!formal/lean/CollatzFormal/Interval47.lean",
+  "Imports": "CollatzFormal.Quota47",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "261850c0dfd09ce4326d4ba62272b64c13102bee2b804d1f08b0a25c28358472",
+  "LF": "e268d17a0915c32410421c90a366aaf5e4581a5180b185df07286830a9d18eae",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE47_DOKUMENTATION.zip!formal/lean/CollatzFormal/Jump47.lean",
+  "Imports": "CollatzFormal.Phase47",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "04e3819945c234f7d8677e64119853261e86c98f62a001f33e83c32869700baa",
+  "LF": "e20e0669c7e7349fdd074b3774a30defe2493f0ee08e813a34ceb86e1819a061",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE47_DOKUMENTATION.zip!formal/lean/CollatzFormal/Layer47.lean",
+  "Imports": "CollatzFormal.Height47 | CollatzFormal.Run46",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "284bc46e9e1c020794513593b688d3d6fac7402d9ed18d81df285473f7abcaae",
+  "LF": "88c796a467d5b646c5237a8177e0ffc54762bee7f36da0a67429efb42cf851fc",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE47_DOKUMENTATION.zip!formal/lean/CollatzFormal/Phase47.lean",
+  "Imports": "CollatzFormal.Split47",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "89aa6d498fa83e72c597ef8e9b3e01c57fdf6d2db611a717e6b1652bed770bde",
+  "LF": "23de6de1d7a39f654b652a4e5846924dee706c30a7098300ee3e50f3371b448f",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE47_DOKUMENTATION.zip!formal/lean/CollatzFormal/Quota47.lean",
+  "Imports": "CollatzFormal.Phase47",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "c67c540b6e539ad30b6a594b3068a75358a89ebd127907901a96ff82e4d140f8",
+  "LF": "710a3b2b8d920be79184768b122b4197fac20c239efb04758447a90802f7661d",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE47_DOKUMENTATION.zip!formal/lean/CollatzFormal/Rank47.lean",
+  "Imports": "CollatzFormal.Height47",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "25334cfd692403dfa53420372e05adaaa08a7ebe0888ab45a47093c877e85ed9",
+  "LF": "b575838d837f58d302fe3ecd648c462a49e41d0b8c9d867b9bef671f70e304b0",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE47_DOKUMENTATION.zip!formal/lean/CollatzFormal/Small47.lean",
+  "Imports": "CollatzFormal.Visits46",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "a6e321b70f5721c4e9d9f334baca33bd6eda5a4fb2ec5ff9736e56e6bc900976",
+  "LF": "e53767fe9f0130e6ee134af4697fdc6375100c37060183fa66e0596261cc7759",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE47_DOKUMENTATION.zip!formal/lean/CollatzFormal/Split47.lean",
+  "Imports": "CollatzFormal.Layer47",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "ee46457d6c57afc515a6b1f83531c1035d55ce0d01df6d31af67de6045f8b92b",
+  "LF": "88f926118e055ae90acc83a8bb58c7883ba14427f66716659b12c372d18966d4",
+  "Anzahl": 1,
+  "Quelle": "COLLATZ_RUNDE47_DOKUMENTATION.zip!formal/lean/CollatzFormal/ThirtyFive47.lean",
+  "Imports": "CollatzFormal.Small47 | CollatzFormal.Quota47",
+  "Umfang": "Archiv"
+ },
+ {
+  "SHA256": "6a5332aecded990dd1cf7c9e914921d51b4a1f3f4ceed069bb19a69e8e094c19",
+  "LF": "6a5332aecded990dd1cf7c9e914921d51b4a1f3f4ceed069bb19a69e8e094c19",
+  "Anzahl": 2,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Gaps48 | CollatzFormal.Band48 | CollatzFormal.Occupy48 | CollatzFormal.Edge48 | CollatzFormal.Load48 | CollatzFormal.Interval47 | CollatzFormal.Jump47 | CollatzFormal.Rank47 | CollatzFormal.ThirtyFive47 | CollatzFormal.Link45 | CollatzFormal.Run46 | CollatzFormal.Elimination43 | CollatzFormal.Synthesis42 | CollatzFormal.Inverse42 | CollatzFormal.Barrier42 | CollatzFormal.Shell42 | CollatzFormal.Window42 | CollatzFormal.Cut41 | CollatzFormal.Support41 | CollatzFormal.Potential41 | CollatzFormal.Pair38 | CollatzFormal.Reserve38 | CollatzFormal.Semantic38 | CollatzFormal.Phase40 | CollatzFormal.Drop40 | CollatzFormal.Bridge39 | CollatzFormal.Conflict39 | CollatzFormal.Tables39 | CollatzFormal.Length39 | CollatzFormal.Square39 | CollatzFormal.HTable37 | CollatzFormal.Memory37 | CollatzFormal.Wide37 | CollatzFormal.Table37 | CollatzFormal.Cover36 | CollatzFormal.Phase | CollatzFormal.Capacity | CollatzFormal.Signs | CollatzFormal.Inner | CollatzFormal.Potentials | CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral | CollatzFormal.ShiftRuns | CollatzFormal.Three",
+  "Umfang": "Archiv Historie"
+ },
+ {
+  "SHA256": "c1c7995196f67c10d4294129f35018f9ba6d749627487ba54d8260c5ea675114",
+  "LF": "c1c7995196f67c10d4294129f35018f9ba6d749627487ba54d8260c5ea675114",
+  "Anzahl": 8,
+  "Quelle": "formal/lean/CollatzFormal/Band46.lean",
+  "Imports": "CollatzFormal.Definitions",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "841413e8165a672a4f142cd307cad8db0fdbc2cc0182a4ef80cbe104d3138e8b",
+  "LF": "841413e8165a672a4f142cd307cad8db0fdbc2cc0182a4ef80cbe104d3138e8b",
+  "Anzahl": 8,
+  "Quelle": "formal/lean/CollatzFormal/Band48.lean",
+  "Imports": "CollatzFormal.Definitions",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "44b310592a4205c18f9912ae2920156300b6e6e09803425b467cb0728e0395fa",
+  "LF": "44b310592a4205c18f9912ae2920156300b6e6e09803425b467cb0728e0395fa",
+  "Anzahl": 8,
+  "Quelle": "formal/lean/CollatzFormal/Edge48.lean",
+  "Imports": "CollatzFormal.Definitions | Mathlib.RingTheory.Coprime.Lemmas",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "c7afd38fba09ad1c53f0ee0e723b8197ba7d83f50a1f43b4289968591b5b5e6e",
+  "LF": "c7afd38fba09ad1c53f0ee0e723b8197ba7d83f50a1f43b4289968591b5b5e6e",
+  "Anzahl": 8,
+  "Quelle": "formal/lean/CollatzFormal/Gaps48.lean",
+  "Imports": "CollatzFormal.Load48",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "efa6d728f6356ecdb9dd8f6851bbd075dbb397b778fa396238e465c24abb5744",
+  "LF": "efa6d728f6356ecdb9dd8f6851bbd075dbb397b778fa396238e465c24abb5744",
+  "Anzahl": 8,
+  "Quelle": "formal/lean/CollatzFormal/Height47.lean",
+  "Imports": "CollatzFormal.Band46",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "d4a75475b67594e8f8a3a324aaa4c663bbcad3af33f972fa2d182df6bd57d581",
+  "LF": "d4a75475b67594e8f8a3a324aaa4c663bbcad3af33f972fa2d182df6bd57d581",
+  "Anzahl": 8,
+  "Quelle": "formal/lean/CollatzFormal/Interval47.lean",
+  "Imports": "CollatzFormal.Quota47",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "e268d17a0915c32410421c90a366aaf5e4581a5180b185df07286830a9d18eae",
+  "LF": "e268d17a0915c32410421c90a366aaf5e4581a5180b185df07286830a9d18eae",
+  "Anzahl": 8,
+  "Quelle": "formal/lean/CollatzFormal/Jump47.lean",
+  "Imports": "CollatzFormal.Phase47",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "e20e0669c7e7349fdd074b3774a30defe2493f0ee08e813a34ceb86e1819a061",
+  "LF": "e20e0669c7e7349fdd074b3774a30defe2493f0ee08e813a34ceb86e1819a061",
+  "Anzahl": 8,
+  "Quelle": "formal/lean/CollatzFormal/Layer47.lean",
+  "Imports": "CollatzFormal.Height47 | CollatzFormal.Run46",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "ab42f014ba750c3ca314c7cbbd5619b12ad524c85928096feb0156874ccc708c",
+  "LF": "ab42f014ba750c3ca314c7cbbd5619b12ad524c85928096feb0156874ccc708c",
+  "Anzahl": 8,
+  "Quelle": "formal/lean/CollatzFormal/Load48.lean",
+  "Imports": "CollatzFormal.Phase47 | CollatzFormal.Rank47",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "9c88e65a1c5dca78038577f3a9ba8fa395c17ee3f79214267135ea35224b8b8b",
+  "LF": "9c88e65a1c5dca78038577f3a9ba8fa395c17ee3f79214267135ea35224b8b8b",
+  "Anzahl": 8,
+  "Quelle": "formal/lean/CollatzFormal/Occupy48.lean",
+  "Imports": "CollatzFormal.Phase47",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "88c796a467d5b646c5237a8177e0ffc54762bee7f36da0a67429efb42cf851fc",
+  "LF": "88c796a467d5b646c5237a8177e0ffc54762bee7f36da0a67429efb42cf851fc",
+  "Anzahl": 8,
+  "Quelle": "formal/lean/CollatzFormal/Phase47.lean",
+  "Imports": "CollatzFormal.Split47",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "23de6de1d7a39f654b652a4e5846924dee706c30a7098300ee3e50f3371b448f",
+  "LF": "23de6de1d7a39f654b652a4e5846924dee706c30a7098300ee3e50f3371b448f",
+  "Anzahl": 8,
+  "Quelle": "formal/lean/CollatzFormal/Quota47.lean",
+  "Imports": "CollatzFormal.Phase47",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "710a3b2b8d920be79184768b122b4197fac20c239efb04758447a90802f7661d",
+  "LF": "710a3b2b8d920be79184768b122b4197fac20c239efb04758447a90802f7661d",
+  "Anzahl": 8,
+  "Quelle": "formal/lean/CollatzFormal/Rank47.lean",
+  "Imports": "CollatzFormal.Height47",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "db6f26510e0854aae211d0ab65e90d5df8e729c42f7e1831562bd215c916c89e",
+  "LF": "db6f26510e0854aae211d0ab65e90d5df8e729c42f7e1831562bd215c916c89e",
+  "Anzahl": 8,
+  "Quelle": "formal/lean/CollatzFormal/Run46.lean",
+  "Imports": "CollatzFormal.Visits46",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "b575838d837f58d302fe3ecd648c462a49e41d0b8c9d867b9bef671f70e304b0",
+  "LF": "b575838d837f58d302fe3ecd648c462a49e41d0b8c9d867b9bef671f70e304b0",
+  "Anzahl": 8,
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean",
+  "Imports": "CollatzFormal.Visits46",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "e53767fe9f0130e6ee134af4697fdc6375100c37060183fa66e0596261cc7759",
+  "LF": "e53767fe9f0130e6ee134af4697fdc6375100c37060183fa66e0596261cc7759",
+  "Anzahl": 8,
+  "Quelle": "formal/lean/CollatzFormal/Split47.lean",
+  "Imports": "CollatzFormal.Layer47",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "88f926118e055ae90acc83a8bb58c7883ba14427f66716659b12c372d18966d4",
+  "LF": "88f926118e055ae90acc83a8bb58c7883ba14427f66716659b12c372d18966d4",
+  "Anzahl": 8,
+  "Quelle": "formal/lean/CollatzFormal/ThirtyFive47.lean",
+  "Imports": "CollatzFormal.Small47 | CollatzFormal.Quota47",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "32a71761978051b1f82c3b636acbe7244038afe154cc87db9eb6399e217a5d55",
+  "LF": "32a71761978051b1f82c3b636acbe7244038afe154cc87db9eb6399e217a5d55",
+  "Anzahl": 8,
+  "Quelle": "formal/lean/CollatzFormal/Visits46.lean",
+  "Imports": "CollatzFormal.Band46",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "1809de7eaec6d2cdc21ea6bdb16a6b28ac91e377f83e96c735512e7d509efc78",
+  "LF": "1809de7eaec6d2cdc21ea6bdb16a6b28ac91e377f83e96c735512e7d509efc78",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.One49 | CollatzFormal.Layers49 | CollatzFormal.Anchor49 | CollatzFormal.Gaps48 | CollatzFormal.Band48 | CollatzFormal.Occupy48 | CollatzFormal.Edge48 | CollatzFormal.Load48 | CollatzFormal.Interval47 | CollatzFormal.Jump47 | CollatzFormal.Rank47 | CollatzFormal.ThirtyFive47 | CollatzFormal.Link45 | CollatzFormal.Run46 | CollatzFormal.Elimination43 | CollatzFormal.Synthesis42 | CollatzFormal.Inverse42 | CollatzFormal.Barrier42 | CollatzFormal.Shell42 | CollatzFormal.Window42 | CollatzFormal.Cut41 | CollatzFormal.Support41 | CollatzFormal.Potential41 | CollatzFormal.Pair38 | CollatzFormal.Reserve38 | CollatzFormal.Semantic38 | CollatzFormal.Phase40 | CollatzFormal.Drop40 | CollatzFormal.Bridge39 | CollatzFormal.Conflict39 | CollatzFormal.Tables39 | CollatzFormal.Length39 | CollatzFormal.Square39 | CollatzFormal.HTable37 | CollatzFormal.Memory37 | CollatzFormal.Wide37 | CollatzFormal.Table37 | CollatzFormal.Cover36 | CollatzFormal.Phase | CollatzFormal.Capacity | CollatzFormal.Signs | CollatzFormal.Inner | CollatzFormal.Potentials | CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral | CollatzFormal.ShiftRuns | CollatzFormal.Three",
+  "Umfang": "Archiv Historie"
+ },
+ {
+  "SHA256": "ee3c5be0f0672bf749b118d4803b0a4f29e693e8b91d16bdf2e01a6a98403cfb",
+  "LF": "ee3c5be0f0672bf749b118d4803b0a4f29e693e8b91d16bdf2e01a6a98403cfb",
+  "Anzahl": 7,
+  "Quelle": "formal/lean/CollatzFormal/Anchor49.lean",
+  "Imports": "CollatzFormal.Edge48",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "a1e22bb705a15a002b2e195a85363186f87ecc1564a1d2f6fa5ca813a06d5fe5",
+  "LF": "a1e22bb705a15a002b2e195a85363186f87ecc1564a1d2f6fa5ca813a06d5fe5",
+  "Anzahl": 7,
+  "Quelle": "formal/lean/CollatzFormal/Layers49.lean",
+  "Imports": "CollatzFormal.Phase47 | CollatzFormal.Rank47",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "56691f1d2b70d03d51969b3c3c2a2edb7d55b5e635d9c40dd34dd120c113a67e",
+  "LF": "56691f1d2b70d03d51969b3c3c2a2edb7d55b5e635d9c40dd34dd120c113a67e",
+  "Anzahl": 7,
+  "Quelle": "formal/lean/CollatzFormal/One49.lean",
+  "Imports": "CollatzFormal.Words",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "29ed48d36632771352f676669f183d5400d0e18e28ffd74e2d441b21ab382d40",
+  "LF": "29ed48d36632771352f676669f183d5400d0e18e28ffd74e2d441b21ab382d40",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Dust50 | CollatzFormal.Gate50 | CollatzFormal.Energy50 | CollatzFormal.One49 | CollatzFormal.Layers49 | CollatzFormal.Anchor49 | CollatzFormal.Gaps48 | CollatzFormal.Band48 | CollatzFormal.Occupy48 | CollatzFormal.Edge48 | CollatzFormal.Load48 | CollatzFormal.Interval47 | CollatzFormal.Jump47 | CollatzFormal.Rank47 | CollatzFormal.ThirtyFive47 | CollatzFormal.Link45 | CollatzFormal.Run46 | CollatzFormal.Elimination43 | CollatzFormal.Synthesis42 | CollatzFormal.Inverse42 | CollatzFormal.Barrier42 | CollatzFormal.Shell42 | CollatzFormal.Window42 | CollatzFormal.Cut41 | CollatzFormal.Support41 | CollatzFormal.Potential41 | CollatzFormal.Pair38 | CollatzFormal.Reserve38 | CollatzFormal.Semantic38 | CollatzFormal.Phase40 | CollatzFormal.Drop40 | CollatzFormal.Bridge39 | CollatzFormal.Conflict39 | CollatzFormal.Tables39 | CollatzFormal.Length39 | CollatzFormal.Square39 | CollatzFormal.HTable37 | CollatzFormal.Memory37 | CollatzFormal.Wide37 | CollatzFormal.Table37 | CollatzFormal.Cover36 | CollatzFormal.Phase | CollatzFormal.Capacity | CollatzFormal.Signs | CollatzFormal.Inner | CollatzFormal.Potentials | CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral | CollatzFormal.ShiftRuns | CollatzFormal.Three",
+  "Umfang": "Archiv Historie"
+ },
+ {
+  "SHA256": "d6db83542043fb47b6419d8458b940a5a3b034a836be5b18bbb5d22fc2c6e13d",
+  "LF": "d6db83542043fb47b6419d8458b940a5a3b034a836be5b18bbb5d22fc2c6e13d",
+  "Anzahl": 5,
+  "Quelle": "formal/lean/CollatzFormal/Dust50.lean",
+  "Imports": "CollatzFormal.Words | CollatzFormal.Edge48",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "c35c928655b0bf59c48d51144dbfbfad36545e4c2b6803307af54369d1d9af99",
+  "LF": "c35c928655b0bf59c48d51144dbfbfad36545e4c2b6803307af54369d1d9af99",
+  "Anzahl": 5,
+  "Quelle": "formal/lean/CollatzFormal/Energy50.lean",
+  "Imports": "CollatzFormal.VisitCover",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "bcf13f493a146c402d9dbcd19bcf8b12cd767167ad7020fa0b0c40cd679b5455",
+  "LF": "bcf13f493a146c402d9dbcd19bcf8b12cd767167ad7020fa0b0c40cd679b5455",
+  "Anzahl": 5,
+  "Quelle": "formal/lean/CollatzFormal/Gate50.lean",
+  "Imports": "CollatzFormal.VisitCover | Mathlib.FieldTheory.Finite.Basic",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "b625aeb1eaeea571a1b50a84131d176d2a631a632c70a6edca2909422f39e201",
+  "LF": "b625aeb1eaeea571a1b50a84131d176d2a631a632c70a6edca2909422f39e201",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/Audit.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "9e8685c98418d0fa0887b770c0dc70e41b4d9c9982367c3326573c351c9d8f5d",
+  "LF": "9e8685c98418d0fa0887b770c0dc70e41b4d9c9982367c3326573c351c9d8f5d",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/Audit18.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "9b60d314c74d419ebf1f529c7c057cfc89e840d403d7c79d536fcfd7d4b13c0e",
+  "LF": "9b60d314c74d419ebf1f529c7c057cfc89e840d403d7c79d536fcfd7d4b13c0e",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/Audit19.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "afc1fa61d00d18e857e21490d9698c642eb926791878e21e9f8015375a572c00",
+  "LF": "afc1fa61d00d18e857e21490d9698c642eb926791878e21e9f8015375a572c00",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/Audit20.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "6c0dd6f1d2818cbbd80d48ce28266b27bd41e137e13e1d4c263064a77ac4346e",
+  "LF": "6c0dd6f1d2818cbbd80d48ce28266b27bd41e137e13e1d4c263064a77ac4346e",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/Audit21.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "e32e570a4c66bf7f76923b4fbdbbedc002a2690c0fa69f3a3b85e4fa1aa15567",
+  "LF": "e32e570a4c66bf7f76923b4fbdbbedc002a2690c0fa69f3a3b85e4fa1aa15567",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/Audit22.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "6ba9ec4e1532d59eb16dbe27200b916d49182f3b87a520aae0a244e23b60b59d",
+  "LF": "6ba9ec4e1532d59eb16dbe27200b916d49182f3b87a520aae0a244e23b60b59d",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/Audit23.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "85bffc0469a8cf1be999522f2640d9d88b8efb97274c93e13968dd4ab950389a",
+  "LF": "85bffc0469a8cf1be999522f2640d9d88b8efb97274c93e13968dd4ab950389a",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/Audit24.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "1b4478ca846bc125cab892f0fd58f7feebcd1cff306644fc8d851203e184dcc7",
+  "LF": "1b4478ca846bc125cab892f0fd58f7feebcd1cff306644fc8d851203e184dcc7",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/Audit25.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "4f3ab77fd964b3d9cb31b94f053075ba1a1e58c508e179e995bf624aac6ce9a4",
+  "LF": "4f3ab77fd964b3d9cb31b94f053075ba1a1e58c508e179e995bf624aac6ce9a4",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/Audit26.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "c64ab56758cf72c4f7c7cbedea4f00f5bd77cfaaa4daa0bbca4c10a65b82f6e6",
+  "LF": "c64ab56758cf72c4f7c7cbedea4f00f5bd77cfaaa4daa0bbca4c10a65b82f6e6",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/Audit27.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "377d8896b3eb6b6bc077c15648f4923a6daf9ccd76406882b3b3ac14e6307502",
+  "LF": "377d8896b3eb6b6bc077c15648f4923a6daf9ccd76406882b3b3ac14e6307502",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/Audit28.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "e46042e43de43282d1a446e13973b106d501fba4c89af667967787b233a0c87f",
+  "LF": "e46042e43de43282d1a446e13973b106d501fba4c89af667967787b233a0c87f",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/Audit29.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "7f4af8393ead2525b77659c353033e717cc30bb55b6c03ee6f6cf3d55352b990",
+  "LF": "7f4af8393ead2525b77659c353033e717cc30bb55b6c03ee6f6cf3d55352b990",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/Audit30.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "5d5236e5faf8dea501ab96aeebaf0d1d98b0d06e70575397e92473b667f0bab8",
+  "LF": "5d5236e5faf8dea501ab96aeebaf0d1d98b0d06e70575397e92473b667f0bab8",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/Audit31.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "d92d8b692b34b64d88d205c71ed8ba3770334da2391439ecfb7efdef9311774c",
+  "LF": "d92d8b692b34b64d88d205c71ed8ba3770334da2391439ecfb7efdef9311774c",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/Audit32.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "392f0d3437f7f23a0484c4597ae276fc4c3c5e18c30b92e60c4558281f0025b4",
+  "LF": "392f0d3437f7f23a0484c4597ae276fc4c3c5e18c30b92e60c4558281f0025b4",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/Audit33.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "eb1be39a93358a8479ebb16cc0264b9b5a9b4a4721a8cc05ae9dec562e306cd3",
+  "LF": "eb1be39a93358a8479ebb16cc0264b9b5a9b4a4721a8cc05ae9dec562e306cd3",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/Audit34.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "12b1331a223cc70b83cbd3419b24528cb2583b0ae6de457a96a65be1fea9a0a0",
+  "LF": "12b1331a223cc70b83cbd3419b24528cb2583b0ae6de457a96a65be1fea9a0a0",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/Audit35.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "492670498039bf3428cdac6ae650cb0f299aee091bcade0d8ddff3774e9d9db3",
+  "LF": "492670498039bf3428cdac6ae650cb0f299aee091bcade0d8ddff3774e9d9db3",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/Audit36.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "55121032fb8e2d521f9f1028c0125fbe00e3dfe6f6decf90c6c9130fe34302d5",
+  "LF": "55121032fb8e2d521f9f1028c0125fbe00e3dfe6f6decf90c6c9130fe34302d5",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/Audit37.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "f4de64f6a164d34f2534978324ca02b991c7951d6bb9722e275fce9a34075b1a",
+  "LF": "f4de64f6a164d34f2534978324ca02b991c7951d6bb9722e275fce9a34075b1a",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/Audit39.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "c1cbcf547fd74cd58044c4b59dbe506b4449aa9805e7a3de769df0c3fb9e5452",
+  "LF": "c1cbcf547fd74cd58044c4b59dbe506b4449aa9805e7a3de769df0c3fb9e5452",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/Audit40.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "e890675d54642e6c1130a0795ae14a7c3597048ed3b47ca806aff26f11f4ec86",
+  "LF": "e890675d54642e6c1130a0795ae14a7c3597048ed3b47ca806aff26f11f4ec86",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Balance51 | CollatzFormal.Dust50 | CollatzFormal.Gate50 | CollatzFormal.Energy50 | CollatzFormal.One49 | CollatzFormal.Layers49 | CollatzFormal.Anchor49 | CollatzFormal.Gaps48 | CollatzFormal.Band48 | CollatzFormal.Occupy48 | CollatzFormal.Edge48 | CollatzFormal.Load48 | CollatzFormal.Interval47 | CollatzFormal.Jump47 | CollatzFormal.Rank47 | CollatzFormal.ThirtyFive47 | CollatzFormal.Link45 | CollatzFormal.Run46 | CollatzFormal.Elimination43 | CollatzFormal.Synthesis42 | CollatzFormal.Inverse42 | CollatzFormal.Barrier42 | CollatzFormal.Shell42 | CollatzFormal.Window42 | CollatzFormal.Cut41 | CollatzFormal.Support41 | CollatzFormal.Potential41 | CollatzFormal.Pair38 | CollatzFormal.Reserve38 | CollatzFormal.Semantic38 | CollatzFormal.Phase40 | CollatzFormal.Drop40 | CollatzFormal.Bridge39 | CollatzFormal.Conflict39 | CollatzFormal.Tables39 | CollatzFormal.Length39 | CollatzFormal.Square39 | CollatzFormal.HTable37 | CollatzFormal.Memory37 | CollatzFormal.Wide37 | CollatzFormal.Table37 | CollatzFormal.Cover36 | CollatzFormal.Phase | CollatzFormal.Capacity | CollatzFormal.Signs | CollatzFormal.Inner | CollatzFormal.Potentials | CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral | CollatzFormal.ShiftRuns | CollatzFormal.Three",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "aac029a1e3fe258601cf749d2178eeb511c95110f871a4e4d61c4838d8e72de4",
+  "LF": "aac029a1e3fe258601cf749d2178eeb511c95110f871a4e4d61c4838d8e72de4",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/CollatzFormal/Balance51.lean",
+  "Imports": "CollatzFormal.Dust50 | Mathlib.Tactic.FieldSimp | Mathlib.Analysis.SpecialFunctions.Log.Deriv | Mathlib.Analysis.Calculus.Deriv.MeanValue",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "6720a867eacf9e73a65e3b01f4467d993e4ad634699229d7738fd08df2c09ea8",
+  "LF": "6720a867eacf9e73a65e3b01f4467d993e4ad634699229d7738fd08df2c09ea8",
+  "Anzahl": 3,
+  "Quelle": "formal/lean/Inventory32.lean",
+  "Imports": "CollatzFormal | Lean",
+  "Umfang": "Archiv Basis"
+ },
+ {
+  "SHA256": "6aff1ba63ff518a39250898965daf3e1382c37c84959d1f0be7e885ce4c2a9c8",
+  "LF": "6aff1ba63ff518a39250898965daf3e1382c37c84959d1f0be7e885ce4c2a9c8",
+  "Anzahl": 1,
+  "Quelle": "methodM02/Basin.lean",
+  "Imports": "Mathlib.Tactic.Ring | Mathlib.Logic.Function.Iterate",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "e7d4db4cc3eeb563dbf39207c6bc94f0f091c0b430325d3d38103b6d72407242",
+  "LF": "e7d4db4cc3eeb563dbf39207c6bc94f0f091c0b430325d3d38103b6d72407242",
+  "Anzahl": 1,
+  "Quelle": "methodM01/TransportM.lean",
+  "Imports": "Mathlib.Tactic.Linarith | Mathlib.Tactic.Ring",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "f60a83f9b604b7bc048afd2b6acac18209803b3265478bc3800217991a732731",
+  "LF": "f60a83f9b604b7bc048afd2b6acac18209803b3265478bc3800217991a732731",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal/Dust50.lean",
+  "Imports": "CollatzFormal.Words | CollatzFormal.Edge48",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "4d053b75149bfa34d07aa56d8d7797aa550bd523f4d2cc6f368f401014dca3fb",
+  "LF": "4d053b75149bfa34d07aa56d8d7797aa550bd523f4d2cc6f368f401014dca3fb",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal/One49.lean",
+  "Imports": "CollatzFormal.Words",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "f80e09b30da5505564ae738120ca63be99466115173666a9c834698e7733aec5",
+  "LF": "f80e09b30da5505564ae738120ca63be99466115173666a9c834698e7733aec5",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Band48 | CollatzFormal.Occupy48 | CollatzFormal.Edge48 | CollatzFormal.Load48 | CollatzFormal.Interval47 | CollatzFormal.Jump47 | CollatzFormal.Rank47 | CollatzFormal.ThirtyFive47 | CollatzFormal.Link45 | CollatzFormal.Run46 | CollatzFormal.Elimination43 | CollatzFormal.Synthesis42 | CollatzFormal.Inverse42 | CollatzFormal.Barrier42 | CollatzFormal.Shell42 | CollatzFormal.Window42 | CollatzFormal.Cut41 | CollatzFormal.Support41 | CollatzFormal.Potential41 | CollatzFormal.Pair38 | CollatzFormal.Reserve38 | CollatzFormal.Semantic38 | CollatzFormal.Phase40 | CollatzFormal.Drop40 | CollatzFormal.Bridge39 | CollatzFormal.Conflict39 | CollatzFormal.Tables39 | CollatzFormal.Length39 | CollatzFormal.Square39 | CollatzFormal.HTable37 | CollatzFormal.Memory37 | CollatzFormal.Wide37 | CollatzFormal.Table37 | CollatzFormal.Cover36 | CollatzFormal.Phase | CollatzFormal.Capacity | CollatzFormal.Signs | CollatzFormal.Inner | CollatzFormal.Potentials | CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral | CollatzFormal.ShiftRuns | CollatzFormal.Three",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "0f7904ba40fef2efbd4d3c8471bb500dd7ca4cf2143dc1b8d9ac49b8ed8e26c3",
+  "LF": "0f7904ba40fef2efbd4d3c8471bb500dd7ca4cf2143dc1b8d9ac49b8ed8e26c3",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal/Edge48.lean",
+  "Imports": "CollatzFormal.Definitions | Mathlib.RingTheory.Coprime.Lemmas",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "e266ab58a306744bbcabd8ab26d0544781f569fd495fc6b57079550a3cf4cc87",
+  "LF": "e266ab58a306744bbcabd8ab26d0544781f569fd495fc6b57079550a3cf4cc87",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Interval47 | CollatzFormal.Jump47 | CollatzFormal.Rank47 | CollatzFormal.ThirtyFive47 | CollatzFormal.Link45 | CollatzFormal.Run46 | CollatzFormal.Elimination43 | CollatzFormal.Synthesis42 | CollatzFormal.Inverse42 | CollatzFormal.Barrier42 | CollatzFormal.Shell42 | CollatzFormal.Window42 | CollatzFormal.Cut41 | CollatzFormal.Support41 | CollatzFormal.Potential41 | CollatzFormal.Pair38 | CollatzFormal.Reserve38 | CollatzFormal.Semantic38 | CollatzFormal.Phase40 | CollatzFormal.Drop40 | CollatzFormal.Bridge39 | CollatzFormal.Conflict39 | CollatzFormal.Tables39 | CollatzFormal.Length39 | CollatzFormal.Square39 | CollatzFormal.HTable37 | CollatzFormal.Memory37 | CollatzFormal.Wide37 | CollatzFormal.Table37 | CollatzFormal.Cover36 | CollatzFormal.Phase | CollatzFormal.Capacity | CollatzFormal.Signs | CollatzFormal.Inner | CollatzFormal.Potentials | CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral | CollatzFormal.ShiftRuns | CollatzFormal.Three",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "1487423c2d2367139b86899ba860d014a858eceac341fa5d10fbb2c5cc765747",
+  "LF": "1487423c2d2367139b86899ba860d014a858eceac341fa5d10fbb2c5cc765747",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal/Rank47.lean",
+  "Imports": "CollatzFormal.Height47",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "58f6c975d33381527e03a0cf107d91182e6fc990df1b0ab9938dc1c101d97c4d",
+  "LF": "58f6c975d33381527e03a0cf107d91182e6fc990df1b0ab9938dc1c101d97c4d",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Jump47 | CollatzFormal.Rank47 | CollatzFormal.ThirtyFive47 | CollatzFormal.Link45 | CollatzFormal.Run46 | CollatzFormal.Elimination43 | CollatzFormal.Synthesis42 | CollatzFormal.Inverse42 | CollatzFormal.Barrier42 | CollatzFormal.Shell42 | CollatzFormal.Window42 | CollatzFormal.Cut41 | CollatzFormal.Support41 | CollatzFormal.Potential41 | CollatzFormal.Pair38 | CollatzFormal.Reserve38 | CollatzFormal.Semantic38 | CollatzFormal.Phase40 | CollatzFormal.Drop40 | CollatzFormal.Bridge39 | CollatzFormal.Conflict39 | CollatzFormal.Tables39 | CollatzFormal.Length39 | CollatzFormal.Square39 | CollatzFormal.HTable37 | CollatzFormal.Memory37 | CollatzFormal.Wide37 | CollatzFormal.Table37 | CollatzFormal.Cover36 | CollatzFormal.Phase | CollatzFormal.Capacity | CollatzFormal.Signs | CollatzFormal.Inner | CollatzFormal.Potentials | CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral | CollatzFormal.ShiftRuns | CollatzFormal.Three",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "4333a2774b93bfeb563346362133d9cfbed1140371d9dccd1987f886b5dd0661",
+  "LF": "4333a2774b93bfeb563346362133d9cfbed1140371d9dccd1987f886b5dd0661",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Link45 | CollatzFormal.Run46 | CollatzFormal.Elimination43 | CollatzFormal.Synthesis42 | CollatzFormal.Inverse42 | CollatzFormal.Barrier42 | CollatzFormal.Shell42 | CollatzFormal.Window42 | CollatzFormal.Cut41 | CollatzFormal.Support41 | CollatzFormal.Potential41 | CollatzFormal.Pair38 | CollatzFormal.Reserve38 | CollatzFormal.Semantic38 | CollatzFormal.Phase40 | CollatzFormal.Drop40 | CollatzFormal.Bridge39 | CollatzFormal.Conflict39 | CollatzFormal.Tables39 | CollatzFormal.Length39 | CollatzFormal.Square39 | CollatzFormal.HTable37 | CollatzFormal.Memory37 | CollatzFormal.Wide37 | CollatzFormal.Table37 | CollatzFormal.Cover36 | CollatzFormal.Phase | CollatzFormal.Capacity | CollatzFormal.Signs | CollatzFormal.Inner | CollatzFormal.Potentials | CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral | CollatzFormal.ShiftRuns | CollatzFormal.Three",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "cde444044e1de83e4beedecb06b436d2444f82b0568ff369f0a6b1b886d6d6ed",
+  "LF": "cde444044e1de83e4beedecb06b436d2444f82b0568ff369f0a6b1b886d6d6ed",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Link45 | CollatzFormal.Visits46 | CollatzFormal.Elimination43 | CollatzFormal.Synthesis42 | CollatzFormal.Inverse42 | CollatzFormal.Barrier42 | CollatzFormal.Shell42 | CollatzFormal.Window42 | CollatzFormal.Cut41 | CollatzFormal.Support41 | CollatzFormal.Potential41 | CollatzFormal.Pair38 | CollatzFormal.Reserve38 | CollatzFormal.Semantic38 | CollatzFormal.Phase40 | CollatzFormal.Drop40 | CollatzFormal.Bridge39 | CollatzFormal.Conflict39 | CollatzFormal.Tables39 | CollatzFormal.Length39 | CollatzFormal.Square39 | CollatzFormal.HTable37 | CollatzFormal.Memory37 | CollatzFormal.Wide37 | CollatzFormal.Table37 | CollatzFormal.Cover36 | CollatzFormal.Phase | CollatzFormal.Capacity | CollatzFormal.Signs | CollatzFormal.Inner | CollatzFormal.Potentials | CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral | CollatzFormal.ShiftRuns | CollatzFormal.Three",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "99325f55f571d20a36fb5a7a1192a672e497d84ed40b70b24b24eb8ff6eb14b8",
+  "LF": "99325f55f571d20a36fb5a7a1192a672e497d84ed40b70b24b24eb8ff6eb14b8",
+  "Anzahl": 1,
+  "Quelle": "research/round45/package/lean/Audit.lean",
+  "Imports": "CollatzFormal",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "d8b16ec07db56d71d029ef29c71a41510b569dd11db44a33b2f182c85588067b",
+  "LF": "d8b16ec07db56d71d029ef29c71a41510b569dd11db44a33b2f182c85588067b",
+  "Anzahl": 1,
+  "Quelle": "research/round45/package/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Adaptive45",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "b66037eddc7c588c7fe0a9e9b80ade26ecbc03b0092f6769724408e3a8e8d02a",
+  "LF": "b66037eddc7c588c7fe0a9e9b80ade26ecbc03b0092f6769724408e3a8e8d02a",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Pair38 | CollatzFormal.Reserve38 | CollatzFormal.Semantic38 | CollatzFormal.Phase40 | CollatzFormal.Drop40 | CollatzFormal.Bridge39 | CollatzFormal.Conflict39 | CollatzFormal.Tables39 | CollatzFormal.Length39 | CollatzFormal.Square39 | CollatzFormal.HTable37 | CollatzFormal.Memory37 | CollatzFormal.Wide37 | CollatzFormal.Table37 | CollatzFormal.Cover36 | CollatzFormal.Phase | CollatzFormal.Capacity | CollatzFormal.Signs | CollatzFormal.Inner | CollatzFormal.Potentials | CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral | CollatzFormal.ShiftRuns | CollatzFormal.Three",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "8b10b2cb5ab0903f6d556d4ea3536aac5a3910d9e2f674992cbfa21de5876de6",
+  "LF": "8b10b2cb5ab0903f6d556d4ea3536aac5a3910d9e2f674992cbfa21de5876de6",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Bridge39 | CollatzFormal.Conflict39 | CollatzFormal.Tables39 | CollatzFormal.Length39 | CollatzFormal.Square39 | CollatzFormal.HTable37 | CollatzFormal.Memory37 | CollatzFormal.Wide37 | CollatzFormal.Table37 | CollatzFormal.Cover36 | CollatzFormal.Phase | CollatzFormal.Capacity | CollatzFormal.Signs | CollatzFormal.Inner | CollatzFormal.Potentials | CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral | CollatzFormal.ShiftRuns | CollatzFormal.Three",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "197c84ab480db22022914acbba3ce02ba31021fe99b36c53f305f1f28250feb8",
+  "LF": "197c84ab480db22022914acbba3ce02ba31021fe99b36c53f305f1f28250feb8",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Bridge39 | CollatzFormal.HTable37 | CollatzFormal.Memory37 | CollatzFormal.Wide37 | CollatzFormal.Table37 | CollatzFormal.Cover36 | CollatzFormal.Phase | CollatzFormal.Capacity | CollatzFormal.Signs | CollatzFormal.Inner | CollatzFormal.Potentials | CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral | CollatzFormal.ShiftRuns | CollatzFormal.Three",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "226f54778bbf3ffbb66c0e5e4423b891e80e43470cd958c7601bf88a734c7c97",
+  "LF": "226f54778bbf3ffbb66c0e5e4423b891e80e43470cd958c7601bf88a734c7c97",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.HTable37 | CollatzFormal.Memory37 | CollatzFormal.Wide37 | CollatzFormal.Table37 | CollatzFormal.Cover36 | CollatzFormal.Phase | CollatzFormal.Capacity | CollatzFormal.Signs | CollatzFormal.Inner | CollatzFormal.Potentials | CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral | CollatzFormal.ShiftRuns | CollatzFormal.Three",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "a42dd82a6aa3465ec247aa92f00827e78bb57d3efc8faa1af4299b9dbab0e652",
+  "LF": "a42dd82a6aa3465ec247aa92f00827e78bb57d3efc8faa1af4299b9dbab0e652",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Cover36 | CollatzFormal.Phase | CollatzFormal.Capacity | CollatzFormal.Signs | CollatzFormal.Inner | CollatzFormal.Potentials | CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral | CollatzFormal.ShiftRuns | CollatzFormal.Three",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "eadec6c5621707dbfe26fbc682e8916e83194e39d57150a6e553871c48cf0611",
+  "LF": "eadec6c5621707dbfe26fbc682e8916e83194e39d57150a6e553871c48cf0611",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Capacity | CollatzFormal.Signs | CollatzFormal.Inner | CollatzFormal.Potentials | CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral | CollatzFormal.ShiftRuns | CollatzFormal.Three",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "2c6323af0b6a5bd139f1aea281c6d7d8cdc1478746eccb253666c3f91f81e8b8",
+  "LF": "2c6323af0b6a5bd139f1aea281c6d7d8cdc1478746eccb253666c3f91f81e8b8",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Signs | CollatzFormal.Inner | CollatzFormal.Potentials | CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral | CollatzFormal.ShiftRuns | CollatzFormal.Three",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "73777943e48700e2621885f754e7061abbab1c5ab616ade0d714b2179e6f5ad7",
+  "LF": "73777943e48700e2621885f754e7061abbab1c5ab616ade0d714b2179e6f5ad7",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Inner | CollatzFormal.Potentials | CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral | CollatzFormal.ShiftRuns | CollatzFormal.Three",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "8ccb8a9c26d51dccddc6c875cc7cd2ee0983e0ceef0e516d5f6d8faee5a7b164",
+  "LF": "8ccb8a9c26d51dccddc6c875cc7cd2ee0983e0ceef0e516d5f6d8faee5a7b164",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Recovery | CollatzFormal.Potentials | CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral | CollatzFormal.ShiftRuns | CollatzFormal.Three",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "2564a05461198bb933aa880b361832a2e5fc8ff53a94c42222a8f27b4610b92f",
+  "LF": "2564a05461198bb933aa880b361832a2e5fc8ff53a94c42222a8f27b4610b92f",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Potentials | CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral | CollatzFormal.ShiftRuns | CollatzFormal.Three",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "c902a0d4afbcd3815f360f38dd2f1247a2fa489b8a7b53301d52fca74fd58cf6",
+  "LF": "c902a0d4afbcd3815f360f38dd2f1247a2fa489b8a7b53301d52fca74fd58cf6",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral | CollatzFormal.ShiftRuns | CollatzFormal.Three",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "d0173fead8c971b6af7c51411f5ae29c0dfe499d7d11d504416aeea804f38b44",
+  "LF": "d0173fead8c971b6af7c51411f5ae29c0dfe499d7d11d504416aeea804f38b44",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass | CollatzFormal.Neutral",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "11a0682a3c1c4f9e4787d5c6e253b9eeb77f76b57607cf8161e51c654dc4b6ad",
+  "LF": "11a0682a3c1c4f9e4787d5c6e253b9eeb77f76b57607cf8161e51c654dc4b6ad",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound | CollatzFormal.OffsetMass",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "a4b77a8350d4d4f7e6747b5b0a63be53609758c42f345a14d8956701838befed",
+  "LF": "a4b77a8350d4d4f7e6747b5b0a63be53609758c42f345a14d8956701838befed",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark | CollatzFormal.PairBound",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "e0314092ef555b6c711f31642b88b2c0baba8817b068d38e0c95f67fe9d2079d",
+  "LF": "e0314092ef555b6c711f31642b88b2c0baba8817b068d38e0c95f67fe9d2079d",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative | CollatzFormal.FourMark",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "01d2b073f4e406bd98071a3fe2f1f9d81640475be8e01e7b78ff6b835dd981f9",
+  "LF": "01d2b073f4e406bd98071a3fe2f1f9d81640475be8e01e7b78ff6b835dd981f9",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks | CollatzFormal.Relative",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "f685e8b8e14b2e524d1e104c39fb88e9236ba5bcfdabac13326807d8c91e45ba",
+  "LF": "f685e8b8e14b2e524d1e104c39fb88e9236ba5bcfdabac13326807d8c91e45ba",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks | CollatzFormal.Blocks",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "e429497f74fd68446c07bc5090e752464ee1b15ad2b9af2b2cfb616c7ad7957d",
+  "LF": "e429497f74fd68446c07bc5090e752464ee1b15ad2b9af2b2cfb616c7ad7957d",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget | CollatzFormal.EscapeTest | CollatzFormal.VisitCover | CollatzFormal.GrowthMasks",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "e03ea8c4f01eb7597ef8dacfe388bf83bab848cf6c42999e2e2ac454b8f20c06",
+  "LF": "e03ea8c4f01eb7597ef8dacfe388bf83bab848cf6c42999e2e2ac454b8f20c06",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift | CollatzFormal.Lifts | CollatzFormal.PeriodicLift | CollatzFormal.MinimumBudget",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "af93c2c5c76d1a8cacd6c2ab059ad64d370a5e701515f60719936356e6198c18",
+  "LF": "af93c2c5c76d1a8cacd6c2ab059ad64d370a5e701515f60719936356e6198c18",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask | CollatzFormal.Distribution | CollatzFormal.BalanceTest | CollatzFormal.OrbitDrift",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "a25b2e8b95b71ddba009be656bee8f0e54da5d805c226e8e7c2d0cf1038754cd",
+  "LF": "a25b2e8b95b71ddba009be656bee8f0e54da5d805c226e8e7c2d0cf1038754cd",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer | CollatzFormal.Hit | CollatzFormal.Mask | CollatzFormal.LengthTest | CollatzFormal.LocalJump | CollatzFormal.InnerMask",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "d1b3d312e1fc868cd70aeb43c20b7db12f998b92e1277300e86117b9d6b9ec49",
+  "LF": "d1b3d312e1fc868cd70aeb43c20b7db12f998b92e1277300e86117b9d6b9ec49",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return | CollatzFormal.Deviation | CollatzFormal.Stronger | CollatzFormal.Longer",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "5a6a9ba605cc4d3d7353eabe9415a034c248fba511719a7fa2dc3d0ece457a80",
+  "LF": "5a6a9ba605cc4d3d7353eabe9415a034c248fba511719a7fa2dc3d0ece457a80",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Families | CollatzFormal.Balances | CollatzFormal.Return",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "1d84d295b7c353b5cfa8a136af4b96980b13257e66b99845693fa5068cd2425e",
+  "LF": "1d84d295b7c353b5cfa8a136af4b96980b13257e66b99845693fa5068cd2425e",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal.lean",
+  "Imports": "CollatzFormal.Families | CollatzFormal.Balances",
+  "Umfang": "Historie"
+ },
+ {
+  "SHA256": "c72324fb706497bc163f089e392e345ae5ff492f57496bdc0e11f0f6aa4e1383",
+  "LF": "c72324fb706497bc163f089e392e345ae5ff492f57496bdc0e11f0f6aa4e1383",
+  "Anzahl": 1,
+  "Quelle": "formal/lean/CollatzFormal/Escape44.lean",
+  "Imports": "CollatzFormal.Elimination43",
+  "Umfang": "Lokal"
+ }
+]

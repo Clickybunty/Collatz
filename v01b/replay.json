@@ -1,0 +1,1357 @@
+{
+ "anker_runde36.py": {
+  "risk": [
+   "break",
+   "continue",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "tail': 1131, 'edge': 372, 'capped': 1}\r\n40 {'anchors': 5, 'front': 1, 'nodes': 300001, 'capped': 1}\r\n41 {'anchors': 5, 'front': 1, 'nodes': 300001, 'capped': 1}\r\n306 {'anchors': 16710, 'front': 114}\r\n",
+  "different": []
+ },
+ "audit39.py": {
+  "risk": [
+   "assert",
+   "continue",
+   "log",
+   "return",
+   "round"
+  ],
+  "exit": null
+ },
+ "audit40.py": {
+  "risk": [
+   "assert",
+   "round"
+  ],
+  "exit": null
+ },
+ "audit41.py": {
+  "risk": [
+   "assert",
+   "round"
+  ],
+  "exit": null
+ },
+ "audit42.py": {
+  "risk": [
+   "assert",
+   "round"
+  ],
+  "exit": null
+ },
+ "audit43.py": {
+  "risk": [
+   "assert",
+   "round"
+  ],
+  "exit": null
+ },
+ "audit_44/audit44.py": {
+  "risk": [
+   "assert",
+   "continue",
+   "exit",
+   "return",
+   "round"
+  ],
+  "exit": null
+ },
+ "audit_44/catalog44.py": {
+  "risk": [
+   "assert",
+   "continue",
+   "log",
+   "range",
+   "return",
+   "round"
+  ],
+  "exit": null
+ },
+ "audit_44/clean44.py": {
+  "risk": [
+   "ThreadPoolExecutor",
+   "assert",
+   "continue",
+   "log",
+   "return"
+  ],
+  "exit": null
+ },
+ "audit_44/extra.py": {
+  "risk": [
+   "assert",
+   "log"
+  ],
+  "exit": null
+ },
+ "audit_44/inspect44.py": {
+  "risk": [
+   "assert",
+   "continue",
+   "log",
+   "return"
+  ],
+  "exit": null
+ },
+ "audit_44/local38.py": {
+  "risk": [
+   "exit",
+   "timeout"
+  ],
+  "exit": null
+ },
+ "audit_44/package.py": {
+  "risk": [
+   "assert",
+   "continue",
+   "return"
+  ],
+  "exit": null
+ },
+ "audit_44/replay44.py": {
+  "risk": [
+   "ThreadPoolExecutor",
+   "exit",
+   "float",
+   "log",
+   "log2",
+   "numpy",
+   "return",
+   "timeout"
+  ],
+  "exit": null
+ },
+ "audit_44/run.py": {
+  "risk": [
+   "assert"
+  ],
+  "exit": null
+ },
+ "audit_44/sources.py": {
+  "risk": [
+   "ThreadPoolExecutor",
+   "assert",
+   "return"
+  ],
+  "exit": null
+ },
+ "audit_44/survey.py": {
+  "risk": [
+   "assert",
+   "continue"
+  ],
+  "exit": null
+ },
+ "audit_runde32.py": {
+  "risk": [],
+  "exit": null
+ },
+ "audit_runde33.py": {
+  "risk": [
+   "assert",
+   "log",
+   "log2",
+   "range",
+   "round"
+  ],
+  "exit": null
+ },
+ "audit_runde34.py": {
+  "risk": [
+   "assert",
+   "log"
+  ],
+  "exit": null
+ },
+ "audit_runde35.py": {
+  "risk": [
+   "assert",
+   "continue",
+   "log",
+   "return"
+  ],
+  "exit": null
+ },
+ "audit_runde36.py": {
+  "risk": [
+   "assert",
+   "continue",
+   "log",
+   "return"
+  ],
+  "exit": null
+ },
+ "audit_runde37.py": {
+  "risk": [
+   "assert",
+   "log"
+  ],
+  "exit": null
+ },
+ "bounds42.py": {
+  "risk": [
+   "assert",
+   "break",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "ent': 512, 'stop': 1020, 'sharedCeiling': 15968, 'scaledCeiling': 23628, 'baseCeiling': 11233746}, {'binaryExponent': 1024, 'stop': 2045, 'sharedCeiling': 1, 'scaledCeiling': 1, 'baseCeiling': 390}]\r\n",
+  "different": []
+ },
+ "bundle41.py": {
+  "risk": [
+   "assert",
+   "round"
+  ],
+  "exit": null
+ },
+ "bundle42.py": {
+  "risk": [
+   "assert",
+   "continue",
+   "round"
+  ],
+  "exit": null
+ },
+ "bundle43.py": {
+  "risk": [
+   "assert",
+   "continue",
+   "round"
+  ],
+  "exit": null
+ },
+ "collision39.py": {
+  "risk": [
+   "assert",
+   "break",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "17063 13340496662713 335 59 91\r\n",
+  "different": []
+ },
+ "controls41.py": {
+  "risk": [
+   "assert",
+   "range",
+   "return",
+   "round"
+  ],
+  "exit": 0,
+  "tail": "middle 8\r\nR41 controls OK\r\n",
+  "different": []
+ },
+ "deckung_runde36.py": {
+  "risk": [
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "\r\n39 {'anchors': 10, 'nodes': 300001, 'boxes': 22023, 'capped': 1}\r\n40 {'anchors': 10, 'nodes': 300001, 'boxes': 16474, 'capped': 1}\r\n41 {'anchors': 10, 'nodes': 300001, 'boxes': 28210, 'capped': 1}\r\n",
+  "different": []
+ },
+ "dual42.py": {
+  "risk": [
+   "assert",
+   "continue",
+   "range"
+  ],
+  "exit": 0,
+  "tail": "62 1987688174 / 10^9\r\n71 1531675559 / 10^9\r\n",
+  "different": []
+ },
+ "dynamik_runde36.py": {
+  "risk": [
+   "continue",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": ": 11352, 'path': 4}\r\n40 {'prefix': 1, 'states': 4177}\r\n41 {'prefix': 58, 'states': 57393, 'path': 10, 'open': 3, 'example': [167, 65], 'survivors': [[167, 65], [223, 65], [251, 65]], 'suffixes': 41}\r\n",
+  "different": []
+ },
+ "elimination_runde36.py": {
+  "risk": [
+   "assert",
+   "break",
+   "continue",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "2, 8) None None\r\nseamWide20 (0, 1, 8) None None\r\n121 (1, 2) None None\r\n1231 None [2, 1, 2, 0, 0] None\r\n12121 (0,) None None\r\n132132 (0, 3) None None\r\n112211 (0, 1) None None\r\n123123 (0, 3) None None\r\n",
+  "different": []
+ },
+ "entdecke_runde31.py": {
+  "risk": [
+   "break",
+   "continue",
+   "numpy",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "6, 534, 2758, -1608, -2412, 314, -928, -696, -522, 112, 84, 126, 1336, 2004, 3006, 2, -2974, 10, 3052, 4578, 8, 12, -3588, -5382, 1570, -1098, -2514, -522]] 2987414697643395332166/420491770248316829\r\n",
+  "different": []
+ },
+ "familie_runde34.py": {
+  "risk": [
+   "assert",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "A 31024 49172 7521 2479 1\r\nA 151024 239368 37456 12544 2\r\nB 31029 49180 7521 2479 1\r\nB 151029 239376 37456 12544 2\r\ntranslations 0 8 difference 8\r\n",
+  "different": []
+ },
+ "forward39.py": {
+  "risk": [
+   "assert",
+   "continue",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "626, True]\r\n300 [51, 11630, False]\r\ndeep [33, 53, False]\r\n304 [51, 15836, True]\r\ndeep [33, 53, False]\r\n307 [51, 20500, True]\r\nCounter({51: 125, 27: 78, 25: 38, 28: 37, 26: 18, 24: 13, 23: 1}) 299298\r\n",
+  "different": []
+ },
+ "kapazitaet_runde35.py": {
+  "risk": [
+   "break",
+   "continue",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "423 810 8 [-216, -168, -120, -72, -24]\r\nplain 33019 1636 12 [-336, -312, -288, -264, -240, -216, -192, -168]\r\n1636 Counter({'box': 316, 'joint': 45, 'passes': 19, 'gap': 8, 'strict': 3, 'plain': 2})\r\n",
+  "different": []
+ },
+ "kapazitaet_runde36.py": {
+  "risk": [
+   "assert",
+   "continue",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "19\r\n{'w': [1, 1, 1, 2, 3], 'a': [11, 59, 47, 65, 13], 'j': 4, 'y': 253, 'm': 5175, 'p': 1, 'q': -1, 't': 138}\r\n",
+  "different": []
+ },
+ "kette_runde36.py": {
+  "risk": [
+   "continue",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "12803, 1219241] [1083689, 812731, 1219169, 914377, 685783]\r\n14Achain 17 [1, 2, 1, 2, 1, 1] [8, 23, 4] 3 1 [4988411, 7482617, 5611963, 8417945, 6313459] [5612059, 8418089, 6313567, 9470351, 14205527]\r\n",
+  "different": []
+ },
+ "matrix32.py": {
+  "risk": [
+   "break",
+   "continue",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "ns [0, 12, 17, 24, 74, 148, 185]\r\npartial balance 45 226755 9739 0 223093\r\npreliminary 1111211211511112113222122211114121121111213141111213311113131121211131321121112112231212213113 1282 11664 11664\r\n",
+  "different": []
+ },
+ "memory37.py": {
+  "risk": [
+   "assert",
+   "ceil",
+   "continue",
+   "floor",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "old 29 1.433996700001444 924520\r\nhistories 5 opposite pairs 4 minimum 9\r\n",
+  "different": []
+ },
+ "methodM01/package.py": {
+  "risk": [
+   "assert",
+   "continue",
+   "log",
+   "return"
+  ],
+  "exit": null
+ },
+ "methodM01/search.py": {
+  "risk": [
+   "numpy",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "[7, 11, 37, 49, 95, 107, 143, 215, 289, 713] [11, 17, 7, 37, 143, 161, 215, 323, 217, 535] True\r\n",
+  "different": []
+ },
+ "methodM01/verify.py": {
+  "risk": [
+   "assert"
+  ],
+  "exit": null
+ },
+ "methodM02/archive.py": {
+  "risk": [
+   "assert",
+   "exit",
+   "return"
+  ],
+  "exit": null
+ },
+ "methodM02/figures.py": {
+  "risk": [
+   "range",
+   "return"
+  ],
+  "exit": null
+ },
+ "methodM02/verify.py": {
+  "risk": [
+   "assert"
+  ],
+  "exit": null
+ },
+ "modelle_runde35.py": {
+  "risk": [
+   "assert",
+   "break",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "near-unit h 4655 sum 7378\r\nA free edge 16 [1, 1]\r\nA CRT bits 14898\r\nB free edge 22 [1, 1]\r\nB CRT bits 14906\r\n",
+  "different": []
+ },
+ "naht_runde36.py": {
+  "risk": [
+   "assert",
+   "break",
+   "continue",
+   "log",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": " 'positive': 3})\r\nFOUND 64763 89 [1, 2, 2, 1, 1, 3, 1, 3] 1804\r\n20 1804 Counter({'examined': 557, 'pattern': 557, 'small': 542, 'raw': 33, 'P': 32, 'disjoint': 2, 'Z': 2, 'exact': 1, 'positive': 1})\r\n",
+  "different": []
+ },
+ "pilot37.py": {
+  "risk": [
+   "break",
+   "continue",
+   "range",
+   "return",
+   "round"
+  ],
+  "exit": "Zeitlimit 45s",
+  "different": [
+   "research/round37/pilot.json"
+  ]
+ },
+ "pilot39.py": {
+  "risk": [
+   "assert",
+   "range"
+  ],
+  "exit": "Zeitlimit 45s",
+  "different": [
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "prefix39.py": {
+  "risk": [
+   "assert",
+   "range",
+   "return"
+  ],
+  "exit": 1,
+  "tail": "l\\Temp\\v01bn_rhqfbwq0\\prefix39.py\", line 17, in <module>\r\n    data=json.loads((old/'pilot.json').read_text())['46']['rest']\r\n         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\r\nKeyError: '46'\r\n",
+  "different": [
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "primes39.py": {
+  "risk": [
+   "assert",
+   "break",
+   "continue",
+   "range",
+   "return",
+   "round"
+  ],
+  "exit": 1,
+  "tail": "emp\\v01bn_rhqfbwq0\\primes39.py\", line 13, in grids\r\n    records=json.loads((old/'pilot.json').read_text())['46']['rest']\r\n            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\r\nKeyError: '46'\r\n",
+  "different": [
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "pruefe_h36.py": {
+  "risk": [
+   "assert",
+   "ceil",
+   "continue",
+   "floor",
+   "range",
+   "return"
+  ],
+  "exit": "Zeitlimit 45s",
+  "different": [
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "pruefe_kernel36.py": {
+  "risk": [
+   "assert",
+   "break",
+   "continue",
+   "range",
+   "return"
+  ],
+  "exit": null
+ },
+ "pruefe_numerische_integritaet.py": {
+  "risk": [
+   "assert",
+   "ceil",
+   "continue",
+   "exp",
+   "float",
+   "floor",
+   "isclose",
+   "log",
+   "numpy",
+   "range",
+   "return",
+   "round"
+  ],
+  "exit": null
+ },
+ "quellen_runde32.py": {
+  "risk": [
+   "return",
+   "timeout"
+  ],
+  "exit": null
+ },
+ "research/round45/package/control.py": {
+  "risk": [
+   "assert",
+   "continue",
+   "range",
+   "return"
+  ],
+  "exit": null
+ },
+ "research/round45/package/kernel.py": {
+  "risk": [],
+  "exit": null
+ },
+ "research/round45/package/verify.py": {
+  "risk": [
+   "assert"
+  ],
+  "exit": null
+ },
+ "research/visualizations/round24/figures.py": {
+  "risk": [
+   "assert",
+   "exp",
+   "log",
+   "log2",
+   "range",
+   "return"
+  ],
+  "exit": null
+ },
+ "research/visualizations/round24/study.py": {
+  "risk": [
+   "assert",
+   "exp",
+   "log2",
+   "numpy",
+   "range",
+   "return",
+   "round"
+  ],
+  "exit": 0,
+  "tail": "\n10000 Counter({1: 787, 2: 250, 3: 98, 4: 42, 5: 16, 6: 11, 7: 8, 8: 5, 9: 5, 10: 4, 11: 2})\r\n100000 Counter({1: 6971, 2: 1773, 3: 531, 4: 186, 5: 65, 6: 29, 7: 15, 9: 6, 10: 5, 8: 5, 11: 4, 12: 1})\r\n",
+  "different": [
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "research/visualizations/round25/study.py": {
+  "risk": [
+   "assert",
+   "break",
+   "continue",
+   "exit",
+   "float",
+   "floor",
+   "log",
+   "log2",
+   "range",
+   "return",
+   "round"
+  ],
+  "exit": 0,
+  "tail": "1312247677004da645ec25ed886dd', 'survival.csv': '692478f03deaacbd893729bbbb9d6839ac46d0f07b1d12e8cc65b82739f7d4fd', 'weights.png': '117daf85803c561dbea9568c1927da50ea20cfe28c0d2a43b4954ba1044990d6'}\r\n",
+  "different": [
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "research/visualizations/round26/study.py": {
+  "risk": [
+   "assert",
+   "log2",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "9321b16b0734b6e4a47df64c63127f96c06f5ec32c0a42\r\nscan.csv 88045b3b2b19c49a2c806a9af04350be7bb0123411acc58c33b5354c5a031faf\r\nminima.csv 1bd01b12ee79f31fd3b36616b4ebaa2ff49d29a514b1f90e79c316daf9ab4a86\r\n",
+  "different": [
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "research40.py": {
+  "risk": [
+   "assert",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "655991, 'stride': 108, 'count': 3}\r\n4 {'i': 40, 'lo': 38392, 'hi': 38395, 'first': 38555, 'stride': 324, 'count': 0} {'i': 48, 'lo': 983939, 'hi': 984389, 'first': 983987, 'stride': 324, 'count': 2}\r\n",
+  "different": [
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "research41.py": {
+  "risk": [
+   "assert",
+   "break",
+   "range",
+   "return"
+  ],
+  "exit": "Zeitlimit 45s",
+  "different": [
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "research42.py": {
+  "risk": [
+   "assert",
+   "continue",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "6, 'y': 977771}, '1': {'n': 80191, 'z': 60143, 'u': (1, 1, 1, 1, 1, 3), 'w': (1, 1, 1, 2, 1), 'i': 6, 'y': 228359}}, 'modulus': 746496, 'remainingBy9': {0: 4131, 1: 3570, 3: 4131, 6: 4131, 7: 4131}}\r\n",
+  "different": [
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "research43.py": {
+  "risk": [
+   "assert",
+   "continue",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "7], '-': [7, 15, 27, 39, 43, 55, 63, 75, 79, 87, 91, 111, 123, 127, 135], 'C': [11, 23, 47, 59, 71, 95, 107, 119, 143], 'BD': [13, 49, 85, 121], 'D': [31, 103, 139], 'CE': [35, 83, 131], 'DE': [67]}\r\n",
+  "different": [
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "rest37.py": {
+  "risk": [
+   "assert",
+   "continue",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "Counter()\r\n",
+  "different": [
+   "research/round37/checks.json",
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "schnitt_runde36.py": {
+  "risk": [
+   "assert",
+   "break",
+   "continue",
+   "range"
+  ],
+  "exit": 0,
+  "tail": "645, 117919, 176915]\r\ntest 6 2 [1369211, 2053841, 1540537, 1155559, 1733363, 2600069, 487525, 91423, 137159]\r\nWide20 6 2 [1369211, 2053841, 1540537, 1155559, 1733363, 2600069, 487525, 91423, 137159]\r\n",
+  "different": [
+   "research/round37/checks.json",
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "search39.py": {
+  "risk": [
+   "break",
+   "range",
+   "return",
+   "round"
+  ],
+  "exit": 1,
+  "tail": "emp\\v01bn_rhqfbwq0\\primes39.py\", line 13, in grids\r\n    records=json.loads((old/'pilot.json').read_text())['46']['rest']\r\n            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\r\nKeyError: '46'\r\n",
+  "different": [
+   "research/round37/checks.json",
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "stark_runde36.py": {
+  "risk": [
+   "break",
+   "continue",
+   "range"
+  ],
+  "exit": 0,
+  "tail": ": 1, 'Z': 1, 'strong': 1, 'positive': 1})\r\n20 49999 Counter({'boxes': 11028, 'overlap': 663, 'examined': 1, 'pattern': 1, 'small': 1, 'raw': 1, 'P': 1, 'disjoint': 1, 'Z': 1, 'strong': 1})\r\npost 708\r\n",
+  "different": [
+   "research/round37/checks.json",
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "streifen_runde35.py": {
+  "risk": [
+   "assert",
+   "range",
+   "return"
+  ],
+  "exit": "Zeitlimit 45s",
+  "different": [
+   "research/round37/checks.json",
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "suche_runde31.py": {
+  "risk": [
+   "continue",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "2, -8, -12]] 6981526/517135\r\n13 485 (1, 2, 1, 1, 3, 1, 2, 1, 1, 3, 1, 1, 3) False 2 [[2, -2, 4, 6, -2, 2, -2, 4, 6, -10, 4, 6, -18], [4, 6, 2, -8, -12, 4, 6, 10, -4, -6, 18, -8, -12]] 9933114/502829\r\n",
+  "different": [
+   "research/round37/checks.json",
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "suche_runde34.py": {
+  "risk": [
+   "break",
+   "continue",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "\n27523 2151 94 147 [3, 2, 1, 1, 2, 2] B 15 [5, 8, 12, 9, 7]\r\n27529 20647 239 377 [4, 3, 1, 1, 3, 2] B 7 [6, 9, 13, 5, 3]\r\nCounter({'box': 10369, 'half': 4364, 'candidate': 3588, 'A': 330, 'B': 100})\r\n",
+  "different": [
+   "research/round37/checks.json",
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "suche_runde35.py": {
+  "risk": [
+   "break",
+   "continue",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": " 33019 185 [4, 2, 1, 1, 2, 2] B 20 [6, 9, 14, 10, 8]\r\n7540 4891 104 [3, 2, 1, 1, 2, 1] B 5 [3, 4, 6, 5, 7]\r\nFOUND 20 B 7540 65 False\r\nCounter({'box': 2457, 'old': 519, 'joint': 191, 'B': 4, 'A': 3})\r\n",
+  "different": [
+   "research/round37/checks.json",
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "tools45/lean.py": {
+  "risk": [
+   "assert",
+   "continue",
+   "return"
+  ],
+  "exit": null
+ },
+ "tools45/minimal.py": {
+  "risk": [],
+  "exit": 0,
+  "tail": "",
+  "different": [
+   "research/round37/checks.json",
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "tools45/multiple.py": {
+  "risk": [
+   "assert",
+   "break",
+   "continue",
+   "range"
+  ],
+  "exit": 0,
+  "tail": "   ],\r\n      [\r\n        17127,\r\n        25691,\r\n        38537,\r\n        28903,\r\n        43355,\r\n        65033,\r\n        48775,\r\n        73163,\r\n        109745,\r\n        82309\r\n      ]\r\n    ]\r\n  ]\r\n}\r\n",
+  "different": [
+   "research/round37/checks.json",
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "tools45/package.py": {
+  "risk": [
+   "assert",
+   "return",
+   "round"
+  ],
+  "exit": null
+ },
+ "tools45/rebuild.py": {
+  "risk": [
+   "ThreadPoolExecutor",
+   "assert",
+   "continue",
+   "log",
+   "return"
+  ],
+  "exit": null
+ },
+ "tools45/recheck.py": {
+  "risk": [
+   "assert",
+   "timeout"
+  ],
+  "exit": 1,
+  "tail": "                  output=stdout, stderr=stderr)\r\nsubprocess.CalledProcessError: Command '['lake', 'env', 'python', '-c', 'import os;print(os.environ[\"LEAN_PATH\"])']' returned non-zero exit status 1.\r\n",
+  "different": [
+   "research/round37/checks.json",
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "tools45/testzip.py": {
+  "risk": [
+   "assert",
+   "log"
+  ],
+  "exit": null
+ },
+ "tools45/verify_release.py": {
+  "risk": [
+   "assert",
+   "return"
+  ],
+  "exit": null
+ },
+ "tools46/archive.py": {
+  "risk": [
+   "assert",
+   "return"
+  ],
+  "exit": null
+ },
+ "tools46/base.py": {
+  "risk": [
+   "ThreadPoolExecutor",
+   "assert",
+   "continue",
+   "log",
+   "return"
+  ],
+  "exit": null
+ },
+ "tools46/cells.py": {
+  "risk": [
+   "assert",
+   "continue",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "{'j': 9, 'words': 476, 'openWords': 242, 'openBinary': 855, 'open': 8756541, 'profiles': [10079, 10160, 10403], 'starts': {'11': 7002795, '12': 1753746}, 'directFree': 25489485, 'certificates': 156}\r\n",
+  "different": [
+   "research/round37/checks.json",
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "tools46/check.py": {
+  "risk": [
+   "assert",
+   "break",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "OK 452 818 17\r\n",
+  "different": [
+   "research/round37/checks.json",
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "tools46/children.py": {
+  "risk": [
+   "assert",
+   "range",
+   "return"
+  ],
+  "exit": "Zeitlimit 45s",
+  "different": [
+   "research/round37/checks.json",
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "tools46/finish.py": {
+  "risk": [
+   "assert",
+   "log"
+  ],
+  "exit": null
+ },
+ "tools46/graph.py": {
+  "risk": [
+   "assert",
+   "break",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "2, 'noOut': 125, 'forcedLabel': 1875}\r\n{'edges': 58153, 'scc': Counter({2000: 1}), 'trim': [], 'left': 2000, 'noIn': 0, 'noOut': 0, 'forcedLabel': 241, 'sum': [665, 1054], 'productImpossible': True}\r\n",
+  "different": [
+   "research/round37/checks.json",
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "tools46/kernel.py": {
+  "risk": [
+   "assert"
+  ],
+  "exit": null
+ },
+ "tools46/try.py": {
+  "risk": [
+   "log"
+  ],
+  "exit": null
+ },
+ "tools47/archive.py": {
+  "risk": [
+   "assert",
+   "return"
+  ],
+  "exit": null
+ },
+ "tools47/audit.py": {
+  "risk": [
+   "assert",
+   "log",
+   "return"
+  ],
+  "exit": null
+ },
+ "tools47/base.py": {
+  "risk": [
+   "ThreadPoolExecutor",
+   "assert",
+   "continue",
+   "log",
+   "return"
+  ],
+  "exit": null
+ },
+ "tools47/finish.py": {
+  "risk": [
+   "assert",
+   "log"
+  ],
+  "exit": null
+ },
+ "tools47/kernel.py": {
+  "risk": [
+   "assert"
+  ],
+  "exit": null
+ },
+ "tools47/returns.py": {
+  "risk": [
+   "assert",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "['AA', 'AABAAABAAABAAABAA', 'AABAAABAAABAAABAAABAA']\r\n",
+  "different": [
+   "research/round37/checks.json",
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "tools47/try.py": {
+  "risk": [
+   "exit",
+   "log"
+  ],
+  "exit": null
+ },
+ "tools48/archive.py": {
+  "risk": [
+   "assert",
+   "return"
+  ],
+  "exit": null
+ },
+ "tools48/audit.py": {
+  "risk": [
+   "assert",
+   "continue",
+   "range",
+   "return"
+  ],
+  "exit": null
+ },
+ "tools48/base.py": {
+  "risk": [
+   "ThreadPoolExecutor",
+   "assert",
+   "continue",
+   "log",
+   "return"
+  ],
+  "exit": null
+ },
+ "tools48/figure.py": {
+  "risk": [
+   "assert",
+   "log2",
+   "range",
+   "return"
+  ],
+  "exit": null
+ },
+ "tools48/finish.py": {
+  "risk": [
+   "assert",
+   "log"
+  ],
+  "exit": null
+ },
+ "tools48/kernel.py": {
+  "risk": [
+   "assert"
+  ],
+  "exit": null
+ },
+ "tools48/small.py": {
+  "risk": [
+   "assert",
+   "range"
+  ],
+  "exit": 0,
+  "tail": "",
+  "different": [
+   "research/round37/checks.json",
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "tools48/try.py": {
+  "risk": [
+   "exit",
+   "log"
+  ],
+  "exit": null
+ },
+ "tools49/archive.py": {
+  "risk": [
+   "assert",
+   "return"
+  ],
+  "exit": null
+ },
+ "tools49/audit.py": {
+  "risk": [
+   "assert",
+   "continue",
+   "range",
+   "return"
+  ],
+  "exit": null
+ },
+ "tools49/base.py": {
+  "risk": [
+   "ThreadPoolExecutor",
+   "assert",
+   "continue",
+   "log",
+   "return"
+  ],
+  "exit": null
+ },
+ "tools49/finish.py": {
+  "risk": [
+   "assert",
+   "log"
+  ],
+  "exit": null
+ },
+ "tools49/kernel.py": {
+  "risk": [
+   "assert"
+  ],
+  "exit": null
+ },
+ "tools49/plot.py": {
+  "risk": [
+   "range",
+   "return"
+  ],
+  "exit": null
+ },
+ "tools49/prefix.py": {
+  "risk": [
+   "assert",
+   "break",
+   "float",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": ", 2, 2, 3, 4, 4, 5, 4, 5, 5, 5, 6, 5, 6, 6, 5, 5, 4] 12.196122310725961\r\n[6222085883, 1927118587] [0, 0, 1, 1, 2, 2, 3, 4, 3, 4, 4, 5, 5, 5, 6, 5, 6, 6, 5, 5, 4] 12.13418831866608\r\n(35, 7, 2, 5, 35)\r\n",
+  "different": [
+   "research/round37/checks.json",
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "tools49/recheck.py": {
+  "risk": [
+   "assert",
+   "break",
+   "continue",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "4689346 0\r\n",
+  "different": [
+   "research/round37/checks.json",
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "tools49/try.py": {
+  "risk": [
+   "exit",
+   "log"
+  ],
+  "exit": null
+ },
+ "tools50/archive.py": {
+  "risk": [
+   "assert",
+   "return"
+  ],
+  "exit": null
+ },
+ "tools50/audit.py": {
+  "risk": [
+   "assert",
+   "continue",
+   "range",
+   "return"
+  ],
+  "exit": null
+ },
+ "tools50/base.py": {
+  "risk": [
+   "ThreadPoolExecutor",
+   "assert",
+   "continue",
+   "log",
+   "return"
+  ],
+  "exit": null
+ },
+ "tools50/finish.py": {
+  "risk": [
+   "assert",
+   "log"
+  ],
+  "exit": null
+ },
+ "tools50/kernel.py": {
+  "risk": [
+   "assert"
+  ],
+  "exit": null
+ },
+ "tools50/plot.py": {
+  "risk": [
+   "log2",
+   "range",
+   "return",
+   "round"
+  ],
+  "exit": null
+ },
+ "tools50/try.py": {
+  "risk": [
+   "exit",
+   "log"
+  ],
+  "exit": null
+ },
+ "tools51/archive.py": {
+  "risk": [
+   "assert",
+   "return"
+  ],
+  "exit": null
+ },
+ "tools51/base.py": {
+  "risk": [
+   "ThreadPoolExecutor",
+   "assert",
+   "continue",
+   "log",
+   "return"
+  ],
+  "exit": null
+ },
+ "tools51/finish.py": {
+  "risk": [
+   "assert",
+   "log"
+  ],
+  "exit": null
+ },
+ "tools51/kernel.py": {
+  "risk": [
+   "assert"
+  ],
+  "exit": null
+ },
+ "tools51/moment.py": {
+  "risk": [
+   "assert",
+   "numpy",
+   "range",
+   "return"
+  ],
+  "exit": "Zeitlimit 45s",
+  "different": [
+   "research/round37/checks.json",
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "tools51/replay.py": {
+  "risk": [
+   "assert",
+   "log",
+   "return"
+  ],
+  "exit": null
+ },
+ "tools51/try.py": {
+  "risk": [
+   "exit",
+   "log"
+  ],
+  "exit": null
+ },
+ "tools51/verify.py": {
+  "risk": [
+   "assert",
+   "return"
+  ],
+  "exit": 1,
+  "tail": "ffering, encoding, errors, newline)\r\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nFileNotFoundError: [Errno 2] No such file or directory: 'COLLATZ_RUNDE51_DOKUMENTATION.zip'\r\n",
+  "different": [
+   "research/round37/checks.json",
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "wort_runde34.py": {
+  "risk": [
+   "assert",
+   "continue",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "71188076142, (2324522934, (1, 2, 1, 1, 1, 1, 2, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 2, 1), 19, 2))\r\n6761 (492, 2398081806904436129, (258280326, (1, 1, 2, 1, 1, 1, 1, 1, 1, 3, 1, 2, 1, 1, 1, 1, 1), 17, 2))\r\n",
+  "different": [
+   "research/round37/checks.json",
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "zertifikate_runde31.py": {
+  "risk": [
+   "continue",
+   "range"
+  ],
+  "exit": 0,
+  "tail": "l,M02 2916 1458 G03 remainder 193424702324987819\r\nold,HH [6834, 5253] old triangle 23\r\nfirst empty triangle 23\r\n10 v,mU,mT,h 6 2 5 7 N,W 87049/6487 444046/6487 local,M02 54 54 G03 remainder 2718\r\nOK\r\n",
+  "different": [
+   "research/round37/checks.json",
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ },
+ "zuordnung_runde35.py": {
+  "risk": [
+   "assert",
+   "break",
+   "range",
+   "return"
+  ],
+  "exit": 0,
+  "tail": "",
+  "different": [
+   "research/round37/checks.json",
+   "research/round37/pilot.json",
+   "research/round39/anchors.json"
+  ]
+ }
+}

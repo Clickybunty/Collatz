@@ -1,0 +1,26 @@
+{
+  "pruefe_h36.py": {
+    "exit": 0,
+    "tail": "ranches': 75}\r\n37 {'inputs': 237, 'branches': 75}\r\n38 {'inputs': 242, 'branches': 75}\r\n39 {'inputs': 261, 'branches': 75}\r\n40 {'inputs': 269, 'branches': 75}\r\n41 {'inputs': 471, 'branches': 1236045}\r\n",
+    "different": []
+  },
+  "research41.py": {
+    "exit": 0,
+    "tail": "hird': '7/24'}, {'m': 3, 'peak': 0, 'sum': '23/9', 'meanThird': '23/81'}, {'m': 4, 'peak': 1, 'sum': '119/36', 'meanThird': '119/432'}, {'m': 5, 'peak': 0, 'sum': '319/81', 'meanThird': '319/1215'}]\r\n",
+    "different": []
+  },
+  "pilot37.py": {
+    "exit": 0,
+    "tail": "23835 0 0 1462\r\n41 330702 0 0 23066\r\n42 30404 0 0 1861\r\n43 0 0 0 0\r\n44 89848 0 0 5653\r\n45 42613 0 0 2697\r\n46 480695 594 33 38794\r\n47 52578 0 0 3435\r\n48 0 0 0 0\r\n49 127171 0 0 8473\r\n50 70505 0 0 4728\r\n",
+    "different": [
+      "research/round37/pilot.json"
+    ]
+  },
+  "pilot39.py": {
+    "exit": "Zeitlimit 240s",
+    "tail": "",
+    "different": [
+      "research/round39/anchors.json"
+    ]
+  }
+}

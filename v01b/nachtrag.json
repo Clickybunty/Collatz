@@ -1,0 +1,306 @@
+[
+ {
+  "ID": "T0007",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {p t f s : ℕ} {x y u v z w b c L : ℤ},   2 ^ t * x = 3 ^ p * u + b →     2 ^ t * y = 3 ^ p * v + b →       3 ^ f * x + c = 2 ^ s * z →         3 ^ f * y + c = 2 ^ s * w →           Odd z → Odd w → u ≠ v → L ≤ x → L ≤ y → x < 2 * L → y < 2 * L → 2 ^ (s + 1) * 3 ^ p < L",
+  "Quelle": "formal/lean/CollatzFormal/Anchor49.lean:3",
+  "Einordnung": "L1 Zwei gemeinsame Offsets und ungerade Enden erzwingen 3^p und 2^(s+1) als Teiler der Ankerdifferenz. u≠v macht diese ungleich null. In [L,2L) folgt die strikte Schranke. Keine Existenz einer Maske."
+ },
+ {
+  "ID": "T0008",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {n x s e : ℕ},   s < e →     2 ^ e * n ≤ 2 ^ s * x →       20 * (2 ^ s * x) ≤ 21 * (2 ^ e * n) → 2 * n ≤ x ∧ 2 ^ (e - s) * n ≤ x ∧ 20 * x ≤ 21 * (2 ^ (e - s) * n)",
+  "Quelle": "formal/lean/CollatzFormal/Anchor49.lean:14",
+  "Einordnung": "L1 Kürzen von 2^s ist zulässig. e>s liefert Faktor mindestens zwei. Die obere Schranke ist inklusive, n=0 erzwingt x=0."
+ },
+ {
+  "ID": "T0009",
+  "Objekt": "O15",
+  "Kategorie": "B6",
+  "Aussage": "∀ (a b z y n : ℕ), 2 ^ a * y = 3 * z + 1 → 2 ^ b * n = 3 * y + 1 → 2 ^ (a + b) * n = 9 * z + 2 ^ a + 3",
+  "Quelle": "formal/lean/CollatzFormal/Balance51.lean:10",
+  "Einordnung": "L2 Multiplikation der zweiten Kante mit 2^a und Einsetzen der ersten genügt auch bei formalen Tiefen null. Keine Exaktheit der Bewertungen im Typ."
+ },
+ {
+  "ID": "T0010",
+  "Objekt": "O15",
+  "Kategorie": "B6",
+  "Aussage": "∀ (q d a b z y n x : ℕ),   2 ^ a * y = 3 * z + 1 →     2 ^ b * n = 3 * y + 1 →       2 ^ (d + (a + b)) * ↑n - 3 ^ (q + 2) * ↑x = 9 * (2 ^ d * ↑z - 3 ^ q * ↑x) + 2 ^ d * (2 ^ a + 3)",
+  "Quelle": "formal/lean/CollatzFormal/Balance51.lean:15",
+  "Einordnung": "L2 Ganzzahlige Differenz mit neunfachem Präfix und positivem Zusatz 2^d(2^a+3). q,d,x frei. Die Realisierung der vorherigen Kanten wird nicht gebraucht."
+ },
+ {
+  "ID": "T0011",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {α : Type} [inst : AddCommGroup α] (u : ℕ → α) (k : ℕ),   u k = u 0 → ∑ i ∈ Finset.range k, u (i + 1) = ∑ i ∈ Finset.range k, u i",
+  "Quelle": "formal/lean/CollatzFormal/Balance51.lean:22",
+  "Einordnung": "L8 Nur Endgleichheit, beliebige additive kommutative Gruppe. Auch k=0. Kein Periodizitätsschluss."
+ },
+ {
+  "ID": "T0012",
+  "Objekt": "O04",
+  "Kategorie": "B5",
+  "Aussage": "∀ {w : Collatz.Word} (c : Collatz.Cycle w) (p : ℕ → ℤ), ∑ i ∈ Finset.range w.k, (p (c.x i) - p (Collatz.U (c.x i))) = 0",
+  "Quelle": "formal/lean/CollatzFormal/Balance51.lean:26",
+  "Einordnung": "L1 Für Cycle liefert Teleskopieren Null bei jedem ganzzahligen Preis. Ein einzelner beliebiger Preis liefert keine Umkehrung."
+ },
+ {
+  "ID": "T0013",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ (k : ℕ) (x y : ℕ → ℕ),   (∀ (i : ℕ), Odd (x i)) → (∀ (i : ℕ), Odd (y i)) → ∃ d, ∑ i ∈ Finset.range k, |↑(x i) - ↑(y i)| = 2 * ↑d",
+  "Quelle": "formal/lean/CollatzFormal/Balance51.lean:33",
+  "Einordnung": "L1 Summe gerader Beträge ist gerade, d darf null sein. Endliche ungerade Listen müssen außerhalb des Bereichs ungerade fortgesetzt werden. Positivität separat."
+ },
+ {
+  "ID": "T0014",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ (x y N a : ℕ),   1 < N → N ≤ x → Odd x → Odd y → 2 ^ a * y = 3 * x + 1 → (3 / ↑y - 2 / ↑x) * ((3 * ↑N + 1) / ↑y - 4 * ↑N / ↑x) ≥ 0",
+  "Quelle": "formal/lean/CollatzFormal/Balance51.lean:48",
+  "Einordnung": "L1 Bei Tiefe eins ist 3/y−2/x negativ und der zweite Faktor negativ. Ab zwei sind beide nichtnegativ dank x≥N>1. Keine untere Schranke für y vorausgesetzt."
+ },
+ {
+  "ID": "T0015",
+  "Objekt": "O18",
+  "Kategorie": "B6",
+  "Aussage": "∀ (u : ℕ → ℚ) (k : ℕ) (N m : ℚ),   1 < N →     u k = u 0 →       ∑ i ∈ Finset.range k, u i = ↑k * m →         (∀ (i : ℕ), (3 * u (i + 1) - 2 * u i) * ((3 * N + 1) * u (i + 1) - 4 * N * u i) ≥ 0) →           (N - 1) * ↑k * m ^ 2 ≤ 5 * (7 * N + 1) * ∑ i ∈ Finset.range k, (u i - m) ^ 2",
+  "Quelle": "formal/lean/CollatzFormal/Balance51.lean:75",
+  "Einordnung": "L1 Rationales Summenlemma mit Endgleichheit. Kantenprämisse für alle Indizes, durch periodische Fortsetzung für positive Länge erreichbar. k=0 gibt keine Streuung."
+ },
+ {
+  "ID": "T0016",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "∀ {w : Collatz.Word} (c : Collatz.Cycle w) (N : ℕ) (m : ℚ),   1 < N →     (∀ (i : ℕ), N ≤ c.x i) →       ∑ i ∈ Finset.range w.k, 1 / ↑(c.x i) = ↑w.k * m →         (↑N - 1) * ↑w.k * m ^ 2 ≤ 5 * (7 * ↑N + 1) * ∑ i ∈ Finset.range w.k, (1 / ↑(c.x i) - m) ^ 2",
+  "Quelle": "formal/lean/CollatzFormal/Balance51.lean:90",
+  "Einordnung": "L1 Die Streuung ist eine Summe von Quadraten um das angegebene Mittel. Für die Varianz pro Zustand durch k teilen. N ist eine untere Schranke."
+ },
+ {
+  "ID": "T0017",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ (x H : ℕ), x ≤ H → ∑ t ∈ Finset.range H, Collatz.R51.cut t x = ↑H - ↑x",
+  "Quelle": "formal/lean/CollatzFormal/Balance51.lean:101",
+  "Einordnung": "L8 Der Schnitt ab x bis H exklusiv hat H−x Zellen, auch bei x=H. Ohne obere Schranke keine solche ganzzahlige Differenz."
+ },
+ {
+  "ID": "T0018",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ (s : Finset ℕ) (f : ℕ → ℤ), (∀ i ∈ s, ∀ j ∈ s, f i ≤ 0 ∨ 0 ≤ f j) → |∑ i ∈ s, f i| = ∑ i ∈ s, |f i|",
+  "Quelle": "formal/lean/CollatzFormal/Balance51.lean:111",
+  "Einordnung": "L8 Die Disjunktion für alle geordneten Paare verbietet gemischte strikte Vorzeichen. Gilt auch auf leerer Menge."
+ },
+ {
+  "ID": "T0019",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (x y : ℕ → ℕ) (H k : ℕ),   Monotone x →     Monotone y →       (∀ i < k, x i ≤ H ∧ y i ≤ H) →         ∑ t ∈ Finset.range H, |∑ i ∈ Finset.range k, (Collatz.R51.cut t (x i) - Collatz.R51.cut t (y i))| =           ∑ i ∈ Finset.range k, |↑(x i) - ↑(y i)|",
+  "Quelle": "formal/lean/CollatzFormal/Balance51.lean:123",
+  "Einordnung": "L1 Globale Monotonie beider Folgen, endliche Listen konstant fortsetzen. Flächengleichheit für sortierte Paarung ohne Division durch k. Kein eigenständiger Optimierungssatz."
+ },
+ {
+  "ID": "T0020",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (I : Finset ℕ) (T : ℕ → ℕ) (B : Finset ℕ), Set.InjOn T ↑I → Finset.image T I ⊆ B → I.card ≤ B.card",
+  "Quelle": "formal/lean/CollatzFormal/Balance51.lean:148",
+  "Einordnung": "L1 Injektivität auf der gesamten Auswahl und Bildinklusion nötig. Kein Beweis der hinreichenden Richtung von Hall."
+ },
+ {
+  "ID": "T0021",
+  "Objekt": "O18",
+  "Kategorie": "B6",
+  "Aussage": "∀ (x m B : ℝ), 0 < x → 0 < m → x ≤ B → m ≤ B → x ≠ m → Real.log x < Real.log m + (x - m) / m - (x - m) ^ 2 / (2 * B ^ 2)",
+  "Quelle": "formal/lean/CollatzFormal/Balance51.lean:152",
+  "Einordnung": "L1 Positives x und m bis B und x≠m liefern echte Verbesserung. Bei Gleichheit verschwindet der gesamte Rest."
+ },
+ {
+  "ID": "T0022",
+  "Objekt": "O18",
+  "Kategorie": "B6",
+  "Aussage": "∀ (u : ℕ → ℝ) (k : ℕ) (m B : ℝ),   0 < m →     m ≤ B →       (∀ i < k, 0 < u i ∧ u i ≤ B) →         ∑ i ∈ Finset.range k, u i = ↑k * m →           (∃ i < k, u i ≠ m) →             ∑ i ∈ Finset.range k, Real.log (u i) < ↑k * Real.log m - (∑ i ∈ Finset.range k, (u i - m) ^ 2) / (2 * B ^ 2)",
+  "Quelle": "formal/lean/CollatzFormal/Balance51.lean:190",
+  "Einordnung": "L1 Existenz einer abweichenden Stelle erzwingt k>0. Mittelgleichung beseitigt lineare Summe. Striktheit fällt bei konstanter Liste weg."
+ },
+ {
+  "ID": "T0023",
+  "Objekt": "O15",
+  "Kategorie": "B6",
+  "Aussage": "∀ (a : ℕ → ℕ) (k l : ℕ),   (∀ (i : ℕ), a (i + k) = a i) →     have h := fun i => Collatz.S (fun j => a (i + j)) l;     ∑ i ∈ Finset.range k, h i = l * Collatz.S a k ∧ ∀ (i : ℕ), h (i + 1) + a i = h i + a (i + l)",
+  "Quelle": "formal/lean/CollatzFormal/Balances.lean:6",
+  "Einordnung": "L8 Periodische Folge natürlicher Zahlen. Umsummieren liefert l-faches Budget, Differenz der Nachbarfenster hebt innere Summanden auf. Auch l=0. Mittelbildung erfordert k>0."
+ },
+ {
+  "ID": "T0024",
+  "Objekt": "O04",
+  "Kategorie": "B5",
+  "Aussage": "∀ {w : Collatz.Word} (c : Collatz.Cycle w), 2 ^ Collatz.S w.a w.k / 3 ^ w.k = ∏ i ∈ Finset.range w.k, c.factor i",
+  "Quelle": "formal/lean/CollatzFormal/Balances.lean:31",
+  "Einordnung": "L1 Produkte der echten Kanten kürzen sich bei Endgleichheit, Positivität erlaubt Division. Gilt als notwendige Bedingung, Produkt allein entscheidet keine Rückkehr einer ungeordneten Liste."
+ },
+ {
+  "ID": "T0025",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "∀ {w : Collatz.Word} (c : Collatz.Cycle w) (u v : ℕ),   u < w.k →     v < w.k →       (∀ i < w.k, c.x u ≤ c.x i ∧ c.x i ≤ c.x v) →         c.factor v ^ w.k < 2 ^ Collatz.S w.a w.k / 3 ^ w.k ∧           2 ^ Collatz.S w.a w.k / 3 ^ w.k < c.factor u ^ w.k ∧             3 ^ w.k < 2 ^ Collatz.S w.a w.k ∧ 2 ^ Collatz.S w.a w.k < 4 ^ w.k",
+  "Quelle": "formal/lean/CollatzFormal/Balances.lean:54",
+  "Einordnung": "L1 Die beiden Indizes müssen im ersten Umlauf liegen und Extremwerte realisieren. Injektivität und Länge größer eins machen die Produktschranken strikt. Beim Fixpunkt bricht die Striktheit weg."
+ },
+ {
+  "ID": "T0026",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ (n k : ℕ), Collatz.budgetAt n (k + 1) = Collatz.budgetAt n k + Collatz.v (Collatz.U^[k] n)",
+  "Quelle": "formal/lean/CollatzFormal/BalanceTest.lean:10",
+  "Einordnung": "L8 Rekursion der Bewertungssumme. Für alle natürlichen n definiert, kein eigenständiger Nachweis echter positiver Bahnen."
+ },
+ {
+  "ID": "T0027",
+  "Objekt": "O21",
+  "Kategorie": "B12",
+  "Aussage": "∀ {n x : ℕ}, Collatz.reachesOne n → ∀ {t : ℕ}, Collatz.C^[t] x = n → Collatz.reachesOne x",
+  "Quelle": "formal/lean/CollatzFormal/BalanceTest.lean:16",
+  "Einordnung": "L8 Zeiten addieren bei C. Der Vorgänger muss kein periodischer Punkt sein."
+ },
+ {
+  "ID": "T0028",
+  "Objekt": "O21",
+  "Kategorie": "B12",
+  "Aussage": "∀ {n : ℕ}, Collatz.reachesOne n → ∀ (r : ℕ), Collatz.reachesOne (2 ^ r * n)",
+  "Quelle": "formal/lean/CollatzFormal/BalanceTest.lean:21",
+  "Einordnung": "L1 r Halbierungen liefern n. Die Potenzfamilie belegt keine positive Dichte."
+ },
+ {
+  "ID": "T0029",
+  "Objekt": "O21",
+  "Kategorie": "B12",
+  "Aussage": "∀ {x n : ℕ}, Collatz.reachesOne n → Odd x → 3 * x + 1 = n → Collatz.reachesOne x",
+  "Quelle": "formal/lean/CollatzFormal/BalanceTest.lean:24",
+  "Einordnung": "L1 Die Kante 3x+1=n geht unter C zu n. Für U fehlte hier das Entfernen der Zweier."
+ },
+ {
+  "ID": "T0030",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ {n : ℕ}, Odd n → ∀ (i : ℕ), Odd (Collatz.U^[i] n)",
+  "Quelle": "formal/lean/CollatzFormal/BalanceTest.lean:29",
+  "Einordnung": "L8 Iteration erhält ungerade Werte auch bei Index null."
+ },
+ {
+  "ID": "T0031",
+  "Objekt": "O21",
+  "Kategorie": "B12",
+  "Aussage": "∀ {n : ℕ}, Odd n → (Collatz.reachesOne n ↔ ∃ k, Collatz.U^[k] n = 1)",
+  "Quelle": "formal/lean/CollatzFormal/BalanceTest.lean:34",
+  "Einordnung": "L1 Zusammenfassen vollständiger Halbierungsblöcke bis zum ungeraden Ende. Keine Gleichsetzung der Zeiten. n=1 hat Zeuge null."
+ },
+ {
+  "ID": "T0032",
+  "Objekt": "O14",
+  "Kategorie": "B2",
+  "Aussage": "∀ {n : ℕ},   Odd n → ∀ (k : ℕ), (∀ i < k, Collatz.U^[i] n ≠ 1) → 3 ^ k * 2 ^ Collatz.budgetAt n k * Collatz.U^[k] n ≤ 10 ^ k * n",
+  "Quelle": "formal/lean/CollatzFormal/BalanceTest.lean:62",
+  "Einordnung": "L1 Kein Treffer vor k impliziert x≥3 an allen Quellen, daher 3(3x+1)≤10x. Der letzte Zustand darf eins sein."
+ },
+ {
+  "ID": "T0033",
+  "Objekt": "O14",
+  "Kategorie": "B4",
+  "Aussage": "∀ {n : ℕ}, Odd n → ∀ (k : ℕ), 10 ^ k * n < 3 ^ k * 2 ^ Collatz.budgetAt n k → ∃ i < k, Collatz.U^[i] n = 1",
+  "Quelle": "formal/lean/CollatzFormal/BalanceTest.lean:82",
+  "Einordnung": "L1 Striktes Überschreiten liefert per Kontraposition einen früheren Treffer, keinen Zyklusausschluss. Endwert positiv durch Ungeradheit."
+ },
+ {
+  "ID": "T0034",
+  "Objekt": "O21",
+  "Kategorie": "B5",
+  "Aussage": "∀ {n : ℕ}, Odd n → (Collatz.reachesOne n ↔ ∃ k, 10 ^ k * n < 3 ^ k * 2 ^ Collatz.budgetAt n k)",
+  "Quelle": "formal/lean/CollatzFormal/BalanceTest.lean:89",
+  "Einordnung": "L1 Die Umkehr nutzt nach Treffer den festen Schwanz an eins. Pro Schritt wächst die Testquote um 12/10. Kein einheitliches k für alle Starts."
+ },
+ {
+  "ID": "T0035",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {x y z d s f t : ℕ}, Collatz.R46.Leg x y d s → Collatz.R46.Leg y z f t → Collatz.R46.Leg x z (d + f) (s + t)",
+  "Quelle": "formal/lean/CollatzFormal/Band46.lean:13",
+  "Einordnung": "L2 Leg verlangt nur zwei Produktungleichungen und d≤s. Multiplikation verkettet sie ohne Annahme eines wirklichen Weges."
+ },
+ {
+  "ID": "T0036",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ {w : Collatz.Word} (C : Collatz.Cycle w),   (∀ (i : ℕ), 20000 ≤ C.x i) → ∀ (i n : ℕ), Collatz.R46.Leg (C.x i) (C.x (i + n)) n (Collatz.R46.total w.a i n)",
+  "Quelle": "formal/lean/CollatzFormal/Band46.lean:36",
+  "Einordnung": "L1 Wirklicher Weg erfordert in diesem Satz durchgehend mindestens 20000. Auch leeres Segment, beliebig viele Umläufe."
+ },
+ {
+  "ID": "T0037",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {N x y d s : ℕ},   0 < N →     Collatz.R46.Band N x →       Collatz.R46.Band N y → Collatz.R46.Leg x y d s → 20 * 3 ^ d ≤ 21 * 2 ^ s ∧ 20 * 2 ^ s * 20000 ^ d ≤ 21 * 60001 ^ d",
+  "Quelle": "formal/lean/CollatzFormal/Band46.lean:52",
+  "Einordnung": "L1 N>0 und beide Enden im geschlossenen Band liefern nach Kürzen die beiden Potenztests. Kein Bandzwang für jeden Zwischenwert."
+ },
+ {
+  "ID": "T0038",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {d s : ℕ},   0 < d → 20 * 3 ^ d ≤ 21 * 2 ^ s → 20 * 2 ^ s * 20000 ^ d ≤ 21 * 60001 ^ d → 17 * s ≤ 27 * d ∧ 19 * d ≤ 12 * s",
+  "Quelle": "formal/lean/CollatzFormal/Band46.lean:61",
+  "Einordnung": "L1 Positive Länge und beide Potenztests liefern inklusive rationale Steigungsgrenzen. Kein Existenzschluss auf ein Wort."
+ },
+ {
+  "ID": "T0039",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {d s : ℕ},   0 < d →     17 * s ≤ 27 * d →       19 * d ≤ 12 * s →         5 * s + 1 ≤ 8 * d ∧           d = 12 * (27 * d - 17 * s) + 17 * (12 * s - 19 * d) ∧             s = 19 * (27 * d - 17 * s) + 27 * (12 * s - 19 * d) ∧               (8 * d = 5 * s + 1 → d = 12 ∧ s = 19 ∨ d = 17 ∧ s = 27)",
+  "Quelle": "formal/lean/CollatzFormal/Band46.lean:100",
+  "Einordnung": "L1 Beide nichtnegativen Koeffizienten entstehen aus Determinante 12·27−17·19=1. Positive Länge gibt mindestens eine Einheit Kosten."
+ },
+ {
+  "ID": "T0040",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {d s a E : ℕ},   17 * s ≤ 27 * d →     19 * d ≤ 12 * s →       8 * d ≤ 5 * s + E + 1 →         a + d ≤ s + 1 → a ≤ 7 * (27 * d - 17 * s) + 10 * (12 * s - 19 * d) + 1 ∧ a ≤ 10 * (E + 1) + 1",
+  "Quelle": "formal/lean/CollatzFormal/Band46.lean:105",
+  "Einordnung": "L1 Die Schranke benutzt neben den Kegelgrenzen das Einzelbudget und a+d≤s+1. Kein universelles E vorausgesetzt."
+ },
+ {
+  "ID": "T0041",
+  "Objekt": "O21",
+  "Kategorie": "B6",
+  "Aussage": "∀ {x y : ℕ}, x < y → Collatz.U x = Collatz.U y → 4 * x + 1 ≤ y",
+  "Quelle": "formal/lean/CollatzFormal/Band48.lean:5",
+  "Einordnung": "L2 Die formal totalisierte Funktion erlaubt auch gerade Eingaben. Gleiches Bild erzwingt positive gerade Differenz der Bewertungen durch Reduktion modulo drei."
+ },
+ {
+  "ID": "T0042",
+  "Objekt": "O21",
+  "Kategorie": "B6",
+  "Aussage": "∀ {L H x y : ℕ}, H ≤ 4 * L → L ≤ x → x ≤ H → L ≤ y → y ≤ H → Collatz.U x = Collatz.U y → x = y",
+  "Quelle": "formal/lean/CollatzFormal/Band48.lean:22",
+  "Einordnung": "L1 Bei H≤4L verletzt das größere von zwei verschiedenen Urbildern die obere Grenze. Der Gleichheitsrand ist eingeschlossen."
+ },
+ {
+  "ID": "T0043",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (s : Finset ℕ) (N : ℕ), (∀ x ∈ s, N ≤ x ∧ 20 * x ≤ 21 * N) → (Finset.image Collatz.U s).card = s.card",
+  "Quelle": "formal/lean/CollatzFormal/Band48.lean:29",
+  "Einordnung": "L1 Injektiv auf einem endlichen Band, keine Aussage über Bildgleichheit mit der Quelle."
+ },
+ {
+  "ID": "T0044",
+  "Objekt": "O14",
+  "Kategorie": "B2",
+  "Aussage": "∀ {x y : ℕ} (d : ℕ),   (∀ i < d, Collatz.U^[i] x ≤ 4 * Collatz.U^[i] y ∧ Collatz.U^[i] y ≤ 4 * Collatz.U^[i] x) →     Collatz.U^[d] x = Collatz.U^[d] y → x = y",
+  "Quelle": "formal/lean/CollatzFormal/Band48.lean:37",
+  "Einordnung": "L1 Bei gemeinsamem Endwert wird schrittweise rückwärts Eindeutigkeit verwendet. Nähe bis ausschließlich d ist für jede Zwischenlage gefordert. Bei d=0 schon die Prämisse."
+ }
+]
