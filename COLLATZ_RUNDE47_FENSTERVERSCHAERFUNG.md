@@ -20,4 +20,4 @@ Die größte Lücke ist 15/64. Einschließlich Fehlertoleranz folgt 128(Y'−X')
 |17|2637|3|
 |16|2792 durch Einzelprüfung G≤17|9|
 
-Korrektur zur Tabelleninterpretation bei b=16 ergibt die Formel mit G≤17 genau ⌈47468/17⌉−1=2792. Die Kontrolle inverse.json zeigt pro Wort höchstens einen Start bei 16, aber noch zwei bei 15. Nur die Gitterabstände, nicht der jeweilige empirische Grenzwert, übertragen sich ohne neue Rechnung. Der Schritt 1483 auf 2373 gewinnt 890, rund 60 Prozent.
+Bei b=16 ergibt die Formel mit G≤17 genau ⌈47468/17⌉−1=2792. Die Kontrolle inverse.json zeigt pro Wort höchstens einen Start bei 16, aber noch zwei bei 15. Für andere Vergleichshöhen muss die lokale Eindeutigkeit erneut geprüft werden. Der Schritt 1483 auf 2373 gewinnt 890, rund 60 Prozent.

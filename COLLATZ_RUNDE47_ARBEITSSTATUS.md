@@ -20,3 +20,5 @@ Zwischenstand 92d349d auf GitHub. Danach Interval47 ergänzt, alle 96 Projektmod
 * P14 gezielte Quellenprüfung durchgeführt. Priorität nicht entschieden. Keine externe Einreichung.
 
 Wiederaufnahme beim letzten Inhaltscommit mit tools47/audit.py, dann tools47/archive.py und Git-Verifikation. Das Manifest enthält den Stand vor der Verpackung. Bei Fortführung zuerst die Abstiegssieb-Zertifizierung und das offene Belegungslemma prüfen. Historische lokale Löschungen einschließlich Graph und fremde unversionierte Dateien aussparen.
+
+Erster Archivtest ab 49dd605 mit allen 24 Pflichtberichten und 188 Einträgen erfolgreich. Ein fehlerhaft geklammerter PowerShell-Aufruf zum Commit wurde vor Ausführung verworfen und korrigiert. Die abschließende Git-Prüfung fand ein Leerzeichen am Zeilenende von Rank47. Nach Bereinigung erneut kompiliert. Das endgültige Archiv wird aus dem bereinigten Inhaltscommit neu erzeugt. Nach dem Verpackungscommit sind Git-Hash und SHA-256 direkt über Git und die Begleitdatei überprüfbar.

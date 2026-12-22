@@ -110,7 +110,7 @@ theorem rankPack {w : Word} (C : Cycle w) {N b : ℕ} (P : Finset ℕ)
     exact v
   · simp [not_nonempty_iff_eq_empty.mp ne]
 
-theorem rankedHeight {w : Word} (C : Cycle w) {N b : ℕ} 
+theorem rankedHeight {w : Word} (C : Cycle w) {N b : ℕ}
     (mn : ∀ i,N≤C.x i)  :
     w.k ≤ (b+1)*((highs C N).card+1) + (N-1)/(2*3^b) := by
   classical
