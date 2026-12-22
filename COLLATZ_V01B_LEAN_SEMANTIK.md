@@ -24,3 +24,4 @@
 * L322. Aus full erhält man die Umkehrung über L321 und L320. Wähle für jedes der endlich vielen n≤L ein j mit ¬K(j,n). Das Maximum dieser j reicht durch Verschachtelung. Die Abhängigkeit von L bleibt.
 
 [Gesamtregister](v01b/saetze.csv) verknüpft die 1000 V01-Typen mit den 322 Einträgen. Die übrigen 678 sind nicht durch diese spezielle historische Zuordnung abgedeckt. Eine vollständige manuelle Untersuchung aller expliziten und impliziten Annahmen jeder Beweiszeile bleibt offen.
+Von den 678 außerhalb der ursprünglichen Namensverknüpfungen wurden im weiteren Verlauf 136 anhand ihres Typs und ihrer Beweisrolle bearbeitet. Die zusätzlichen Angaben stehen in der Prüfliste unter T-IDs. Der Nachtrag enthält auch sechs Überschneidungen mit der alten Linkliste, während T0001–T0006 nur in der Prüfliste bewertet sind. Die 64 Blockurteile verwenden denselben allgemeinen Bereichsbeweis mit jeweils eigenem Index.

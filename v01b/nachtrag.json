@@ -302,5 +302,789 @@
   "Aussage": "∀ {x y : ℕ} (d : ℕ),   (∀ i < d, Collatz.U^[i] x ≤ 4 * Collatz.U^[i] y ∧ Collatz.U^[i] y ≤ 4 * Collatz.U^[i] x) →     Collatz.U^[d] x = Collatz.U^[d] y → x = y",
   "Quelle": "formal/lean/CollatzFormal/Band48.lean:37",
   "Einordnung": "L1 Bei gemeinsamem Endwert wird schrittweise rückwärts Eindeutigkeit verwendet. Nähe bis ausschließlich d ist für jede Zwischenlage gefordert. Bei d=0 schon die Prämisse."
+ },
+ {
+  "ID": "T0045",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ {x y m : ℕ},   Collatz.v x = 1 →     Odd y →       0 < m →         m * Collatz.U x ≤ Collatz.U y → Collatz.U y < m * (Collatz.U x + 1) → ∃ d, 0 < d ∧ d * x ≤ y ∧ y < d * (x + 1)",
+  "Quelle": "formal/lean/CollatzFormal/Barrier42.lean:7",
+  "Einordnung": "L8 Die Tiefe eins ist nur für x gefordert. Das positive neue d darf vom ursprünglichen m abweichen. Keine Gleichsetzung der Faktoren."
+ },
+ {
+  "ID": "T0046",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ {n z K : ℕ} (r : ℕ), Odd z → 3 ^ r ∣ K → K < Collatz.U^[r] z → n * Collatz.U^[r] z < (n + 1) * K → n < z",
+  "Quelle": "formal/lean/CollatzFormal/Barrier42.lean:21",
+  "Einordnung": "L8 3^r muss K teilen. Beide Grenzen strikt. Bei r=0 gilt K<z. Die Schätzung liefert n<z und keine Zyklusbedingung."
+ },
+ {
+  "ID": "T0047",
+  "Objekt": "O14",
+  "Kategorie": "B2",
+  "Aussage": "∀ {n z m : ℕ} (i b : ℕ),   Odd z →     (∀ j < i, Collatz.v (Collatz.U^[j] n) = 1) →       3 ^ (b - i) ∣ n →         0 < n → 0 < m → m * Collatz.U^[i] n ≤ Collatz.U^[b] z → Collatz.U^[b] z < m * (Collatz.U^[i] n + 1) → n ≤ z",
+  "Quelle": "formal/lean/CollatzFormal/Barrier42.lean:50",
+  "Einordnung": "L1 Tiefe eins im ganzen offenen Präfix und Teilbarkeit von n. Für b<i ist b−i in ℕ null. Ergebnis n≤z erlaubt Gleichheit."
+ },
+ {
+  "ID": "T0048",
+  "Objekt": "O14",
+  "Kategorie": "B2",
+  "Aussage": "∀ {n z : ℕ},   0 < n →     ∀ (i b : ℕ),       Odd z → (∀ j < i, Collatz.v (Collatz.U^[j] n) = 1) → 3 ^ (b - i) ∣ n → Collatz.U^[b] z = Collatz.U^[i] n → n ≤ z",
+  "Quelle": "formal/lean/CollatzFormal/Barrier42.lean:94",
+  "Einordnung": "L1 Spezialfall mit m=1, gemeinsamer Endwert. Verbot nur für kleinere ungerade z unter den angegebenen Tiefen."
+ },
+ {
+  "ID": "T0049",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ {n : ℕ} (i : ℕ), 2 ^ (i + 1) ∣ n + 1 → ∀ j < i, Collatz.v (Collatz.U^[j] n) = 1",
+  "Quelle": "formal/lean/CollatzFormal/Barrier42.lean:99",
+  "Einordnung": "L1 2^(i+1) teilt n+1 und erzwingt die ersten i Tiefen. Bei i=0 ist der Schluss leer."
+ },
+ {
+  "ID": "T0050",
+  "Objekt": "O14",
+  "Kategorie": "B11",
+  "Aussage": "∀ (I R L : ℕ), ∃ n, L < n ∧ Odd n ∧ ∀ i ≤ I, ∀ b ≤ i + R, ∀ z < n, Odd z → Collatz.U^[b] z ≠ Collatz.U^[i] n",
+  "Quelle": "formal/lean/CollatzFormal/Barrier42.lean:117",
+  "Einordnung": "L1 Je I,R,L ein Start oberhalb L, über 3^R∣n und 2^(I+1)∣n+1 gemeinsam realisierbar. Der Name meint keine unbeschränkte Bahn."
+ },
+ {
+  "ID": "T0257",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ (n : ℕ), Collatz.fourMiss n 0 = ↑n - 1",
+  "Quelle": "formal/lean/CollatzFormal/FourMark.lean:11",
+  "Einordnung": "L1 Ganzzahlige Differenz bei Index null. Strikt positiv erst für n>1."
+ },
+ {
+  "ID": "T0258",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ (n : ℕ), ↑(Collatz.fourMiss n 0) / (4 * ↑n) = (↑n - 1) / (4 * ↑n)",
+  "Quelle": "formal/lean/CollatzFormal/FourMark.lean:15",
+  "Einordnung": "L1 Realer Quotient durch 4n. Lean totalisiert Division bei null. Relative Interpretation nur n>0."
+ },
+ {
+  "ID": "T0259",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ (n k : ℕ),   2 ^ Collatz.budgetAt n k * Collatz.burst n k =     3 ^ (k + 1) * n + 3 * Collatz.orbitOffset n k + 2 ^ Collatz.budgetAt n k",
+  "Quelle": "formal/lean/CollatzFormal/FourMark.lean:21",
+  "Einordnung": "L1 Budget bis k bleibt unverändert. Der Zähler vor der nächsten Halbierung trägt bereits k+1 Dreierfaktoren."
+ },
+ {
+  "ID": "T0260",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ (n k a : ℕ),   2 ^ Collatz.budgetAt n k * Collatz.miss n k a =     (2 ^ a * ↑n - 1) * 2 ^ Collatz.budgetAt n k - 3 ^ (k + 1) * ↑n - 3 * ↑(Collatz.orbitOffset n k)",
+  "Quelle": "formal/lean/CollatzFormal/FourMark.lean:27",
+  "Einordnung": "L1 Ziel minus Ausbruch mit beliebigem Exponenten. Vorzeichen gegenüber Endwert minus Start vertauscht."
+ },
+ {
+  "ID": "T0261",
+  "Objekt": "O14",
+  "Kategorie": "B5",
+  "Aussage": "∀ (n k : ℕ),   ↑(Collatz.fourMiss n k) =     ((4 * ↑n - 1) * 2 ^ Collatz.budgetAt n k - 3 ^ (k + 1) * ↑n - 3 * ↑(Collatz.orbitOffset n k)) /       2 ^ Collatz.budgetAt n k",
+  "Quelle": "formal/lean/CollatzFormal/FourMark.lean:36",
+  "Einordnung": "L1 Spezialisierung a=2 nach Division durch positives 2^Budget. Keine Nullbehauptung."
+ },
+ {
+  "ID": "T0262",
+  "Objekt": "O14",
+  "Kategorie": "B5",
+  "Aussage": "∀ {n : ℕ}, Odd n → ∀ (k a : ℕ), Collatz.miss n k a = 0 ↔ Collatz.v (Collatz.U^[k] n) = a ∧ Collatz.U^[k + 1] n = n",
+  "Quelle": "formal/lean/CollatzFormal/FourMark.lean:45",
+  "Einordnung": "L1 Bei ungeradem n sind genaue Tiefe a und Rückkehr gemeinsam äquivalent zu miss=0. Rückkehr allein erzwingt a=2 nicht."
+ },
+ {
+  "ID": "T0263",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ (n k r s : ℕ), Collatz.v (Collatz.U^[k] n) = r + s → Collatz.C^[r] (Collatz.burst n k) = 2 ^ s * Collatz.U^[k + 1] n",
+  "Quelle": "formal/lean/CollatzFormal/FourMark.lean:60",
+  "Einordnung": "L1 r volle Halbierungen lassen s Zweier übrig. Bei s=2 ergibt sich 4N erst nach zusätzlichem Einsatz der Rückkehr."
+ },
+ {
+  "ID": "T0264",
+  "Objekt": "O14",
+  "Kategorie": "B5",
+  "Aussage": "∀ {n : ℕ},   Odd n →     ∀ (k : ℕ),       Real.log (↑(Collatz.burst n k) / (4 * ↑n)) =         (↑k + 1) * Real.log 3 - (↑(Collatz.budgetAt n k) + 2) * Real.log 2 +           ∑ i ∈ Finset.range (k + 1), Collatz.correction (Collatz.U^[i] n)",
+  "Quelle": "formal/lean/CollatzFormal/FourMark.lean:64",
+  "Einordnung": "L1 Positiver ungerader Start. Korrektursumme über k+1 Quellen, Halbierungsbudget bis k zuzüglich zwei Zielhalbierungen."
+ },
+ {
+  "ID": "T0265",
+  "Objekt": "O14",
+  "Kategorie": "B2",
+  "Aussage": "∀ {n : ℕ},   Collatz.v n = 1 →     Collatz.v (Collatz.U n) = 1 →       n % 8 = 7 ∧ 4 * Collatz.U (Collatz.U n) = 9 * n + 5 ∧ 4 * Collatz.fourMiss n 2 = -(11 * ↑n + 19)",
+  "Quelle": "formal/lean/CollatzFormal/FourMark.lean:83",
+  "Einordnung": "L1 Zwei aufeinanderfolgende Tiefen eins ergeben n≡7 modulo acht. Bei n=7 ist vierfacher Defekt nach zwei Schritten −96. Ein Vorzeichenwechsel ist kein Nulltreffer."
+ },
+ {
+  "ID": "T0266",
+  "Objekt": "O14",
+  "Kategorie": "B2",
+  "Aussage": "∀ {n : ℕ} (r : ℕ), (∀ i < r, Collatz.v (Collatz.U^[i] n) = 1) → 2 ^ r * (Collatz.burst n r + 2) = 3 ^ (r + 1) * (n + 1)",
+  "Quelle": "formal/lean/CollatzFormal/FourMark.lean:93",
+  "Einordnung": "L1 r Tiefen eins ergeben 2^r(burst+2)=3^(r+1)(n+1), bei r=0 Identität."
+ },
+ {
+  "ID": "T0267",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ {n : ℕ}, Odd n → ∀ (k : ℕ), Collatz.fourMiss n k % 6 = (4 * ↑n - 4) % 6",
+  "Quelle": "formal/lean/CollatzFormal/FourMark.lean:100",
+  "Einordnung": "L1 Ungerade Quelle erzwingt Ausbruch vier modulo sechs. Das Vorzeichen des Defekts bleibt unbestimmt."
+ },
+ {
+  "ID": "T0268",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ (n k : ℕ), Collatz.burst n (k + 1) % 18 = 4 ∨ Collatz.burst n (k + 1) % 18 = 16",
+  "Quelle": "formal/lean/CollatzFormal/FourMark.lean:106",
+  "Einordnung": "L2 Erst ab Index eins ist die Quelle dreierfrei und ungerade. Start drei hätte Ausbruch zehn."
+ },
+ {
+  "ID": "T0269",
+  "Objekt": "O14",
+  "Kategorie": "B2",
+  "Aussage": "∀ {n : ℕ},   Odd n → ∀ (k : ℕ), Collatz.fourMiss n k ≠ 0 → 2 ≤ |Collatz.fourMiss n k| ∧ (n % 3 = 1 → 6 ≤ |Collatz.fourMiss n k|)",
+  "Quelle": "formal/lean/CollatzFormal/FourMark.lean:120",
+  "Einordnung": "L1 Nichtnull ist explizite Voraussetzung. Bei n≡1 modulo drei ist die Differenz ein Vielfaches von sechs. Keine uniforme relative Schranke."
+ },
+ {
+  "ID": "T0270",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {n m x p q r t : ℕ},   19963 ≤ n →     4 * m < 9 * n + 5 →       4 * n < 3 * x + 1 + 810 →         3 * x + 1 < 4 * n + 4374 →           n ≤ p →             q ≤ m →               n ≤ r →                 2 * x = 3 * p + 1 ∨ 4 * x = 3 * p + 1 →                   2 * p = 3 * q + 1 ∨ 4 * p = 3 * q + 1 →                     2 * q = 3 * r + 1 ∨ 4 * q = 3 * r + 1 → 128 * n = 81 * t + 119 → ∃ h, 4 * ↑n - (3 * ↑x + 1) = 81 * h",
+  "Quelle": "formal/lean/CollatzFormal/FourMark.lean:126",
+  "Einordnung": "L8 Unter den drei Rückkantenalternativen, Höhen und 128n=81t+119 folgt Teilbarkeit durch 81 im offenen Nahbereich. h darf negativ sein."
+ },
+ {
+  "ID": "T0271",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {n m x z v s : ℕ},   19963 ≤ n →     4 * m < 9 * n + 5 →       n % 2592 = 1819 →         4 * n < 3 * x + 1 + 810 →           3 * x + 1 < 4 * n + 4374 →             n ≤ z →               n ≤ v ∧ v ≤ m →                 s ≤ m →                   2 * z = 3 * x + 1 ∨ 4 * z = 3 * x + 1 →                     2 * v = 3 * z + 1 ∨ 4 * v = 3 * z + 1 →                       2 * s = 3 * v + 1 ∨ 4 * s = 3 * v + 1 →                         v % 2 = 1 →                           s % 2 = 1 →                             have D := 4 * ↑n - (3 * ↑x + 1);                             0 < D ∧ D % 16 = 10 ∨ D ≤ 0 ∧ (D % 64 = 42 ∨ D % 64 = 0)",
+  "Quelle": "formal/lean/CollatzFormal/FourMark.lean:140",
+  "Einordnung": "L8 Drei Vorwärtsalternativen mit n≡1819 modulo 2592 und zwei Paritäten liefern vorzeichenabhängige Klassen modulo 16 bzw. 64."
+ },
+ {
+  "ID": "T0272",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ (D h : ℤ), D = 81 * h → D < 810 → -4374 < D → 0 < D ∧ D % 16 = 10 ∨ D ≤ 0 ∧ (D % 64 = 42 ∨ D % 64 = 0) → D = 0",
+  "Quelle": "formal/lean/CollatzFormal/FourMark.lean:159",
+  "Einordnung": "L8 Für D=81h genügt −53≤h≤9. Vollständige Restprüfung lässt null als einzige Lösung übrig."
+ },
+ {
+  "ID": "T0273",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ {w : Collatz.Word} (c : Collatz.Cycle w) (u m i : ℕ),   (∀ (j : ℕ), c.x u ≤ c.x j ∧ c.x j ≤ c.x m) →     4 * c.x m < 9 * c.x u + 5 →       3 * c.x i + 1 + 810 ≤ 4 * c.x u ∨ 3 * c.x i + 1 = 4 * c.x u ∨ 4 * c.x u + 4374 ≤ 3 * c.x i + 1",
+  "Quelle": "formal/lean/CollatzFormal/FourMark.lean:173",
+  "Einordnung": "L1 Minimum und Maximum sind markiert, 4M<9N+5 erforderlich. Die Grenzen −4374 und 810 sind erlaubt und die mittlere Alternative bleibt Gleichheit."
+ },
+ {
+  "ID": "T0274",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ {n : ℕ},   Odd n →     ∀ (k : ℕ),       k ≤ Collatz.budgetAt n k ∧         3 ^ k ≤ Collatz.orbitOffset n k + 2 ^ k ∧           2 ^ k * (Collatz.orbitOffset n k + 2 ^ Collatz.budgetAt n k) ≤ 3 ^ k * 2 ^ Collatz.budgetAt n k",
+  "Quelle": "formal/lean/CollatzFormal/FourMark.lean:202",
+  "Einordnung": "L1 Bei ungeradem Start wächst das Budget mindestens um eins. Beide Offsetschranken erlauben Gleichheit bei k=0."
+ },
+ {
+  "ID": "T0275",
+  "Objekt": "O14",
+  "Kategorie": "B2",
+  "Aussage": "∀ (n k T S₀ h : ℕ),   (∀ (s : ℕ), k ≤ s → s < S₀ → (T + h) * 2 ^ s + 3 * 2 ^ k ≤ 2 ^ s + 3 ^ (k + 1) * n + 3 * 3 ^ k) →     (∀ (s : ℕ),         k ≤ s → S₀ ≤ s → 2 ^ k * (3 ^ (k + 1) * n + h * 2 ^ s) + 3 * 3 ^ k * 2 ^ s ≤ 2 ^ k * ((T + 2) * 2 ^ s)) →       Odd n → T + h ≤ Collatz.burst n k ∨ Collatz.burst n k + h ≤ T",
+  "Quelle": "formal/lean/CollatzFormal/FourMark.lean:229",
+  "Einordnung": "L1 Bereichsteilung bei S₀. Alle zulässigen Budgets ab k müssen gedeckt sein. Für h=0 keine Lücke."
+ },
+ {
+  "ID": "T0276",
+  "Objekt": "O14",
+  "Kategorie": "B2",
+  "Aussage": "∀ (n k T j h : ℕ),   Odd n →     (T + h) * 2 ^ j ≤ 3 ^ (k + 1) * n →       2 ^ k * (3 ^ (k + 1) * n + h * 2 ^ (j + 1)) + 3 * 3 ^ k * 2 ^ (j + 1) ≤ 2 ^ k * ((T + 2) * 2 ^ (j + 1)) →         T + h ≤ Collatz.burst n k ∨ Collatz.burst n k + h ≤ T",
+  "Quelle": "formal/lean/CollatzFormal/FourMark.lean:245",
+  "Einordnung": "L1 Zwei Endtests bei j und j+1 reichen dank Monotonie. Keine Existenz eines passenden j behauptet."
+ },
+ {
+  "ID": "T0368",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ {w : Collatz.Word} (C : Collatz.Cycle w),   (∀ (i : ℕ), C.x 0 ≤ C.x i) →     1008755705 ≤ C.x 0 →       214 ≤ Collatz.R47.excess C ∧         (w.k = 47468 ∧ Collatz.R46.total w.a 0 w.k = 75235 ∨ 79335 ≤ w.k ∧ 358 ≤ Collatz.R47.excess C)",
+  "Quelle": "formal/lean/CollatzFormal/Interval47.lean:6",
+  "Einordnung": "L1 Minimum an null und Höhe 1008755705. E≥214 auch im Ausnahmefall, E≥358 nur im zweiten Zweig."
+ },
+ {
+  "ID": "T0644",
+  "Objekt": "O04",
+  "Kategorie": "B6",
+  "Aussage": "∀ {w : Collatz.Word} (C : Collatz.Cycle w) {H d s : ℕ},   (∀ (i : ℕ), H ≤ C.x i) →     0 < H →       0 < d →         2 ^ s < 3 ^ d ∨ (3 * H + 1) ^ d < 2 ^ s * H ^ d →           (2 ^ s < 3 ^ d → s * w.k < d * Collatz.R46.total w.a 0 w.k) ∧             ((3 * H + 1) ^ d < 2 ^ s * H ^ d → d * Collatz.R46.total w.a 0 w.k < s * w.k)",
+  "Quelle": "formal/lean/CollatzFormal/Quota47.lean:9",
+  "Einordnung": "L8 Positiver Boden und d>0. Der ausgewählte strikte Potenzvergleich entscheidet die Richtung. Der jeweils andere Konditionalsatz darf leer sein."
+ },
+ {
+  "ID": "T0645",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ {w : Collatz.Word} (C : Collatz.Cycle w),   (∀ (i : ℕ), C.x 0 ≤ C.x i) →     4000000 ≤ C.x 0 → 4625740 * Collatz.R47.excess C > 20863 * w.k ∧ 35 ≤ Collatz.R47.excess C",
+  "Quelle": "formal/lean/CollatzFormal/Quota47.lean:52",
+  "Einordnung": "L1 Unter Mindesthöhe vier Millionen strikte Quote und E≥35. T0941 entfernt die externe Höhenprämisse."
+ },
+ {
+  "ID": "T0646",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ {w : Collatz.Word} (C : Collatz.Cycle w),   (∀ (i : ℕ), C.x 0 ≤ C.x i) → 206178386 ≤ C.x 0 → 20000 < w.k → 141 ≤ Collatz.R47.excess C",
+  "Quelle": "formal/lean/CollatzFormal/Quota47.lean:69",
+  "Einordnung": "L1 Zusätzlich zu N≥206178386 wird k>20000 verlangt. E≥141 ist kein alleiniger Schluss aus der Höhe im Typ."
+ },
+ {
+  "ID": "T0812",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 0 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:13",
+  "Einordnung": "L8 Block 0 deckt 0≤r<16384 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0813",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 1 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:14",
+  "Einordnung": "L8 Block 1 deckt 16384≤r<32768 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0814",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 2 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:15",
+  "Einordnung": "L8 Block 2 deckt 32768≤r<49152 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0815",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 3 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:16",
+  "Einordnung": "L8 Block 3 deckt 49152≤r<65536 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0816",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 4 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:17",
+  "Einordnung": "L8 Block 4 deckt 65536≤r<81920 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0817",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 5 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:18",
+  "Einordnung": "L8 Block 5 deckt 81920≤r<98304 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0818",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 6 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:19",
+  "Einordnung": "L8 Block 6 deckt 98304≤r<114688 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0819",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 7 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:20",
+  "Einordnung": "L8 Block 7 deckt 114688≤r<131072 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0820",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 8 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:21",
+  "Einordnung": "L8 Block 8 deckt 131072≤r<147456 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0821",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 9 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:22",
+  "Einordnung": "L8 Block 9 deckt 147456≤r<163840 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0822",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 10 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:23",
+  "Einordnung": "L8 Block 10 deckt 163840≤r<180224 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0823",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 11 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:24",
+  "Einordnung": "L8 Block 11 deckt 180224≤r<196608 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0824",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 12 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:25",
+  "Einordnung": "L8 Block 12 deckt 196608≤r<212992 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0825",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 13 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:26",
+  "Einordnung": "L8 Block 13 deckt 212992≤r<229376 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0826",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 14 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:27",
+  "Einordnung": "L8 Block 14 deckt 229376≤r<245760 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0827",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 15 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:28",
+  "Einordnung": "L8 Block 15 deckt 245760≤r<262144 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0828",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 16 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:29",
+  "Einordnung": "L8 Block 16 deckt 262144≤r<278528 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0829",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 17 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:30",
+  "Einordnung": "L8 Block 17 deckt 278528≤r<294912 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0830",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 18 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:31",
+  "Einordnung": "L8 Block 18 deckt 294912≤r<311296 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0831",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 19 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:32",
+  "Einordnung": "L8 Block 19 deckt 311296≤r<327680 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0832",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 20 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:33",
+  "Einordnung": "L8 Block 20 deckt 327680≤r<344064 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0833",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 21 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:34",
+  "Einordnung": "L8 Block 21 deckt 344064≤r<360448 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0834",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 22 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:35",
+  "Einordnung": "L8 Block 22 deckt 360448≤r<376832 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0835",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 23 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:36",
+  "Einordnung": "L8 Block 23 deckt 376832≤r<393216 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0836",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 24 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:37",
+  "Einordnung": "L8 Block 24 deckt 393216≤r<409600 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0837",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 25 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:38",
+  "Einordnung": "L8 Block 25 deckt 409600≤r<425984 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0838",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 26 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:39",
+  "Einordnung": "L8 Block 26 deckt 425984≤r<442368 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0839",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 27 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:40",
+  "Einordnung": "L8 Block 27 deckt 442368≤r<458752 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0840",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 28 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:41",
+  "Einordnung": "L8 Block 28 deckt 458752≤r<475136 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0841",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 29 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:42",
+  "Einordnung": "L8 Block 29 deckt 475136≤r<491520 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0842",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 30 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:43",
+  "Einordnung": "L8 Block 30 deckt 491520≤r<507904 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0843",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 31 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:44",
+  "Einordnung": "L8 Block 31 deckt 507904≤r<524288 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0844",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 32 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:45",
+  "Einordnung": "L8 Block 32 deckt 524288≤r<540672 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0845",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 33 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:46",
+  "Einordnung": "L8 Block 33 deckt 540672≤r<557056 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0846",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 34 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:47",
+  "Einordnung": "L8 Block 34 deckt 557056≤r<573440 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0847",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 35 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:48",
+  "Einordnung": "L8 Block 35 deckt 573440≤r<589824 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0848",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 36 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:49",
+  "Einordnung": "L8 Block 36 deckt 589824≤r<606208 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0849",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 37 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:50",
+  "Einordnung": "L8 Block 37 deckt 606208≤r<622592 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0850",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 38 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:51",
+  "Einordnung": "L8 Block 38 deckt 622592≤r<638976 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0851",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 39 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:52",
+  "Einordnung": "L8 Block 39 deckt 638976≤r<655360 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0852",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 40 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:53",
+  "Einordnung": "L8 Block 40 deckt 655360≤r<671744 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0853",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 41 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:54",
+  "Einordnung": "L8 Block 41 deckt 671744≤r<688128 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0854",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 42 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:55",
+  "Einordnung": "L8 Block 42 deckt 688128≤r<704512 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0855",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 43 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:56",
+  "Einordnung": "L8 Block 43 deckt 704512≤r<720896 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0856",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 44 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:57",
+  "Einordnung": "L8 Block 44 deckt 720896≤r<737280 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0857",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 45 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:58",
+  "Einordnung": "L8 Block 45 deckt 737280≤r<753664 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0858",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 46 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:59",
+  "Einordnung": "L8 Block 46 deckt 753664≤r<770048 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0859",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 47 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:60",
+  "Einordnung": "L8 Block 47 deckt 770048≤r<786432 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0860",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 48 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:61",
+  "Einordnung": "L8 Block 48 deckt 786432≤r<802816 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0861",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 49 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:62",
+  "Einordnung": "L8 Block 49 deckt 802816≤r<819200 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0862",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 50 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:63",
+  "Einordnung": "L8 Block 50 deckt 819200≤r<835584 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0863",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 51 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:64",
+  "Einordnung": "L8 Block 51 deckt 835584≤r<851968 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0864",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 52 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:65",
+  "Einordnung": "L8 Block 52 deckt 851968≤r<868352 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0865",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 53 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:66",
+  "Einordnung": "L8 Block 53 deckt 868352≤r<884736 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0866",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 54 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:67",
+  "Einordnung": "L8 Block 54 deckt 884736≤r<901120 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0867",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 55 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:68",
+  "Einordnung": "L8 Block 55 deckt 901120≤r<917504 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0868",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 56 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:69",
+  "Einordnung": "L8 Block 56 deckt 917504≤r<933888 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0869",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 57 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:70",
+  "Einordnung": "L8 Block 57 deckt 933888≤r<950272 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0870",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 58 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:71",
+  "Einordnung": "L8 Block 58 deckt 950272≤r<966656 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0871",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 59 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:72",
+  "Einordnung": "L8 Block 59 deckt 966656≤r<983040 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0872",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 60 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:73",
+  "Einordnung": "L8 Block 60 deckt 983040≤r<999424 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0873",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 61 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:74",
+  "Einordnung": "L8 Block 61 deckt 999424≤r<1015808 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0874",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 62 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:75",
+  "Einordnung": "L8 Block 62 deckt 1015808≤r<1032192 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0875",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R47.chunk 14 63 = true",
+  "Quelle": "formal/lean/CollatzFormal/Small47.lean:76",
+  "Einordnung": "L8 Block 63 deckt 1032192≤r<1048576 ab. Test 4r+3 vor Schritt 330."
+ },
+ {
+  "ID": "T0938",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ (i j r : ℕ),   Collatz.R47.chunk j i = true →     2 ^ j * i ≤ r → r < 2 ^ j * (i + 1) → Collatz.R47.fast (4 * r + 3) 330 (4 * r + 3) = true",
+  "Quelle": "formal/lean/CollatzFormal/ThirtyFive47.lean:7",
+  "Einordnung": "L8 Linke Grenze inklusive, rechte exklusiv. Der Boolesche Test betrifft nur den Start 4r+3."
+ },
+ {
+  "ID": "T0939",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ i < 64, Collatz.R47.chunk 14 i = true",
+  "Quelle": "formal/lean/CollatzFormal/ThirtyFive47.lean:23",
+  "Einordnung": "L8 Indizes 0 bis 63 ergeben lückenlos 2^20 Blätter. Ein positives Bit ist kein Beweis allgemeiner Konvergenz."
+ },
+ {
+  "ID": "T0940",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "∀ {w : Collatz.Word} (c : Collatz.Cycle w), (∀ (i : ℕ), c.x 0 ≤ c.x i) → 4000000 ≤ c.x 0",
+  "Quelle": "formal/lean/CollatzFormal/ThirtyFive47.lean:90",
+  "Einordnung": "L1 Minimum an null liefert Rest drei modulo vier. Die Sicherheitsinduktion verbietet Abstieg eines Zykluszustands unter den Boden. Die 64 Blöcke reichen aus."
+ },
+ {
+  "ID": "T0941",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "∀ {w : Collatz.Word} (C : Collatz.Cycle w),   (∀ (i : ℕ), C.x 0 ≤ C.x i) → 4625740 * Collatz.R47.excess C > 20863 * w.k ∧ 35 ≤ Collatz.R47.excess C",
+  "Quelle": "formal/lean/CollatzFormal/ThirtyFive47.lean:134",
+  "Einordnung": "L1 T0940 entlädt die Höhenschranke von T0645. Die minimale Rotation bleibt erforderlich."
  }
 ]

@@ -1,0 +1,9 @@
+# Wiederaufnahme ohne Neubeginn
+
+1. **T0051**. In [Blocks.lean](formal/lean/CollatzFormal/Blocks.lean#L7) die Doppelbehauptung fibSix gegen ihren Einsatz prüfen. Für k=0 sind beide Reste 0 und 1. Für den Fortschritt um sechs Stellen die Rekurrenz modulo vier und die Abhängigkeit der späteren Blockaussagen explizit zuordnen. Weitere Namen durch Filter Art=Satz, Status=automatisch. Detailurteile in priority.txt ergänzen und worklist.py sowie die Sollzahl für nachtrag in archive.py aktualisieren.
+2. **H0001**. Den zusammengesetzten Anspruch R34.01 in Hülle, Fehlerfreiheit und Bindung an dasselbe Minimum aufteilen. L001 und L002 gemeinsam gegen die Definition des Profils prüfen. Pro Teilaussage Ursprung, spätere Varianten und Rücknahmeverweise festhalten. Die 718 Texte sind keine disjunkte Ergänzung zu den 101 Zeilen.
+3. **F4967**. audit39.py vor dem Start auf Schreibziele, externe Bibliotheken und benötigte Vorberechnungen prüfen. Die restlichen 77 Fälle mit Exit None nach demselben Verfahren behandeln. Für startlose Hilfsmodule den tatsächlichen importierenden Lauf dokumentieren. Auch erfolgreiche Programme brauchen Filterbeweise.
+4. **C001** und folgende. Die Änderungsfolgen mit den Rollen in folgen.dot abgleichen. Zip-Mitglieder über SHA verknüpfen, abweichende Importstände nicht zusammenziehen. Historische Nanoda-Läufe sind nur bei vollständig rekonstruierter Umgebung historische Reproduktionen.
+5. Die beiden Januarsprachen und weitere PDF-Seiten bis auf Einzelaussagen abgleichen. Schriftbilder, Intervalle und Belegstellen erfassen. V01-06–08 auch in eingebetteten historischen Zitaten suchen. Alte Rundenbezeichnungen nicht aus späteren Inhaltsähnlichkeiten ableiten.
+
+Die Restarbeit liegt überwiegend in der noch fehlenden Einzellektüre und Beweisprüfung. Ein weiterer identischer Build oder eine Textsuche erledigt diese Aufgabe nicht. Eine Gesamtsumme aller noch unbekannten Einzelaussagen fehlt.

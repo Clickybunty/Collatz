@@ -1,0 +1,34 @@
+45 bandStep O14 B6 L8 Die Tiefe eins ist nur für x gefordert. Das positive neue d darf vom ursprünglichen m abweichen. Keine Gleichsetzung der Faktoren.
+46 excess O14 B6 L8 3^r muss K teilen. Beide Grenzen strikt. Bei r=0 gilt K<z. Die Schätzung liefert n<z und keine Zyklusbedingung.
+47 barrier O14 B2 L1 Tiefe eins im ganzen offenen Präfix und Teilbarkeit von n. Für b<i ist b−i in ℕ null. Ergebnis n≤z erlaubt Gleichheit.
+48 noShortJoin O14 B2 L1 Spezialfall mit m=1, gemeinsamer Endwert. Verbot nur für kleinere ungerade z unter den angegebenen Tiefen.
+49 initial O14 B6 L1 2^(i+1) teilt n+1 und erzwingt die ersten i Tiefen. Bei i=0 ist der Schluss leer.
+50 unbounded O14 B11 L1 Je I,R,L ein Start oberhalb L, über 3^R∣n und 2^(I+1)∣n+1 gemeinsam realisierbar. Der Name meint keine unbeschränkte Bahn.
+257 initialFour O14 B6 L1 Ganzzahlige Differenz bei Index null. Strikt positiv erst für n>1.
+258 initialRate O14 B6 L1 Realer Quotient durch 4n. Lean totalisiert Division bei null. Relative Interpretation nur n>0.
+259 burstPath O14 B6 L1 Budget bis k bleibt unverändert. Der Zähler vor der nächsten Halbierung trägt bereits k+1 Dreierfaktoren.
+260 missScaled O14 B6 L1 Ziel minus Ausbruch mit beliebigem Exponenten. Vorzeichen gegenüber Endwert minus Start vertauscht.
+261 fourFormula O14 B5 L1 Spezialisierung a=2 nach Division durch positives 2^Budget. Keine Nullbehauptung.
+262 markHit O14 B5 L1 Bei ungeradem n sind genaue Tiefe a und Rückkehr gemeinsam äquivalent zu miss=0. Rückkehr allein erzwingt a=2 nicht.
+263 markChain O14 B6 L1 r volle Halbierungen lassen s Zweier übrig. Bei s=2 ergibt sich 4N erst nach zusätzlichem Einsatz der Rückkehr.
+264 logFour O14 B5 L1 Positiver ungerader Start. Korrektursumme über k+1 Quellen, Halbierungsbudget bis k zuzüglich zwei Zielhalbierungen.
+265 twoRises O14 B2 L1 Zwei aufeinanderfolgende Tiefen eins ergeben n≡7 modulo acht. Bei n=7 ist vierfacher Defekt nach zwei Schritten −96. Ein Vorzeichenwechsel ist kein Nulltreffer.
+266 runMark O14 B2 L1 r Tiefen eins ergeben 2^r(burst+2)=3^(r+1)(n+1), bei r=0 Identität.
+267 markResidue O14 B6 L1 Ungerade Quelle erzwingt Ausbruch vier modulo sechs. Das Vorzeichen des Defekts bleibt unbestimmt.
+268 markNine O14 B6 L2 Erst ab Index eins ist die Quelle dreierfrei und ungerade. Start drei hätte Ausbruch zehn.
+269 markGap O14 B2 L1 Nichtnull ist explizite Voraussetzung. Bei n≡1 modulo drei ist die Differenz ein Vielfaches von sechs. Keine uniforme relative Schranke.
+270 nearBack O19 B6 L8 Unter den drei Rückkantenalternativen, Höhen und 128n=81t+119 folgt Teilbarkeit durch 81 im offenen Nahbereich. h darf negativ sein.
+271 nearFront O19 B6 L8 Drei Vorwärtsalternativen mit n≡1819 modulo 2592 und zwei Paritäten liefern vorzeichenabhängige Klassen modulo 16 bzw. 64.
+272 nearCRT O19 B6 L8 Für D=81h genügt −53≤h≤9. Vollständige Restprüfung lässt null als einzige Lösung übrig.
+273 tightGap O04 B2 L1 Minimum und Maximum sind markiert, 4M<9N+5 erforderlich. Die Grenzen −4374 und 810 sind erlaubt und die mittlere Alternative bleibt Gleichheit.
+274 offsetBounds O14 B6 L1 Bei ungeradem Start wächst das Budget mindestens um eins. Beide Offsetschranken erlauben Gleichheit bei k=0.
+275 splitForecast O14 B2 L1 Bereichsteilung bei S₀. Alle zulässigen Budgets ab k müssen gedeckt sein. Für h=0 keine Lücke.
+276 twoPointForecast O14 B2 L1 Zwei Endtests bei j und j+1 reichen dank Monotonie. Keine Existenz eines passenden j behauptet.
+368 intervalQuota O04 B2 L1 Minimum an null und Höhe 1008755705. E≥214 auch im Ausnahmefall, E≥358 nur im zweiten Zweig.
+644 sector O04 B6 L8 Positiver Boden und d>0. Der ausgewählte strikte Potenzvergleich entscheidet die Richtung. Der jeweils andere Konditionalsatz darf leer sein.
+645 relative O04 B2 L1 Unter Mindesthöhe vier Millionen strikte Quote und E≥35. T0941 entfernt die externe Höhenprämisse.
+646 historical O04 B2 L1 Zusätzlich zu N≥206178386 wird k>20000 verlangt. E≥141 ist kein alleiniger Schluss aus der Höhe im Typ.
+938 leaf O19 B6 L8 Linke Grenze inklusive, rechte exklusiv. Der Boolesche Test betrifft nur den Start 4r+3.
+939 allChunks O19 B6 L8 Indizes 0 bis 63 ergeben lückenlos 2^20 Blätter. Ein positives Bit ist kein Beweis allgemeiner Konvergenz.
+940 fourMillion O04 B1 L1 Minimum an null liefert Rest drei modulo vier. Die Sicherheitsinduktion verbietet Abstieg eines Zykluszustands unter den Boden. Die 64 Blöcke reichen aus.
+941 thirtyFive O04 B1 L1 T0940 entlädt die Höhenschranke von T0645. Die minimale Rotation bleibt erforderlich.

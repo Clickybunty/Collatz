@@ -42,11 +42,25 @@ for line in read(d/'more.txt').splitlines():
  assert r['Name'].split('.')[-1]==n and not r['Referenz']
  extra.append(o+' '+t)
  additional.append(dict(ID=f'T{i:04}',Objekt=o,Kategorie=b,Aussage=r['Typ'],Quelle=r['Datei']+':'+str(r['Zeile']),Einordnung=t))
+specific={}
+for line in read(d/'priority.txt').splitlines():
+ i,n,o,b,t=line.split(' ',4)
+ i=int(i)
+ assert decs[i-1]['Name'].split('.')[-1]==n
+ specific[i]=(o,b,t)
+for j in range(64):
+ r=decs[811+j]
+ assert r['Typ']==f'Collatz.R47.chunk 14 {j} = true' and r['Name'].endswith('batch'+str(j))
+ specific[812+j]=('O19','B6',f'L8 Block {j} deckt {j*16384}≤r<{(j+1)*16384} ab. Test 4r+3 vor Schritt 330.')
+for i,(o,b,t) in sorted(specific.items()):
+ r=decs[i-1]
+ if r['Referenz']:assert 45<=i<=50
+ additional.append(dict(ID=f'T{i:04}',Objekt=o,Kategorie=b,Aussage=r['Typ'],Quelle=r['Datei']+':'+str(r['Zeile']),Einordnung=t))
 dump('nachtrag',additional)
 for i,r in enumerate(decs,1):
- p=r['Datei'];l=r['Referenz'];z=extra[i-1] if i<=len(extra) else l
+ p=r['Datei'];l=r['Referenz'];z=extra[i-1] if i<=len(extra) else l+' '+' '.join(specific[i]) if i in specific else l
  if i<=6:assert r['Name'].split('.')[-1]==['alignment','blocked','obstruction','fixedPair','noFunctions','noAdaptive'][i-1] and not l
- add(f'T{i:04}','Satz',p,old,files[p]['SHA256'],r['Name']+' '+r['Typ'],'teilweise' if z else 'automatisch','Typ und Axiome'+(' / R45 O14' if i<=6 else ' / R49 Anchor' if i<=8 else ' / R51 Balance' if i<=22 else ' / Balances' if i<=25 else ' / BalanceTest' if i<=34 else ' / Band46' if i<=40 else ' / Band48' if i<=44 else ''),z or r['Axiome'],r['Direkt'],'Beweisumfeld prüfen' if z else 'Prosa und Objekt einzeln zuordnen')
+ add(f'T{i:04}','Satz',p,old,files[p]['SHA256'],r['Name']+' '+r['Typ'],'teilweise' if z else 'automatisch','Typ und Axiome'+(' / R45 O14' if i<=6 else ' / R49 Anchor' if i<=8 else ' / R51 Balance' if i<=22 else ' / Balances' if i<=25 else ' / BalanceTest' if i<=34 else ' / Band46' if i<=40 else ' / Band48' if i<=44 else ' / Detailprüfung' if i in specific else ''),z or r['Axiome'],r['Direkt'],'Beweisumfeld prüfen' if z else 'Prosa und Objekt einzeln zuordnen')
 for r in load('v01b/frueh'):
  p=r['Quelle']
  add(r['ID'],'Altkatalog',p,old,files[p]['SHA256'],r['Aussage'],'eingeordnet','Rekonstruktion',r['V01B'],r['Vorarbeit'],'Teilaussagen in anderen Fassungen verfolgen')

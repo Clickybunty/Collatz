@@ -1,6 +1,6 @@
 # Katalog und Nachtrag
 
-[450 Datensätze](v01b/bedingungen.csv) liegen auch als [JSON](v01b/bedingungen.json) vor. Sie verbinden 101 Altzeilen, 27 V01-Kerne und 322 formale Zuordnungen. Die historischen Originalfelder einschließlich der Voraussetzungen stehen in [frueh.csv](v01b/frueh.csv), [V01](v01/bedingungen.csv) und [semantik.csv](v01b/semantik.csv). Der [Nachtrag](v01b/nachtrag.csv) enthält zwei Ankersätze und vierzehn Bilanzsätze sowie 22 weitere Schritte aus Balances, BalanceTest, Band46 und Band48. Die sechs weiteren R45-Einzelurteile stehen unter T0001–T0006 der Prüfliste. Davon sind die ersten beiden technische Schritte, die übrigen vier Grenzen einer Fenstermethode.
+[450 Datensätze](v01b/bedingungen.csv) liegen auch als [JSON](v01b/bedingungen.json) vor. Sie verbinden 101 Altzeilen, 27 V01-Kerne und 322 formale Zuordnungen. Die historischen Originalfelder einschließlich der Voraussetzungen stehen in [frueh.csv](v01b/frueh.csv), [V01](v01/bedingungen.csv) und [semantik.csv](v01b/semantik.csv). Der [Nachtrag](v01b/nachtrag.csv) enthält zwei Ankersätze und vierzehn Bilanzsätze sowie 22 weitere Schritte aus Balances, BalanceTest, Band46 und Band48. Zusätzlich enthält er 98 gezielte Urteile zu Barrier42, FourMark und R47, darunter die erneute Kontrolle von L267–L272. Damit enthält der Nachtrag 136 Zeilen. Die sechs weiteren R45-Einzelurteile stehen unter T0001–T0006 der Prüfliste. Davon sind die ersten beiden technische Schritte, die übrigen vier Grenzen einer Fenstermethode.
 
 |Rolle|Zeilen im Hauptregister|
 |---|---:|
