@@ -1,3 +1,6 @@
+import CollatzFormal.Jump47
+import CollatzFormal.Rank47
+import CollatzFormal.ThirtyFive47
 import CollatzFormal.Link45
 import CollatzFormal.Run46
 import CollatzFormal.Elimination43

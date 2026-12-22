@@ -1,0 +1,62 @@
+{
+  "roots": [
+    "Collatz.R47.order",
+    "Collatz.R47.spread",
+    "Collatz.R47.separate",
+    "Collatz.R47.fiveCuts",
+    "Collatz.R47.distinguish",
+    "Collatz.R47.packed",
+    "Collatz.R47.periodic",
+    "Collatz.R47.heightBound",
+    "Collatz.R47.jumpCount",
+    "Collatz.R47.gaps",
+    "Collatz.R47.Strip.leg",
+    "Collatz.R47.spliceLocal",
+    "Collatz.R47.firstPair",
+    "Collatz.R47.levelBounds",
+    "Collatz.R47.normalize",
+    "Collatz.R47.up665",
+    "Collatz.R47.widthPower",
+    "Collatz.R47.width",
+    "Collatz.R47.sparse",
+    "Collatz.R47.block",
+    "Collatz.R47.shifted",
+    "Collatz.R47.cyclicSum",
+    "Collatz.R47.phaseBound",
+    "Collatz.R47.sector",
+    "Collatz.R47.relative",
+    "Collatz.R47.historical",
+    "Collatz.R47.turn",
+    "Collatz.R47.rankPack",
+    "Collatz.R47.rankedHeight",
+    "Collatz.R47.join",
+    "Collatz.R47.single",
+    "Collatz.R47.accounting",
+    "Collatz.R47.virtual_eq",
+    "Collatz.R47.totalShift",
+    "Collatz.R47.splitCount",
+    "Collatz.R47.decomposition"
+  ],
+  "config": {
+    "export_file_path": "proof.ndjson",
+    "num_threads": 2,
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "unpermitted_axiom_hard_error": true,
+    "nat_extension": true,
+    "string_extension": true
+  },
+  "nanoda": "a76bed8bc1091842ea7f85996464687ca3945edc6f8194237bf6963503d2d31b",
+  "exportBytes": 37925939,
+  "positive": [
+    0,
+    ""
+  ],
+  "negative": [
+    1,
+    "Error: export file declares unpermitted axiom \"propext\"\n\nrun with `-h` or `--help` for help\n"
+  ]
+}

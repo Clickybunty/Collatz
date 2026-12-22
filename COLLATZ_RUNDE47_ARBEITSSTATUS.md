@@ -6,3 +6,5 @@ P3 kompiliert. Height47.heightBound liefert k≤(b+1)(u+1) bei N≤2·3^b oder b
 P1/P2 Layer47.firstPair, normalize und Split47.decomposition erfolgreich kompiliert. 85 bestehende Teilmodule sauber aufgebaut. Offene Nachprüfung über Nanoda. P7 mittels Phasenbreite für Treffer und Nichttreffer ohne Logarithmen angehen.
 
 P7 Phase47.phaseBound kompiliert. Breiten 47 für Treffer und 619 für Nichttreffer über exakte Potenzen. Aufbau der P13-Kleinzertifikate läuft. Bei Unterbrechung zuerst Forschungsauftrag, Status und git log lesen. Funktionstests im temporären Verzeichnis benutzen.
+
+P3 Rank47, P13 Jump47 und Quota47 kompiliert. Nanoda erste 33 Wurzeln bestanden. Small47 in Arbeit, danach try.py, finish.py und kernel.py. P5 check.py und coverage.py schließen das Zahlenpaar mit zwei getrennten Verfahren aus. P4, P6, P8–P12 in Bearbeitung, P14 und Gesamtaudit offen. Nächster Gegenversuch mit höheren rationalen Stufen.
