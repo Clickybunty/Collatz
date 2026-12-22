@@ -1,0 +1,8 @@
+{
+  "pruefe_plus_eins.py": "assertions passed",
+  "check39.py": "JSON equal research/round39/scores.json",
+  "tools48/phase.py": "JSON equal research/round48/phase.json",
+  "tools49/bounds.py": "JSON equal research/round49/bounds.json",
+  "tools47/check.py": "JSON equal research/round47/windows.json",
+  "tools48/cost.py": "JSON equal research/round48/cost.json"
+}
