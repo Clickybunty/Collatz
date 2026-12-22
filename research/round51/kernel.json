@@ -1,0 +1,40 @@
+{
+  "roots": [
+    "Collatz.R51.pair",
+    "Collatz.R51.split",
+    "Collatz.R51.shift",
+    "Collatz.R51.cyclePrice",
+    "Collatz.R51.oddCost",
+    "Collatz.R51.edge",
+    "Collatz.R51.spread",
+    "Collatz.R51.cycleSpread",
+    "Collatz.R51.area",
+    "Collatz.R51.modulus",
+    "Collatz.R51.sortedArea",
+    "Collatz.R51.hallLoss",
+    "Collatz.R51.tangent",
+    "Collatz.R51.jensen"
+  ],
+  "config": {
+    "export_file_path": "core.ndjson",
+    "num_threads": 2,
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "unpermitted_axiom_hard_error": true,
+    "nat_extension": true,
+    "string_extension": true
+  },
+  "nanoda": "a76bed8bc1091842ea7f85996464687ca3945edc6f8194237bf6963503d2d31b",
+  "exportBytes": 152672435,
+  "positive": [
+    0,
+    ""
+  ],
+  "negative": [
+    1,
+    "Error: export file declares unpermitted axiom \"propext\"\n\nrun with `-h` or `--help` for help\n"
+  ]
+}

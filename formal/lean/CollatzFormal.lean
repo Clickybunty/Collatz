@@ -1,3 +1,4 @@
+import CollatzFormal.Balance51
 import CollatzFormal.Dust50
 import CollatzFormal.Gate50
 import CollatzFormal.Energy50
