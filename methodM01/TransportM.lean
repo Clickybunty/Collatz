@@ -1,3 +1,6 @@
+import Mathlib.Data.Nat.ModEq
+import Mathlib.Data.Finset.Card
+import Mathlib.Logic.Function.Iterate
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 
@@ -63,7 +66,52 @@ theorem forcedOne (x y N a : ℕ) (step : 2^a*y=3*x+1)
   have := Nat.mul_le_mul t lo
   omega
 
+-- Local copy of the parity lemma from CollatzFormal.VisitCover, isolated from project oleans.
+def shortStep (x : ℕ) := if x % 2 = 0 then x / 2 else (3*x+1)/2
+theorem shortExact (x : ℕ) : 2*shortStep x = 3^(x%2)*x+x%2 := by
+  unfold shortStep
+  by_cases e : x%2=0
+  · simp [e]; omega
+  · rw [show x%2=1 by omega]
+    simp
+    omega
+
+theorem shortClass (x y b : ℕ)
+    (h : ∀ i < b, shortStep^[i] x%2 = shortStep^[i] y%2) :
+    x ≡ y [MOD 2^b] := by
+  induction b generalizing x y with
+  | zero => simp [Nat.ModEq,Nat.mod_one]
+  | succ b ih =>
+    have e : x%2=y%2 := h 0 (by omega)
+    have d := ih (shortStep x) (shortStep y) (fun i hi => by
+      simpa only [Function.iterate_succ_apply] using h (i+1) (by omega))
+    have l := d.mul_left' 2
+    rw [shortExact,shortExact,e,← pow_succ'] at l
+    exact Nat.ModEq.cancel_left_of_coprime
+      (((show Nat.Coprime 2 3 by decide).pow_left _).pow_right _)
+      (Nat.ModEq.add_right_cancel' _ l)
+
+
+def bits (b x : ℕ) (i : Fin b) := shortStep^[i.val] x % 2
+
+open Classical in
+theorem distinctBlocks (n b : ℕ) (I : Finset ℕ)
+    (inj : Function.Injective (fun i : ℕ => shortStep^[i] n))
+    (small : ∀ i ∈ I, shortStep^[i] n < 2^b) :
+    (I.image (fun i => bits b (shortStep^[i] n))).card = I.card := by
+  classical
+  apply Finset.card_image_iff.mpr
+  intro i hi j hj eq
+  have r := shortClass (shortStep^[i] n) (shortStep^[j] n) b
+    (fun k hk => congrFun eq ⟨k,hk⟩)
+  unfold Nat.ModEq at r
+  rw [Nat.mod_eq_of_lt (small i hi), Nat.mod_eq_of_lt (small j hj)] at r
+  exact inj r
+
 end MethodM
+#print axioms MethodM.shortExact
+#print axioms MethodM.shortClass
+#print axioms MethodM.distinctBlocks
 #print axioms MethodM.single
 #print axioms MethodM.coarea
 #print axioms MethodM.dual

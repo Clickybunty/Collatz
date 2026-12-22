@@ -1,0 +1,13 @@
+# D · Horizontale Schnitte
+
+Pro Kante gilt $1_{x\le t}-1_{y\le t}=1_{x\le t<y}-1_{y\le t<x}$. Summation gibt $D=A-B$, auch bei Wiederholungen und unmittelbar auf der Schwelle. MethodM.single und coarea prüfen diese endliche Aussage. D=0 auf allen Höhen liefert durch Differenzen Gleichheit jeder einzelnen Knotenbilanz. Eine Permutation kann mehrere Komponenten haben. Ein endlicher funktionaler Graph mit einer abgeschlossenen nichtleeren Teilmenge enthält einen gerichteten Zyklus. Über starken Zusammenhang und Schleifen lässt sich dies auf einer **vollständig gegebenen** endlichen Zustandsliste exakt testen.
+
+## Ein nur höhenabhängiger Konflikt
+
+Verlange $Y\ge N$ bei jedem gewählten Bild. Für $3x+1<4N$ kann die Tiefe nicht mindestens zwei sein. Daher sind alle Quellen unter $(4N-1)/3$ zwingend 3 modulo 4 und steigen. MethodM.forcedOne enthält die Tiefenfolgerung. Für $N\le t<(4N-1)/3$ und N>1 steigt jede Quelle bis t über t, da $(3N+1)/2>t$. Jede Einmündung in den Schnitt hat Tiefe mindestens zwei und Quelle größer als t. In einer Periode gilt somit
+$$C_X(t)=\#\{x>t:\ 3x+1\le 2^{a(x)}t\}.$$
+Die rechte Seite kann mit erlaubten Inversen $x=(2^a y-1)/3$ und unbenutzten Quellen beschränkt werden. Nur ganze dreierfreie x sind möglich. Eine global gültige Unterlegenheit der rechten Seite ist offen.
+
+**Gleichzeitige Schnitte.** Für aufsteigende Schwellen betrachte die Differenzen der jeweiligen geforderten Zuflüsse. Weise jedem erforderlichen unteren Ziel einen freien Vorgänger aus der oberen Liste zu. Ist eine Teilmenge von Zielen größer als ihre Vorgängervereinigung, scheitert die Periode. Einzeltests können positiv ausfallen, obwohl dieselbe obere Position für zwei Alternativen benötigt wird. Beispiel einer Lockerung mit zwei benötigten Zielplätzen und nur einem variabel belegbaren Quellplatz für beide. Zwei fest bestimmte verschiedene Ziele haben dagegen disjunkte tatsächliche Urbilder. Die Konkurrenz betrifft Positionen oder noch unentschiedene Listen.
+
+Einheitskapazitäten zwischen Quelle, Positionen, Werten und Senke geben den üblichen ganzzahligen Maximalfluss durch augmentierende Wege. Der minimale Schnitt ist ein Zertifikat. Reine Zirkulation mit ganzzahligen Schranken ist ebenfalls ganzzahlig lösbar, wenn der reelle Fluss existiert, nach Reduktion der unteren Schranken auf Bedarfe. Zusätzliche Moment- oder Wortgleichungen zerstören im Allgemeinen diese Garantie. Auf dem Quotienten nach Resten kann eine Schleife an verschiedenen Vertretern anschließen. De-Bruijn-Graphen bewahren endliche Überlappungen, keine positive natürliche Hebung. Expansion oder Spektrallücke eines Quotienten beweisen daher keinen Austritt aus einer echten Komponente. Die R48-Hall-Regel und der R51-Schwellentest werden hier kombiniert.

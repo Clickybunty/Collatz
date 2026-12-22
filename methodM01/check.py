@@ -96,3 +96,29 @@ for name,y in [('reference',225),('ten',478)]:
     svg.append(f'<text text-anchor="middle" x="{73+182*j}" y="{y+106}">{M*j//5}</text>')
 svg.append('</g></svg>')
 (root/'cuts.svg').write_bytes('\n'.join(svg).encode())
+# Additional certificates used in the reports.
+for key in ('reference','ten'):
+ r=D[key]
+ m=max(r['X']+r['Y'])
+ c=Counter(r['X']);c.subtract(r['Y'])
+ u=v=0
+ for j in range(m,-1,-1):
+    u,v=3*u-4*v+c[j]*5**(m-j),4*u+3*v
+ assert (u%101,v%101)==((0,44) if key=='reference' else (84,87))
+ for j in range(1,5):
+    assert -sum(d*(b**j-a**j) for a,b,d,_,_ in r['cells'])==r['moments'][j-1]
+assert 11009**2<12121*10000 and 296*50982<15091200
+assert 730*1192<652*1338<=732*1192
+for w,xs,d in [([1,1,3],[19,31,49],5),([1,1,1,2,3],[227,347,527,797,601],13)]:
+ for i,x in enumerate(xs):assert 3*x+d==2**w[i]*xs[(i+1)%len(xs)]
+def T(n):return (3*n+1)//2 if n%2 else n//2
+for L in range(1,12):
+ masks=set()
+ for x in range(2**L):
+    n=x; mask=0
+    for _ in range(L):
+        mask=2*mask+n%2
+        n=T(n)
+    masks.add(mask)
+ assert len(masks)==2**L
+print('Parity bijections 1..11, rational cycles, moment and spectral certificates OK')

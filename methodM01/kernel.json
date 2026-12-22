@@ -5,9 +5,12 @@
     "MethodM.coarea",
     "MethodM.dual",
     "MethodM.signedBound",
-    "MethodM.forcedOne"
+    "MethodM.forcedOne",
+    "MethodM.shortExact",
+    "MethodM.shortClass",
+    "MethodM.distinctBlocks"
   ],
-  "axioms": "'MethodM.single' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MethodM.coarea' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MethodM.dual' depends on axioms: [propext, Quot.sound]\n'MethodM.signedBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MethodM.forcedOne' depends on axioms: [propext, Quot.sound]\n",
+  "axioms": "'MethodM.shortExact' depends on axioms: [propext, Quot.sound]\n'MethodM.shortClass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MethodM.distinctBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MethodM.single' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MethodM.coarea' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MethodM.dual' depends on axioms: [propext, Quot.sound]\n'MethodM.signedBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MethodM.forcedOne' depends on axioms: [propext, Quot.sound]\n",
   "nanoda": "a76bed8bc1091842ea7f85996464687ca3945edc6f8194237bf6963503d2d31b",
   "positive": [
     0,

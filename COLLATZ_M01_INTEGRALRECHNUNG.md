@@ -1,0 +1,15 @@
+# B · Stufen, Momente und Fläche
+
+Für positive Stützstellen, $f(t)=\ln(1+1/(3t))$, ist $-f'=1/[t(3t+1)]$. Jede Masse bei x liefert $\int_x^\infty -f'(t)dt=f(x)$. Daher gilt $\sum_X f=\int_N^\infty C_X(t)/[t(3t+1)]dt$ bei Minimum N. Der Abschnitt jenseits des Maximums M trägt $kf(M)$ bei. Für zwei gleich schwere Listen und absolut stetiges h gilt durch Subtraktion bis oberhalb aller Werte
+$$\sum_X h-\sum_Y h=-\int h'(t)D(t)dt.$$
+Dies erklärt insbesondere die Vorzeichen bei Summe und Produkt. Riemann-, Darboux-, Lebesgue- und Stieltjesrechnung stimmen hier bei korrekter Behandlung der Sprünge überein. Für unendliche nichtnegative Summen genügt monotone Konvergenz, für signierte Differenzen braucht es Konvergenzkontrolle.
+
+**Neue Auswertung im Projektvergleich.** Für nichtnegative w und ganzzahliges D gilt $\int wD^2\ge\int w|D|$. Der Überschuss ist $2\int w\binom{|D|}{2}$ und misst mehrfach notwendige Transporte am selben Schnitt. Bei $w=1$ erhält man 1112 beziehungsweise 108 Zusatzfläche. Durch $\lvert a-b\rvert=\int(1_{a\le t}-1_{b\le t})^2dt$ folgt
+$$2\int D^2=2\sum_{x,y}|x-y|-\sum_{x,x'}|x-x'|-\sum_{y,y'}|y-y'|.$$
+Die Summen laufen über geordnete Paare. Dies ist die eindimensionale Energiedistanz nach geeigneter Normierung, nicht die Wasserstein-2-Kostenfunktion. Die Schichtform $\int w|D|=\sum_{j\ge1}\int_{|D|\ge j}w$ macht disjunkte Höhenpreise sichtbar.
+
+**Erreichbare Treppen.** Ohne Pfadbindung sind Sprünge der Quelltreppe null oder eins an ungeraden, auf einer Periode dreierfreien Stellen. Mindesthöhe, feste Randplätze und Gitter streichen weitere Werte. Bei k Plätzen ist die Treppe durch die Zahl verfügbarer Werte bis t gedeckelt und von unten durch k minus die Kapazität oberhalb t. Im reinen Listenmodell erreicht das aufsteigende Matching mit Umverteilung sämtliche Präfixränge gleichzeitig, wie in der [Beratung](COLLATZ_RUNDE51_INTEGRALRECHNUNG_VORPRUEFUNG.md) begründet. R47–49 begrenzen zusätzlich die reduzierte Belegung in 665er-Fenstern, insbesondere virtuelle Treffer mit $46k\le665v\le47k$. Reale Treffer sind v−r. Virtuelle und reale Plätze nicht addieren.
+
+Sind $\ell_X,u_X,\ell_Y,u_Y$ simultan gültige Hüllen, folgt für jedes w die Untergrenze $\int w\max(0,\ell_X-u_Y,\ell_Y-u_X)$ für den gewichteten Betrag. Bei ganzzahligen Sprüngen kann man untere Hüllen auf- und obere abrunden. Ein fehlender Platz über $[a,b)$ kostet für die f-Kapazität mindestens $f(a)-f(b)$ gegenüber der Hülle. Bei gekoppelten Alternativen muss man das Maximum je Zweig getrennt integrieren. Ein Austausch von Maximum und Integral ohne gemeinsamen Zeugen kann zu großzügig sein.
+
+**Quadratur.** Für eine Zelle $[a,b]$ beträgt der Fehler des rechten Rechtecks $\int_a^b(t-a)(-f'(t))dt>0$. Der Trapezüberschuss ist $\frac12\int_a^b(t-a)(b-t)f''(t)dt>0$. Euler–Maclaurin korrigiert regelmäßige Gitter mit kontrolliertem Rest, verbessert keine schon exakt summierte Liste. Exakte Zellsummen, partielle Summation und die duale Optimierung des Gewichtes sind bei diskreten Verboten vorrangig. Eine positive Quadraturdifferenz ist kein positiver Rückkehrfehler.

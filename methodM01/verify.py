@@ -14,8 +14,9 @@ env=dict(os.environ,LEAN_PATH=os.pathsep.join([str(d)]+[str((src/p).resolve()) f
 r=sp.run([lean,'-o','TransportM.olean','TransportM.lean'],env=env,cwd=d,stdout=sp.PIPE,stderr=sp.STDOUT)
 s=r.stdout.decode('utf8').replace('\r','')
 print(s)
-assert not r.returncode and s.count('depends on axioms')+s.count('does not depend on any axioms')==5
-names=['MethodM.'+n for n in 'single coarea dual signedBound forcedOne'.split()]
+assert "sorryAx" not in s
+assert not r.returncode and s.count('depends on axioms')+s.count('does not depend on any axioms')==8
+names=['MethodM.'+n for n in 'single coarea dual signedBound forcedOne shortExact shortClass distinctBlocks'.split()]
 with (d/'export.ndjson').open('wb') as f:
  sp.run([lean.with_name('leanexport'),'TransportM','--',*names],env=env,cwd=d,stdout=f,check=True)
 exe=lean.with_name('nanoda_bin.exe' if os.name=='nt' else 'nanoda_bin')

@@ -1,0 +1,11 @@
+# Drei verschiedene dynamische Fragen
+
+Eine unbeschränkte natürliche T-Bahn ist injektiv und verlässt jede endliche Menge endgültig. Ein beschränkter Verlauf ist schließlich periodisch. Der Ausschluss zusätzlicher Perioden und der Ausschluss unbeschränkter Bahnen ergeben daher gemeinsam die Vermutung. Aus dem Eintritt unter jeden Start >1 folgt sie ebenfalls durch starke Induktion. Ein solcher Eintritt als Lyapunov-Annahme wäre zirkulär.
+
+Für $k_j$ ungerade Quellen in j Schritten gilt
+$$\log_2(n_j/n_0)=k_j\log_2 3-j+\sum_{i<j,\ n_i\ odd}\log_2(1+1/(3n_i)).$$
+Auf einer injektiven Bahn wächst die letzte Summe höchstens harmonisch, unter W23 bleibt sie beschränkt. Es folgen $\liminf k_j/j\ge1/\log_2 3$ und $\lambda=(\log_2 3)\limsup k_j/j-1$. Verbunden mit M3 folgt bei $\liminf p(L)/L=C<\infty$ die notwendige obere Grenzhäufigkeit mindestens $(1+1/C)/\log_2 3$. Damit ist eine Flucht mit exakt kritischer Grenzhäufigkeit und linearer Faktorzahl unmöglich. Nichtperiodische Bahnen höherer Komplexität bleiben offen.
+
+**Transferoperator.** Für eine Masse m setze $Pm(y)=\sum_{Tx=y}m(x)$ und dual $Kf=f\circ T$. Invarianz auf endlichem Träger ist eine Flussgleichung. Für ein invariantes Wahrscheinlichkeitsmaß auf den positiven ganzen Zahlen hat jedes Atom positiver Masse periodische Zukunft. Seine Bilder haben mindestens dieselbe Masse, also müssen sie sich wiederholen. Ein positives Atom außerhalb des erreichten Zyklus würde diesem zusätzliche Masse zuführen, im Widerspruch zur Invarianz. Folglich sind solche Maße Mischungen von Zyklusmaßen. Eine Fluchtbahn hat keine solche natürliche stationäre Wahrscheinlichkeit auf ihrer Bahn. Schwache Grenzwerte empirischer Maße können Masse im Unendlichen verlieren. Ein Rekurrenzsatz für endliche invariante Masse kann diese Flucht nicht voraussetzungslos ausschließen.
+
+Der Determinismus entspricht einem Markow-Kern aus Punktmassen. Ein bedingter Erwartungswert entlang der bekannten Bahn ist der tatsächliche nächste Wert. Ein striktes Supermartingal müsste die gesuchte Drift bereits nachweisen. Die Dynamik auf zweieradischen Paritätsfolgen, komplexen Fortsetzungen oder einem Raum analytischer Funktionen besitzt andere Maße und Teilräume. Chaos oder ein Spektralradius dort ist kein Satz über jede positive ganze Zahl.
