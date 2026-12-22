@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 620"><rect width="1060" height="620" fill="#faf8f3"/><g font-family="Arial,sans-serif" fill="#19344d">
+<text x="50" y="46" font-size="26" font-weight="bold">Wo sich Quellen und Bilder unterscheiden</text>
+<text x="50" y="79" font-size="18">D(t) = Anzahl Quellen bis t − Anzahl Bilder bis t. Grün markiert Überschuss, Orange Fehlbestand.</text>
+<text x="50" y="127" font-size="20">17 Quellen     |     W = 1092     |     signierte Fläche = -652</text>
+<rect x="106.810" y="225" width="5.755" height="0" fill="#d95f37"/>
+<rect x="112.565" y="225" width="11.510" height="0" fill="#d95f37"/>
+<rect x="124.075" y="225" width="1.439" height="0" fill="#d95f37"/>
+<rect x="125.514" y="199" width="7.194" height="26" fill="#008174"/>
+<rect x="132.708" y="199" width="17.265" height="26" fill="#008174"/>
+<rect x="149.972" y="199" width="12.949" height="26" fill="#008174"/>
+<rect x="162.921" y="199" width="1.439" height="26" fill="#008174"/>
+<rect x="164.360" y="225" width="24.458" height="0" fill="#d95f37"/>
+<rect x="188.818" y="225" width="5.755" height="26" fill="#d95f37"/>
+<rect x="194.573" y="225" width="125.170" height="0" fill="#d95f37"/>
+<rect x="319.743" y="199" width="58.988" height="26" fill="#008174"/>
+<rect x="378.731" y="225" width="53.233" height="0" fill="#d95f37"/>
+<rect x="431.964" y="225" width="11.510" height="0" fill="#d95f37"/>
+<rect x="443.474" y="225" width="14.387" height="26" fill="#d95f37"/>
+<rect x="457.862" y="225" width="93.518" height="0" fill="#d95f37"/>
+<rect x="551.379" y="199" width="1.439" height="26" fill="#008174"/>
+<rect x="552.818" y="199" width="58.988" height="26" fill="#008174"/>
+<rect x="611.806" y="225" width="38.846" height="0" fill="#d95f37"/>
+<rect x="650.652" y="225" width="61.866" height="26" fill="#d95f37"/>
+<rect x="712.518" y="225" width="30.213" height="0" fill="#d95f37"/>
+<rect x="742.731" y="225" width="12.949" height="26" fill="#d95f37"/>
+<rect x="755.680" y="225" width="37.407" height="52" fill="#d95f37"/>
+<rect x="793.087" y="225" width="94.957" height="78" fill="#d95f37"/>
+<rect x="888.043" y="225" width="77.692" height="52" fill="#d95f37"/>
+<rect x="965.735" y="225" width="17.265" height="26" fill="#d95f37"/>
+<text x="45" y="309">-3</text><path d="M70 303h920" stroke="#19344d" opacity="0.18"/>
+<text x="45" y="283">-2</text><path d="M70 277h920" stroke="#19344d" opacity="0.18"/>
+<text x="45" y="257">-1</text><path d="M70 251h920" stroke="#19344d" opacity="0.18"/>
+<text x="45" y="231">0</text><path d="M70 225h920" stroke="#19344d" opacity="1"/>
+<text x="45" y="205">1</text><path d="M70 199h920" stroke="#19344d" opacity="0.18"/>
+<text x="45" y="179">2</text><path d="M70 173h920" stroke="#19344d" opacity="0.18"/>
+<text x="45" y="153">3</text><path d="M70 147h920" stroke="#19344d" opacity="0.18"/>
+<text text-anchor="middle" x="73" y="331">0</text>
+<text text-anchor="middle" x="255" y="331">253</text>
+<text text-anchor="middle" x="437" y="331">506</text>
+<text text-anchor="middle" x="619" y="331">759</text>
+<text text-anchor="middle" x="801" y="331">1012</text>
+<text text-anchor="middle" x="983" y="331">1265</text>
+<text x="50" y="380" font-size="20">10 Quellen     |     W = 420     |     signierte Fläche = 0</text>
+<rect x="81.934" y="478" width="5.105" height="0" fill="#d95f37"/>
+<rect x="87.039" y="478" width="7.658" height="0" fill="#d95f37"/>
+<rect x="94.697" y="478" width="25.526" height="26" fill="#d95f37"/>
+<rect x="120.223" y="478" width="15.316" height="26" fill="#d95f37"/>
+<rect x="135.539" y="478" width="58.710" height="0" fill="#d95f37"/>
+<rect x="194.248" y="452" width="15.316" height="26" fill="#008174"/>
+<rect x="209.564" y="426" width="45.947" height="52" fill="#008174"/>
+<rect x="255.511" y="426" width="22.973" height="52" fill="#008174"/>
+<rect x="278.484" y="452" width="68.920" height="26" fill="#008174"/>
+<rect x="347.404" y="452" width="2.553" height="26" fill="#008174"/>
+<rect x="349.957" y="478" width="91.893" height="0" fill="#d95f37"/>
+<rect x="441.850" y="452" width="43.394" height="26" fill="#008174"/>
+<rect x="485.244" y="478" width="270.575" height="0" fill="#d95f37"/>
+<rect x="755.819" y="478" width="227.181" height="26" fill="#d95f37"/>
+<text x="45" y="562">-3</text><path d="M70 556h920" stroke="#19344d" opacity="0.18"/>
+<text x="45" y="536">-2</text><path d="M70 530h920" stroke="#19344d" opacity="0.18"/>
+<text x="45" y="510">-1</text><path d="M70 504h920" stroke="#19344d" opacity="0.18"/>
+<text x="45" y="484">0</text><path d="M70 478h920" stroke="#19344d" opacity="1"/>
+<text x="45" y="458">1</text><path d="M70 452h920" stroke="#19344d" opacity="0.18"/>
+<text x="45" y="432">2</text><path d="M70 426h920" stroke="#19344d" opacity="0.18"/>
+<text x="45" y="406">3</text><path d="M70 400h920" stroke="#19344d" opacity="0.18"/>
+<text text-anchor="middle" x="73" y="584">0</text>
+<text text-anchor="middle" x="255" y="584">142</text>
+<text text-anchor="middle" x="437" y="584">285</text>
+<text text-anchor="middle" x="619" y="584">427</text>
+<text text-anchor="middle" x="801" y="584">570</text>
+<text text-anchor="middle" x="983" y="584">713</text>
+</g></svg>
