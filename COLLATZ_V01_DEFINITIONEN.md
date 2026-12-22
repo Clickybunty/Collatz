@@ -30,3 +30,5 @@ Grundraum positive ganze Zahlen. T ist hier der volle Schritt n/2 bei geradem n,
 |X|Projektionsmodell mit endlichen Restklassen, Kosten oder aggregierten Merkmalen.|
 
 Buchstaben als Objektcodes stehen nur in Tabellen. In Formeln sind T,S,U Funktionen und A=Σa. N und M dürfen nicht ohne weiteren Beweis vertauscht werden. Eine primitiv notierte U-Periode hat k verschiedene ungerade Werte, A verkürzte und A+k volle Schritte. Bei formalem Indexvergleich wird x_k=x₀ nicht als zusätzliches Paar getestet.
+
+Achtung bei älteren Texten. COLLATZ_BEDINGUNGSKATALOG.md:84 und Runde 9 verwenden M für das ungerade Maximum Hₒ. Die Schreibweise M≥2N+15 darf nie auf das Gebietsminimum übertragen werden.

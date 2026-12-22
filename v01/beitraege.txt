@@ -1,0 +1,13 @@
+https://arxiv.org/abs/1909.03562v7|Tao v7|logarithmisch fast alle, keine Punktentscheidung|K1
+https://arxiv.org/abs/2502.00948v5|Rozier und Terracol|endliche Exkursionsbedingungen, anderes Ziel|K1
+https://pcbarina.fit.vutbr.cz/|Bařina Projekt|eigener kleinerer Abstieg mit Paritätsklassen, keine Rekordverbesserung|K4
+https://arxiv.org/abs/1204.3904|Monks et al. Satz 4.1|M02 endliche Wortauswahl und Multiplizitätsgrenze|K3/K7
+https://www.proofatlas.ai/formalizations/positive-lower-density-collatz-predecessors/|Mazur v1.0|externe Prämisse für positive Anteile|K3
+https://arxiv.org/abs/math/0703522|Carr und O’Sullivan 1.1|Anwendung auf n^(−1/n), Grad über Bewertungsgruppe|K3/K7
+https://doi.org/10.4064/aa-90-3-245-250|Garcia und Tal|Intervallzählung mit konkreter Worttrennung|K4
+COLLATZ_RUNDE51_GEGENMODELLE.md|Nachrechnung|Minimalität in enger Mengenklasse|K9/K10
+COLLATZ_RUNDE51_MINDESTSTREUUNG.md|Kantenformel|Verbesserung gegenüber L4 bei identischem N|K6
+v01/Revision.lean|Neuprüfung|Abstieg extern, Schwellen formal bedingt|K4/K8
+COLLATZ_V01_OFFENE_MATHEMATIK.md|Lücke|universeller Kompensationsausschluss|K13
+COLLATZ_RUNDE51_GEGENMODELLE.md:14|Zählkontrolle|Gesamtaufrufe und durch Filter zugelassene Aufrufe getrennt|K11
+README.md:26 und 132–140|Rücknahme bestätigt|unabhängige Widerlegung der Abstandsschranke von 2025|K11

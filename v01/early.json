@@ -1,0 +1,96 @@
+{
+  "27JanuarCollatzSchrankeDe.pdf": {
+    "sha": "422822c1fa7b094af75fc36807be0bb8b04413b2391c1fa12ada76501f3c9f7b",
+    "pages": 16,
+    "hits": {
+      "1": [
+        "0.00418",
+        "universellenkonvergenz"
+      ],
+      "3": [
+        "induktionsschritt",
+        "universellenkonvergenz"
+      ],
+      "5": [
+        "0.00418"
+      ],
+      "7": [
+        "0.00418"
+      ],
+      "9": [
+        "0.00418"
+      ],
+      "10": [
+        "0.00418"
+      ],
+      "11": [
+        "induktionsschritt"
+      ],
+      "13": [
+        "universellenkonvergenz",
+        "\u2203k"
+      ],
+      "14": [
+        "0.00418",
+        "universellenkonvergenz"
+      ],
+      "15": [
+        "0.00418"
+      ],
+      "16": [
+        "\u2203k"
+      ]
+    }
+  },
+  "27JanuarCollatzSchrankeEn.pdf": {
+    "sha": "8eca1d4011e7774ddf1a892c63946657eccc2151217a821d58f348e2325f748f",
+    "pages": 16,
+    "hits": {
+      "1": [
+        "0.00418",
+        "universalconvergence"
+      ],
+      "2": [
+        "universalconvergence"
+      ],
+      "3": [
+        "universalconvergence"
+      ],
+      "5": [
+        "0.00418"
+      ],
+      "7": [
+        "0.00418"
+      ],
+      "9": [
+        "0.00418",
+        "universalconvergence"
+      ],
+      "10": [
+        "0.00418"
+      ],
+      "12": [
+        "\u2203k"
+      ],
+      "13": [
+        "universalconvergence"
+      ],
+      "14": [
+        "0.00418",
+        "universalconvergence"
+      ],
+      "15": [
+        "0.00418",
+        "universalconvergence"
+      ],
+      "16": [
+        "\u2203k"
+      ]
+    }
+  },
+  "word": [
+    665,
+    388
+  ],
+  "t": 510302215647923873252075900418948658912719481663212677369600355388003095050419966216813248970917326298573134452138763
+}

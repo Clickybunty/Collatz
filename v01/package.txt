@@ -1,0 +1,32 @@
+CollatzFormal/Definitions.lean
+CollatzFormal/Prefix45.lean
+CollatzFormal/Copy45.lean
+CollatzFormal/Adaptive45.lean
+CollatzFormal.lean
+Audit.lean
+'Collatz.R45.oddIter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.R45.copyBack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.R45.pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.R45.ones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.R45.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.R45.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.R45.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.R45.starts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.R45.alignment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.R45.blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.R45.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.R45.fixedPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.R45.noFunctions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.R45.noAdaptive' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Collatz.R45.Witness : ℕ → ℕ → ℕ → ℕ → Prop :=
+fun n z i b => 0 < z ∧ Odd z ∧ z < n ∧ Collatz.U^[b] z = Collatz.U^[i] n
+def Collatz.R45.Window : ℕ → ℕ → ℕ → Prop :=
+fun n I R => ∃ z i b, i ≤ I ∧ b ≤ i + R ∧ Collatz.R45.Witness n z i b
+Collatz.R45.fixedPair (I R L : ℕ) :
+  ∃ n,
+    L < n ∧
+      1 < n ∧
+        Odd n ∧
+          multiplicity 2 (n + 1) = 2 ∧
+            multiplicity 3 n = 0 ∧
+              ∀ i ≤ I, ∀ b ≤ i + R, ∀ (z : ℕ), 0 < z → Odd z → z < n → Collatz.U^[b] z ≠ Collatz.U^[i] n

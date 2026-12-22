@@ -1,0 +1,7 @@
+# Zwei getrennte offene Ziele
+
+**Wortlemma.** Für jedes primitive, nicht nur aus dem einzelnen Exponenten 2 bestehende Wort positiver Tiefen mit D=2^A−3^k>0 müsste D den Offset Bₖ nicht teilen. Denn Teilbarkeit liefert nach der Nennerrechnung einen positiven ganzzahligen Umlauf, und jeder Zusatzumlauf liefert ein primitives Wort mit Teilbarkeit. Das ist eine exakte Zieläquivalenz. Ein hinreichender, bisher nicht bewiesener Weg wäre eine vollständige Überdeckung der Wörter durch Blätter mit unabhängig zertifizierten Belegungsdefiziten oder positiven Schnittpreisen.
+
+**Alternative über kleinere Partner.** Für jeden ungeraden n>1 suche einen kleineren positiven ungeraden z mit U^b(z)=U^i(n). Im kleinsten disjunkten Gebiet wäre das unmöglich. Gälte es für alle n, ergäbe starke Induktion sogar die ganze Vermutung. R42 und R43 unterscheiden Erreichen eines kleineren Werts und Schneiden seiner Bahn. Bei vorgegebener Tiefe i mit Summe A und Offset B ist n≡(2^A−B)3^(−i) mod 2^(A+1) die exakte Maske. Ein Abstieg verlangt (2^A−3^i)n>B. Beides erlaubt endliche Überdeckungen, keine universelle feste Frist.
+
+**Nach Zyklusausschluss.** Zusätzlich genügt für jeden positiven Start eine endliche, vom Start abhängige obere Bahnschranke. In einer endlichen Menge erzwingt Determinismus eine Wiederholung. Auch unendlich viele Besuche eines je Start festen endlichen Bereichs genügen. Ohne solche Wiederkehr bleibt eine injektive Bahn möglich. Sie verlässt jeden festen endlichen Abschnitt endgültig. Ein Dichtesatz für fast alle Starts schließt sie nicht aus.
