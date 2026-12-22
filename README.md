@@ -1,5 +1,8 @@
 # The Paradox of One | Das Paradoxon der Eins
 
+[Runde 49](COLLATZ_RUNDE49_ABSCHLUSS.md) · [Graph](COLLATZ_ABHAENGIGKEITSGRAPH_RUNDE_49.md) · [Prüfung](COLLATZ_RUNDE49_LEAN_PRUEFUNG.md)  
+Neue Rangkosten und Präfixsieb. [Deutsches Kernmanuskript](manuscript49/Kern_DE.pdf) · [English research note](manuscript49/Kern_EN.pdf). Zyklusausschluss offen.
+
 ## Runde 48 · Gleichzeitige Belegung
 
 [Entscheidungsmatrix](COLLATZ_RUNDE48_ABSCHLUSS.md) · [Injektivität bis Tiefe 20 unter Mindesthöhe](COLLATZ_RUNDE48_MEHRSTUFIGE_NACHFOLGER.md) · [Prüfbericht](COLLATZ_RUNDE48_LEAN_PRUEFUNG.md) · [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_48.md)

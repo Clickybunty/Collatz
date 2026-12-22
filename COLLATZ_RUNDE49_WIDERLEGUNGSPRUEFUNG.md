@@ -1,0 +1,8 @@
+# Gutachterprotokoll
+
+* **Quantoren.** Ein gemeinsames Wort ist für scaleRigid unverzichtbar. Das erste kleine Wiederherstellungsbeispiel im dokumentierten Suchraster widerlegt die freie Variante. Ein Fixpunkt einer Wiederholungsmatrix ist noch kein zulässiger ganzzahliger Punkt.
+* **Naht.** Die Periodenränge benutzen den Unterschied zweier Korrekturen und die Kreisdistanz im Sinne eines überdeckenden Bogens. Bei gemeinsamem Teiler der Länge und Summe müssen Ränge mit Vielfachheiten wiederholt werden. Die Vergleichsrechnung überprüft Teilerfremdheit.
+* **Kosten.** Bei einem Eintritt gilt $x<3N$, nicht für jede hohe Stelle. Die Rangkurve wird bei 1/2 abgeschnitten. Alle q zyklischen Erfassungen werden durch q geteilt. Die Fehlerblöcke aus P12 dürfen nicht einfach addiert werden.
+* **Sieb.** Ein erster Versuch der Preisprüfung bei Tiefe 21 zeigte, dass die grobe Untergrenze 1,039 die sechste Stufe alleine verfehlt. Der Offsetvergleich ist daher ausdrücklich nötig. Im Sieb wurde die 64-Bit-Rechnung durch eine zweite Implementierung ohne feste Wortbreite kontrolliert. Für r=0 sind die Bandtests nur an erzwungenen Stellen nötig.
+* **Verifikation.** Die erste Lean-Fassung verwendete eine unpassende Argumentzahl beim Divisionslemma. Nach Korrektur neu kompiliert. Der erste PDF-Aufruf scheiterte an der MiKTeX-Protokollberechtigung, danach am nicht expandierten temporären Pfad. Der korrigierte Lauf erzeugte zweimal drei Seiten. Alle Seiten wurden gerendert und per Textextraktion kontrolliert.
+* **Offene Risiken.** Die Lockerung des Restworttests kann falsche Positive zulassen. Der Preisvektor testet nur die ausdrücklich genannte Projektion. Die numerische Verbesserung darf nicht als neue globale Mindestperiode ausgegeben werden.

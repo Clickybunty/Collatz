@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="510" viewBox="0 0 950 510"><rect width="100%" height="100%" fill="white"/><g font-family="Arial,sans-serif" fill="#16324c">
+<text x="40" y="38" font-size="24" font-weight="bold">Minima ohne erhöhten Treffer · 4 000 000 ≤ N &lt; 2³⁹</text>
+<path d="M75 400H885" stroke="#d8e3ec"/><text x="16" y="404">10^0</text>
+<path d="M75 353H885" stroke="#d8e3ec"/><text x="16" y="357">10^1</text>
+<path d="M75 306H885" stroke="#d8e3ec"/><text x="16" y="310">10^2</text>
+<path d="M75 259H885" stroke="#d8e3ec"/><text x="16" y="263">10^3</text>
+<path d="M75 212H885" stroke="#d8e3ec"/><text x="16" y="216">10^4</text>
+<path d="M75 165H885" stroke="#d8e3ec"/><text x="16" y="169">10^5</text>
+<path d="M75 118H885" stroke="#d8e3ec"/><text x="16" y="122">10^6</text>
+<path d="M75 71H885" stroke="#d8e3ec"/><text x="16" y="75">10^7</text>
+<polyline points="80,86.4577 99,100.615 118,106.49 137,114.766 156,119 175,125.396 194,128.92 213,131.46 232,135.688 251,138.224 270,142.384 289,144.865 308,194.408 327,208.542 346,214.501 365,222.711 384,227.05 403,233.255 422,236.925 441,239.789 460,244.179 479,246.322 498,250.266 517,252.874 536,254.858 555,257.985 574,260.047 593,263.631 612,265.762 631,313.28 650,325.22 669,329.906 688,335.999 707,338.852 726,346.132 745,349.278 764,349.278 783,351.055 802,351.055 821,357.555 840,360.28" fill="none" stroke="#006a71" stroke-width="3"/>
+<circle cx="80" cy="86.45772293282283" r="5" fill="#006a71"/><text x="89" y="76.45772293282283">4 689 346</text><text x="71" y="426">24</text>
+<circle cx="308" cy="194.40750842890864" r="5" fill="#006a71"/><text x="317" y="184.40750842890864">23 676</text><text x="299" y="426">36</text>
+<circle cx="631" cy="313.2803921193299" r="5" fill="#006a71"/><text x="640" y="303.2803921193299">70</text><text x="622" y="426">53</text>
+<circle cx="840" cy="360.2803921193299" r="5" fill="#006a71"/><text x="849" y="350.2803921193299">7</text><text x="831" y="426">64</text>
+<text x="80" y="467" font-size="16">U-Schritte ab dem Minimum · Logarithmische Skala bis Schritt 64</text><text x="650" y="467" fill="#a93816" font-weight="bold">Schritt 65 · kein Kandidat</text></g></svg>

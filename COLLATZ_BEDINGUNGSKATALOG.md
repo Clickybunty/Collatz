@@ -1,5 +1,8 @@
 # Collatz – Bedingungskatalog für zusätzliche positive Zyklen
 
+[Runde 49](COLLATZ_RUNDE49_ABSCHLUSS.md) · [Graph](COLLATZ_ABHAENGIGKEITSGRAPH_RUNDE_49.md) · [Prüfung](COLLATZ_RUNDE49_LEAN_PRUEFUNG.md)  
+R49. Für N ab vier Millionen gilt die [Intervallschranke](COLLATZ_RUNDE49_GEOMETRISCHE_VERFEINERUNG.md). [Rangpreis](COLLATZ_RUNDE49_KONTINUIERLICHE_OPTIMIERUNG.md) und [Sieb](COLLATZ_RUNDE49_POSITIVES_R.md) haben einen eigenständigen Beweisstatus.
+
 ## Nachtrag 48
 
 Notation und Normalisierung wie in [P1](COLLATZ_RUNDE48_GEMEINSAME_BELEGUNG.md), g Hochlaufanfänge. Die Einträge ergänzen den historischen Katalog ohne Neunummerierung.

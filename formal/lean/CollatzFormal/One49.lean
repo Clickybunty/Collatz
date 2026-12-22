@@ -28,4 +28,18 @@ theorem tangent (Q g u r τ L b P k : ℚ)
     mul_le_mul_of_nonneg_right price p.le,
     mul_nonneg (sub_nonneg.mpr hg) (show 0 ≤ (b+1)/4-τ by linarith)]
 
+open Finset
+theorem offsetLoss (a x e : ℕ → ℕ) (k : ℕ)
+    (edges : ∀ i < k, 2^a i*x (i+1) = 3*x i+1)
+    (ret : x k = x 0) (cap : ∀ i < k, S a i ≤ e i) :
+    (2^S a k-3^k)*x 0 +
+      (∑ i ∈ range k, 3^(k-1-i)*(2^e i-2^S a i)) =
+      ∑ i ∈ range k, 3^(k-1-i)*2^e i := by
+  have h := openPath a x k edges
+  rw [ret] at h
+  rw [Nat.sub_mul,h,Nat.add_sub_cancel_left,weighted,← sum_add_distrib]
+  refine sum_congr rfl fun i hi => ?_
+  rw [← Nat.mul_add,Nat.add_sub_of_le (Nat.pow_le_pow_right (by decide)
+    (cap i (mem_range.mp hi)))]
+
 end Collatz.R49

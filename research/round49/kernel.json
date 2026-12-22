@@ -6,7 +6,8 @@
     "Collatz.R49.seventeen",
     "Collatz.R49.scaleGap",
     "Collatz.R49.scaleRigid",
-    "Collatz.R49.tangent"
+    "Collatz.R49.tangent",
+    "Collatz.R49.offsetLoss"
   ],
   "config": {
     "export_file_path": "core.ndjson",
@@ -21,7 +22,7 @@
     "string_extension": true
   },
   "nanoda": "a76bed8bc1091842ea7f85996464687ca3945edc6f8194237bf6963503d2d31b",
-  "exportBytes": 34179773,
+  "exportBytes": 34609914,
   "positive": [
     0,
     ""

@@ -1,0 +1,7 @@
+# P3 · Kleinster positiver Zusatz d
+
+Für positives ungerades d ersetze $3x+1$ durch $3x+d$. Bei ungeradem t erhält die Skalierung $(x,d)\mapsto(tx,td)$ sämtliche Tiefen. Bei festem Wort und $G=2^A-3^k>0$ muss
+$$x_i=dB^{(i)}/G,\qquad d_{\min}=G/\gcd(G,B^{(0)})$$
+gelten. Hier ist $B^{(i)}$ der Offset der Rotation. Die Identität $2^{a_i}B^{(i+1)}=3B^{(i)}+G$ und $\gcd(6,G)=1$ zeigen die Invarianz des ggT. Alle Offsets sind ungerade. Somit liefert jedes ungerade Vielfache des Mindestzusatzes echte ungerade Schritte, einschließlich exakter Tiefen. Bei $G\le0$ gibt es keine positive Lösung. Der gemeinsame Teiler aller Zustände teilt d per Kante. Bei kleinstem d ist er eins, sonst könnte man kürzen. Weitere Skalierung multipliziert ihn mit. Wortprimitivität und Teilerfreiheit sind verschiedene Begriffe.
+
+Das entspricht der früheren [Skalierungsrechnung](COLLATZ_RUNDE32_P7_SKALIERUNG_Q.md). Unabhängige hinreichende Schranke aus der Rangmethode für den unskalierten rationalen Weg mit Minimum $x_{\min}/d$ unter der 665er-Größenvoraussetzung $x_{\min}/d\ge4000000$ ist $d>3K x_{\min}/(kD_0)$ mit dem mittleren Preisdeckel $D_0$ aus P11. Ohne Größenvoraussetzung gilt $d>3K x_{\min}/k$. Beides folgt aus der Logsumme mit d im Zähler. Der ganzzahlige Rangtest dreierfreier Quellen überträgt sich nicht automatisch. Eine universelle Forderung $d_{\min}>1$ für primitive Wörter der Länge größer eins wäre bereits der Zyklusausschluss.

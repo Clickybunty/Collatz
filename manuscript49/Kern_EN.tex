@@ -1,0 +1,69 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,xcolor}
+\definecolor{sea}{RGB}{0,101,103}
+\definecolor{ink}{RGB}{21,46,74}
+\setlength{\textwidth}{157mm}\setlength{\oddsidemargin}{1mm}
+\setlength{\textheight}{238mm}\setlength{\topmargin}{-12mm}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}
+\newcommand{\head}[2]{\noindent{\color{sea}\sffamily\bfseries COLLATZ \quad / \quad 49 \hfill #1}\par
+{\color{sea}\hrule}\vspace{5mm}{\color{ink}\sffamily\bfseries\LARGE #2\par}\vspace{3mm}}
+\newcommand{\sub}[1]{\par{\color{sea}\sffamily\large\bfseries #1}\par\nobreak}
+\begin{document}
+\raggedright
+
+\head{RESEARCH NOTE \quad 01}{One and the minimum of a cycle}
+Project lead Stevan Menicanin \hfill 22 December 2026
+
+\textbf{Scope.} One is the unique positive fixed point of the odd Collatz map. For longer periods we combine an ordered cost bound with a residue sieve. We do not obtain a general exclusion of nontrivial positive cycles.
+\sub{From a single step to a return}
+The classical map halves even numbers and sends odd numbers to $3x+1$. On odd inputs write $U(x)=(3x+1)/2^{v_2(3x+1)}$. Halving strictly decreases a positive input, so every classical cycle contains an odd source and has the same minimum as its accelerated cycle. A fixed point satisfies $(2^a-3)x=1$, hence $x=1$ and $a=2$.
+
+Let $N=x_0>1$ be the minimum of a primitive cycle with $k$ distinct odd sources, $2^{a_i}x_{i+1}=3x_i+1$, $S_i=\sum_{j<i}a_j$ and $A=S_k$. At the minimum $a_0=1$. Although $(3x_i+1)/(4x_i)<1$, the product of these ratios equals $2^{A-2k}$. Exact compensation is consistent with the direction of every local inequality.
+\sub{An integer loss identity}
+Put $G=2^A-3^k$ and $K=A\ln 2-k\ln3=\sum_i\ln(1+1/(3x_i))>0$. For any integer prefix bounds $e_i\ge S_i$ we have
+\[
+GN+\sum_{i<k}3^{k-1-i}(2^{e_i}-2^{S_i})
+=\sum_{i<k}3^{k-1-i}2^{e_i}.
+\]
+Induction using $B_{i+1}=3B_i+2^{S_i}$ with $B_0=0$ gives $2^{S_i}x_i=3^iN+B_i$. At a return $GN=B_k$, proving the identity.
+
+Write $x_i=2^{h_i}y_i$ with $N\le y_i<2N$. Then $S_i+h_i\le e_i$ for $e_i=\lfloor\log_2((3+1/N)^i)\rfloor$. Each high position ($h_i>0$) loses at least half the corresponding maximal term. The difficulty is to force enough such positions with their actual weights.
+\newpage
+\head{RANK BOUNDS \quad 02}{How many low-cost positions are available?}
+Let u count high positions and g count those immediately following a low source. These entries lie in $[2N,3N)$. Set $Q=\sum_i N(1/y_i-1/x_i)$. The strict logarithmic inequality yields
+\[
+3NK+Q<\sum_i N/y_i.
+\]
+\sub{Two phase grids}
+For $N\ge4\,000\,000$ put $q=665,w=10001/10000$. In every window of length q, any $j+1$ reduced heights with extreme ratio R satisfy $2^{j/q}\le wR$ (round 47, \texttt{Phase47.sparse}). Indeed, the reverse strict inequality allows at most j positions.
+
+When $\gcd(k,A)=1$ the same rule holds with $q=k,w=e^K$. Modulo $\ln2$, the discrepancy of $\ln(y_i/N)$ from $iA\ln2/k$ equals the cumulative logarithmic correction minus $iK/k$. Any two discrepancies differ by at most K. The corresponding grid points thus lie in an arc of length at most $\ln R+K$, which must be at least $j\ln2/k$.
+\sub{Joint inequality}
+Sort entries by decreasing x and all reduced values separately in increasing order. Starting at rank zero, entry costs are at least $p_j$ and the mean normalized reciprocal is at most D, where
+\[
+p_j=\min\{1/2,\max\{1/3,2^{j/q}/(3w)\}\},\qquad
+D=q^{-1}\sum_{j<q}\min\{1,w2^{-j/q}\}.
+\]
+Apply the spacing bound to the first $j+1$ values using the endpoints $3N$ and N. Interpolate $L(n)=\sum_{j<n}p_j$ linearly. A window with n entries costs at least $L(n)$. Summing over cyclic windows and using convexity gives
+\[
+ kD-3NK>Q\ge(k/q)L(qg/k)+(u-g)/4.
+\]
+Each high continuation contributes at least one quarter. If at most $P_b$ windows of $b+1$ positions are entirely low, then $k-P_b\le u+bg$ by counting a high start or an entry. Since the slopes are at most $1/2$, for $b\ge1$ we may replace g on the right by $(k-P_b)_+/(b+1)$ and drop the continuation term.
+\newpage
+\head{ARITHMETIC CHECK \quad 03}{A sieve for cycles without lifted hits}
+A virtual hit satisfies $20y_i\le21N$. Let r count such hits on higher levels. For $N\ge4\,000\,000$ and $k>665$, powers of 3 and $3+1/4000000$ give the same dyadic levels and band decisions through step 665. The first visits after zero occur at 12, 24, 36, 53 and 65.
+\sub{A result with a finite certificate}
+Under these assumptions $r=0$ requires $N\ge2^{39}$. Indeed, both initial twelve-step blocks must have depth sum 19. Each block has prefix ceilings $\lfloor\log_2(3^j)\rfloor$, in the second case because $(3+1/4000000)^{12+j}<2^{20+\lfloor\log_2(3^j)\rfloor}$.
+
+Starting at sum zero, count all strictly larger sums up to each ceiling. This leaves 2652 words per block ending at 19. Each pair fixes one residue by
+\[
+3^{24}N+3^{12}B_{12}+2^{19}B'_{12}\equiv2^{38}\pmod{2^{39}}.
+\]
+The size and mod-three filters leave 4\,689\,346 numbers. Require $U^j(N)>N$ and at hits $20U^j(N)\le21N$. At steps 36, 53 and 65 the counts drop to 23\,676, 70 and zero. Two implementations agree at every step from 24 onward.
+\sub{Scope and verification}
+For $(k,A)=(47468,75235)$ the analytic exclusion threshold at the same window count drops from 1\,005\,841\,384 to 1\,004\,613\,010. The case had previously been excluded by other means. Eight Lean results including the loss identity and the interval bound were checked with Nanoda. The full rank argument and the sieve remain outside Lean.
+
+\small Compare L. Halbeisen and N. Hungerbühler, \emph{Optimal bounds for the length of rational Collatz cycles}, Lemma 5 and Theorem 4. Project sources in the documentation archive include \texttt{tools49/bounds.py}, \texttt{sieve.py}, \texttt{recheck.py} and the verification notes. A uniform lower bound on losses above the available capacity remains open.
+\end{document}

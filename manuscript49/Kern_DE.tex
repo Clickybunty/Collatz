@@ -1,0 +1,69 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,xcolor}
+\definecolor{sea}{RGB}{0,101,103}
+\definecolor{ink}{RGB}{21,46,74}
+\setlength{\textwidth}{157mm}\setlength{\oddsidemargin}{1mm}
+\setlength{\textheight}{238mm}\setlength{\topmargin}{-12mm}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}
+\newcommand{\head}[2]{\noindent{\color{sea}\sffamily\bfseries COLLATZ \quad / \quad 49 \hfill #1}\par
+{\color{sea}\hrule}\vspace{5mm}{\color{ink}\sffamily\bfseries\LARGE #2\par}\vspace{3mm}}
+\newcommand{\sub}[1]{\par{\color{sea}\sffamily\large\bfseries #1}\par\nobreak}
+\begin{document}
+\raggedright
+
+\head{FORSCHUNGSBEITRAG \quad 01}{Die Eins und das Minimum einer Periode}
+Projektleitung Stevan Menicanin \hfill 22. Dezember 2026
+
+\textbf{Ergebnis.} Die Eins ist der einzige positive Fixpunkt der ungeraden Collatz-Abbildung. Für längere Perioden verbinden wir eine geordnete Kostenschranke mit einem Restklassensieb. Ein allgemeiner Ausschluss zusätzlicher Perioden bleibt offen.
+\sub{Vom Einzelschritt zur Rückkehr}
+Die klassische Abbildung halbiert gerade Zahlen und bildet ungerade auf $3x+1$ ab. Auf ungeraden Quellen schreiben wir $U(x)=(3x+1)/2^{v_2(3x+1)}$. Da Halbieren strikt fällt, hat jede positive klassische Periode eine ungerade Quelle und dasselbe Minimum wie die beschleunigte Periode. Ein Fixpunkt erfüllt $(2^a-3)x=1$, also $x=1$ und $a=2$.
+
+Sei $N=x_0>1$ das Minimum einer primitiven Periode mit $k$ verschiedenen ungeraden Quellen, $2^{a_i}x_{i+1}=3x_i+1$, $S_i=\sum_{j<i}a_j$ und $A=S_k$. Am Minimum gilt $a_0=1$. Obwohl $(3x_i+1)/(4x_i)<1$, ist das Produkt der Quotienten gleich $2^{A-2k}$. Dies lässt eine exakte Kompensation zu.
+\sub{Eine ganzzahlige Verlustformel}
+Setze $G=2^A-3^k$ und $K=A\ln 2-k\ln3=\sum_i\ln(1+1/(3x_i))>0$. Für beliebige ganze Präfixdecken $e_i\ge S_i$ ergibt sich
+\[
+GN+\sum_{i<k}3^{k-1-i}(2^{e_i}-2^{S_i})
+=\sum_{i<k}3^{k-1-i}2^{e_i}.
+\]
+Induktion über $B_{i+1}=3B_i+2^{S_i}$ mit $B_0=0$ liefert $2^{S_i}x_i=3^iN+B_i$. Bei Rückkehr ist $GN=B_k$, woraus die Formel folgt.
+
+Schreibe $x_i=2^{h_i}y_i$ mit $N\le y_i<2N$. Dann ist $S_i+h_i\le e_i$ für $e_i=\lfloor\log_2((3+1/N)^i)\rfloor$. Jede hohe Stelle ($h_i>0$) kostet mindestens die Hälfte des jeweiligen Maximalterms. Die Schwierigkeit liegt darin, genügend solche Stellen mit ihrem Gewicht zu erzwingen.
+\newpage
+\head{RANGPREISE \quad 02}{Wie viele billige Höhen sind verfügbar?}
+Es seien $u$ Stellen hoch und $g$ davon erste hohe Ziele nach niedriger Quelle. Diese Anfänge liegen in $[2N,3N)$. Setze $Q=\sum_i N(1/y_i-1/x_i)$. Aus der strikten Logarithmusabschätzung folgt
+\[
+3NK+Q<\sum_i N/y_i.
+\]
+\sub{Zwei anwendbare Phasenraster}
+Für $N\ge4\,000\,000$ gilt mit $q=665,w=10001/10000$ in jedem Fenster der Länge q die Streuung $2^{j/q}\le wR$ für $j+1$ reduzierte Höhen mit Extremverhältnis R (Runde 47, \texttt{Phase47.sparse}). Denn bei strikter Umkehrung erlaubt der Satz höchstens j Positionen.
+
+Bei $\gcd(k,A)=1$ gilt dieselbe Regel mit $q=k,w=e^K$. Modulo $\ln2$ weicht $\ln(y_i/N)$ vom Raster $iA\ln2/k$ um die bisherige Logkorrektur abzüglich $iK/k$ ab. Je zwei Abweichungen unterscheiden sich um höchstens K. Die ursprünglichen Rasterpunkte liegen daher in einem Bogen der Länge höchstens $\ln R+K$, der mindestens $j\ln2/k$ lang sein muss.
+\sub{Gemeinsame Schranke}
+Ordne die Anfänge absteigend nach x, alle reduzierten Werte separat aufsteigend. Ab Rang null kosten die Anfänge mindestens $p_j$ und der mittlere normierte Kehrwert ist höchstens D mit
+\[
+p_j=\min\{1/2,\max\{1/3,2^{j/q}/(3w)\}\},\qquad
+D=q^{-1}\sum_{j<q}\min\{1,w2^{-j/q}\}.
+\]
+Dies folgt aus der Streuung der ersten $j+1$ Werte und den Grenzen $3N$ und N. Interpoliere $L(n)=\sum_{j<n}p_j$ linear. Jedes Fenster mit n Anfängen bezahlt mindestens $L(n)$. Summation über alle zyklischen Fenster und Konvexität liefern
+\[
+ kD-3NK>Q\ge(k/q)L(qg/k)+(u-g)/4.
+\]
+Jede hohe Fortsetzung zahlt mindestens ein Viertel. Sind höchstens $P_b$ Fenster von $b+1$ Stellen vollständig niedrig, so $k-P_b\le u+bg$ durch Zählen des Starts oder eines Eintritts. Wegen der Steigung höchstens $1/2$ darf man für $b\ge1$ rechts g durch $(k-P_b)_+/(b+1)$ ersetzen und den Fortsetzungsterm streichen.
+\newpage
+\head{ARITHMETISCHE KONTROLLE \quad 03}{Ein Sieb für ausbleibende Erhöhungen}
+Ein virtueller Treffer erfüllt $20y_i\le21N$. Sei r die Anzahl solcher Treffer auf höheren Stufen. Für $N\ge4\,000\,000$ und $k>665$ bestimmen die Potenzen von 3 und $3+1/4000000$ bis Schritt 665 dieselben dyadischen Stufen und Bandentscheidungen. Die ersten Treffer nach null liegen bei 12, 24, 36, 53 und 65.
+\sub{Satz mit endlicher Rechnung}
+Unter diesen Voraussetzungen erfordert $r=0$ ein Minimum von mindestens $2^{39}$. Denn die ersten zwei Zwölferblöcke müssen je Tiefensumme 19 haben. Jeder Block hat Präfixdecken $\lfloor\log_2(3^j)\rfloor$, im zweiten Fall wegen $(3+1/4000000)^{12+j}<2^{20+\lfloor\log_2(3^j)\rfloor}$.
+
+Zähle von Summe null aus bei jedem Schritt alle strikt größeren Summen bis zur Decke. Pro Block bleiben 2652 Wörter mit Endsumme 19. Jedes Paar bestimmt genau eine Klasse durch
+\[
+3^{24}N+3^{12}B_{12}+2^{19}B'_{12}\equiv2^{38}\pmod{2^{39}}.
+\]
+Nach Größen- und Dreierfilter bleiben 4\,689\,346 Zahlen. Verlange $U^j(N)>N$ sowie an den Treffern $20U^j(N)\le21N$. An den Schritten 36, 53, 65 bleiben 23\,676, 70 und null. Zwei Implementierungen stimmen ab Schritt 24 überein.
+\sub{Reichweite und Nachweise}
+Für $(k,A)=(47468,75235)$ sinkt die analytische Ausschlussschwelle bei gleicher Fensterzählung von 1\,005\,841\,384 auf 1\,004\,613\,010. Der Fall war schon anderweitig ausgeschlossen. Acht Lean-Sätze einschließlich der Verlustidentität und der Intervallgrenze wurden mit Nanoda geprüft. Die vollständige Rangrechnung und das Sieb sind keine Lean-Beweise.
+
+\small Vergleich mit L. Halbeisen und N. Hungerbühler, \emph{Optimal bounds for the length of rational Collatz cycles}, Lemma 5 und Satz 4. Projektquellen im Dokumentationsarchiv, insbesondere \texttt{tools49/bounds.py}, \texttt{sieve.py}, \texttt{recheck.py} und die Prüfberichte. Eine einheitliche untere Verlustgrenze oberhalb der verfügbaren Kapazität fehlt.
+\end{document}

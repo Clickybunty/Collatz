@@ -1,5 +1,8 @@
 # Forschungsstatus · Collatz
 
+[Runde 49](COLLATZ_RUNDE49_ABSCHLUSS.md) · [Graph](COLLATZ_ABHAENGIGKEITSGRAPH_RUNDE_49.md) · [Prüfung](COLLATZ_RUNDE49_LEAN_PRUEFUNG.md)  
+Acht neue Lean-Sätze geprüft. Kostenvergleich verbessert, keine allgemeine Lösung. Die formale quantitative Verifikationsrunde bleibt offen.
+
 ## Runde 48 · Gemeinsame Listen und Phasenkosten
 
 [Abschluss](COLLATZ_RUNDE48_ABSCHLUSS.md) · [Graphnachtrag](COLLATZ_ABHAENGIGKEITSGRAPH_RUNDE_48.md) · [Offenes Lemma](COLLATZ_RUNDE48_FEHLENDES_LEMMA.md)

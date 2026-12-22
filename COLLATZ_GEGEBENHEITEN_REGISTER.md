@@ -1,5 +1,8 @@
 # Gegebenheitenregister
 
+[Runde 49](COLLATZ_RUNDE49_ABSCHLUSS.md) · [Graph](COLLATZ_ABHAENGIGKEITSGRAPH_RUNDE_49.md) · [Prüfung](COLLATZ_RUNDE49_LEAN_PRUEFUNG.md)  
+G49. Die Rangkosten verlangen den gemeinsamen Rastervergleich. Die [Abdeckung bei r gleich null](COLLATZ_RUNDE49_POSITIVES_R.md) ist ein endliches Zertifikat bis exklusiv 2 hoch 39.
+
 ## Nachtrag 48
 
 G-R48.1 bis G-R48.6 verweisen auf die gleichnamigen [Katalogbedingungen](COLLATZ_BEDINGUNGSKATALOG.md). Unmittelbar festgelegt sind die Mindestkosten einer gegebenen Defizitdeckung, lokale Injektivität, Defektgitter und notwendige Hochlaufzahlen. Mittelbar folgt eine strengere analytische Kostenregion. Nicht festgelegt sind ein positives r für alle Minima, eindeutige Höhen aus bloßen Phasenintervallen oder der Ausschluss jeder geschlossenen Bahn. [Beweisabhängigkeiten](COLLATZ_ABHAENGIGKEITSGRAPH_RUNDE_48.md) · [Kontrollen](COLLATZ_RUNDE48_WIDERLEGUNGSPRUEFUNG.md)
