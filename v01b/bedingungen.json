@@ -1,0 +1,3602 @@
+[
+ {
+  "ID": "Alt-00",
+  "Objekt": "O15",
+  "Kategorie": "B6",
+  "Aussage": "$S_j=\\sum_{i<j}a_i$, $S_0=0$, $A=S_k$, $D=2^A-3^k$, $B_0=0$, $B_{j+1}=3B_j+2^{S_j}$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:27",
+  "Einordnung": "Rekursion durch Anhängen eines Exponenten, Gesamtgewicht des letzten Summanden eins vor dem Zweierfaktor."
+ },
+ {
+  "ID": "Alt-01",
+  "Objekt": "O16",
+  "Kategorie": "B6",
+  "Aussage": "$2^{a_i}x_{i+1}=3x_i+1$ mit positivem ungeradem Nachfolger genau bei $a_i=v_2(3x_i+1)$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:28",
+  "Einordnung": "Ein ungerader Quotient entfernt genau die gesamte Zweierpotenz, ein gerader nicht."
+ },
+ {
+  "ID": "Alt-02",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "$2^{S_j}x_j=3^jx_0+B_j$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:29",
+  "Einordnung": "Multiplikation der j-ten Formel mit drei und Addition von 2^S liefert den Nachfolger."
+ },
+ {
+  "ID": "Alt-03",
+  "Objekt": "O16",
+  "Kategorie": "B5",
+  "Aussage": "Vorgegebenes Wort ab ungeradem $n$ echt genau bei $3^kn+B\\equiv2^A\\bmod 2^{A+1}$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:30",
+  "Einordnung": "Kongruenz bedeutet ganzzahlig ungerades Ende. Rückwärts hat jeder Nenner nur Dreier, vorwärts nur Zweier. Daher sind alle Schritte exakt."
+ },
+ {
+  "ID": "Alt-04",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$N>1$, alle $x_i$ verschieden, jeder hat genau einen internen Vorgänger und Nachfolger",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:31",
+  "Einordnung": "Verschiedenheit bezieht sich auf die halboffene Periode. Die zyklische Verschiebung hat eine eindeutige Umkehrung."
+ },
+ {
+  "ID": "Alt-A01",
+  "Objekt": "O06",
+  "Kategorie": "B1",
+  "Aussage": "$a_0=1$, $N\\equiv3\\bmod4$, $x_1=(3N+1)/2$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:37",
+  "Einordnung": "Bei Tiefe ab zwei wäre der Nachfolger kleiner. Einfachheit entspricht Rest drei modulo vier."
+ },
+ {
+  "ID": "Alt-A02",
+  "Objekt": "O06",
+  "Kategorie": "B1",
+  "Aussage": "$N\\equiv7,11\\bmod12$, also $N\\ge7$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:38",
+  "Einordnung": "Streiche Rest drei modulo zwölf aus A01 durch C01."
+ },
+ {
+  "ID": "Alt-A03",
+  "Objekt": "O06",
+  "Kategorie": "B1",
+  "Aussage": "$a_1\\le2$, $N\\not\\equiv3\\bmod16$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:39",
+  "Einordnung": "Ab zweiter Tiefe drei folgt (9N+5)/16<N. Rest drei modulo 16 hätte genau diese verbotene Mindesttiefe."
+ },
+ {
+  "ID": "Alt-A04",
+  "Objekt": "O06",
+  "Kategorie": "B1",
+  "Aussage": "Letzter ungerader Vorgänger $y=(2^bN-1)/3>N$, $b=a_{k-1}\\ge2$, unmittelbar zuvor im gewöhnlichen Lauf $2N$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:40",
+  "Einordnung": "Letzte Tiefe eins gäbe kleineren Vorgänger, deshalb liegen 4N und 2N auf der vollen Kette."
+ },
+ {
+  "ID": "Alt-A05",
+  "Objekt": "O06",
+  "Kategorie": "B5",
+  "Aussage": "Striktes inneres Minimum genau bei $(2^{S_j}-3^j)N<B_j$ für $0<j<k$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:41",
+  "Einordnung": "Umstellen von 02 mit Start N. Nur für innere Indizes strikt."
+ },
+ {
+  "ID": "Alt-A06",
+  "Objekt": "O06",
+  "Kategorie": "B1",
+  "Aussage": "Für jeden echten Suffix zum Minimum mit Länge $t$ und Summe $H$ gilt $2^H>3^t$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:42",
+  "Einordnung": "In 02 endet das Stück bei N, beginnt mindestens dort und hat positiven Offset."
+ },
+ {
+  "ID": "Alt-A07",
+  "Objekt": "O06",
+  "Kategorie": "B1",
+  "Aussage": "$v_2(N+1)=r+1$ bei genau $r$ anfänglichen Einsen. Enden $s$ Zweien am Minimum, gilt $3^s\\mid N-1$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:43",
+  "Einordnung": "Bei Tiefe eins verliert x+1 einen Zweierfaktor. Bei Tiefe zwei gilt 4(y−1)=3(x−1), daher die Teilbarkeit nach s Schritten."
+ },
+ {
+  "ID": "Alt-B01",
+  "Objekt": "O07",
+  "Kategorie": "B1",
+  "Aussage": "Vor $M$ liegt $p=(2M-1)/3$ mit Exponent 1. Nach $M$ liegt $y=(3M+1)/2^b$ mit $b\\ge2$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:49",
+  "Einordnung": "Eingang muss steigen und Ausgang fallen. 2M=3p+1 liefert M≡2 modulo drei."
+ },
+ {
+  "ID": "Alt-B02",
+  "Objekt": "O07",
+  "Kategorie": "B1",
+  "Aussage": "$M\\equiv17,29\\bmod36$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:50",
+  "Einordnung": "B01 lässt 5,17,29 modulo 36. Rest fünf ergibt 3 als Teiler des Vorgängers."
+ },
+ {
+  "ID": "Alt-B03",
+  "Objekt": "O07",
+  "Kategorie": "B1",
+  "Aussage": "$2^bN\\le3M+1$ für den Abstieg ab $M$. Für alle $i$ gilt $2^{a_i}\\le(3M+1)/N$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:51",
+  "Einordnung": "Vergleiche 2^a mal Ziel mit 3M+1 und benutze Ziel≥N."
+ },
+ {
+  "ID": "Alt-B04",
+  "Objekt": "O07",
+  "Kategorie": "B1",
+  "Aussage": "Jedes echte Stück ab $M$ hat $2^H>3^t$. Jeder echte bei $M$ endende Abschnitt hat $2^H<(3+1/N)^t$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:52",
+  "Einordnung": "Positiver Offset beim Start M. Beim Ende M ist der Faktor Start/M kleiner als eins für einen echten Teilabschnitt."
+ },
+ {
+  "ID": "Alt-B05",
+  "Objekt": "O07",
+  "Kategorie": "B1",
+  "Aussage": "Zwei Schritte vor $M$ steht ein Exponent höchstens 2",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:53",
+  "Einordnung": "Der letzte Anstieg nach Tiefe ab drei gäbe höchstens (9M+3)/16+1/2<M."
+ },
+ {
+  "ID": "Alt-B06",
+  "Objekt": "O07",
+  "Kategorie": "B1",
+  "Aussage": "Maximum der gewöhnlichen Periode ist $3M+1$, Minimum ist $N$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:54",
+  "Einordnung": "Gerade Zwischenwerte fallen, der größte erste gerade Wert kommt aus der größten ungeraden Quelle."
+ },
+ {
+  "ID": "Alt-B07",
+  "Objekt": "O07",
+  "Kategorie": "B1",
+  "Aussage": "$M+1\\le(3/2)^r(N+1)$ für insgesamt $r$ Anstiege. $M<2^W k2^A/(3D)$ bei der Phasenbreite $W$ aus E06.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:55",
+  "Einordnung": "Anstiege multiplizieren x+1 mit 3/2. Rotierter Offset bei M hat Präfixe S_j≤jA/k+W. Jeder der k Summanden ist kleiner als 2^W·2^A/3 wegen j<k."
+ },
+ {
+  "ID": "Alt-C01",
+  "Objekt": "O09",
+  "Kategorie": "B1",
+  "Aussage": "$x_i\\equiv1,5\\bmod6$ und $x_{i+1}\\equiv(-1)^{a_i}\\bmod3$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:61",
+  "Einordnung": "Reduktion der echten Kante modulo drei ergibt das Vorzeichen der Zweierpotenz. Jeder Zustand ist Bild."
+ },
+ {
+  "ID": "Alt-C02",
+  "Objekt": "O09",
+  "Kategorie": "B1",
+  "Aussage": "$\\gcd(x_i,x_{i+1})=1$, daher Gesamt-ggT 1",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:62",
+  "Einordnung": "Gemeinsamer Teiler benachbarter Werte teilt 2^a y−3x=1."
+ },
+ {
+  "ID": "Alt-C03",
+  "Objekt": "O09",
+  "Kategorie": "B1",
+  "Aussage": "$y_{j+1}-y_j\\ge2$, $y_{j+2}-y_j\\ge6$ und $y_j\\ge N+3(j-1)-1$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:63",
+  "Einordnung": "Die erlaubten Restklassen haben abwechselnde Lücken zwei und vier. Der kleinste Abstand über zwei Ränge ist sechs."
+ },
+ {
+  "ID": "Alt-C04",
+  "Objekt": "O16",
+  "Kategorie": "B6",
+  "Aussage": "Ungerader Vorgänger von $x$ mit Exponent $a$ ist $(2^ax-1)/3$ genau wenn $2^ax\\equiv1\\bmod3$. Für einen Vorgänger ohne Faktor 3 muss zusätzlich $2^ax\\not\\equiv1\\bmod9$ gelten.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:64",
+  "Einordnung": "Für positive Tiefe stellt die Kongruenz Ganzzahligkeit sicher. Ungerades Ziel macht die Bewertung exakt."
+ },
+ {
+  "ID": "Alt-C05",
+  "Objekt": "O09",
+  "Kategorie": "B1",
+  "Aussage": "$u$ und $4u+1$ können für ungerades $u$ nicht beide vorkommen. Allgemeiner sind mehrere Urbilder desselben Nachfolgers ausgeschlossen.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:65",
+  "Einordnung": "U(4u+1)=U(u), die Permutation lässt keine verschiedenen Urbilder auf derselben Periode zu."
+ },
+ {
+  "ID": "Alt-C06",
+  "Objekt": "O09",
+  "Kategorie": "B1",
+  "Aussage": "Bei gleichem Exponenten bleibt die Reihenfolge zweier Werte erhalten. Bei verschiedenen Exponenten entscheidet $(3x_i+1)2^{a_j}<(3x_j+1)2^{a_i}$ über $x_{i+1}<x_{j+1}$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:66",
+  "Einordnung": "Positive Nenner erlauben Kreuzmultiplikation. Gleiche Tiefe ergibt streng wachsende affine Abbildung."
+ },
+ {
+  "ID": "Alt-C07",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "Die Nachfolgerpermutation der Ränge ist ein $k$-Zyklus. Ihre Inversionszahl ist kongruent zu $k-1\\bmod2$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:67",
+  "Einordnung": "Ein k-Zyklus zerfällt in k−1 Transpositionen. Inversionszahl hat dieselbe Parität."
+ },
+ {
+  "ID": "Alt-C08",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "$x_{i+1}/x_i=(3+1/x_i)/2^{a_i}$. Über $t$ Schritte multiplizieren sich diese Faktoren.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:68",
+  "Einordnung": "Division der Kante durch die positive Quelle, anschließend Teleskopprodukt."
+ },
+ {
+  "ID": "Alt-D01",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "Für $x>1$ gilt Anstieg genau bei $a=1$, Abstieg genau bei $a\\ge2$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:74",
+  "Einordnung": "Vergleich 3x+1 mit 2x und 4x für x>1. Fixpunkt eins separat."
+ },
+ {
+  "ID": "Alt-D02",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$r,d\\ge1$, $A=2k-r+E$, $r-E=2k-A>0$, $d+E=A-k$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:75",
+  "Einordnung": "Summe aus r Einsen, 2d und Mehrtiefen E. A<2k durch Produkt der Faktoren unter vier."
+ },
+ {
+  "ID": "Alt-D03",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "Genau $l$ anfängliche Anstiege vor dem nächsten Abstieg ab $x>1$ genau bei $v_2(x+1)=l+1$. Am Ende gilt $x'+1=(3/2)^l(x+1)$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:76",
+  "Einordnung": "Jede Eins senkt v₂(x+1) um eins. Bei Restbewertung eins ist die nächste Tiefe mindestens zwei."
+ },
+ {
+  "ID": "Alt-D04",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "Über $h$ Abstiege gilt $x'-1\\le(3/4)^h(x-1)$. Gleichheit genau bei durchgehend $a=2$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:77",
+  "Einordnung": "2^a(y−1)=3(x−1)+4−2^a. Obergrenze durch Multiplikation, Verlust strikt ab Tiefe drei."
+ },
+ {
+  "ID": "Alt-D05",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$1\\le s\\le\\min(r,d)$, genau $s$ lokale Maxima und $s$ lokale Minima. Beide Phasentypen wechseln ab.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:78",
+  "Einordnung": "Zyklische Folge mit beiden Vorzeichen hat gleich viele Wechsel jeder Richtung."
+ },
+ {
+  "ID": "Alt-D06",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$r\\le s\\log_{3/2}((M+1)/(N+1))$, $d\\le s\\log_{4/3}((M-1)/(N-1))$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:79",
+  "Einordnung": "Jede Anstiegsphase ist durch das Verhältnis der Extremwerte plus eins begrenzt, jede Abstiegsphase entsprechend minus eins. Summiere über s Blöcke."
+ },
+ {
+  "ID": "Alt-D07",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$\\max a_i=b\\ge2$ erzwingt $d\\ge\\lceil(A-k)/(b-1)\\rceil$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:80",
+  "Einordnung": "Der gesamte Überschuss A−k verteilt sich auf d Stellen mit je höchstens b−1."
+ },
+ {
+  "ID": "Alt-E01",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$\\min a_i=1$, $2\\le\\max a_i\\le A-k+1$. Für $b\\ge2$ kommen höchstens $(A-k)/(b-1)$ Exponenten mindestens $b$ vor.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:86",
+  "Einordnung": "Nach Bezahlen einer Einheit pro Stelle bleiben A−k. Jede Tiefe mindestens b verbraucht b−1 weitere."
+ },
+ {
+  "ID": "Alt-E02",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "Für $v$ verschiedene Exponenten gilt $v\\ge2$, $v(v-1)/2\\le A-k$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:87",
+  "Einordnung": "v verschiedene positive Tiefen verbrauchen mindestens 0+…+(v−1) Zusatzstufen."
+ },
+ {
+  "ID": "Alt-E03",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "Das Wort ist primitiv. Keine nichttriviale Rotation erhält alle Exponenten.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:88",
+  "Einordnung": "Ein Block mit positiver Steigung kann unter Wiederholung nur seinen eigenen Fixpunkt zurückbringen. Kürzere Wortperiode verletzt Injektivität."
+ },
+ {
+  "ID": "Alt-E04",
+  "Objekt": "O15",
+  "Kategorie": "B6",
+  "Aussage": "Für Länge $l$ haben die $k$ zyklischen Fenstersummen $H_i$ die Summe $lA$ und $H_{i+1}-H_i=a_{i+l}-a_i$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:89",
+  "Einordnung": "Jede Position wird genau l-mal gezählt. Der Schritt ersetzt die erste durch die nächste Außenposition."
+ },
+ {
+  "ID": "Alt-E05",
+  "Objekt": "O15",
+  "Kategorie": "B6",
+  "Aussage": "Die größte Vielfachheit $c_l$ erfüllt $c_l\\ge k2^{-lA/k}$. Für $k\\ge4,A<2k$ gibt es ein doppeltes Fenster der Länge $\\lfloor\\log_4 k\\rfloor$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:90",
+  "Einordnung": "AM-GM gibt Summe der Fenstergewichte mindestens k·2^(−lA/k). Verschiedene Wörter haben Gesamtgewicht höchstens eins. Bei l=floor(log₄ k) und A<2k ist die Schranke strikt über eins."
+ },
+ {
+  "ID": "Alt-E06",
+  "Objekt": "O15",
+  "Kategorie": "B6",
+  "Aussage": "$W=\\max(S_i-iA/k)-\\min(S_i-iA/k)$ begrenzt den Betrag jeder Abweichung $H_i-lA/k$. Ab einem Phasenmaximum gilt $S_j\\le\\lfloor jA/k\\rfloor$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:91",
+  "Einordnung": "Zyklische Phasendifferenzen geben die Fensterabweichung. Vom Maximum sind alle nichtpositiv, abrunden ist erlaubt."
+ },
+ {
+  "ID": "Alt-E07",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "Für zwei Stellen mit $u$ gleichen früheren und $l$ gleichen folgenden Exponenten der Folgesumme $H$ ist die Differenz durch $2^{H+1}3^u$ teilbar.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:92",
+  "Einordnung": "Gleiche Zukunft gibt Zweierteiler über ungerade Ziele, gleiche Vergangenheit Dreierteiler. Teilerfremdheit erlaubt Produkt."
+ },
+ {
+  "ID": "Alt-E08",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "Es gibt eine Länge, bei der zwei Fenstersummen um mindestens 2 differieren.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:93",
+  "Einordnung": "Bei ausgeglichenen Fenstern und ggT>1 wäre Länge k/ggT periodisch. Sonst liefert inverse Länge modulo k einen einzigen erhöhten Offsetterm. D>1 teilerfremd zu sechs kann dessen Differenz nicht teilen."
+ },
+ {
+  "ID": "Alt-F01",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "Beitrag relativ zum Eingang $1/x$, relativ zum Ergebnis $f=1/(3x+1)$, beide streng fallend",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:99",
+  "Einordnung": "Einheitszuschlag geteilt durch x oder 3x+1. Fallend als Funktion von x, nicht in der Zeit."
+ },
+ {
+  "ID": "Alt-F02",
+  "Objekt": "O02",
+  "Kategorie": "B5",
+  "Aussage": "Für positive ungerade ganze $x$ gilt $U(x)=x$ genau für $x=1,a=2$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:100",
+  "Einordnung": "(2^a−3)x=1 verlangt x=1 und a=2."
+ },
+ {
+  "ID": "Alt-F03",
+  "Objekt": "O15",
+  "Kategorie": "B6",
+  "Aussage": "$B(uv)=3^{\\lvert v\\rvert}B(u)+2^{A(u)}B(v)$. $B_j/3^j$ wächst um $2^{S_j}/3^{j+1}$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:101",
+  "Einordnung": "Erste Teilfolge wird mit Dreierpotenz fortgeschrieben. Die zweite beginnt bei bereits akkumuliertem Exponenten."
+ },
+ {
+  "ID": "Alt-F04",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "$T_j=1-\\prod_{i<j}(1-f_i)=B_j/(2^{S_j}x_j)$ wächst strikt. Alte relative Beiträge sinken durch Multiplikation mit $1-f_j$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:102",
+  "Einordnung": "Produkt der Gegenanteile teleskopiert zu 3^j x₀/(2^S x_j). Jeder Gegenanteil liegt strikt zwischen null und eins."
+ },
+ {
+  "ID": "Alt-F05",
+  "Objekt": "O14",
+  "Kategorie": "B5",
+  "Aussage": "$\\widehat f_0^{(j)}-f_0=3(N-x_j)/(3N+1)$ ist null genau bei $x_j=N$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:103",
+  "Einordnung": "Bei j≥1 und x₀=N den Restfaktor aus F04 herausdividieren. Null ist nur eine andere Rückkehrform."
+ },
+ {
+  "ID": "Alt-F06",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "Für $x_i>1$ nach Anstieg gilt $f_{i+1}<f_i<f_{i+1}\\oplus f_{i+2}$, wobei $u\\oplus v=u+v-uv$. Bei Abstieg schon $f_{i+1}>f_i$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:104",
+  "Einordnung": "Im Anstieg mit Ziel z ist f_i=1/(2z). Einsetzen des maximalen Folgeziels liefert 10z/(9z+5) als Verhältnisuntergrenze. Bei z=5 ist das echte Folgeziel eins."
+ },
+ {
+  "ID": "Alt-F07",
+  "Objekt": "O15",
+  "Kategorie": "B6",
+  "Aussage": "Eine Halbierung vom späteren Exponenten $a_v>1$ zum früheren $a_u$ zu verlegen erhöht $B$ um $\\sum_{u<j\\le v}3^{k-1-j}2^{S_j}$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:105",
+  "Einordnung": "Genau die Summanden mit u<j≤v verdoppeln sich. Die Umordnung garantiert keine Realisierung beim selben Start."
+ },
+ {
+  "ID": "Alt-F08",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "Auf $z=x+1$ wirkt $(3x+1)/2$ als $3z/2$, jede zusätzliche Halbierung als $(z+1)/2$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:106",
+  "Einordnung": "Direkte Substitution von z=x+1. Die zusätzliche Halbierung betrifft x, folglich wird z zu (z+1)/2."
+ },
+ {
+  "ID": "Alt-G01",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$R=2^A/3^k=\\prod_i(1+1/(3x_i))$, $(1+1/(3M))^k<R<(1+1/(3N))^k$. Insbesondere $3^k<2^A<4^k$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:112",
+  "Einordnung": "Produkt aus C08 schließt. Verschiedene Werte sichern beide strikten Grenzen um die Extremalfaktoren."
+ },
+ {
+  "ID": "Alt-G02",
+  "Objekt": "O16",
+  "Kategorie": "B5",
+  "Aussage": "$x_k=N$ genau bei $DN=B$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:113",
+  "Einordnung": "Ende gleich N in 02 einsetzen. Bei formalem Wort zusätzlich Ganzzahligkeit des Starts verlangen."
+ },
+ {
+  "ID": "Alt-G03",
+  "Objekt": "O15",
+  "Kategorie": "B5",
+  "Aussage": "Für primitives $k>1$ erzeugt das Wort einen neuen positiven Zyklus bis auf Rotation genau bei $D>0$ und $D\\mid B$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:114",
+  "Einordnung": "D positiv und Teilbarkeit geben positiven ganzen Start. 03 sichert Realisierung, Primitivität schließt Wiederholung aus. Minimum erst durch Rotation."
+ },
+ {
+  "ID": "Alt-G04",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "Für alle ganzen $h\\ge1$ gilt $\\sum_i 2^{ha_i}x_{i+1}^h=\\sum_{j=0}^h\\binom hj3^j P_j$ mit $P_j=\\sum_i x_i^j$, $P_0=k$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:115",
+  "Einordnung": "Kante potenzieren und binomisch summieren, P₀=k."
+ },
+ {
+  "ID": "Alt-G05",
+  "Objekt": "O08",
+  "Kategorie": "B1",
+  "Aussage": "Für die gewöhnliche Periode ist die Summe aller Werte $5P_1+2k$, ihr Produkt $2^{\\sum a_i(a_i+1)/2}\\prod_i x_{i+1}^{a_i+1}$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:116",
+  "Einordnung": "Gerade Kette hat Summe 2(3x+1)−2y. Dazu x summiert ergibt 5P₁+2k. Produkt der 2^j y für j=0 bis a zählt jeden Zustand einmal."
+ },
+ {
+  "ID": "Alt-G06",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$\\sum_i(x_{i+1}-x_i)=0$, $\\sum_i\\lvert x_{i+1}-x_i\\rvert=\\sum_{a_i=1}(x_i+1)$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:117",
+  "Einordnung": "Positive und negative Weglängen stimmen überein. Jeder Aufstieg hat Betrag (x+1)/2."
+ },
+ {
+  "ID": "Alt-G07",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$\\sum_{i<j}(x_i-x_j)^2=kP_2-P_1^2$. $\\sum_i(x_{i+t}-x_i)=0$ für jede Verschiebung.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:118",
+  "Einordnung": "Quadrate paarweise ausmultiplizieren. Zyklische Zeitverschiebung reindiziert die Summe."
+ },
+ {
+  "ID": "Alt-G08",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$R\\le(1+1/(2N+1))^{A-k-E}(1+1/(4N+1))^E$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:119",
+  "Einordnung": "Im Produkt der x+1-Faktoren kosten A−k Zusatzhalbierungen mindestens den Boden 2N, davon E mindestens 4N. Verwende Monotonie von 1+1/(w+1)."
+ },
+ {
+  "ID": "Alt-G09",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$R\\le1+k/(3N)$, also $N\\le k/(3(R-1))$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:120",
+  "Einordnung": "Rang i ab null hat 3x≥3N+i. Die abgeschätzten Faktoren teleskopieren bis (3N+k)/(3N)."
+ },
+ {
+  "ID": "Alt-G10",
+  "Objekt": "O09",
+  "Kategorie": "B5",
+  "Aussage": "Die volle Zustandsmenge ist endlich, unter $U$ invariant und besteht aus genau einer Bahn. Umgekehrt ergibt jede solche Menge mit mehr als einem Element eine primitive Periode.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:121",
+  "Einordnung": "Nur für ungerade X mit U(X)=X und einer einzigen Bahn. Vorwärtsabschluss allein lässt {3,5,1} zu. Volle klassische Zustände sind nicht die U-Domäne."
+ },
+ {
+  "ID": "Alt-H01",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$0<A/k-\\log_2 3<1/(3N\\log 2)$, also $A/k\\to\\log_2 3$ bei $N\\to\\infty$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:127",
+  "Einordnung": "Logarithmieren von G01 und ln(1+t)<t liefern die quantitative Lücke. Grenzfall nur entlang einer Familie."
+ },
+ {
+  "ID": "Alt-H02",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "Sowohl $k$ als auch $N$ tendieren gegen unendlich. $N\\le k3^{k-1}$, $M\\le2^{A-k}(3^k-2^k)$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:128",
+  "Einordnung": "Paarweise verschiedene Perioden haben verschiedene Minima und nur endlich viele Wörter bei festem k. N-Schranke aus G09 mit D≥1, M-Schranke aus S_j≤j+A−k und geometrischer Summe."
+ },
+ {
+  "ID": "Alt-H03",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "Bei beschränktem $M/N$ sind $\\max a_i$ und beide maximalen Phasenlängen beschränkt. Dann wachsen $s,r,d$ mindestens linear in $k$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:129",
+  "Einordnung": "Bei beschränktem Verhältnis folgen beschränkte Einzeltiefen und Phasenlängen aus B03 und D06. Daher s mindestens linear und r,d≥s."
+ },
+ {
+  "ID": "Alt-H04",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "Falls $k/N\\to0$, gilt $R\\to1$ und $A-k\\log_2 3\\to0$ von oben.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:130",
+  "Einordnung": "G09 klemmt R bei k/N→0 gegen eins. Logarithmus liefert den zweiten Grenzwert."
+ },
+ {
+  "ID": "Alt-H05",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "Bei $\\max a_i\\to\\infty$ gilt $M/N\\to\\infty$. Bei beschränktem $\\max a_i$ kann die Budgetrechnung allein die Höhe nicht kontrollieren.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:131",
+  "Einordnung": "B03 erzwingt großen Quotienten bei großer Tiefe. Umkehr scheitert nur im rationalen Modell O02."
+ },
+ {
+  "ID": "Alt-H06",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$A-k\\log_2 3=\\sum_i 1/(3x_i\\log 2)$ bis auf einen nichtpositiven Fehler vom Betrag höchstens $\\sum_i 1/(18x_i^2\\log 2)$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:132",
+  "Einordnung": "Integration von 1−t≤1/(1+t)≤1 gibt den Fehler einschließlich Vorzeichen."
+ },
+ {
+  "ID": "Alt-I01",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "Bei $c$ gleichen Fenstern der Länge $l$ und Summe $H$ ist $M-N\\ge2(c-1)\\max(2^H,3^l)$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:138",
+  "Einordnung": "c gleiche Blöcke geben Startabstände mindestens 2^(H+1) und Zielabstände mindestens 2·3^l. Die Spannweiten separat maximieren."
+ },
+ {
+  "ID": "Alt-I02",
+  "Objekt": "O15",
+  "Kategorie": "B4",
+  "Aussage": "Für $D>1$ genügt $\\gcd(D,B_{k-1})>1$ zum Ausschluss. Allgemeiner verhindert bei $w=uv$ jeder Teiler $m>1$ von $D$ mit $m\\mid B(u)$ und $m\\nmid B(v)$ den Schluss.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:139",
+  "Einordnung": "Gemeinsamer Teiler des Präfixoffsets und D kann bei fehlender Teilbarkeit des Restoffsets B nicht teilen, da D ungerade ist."
+ },
+ {
+  "ID": "Alt-I03",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$r(N+1)\\le2s(M-N)$ und $2(M-N)\\le r(M+1)$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:140",
+  "Einordnung": "r Anstiege kosten mindestens r(N+1)/2, jede Phase höchstens M−N. Der Weg zum Maximum verlangt mindestens M−N positiven Weg."
+ },
+ {
+  "ID": "Alt-I04",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$DN<\\sum_{j<k}3^{k-1-j}2^{\\lfloor jA/k\\rfloor}$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:141",
+  "Einordnung": "Phasenmaximum liefert obere Bodenfolge. Gleichheit würde die gesamte Folge festlegen und damit E08 widersprechen."
+ },
+ {
+  "ID": "Alt-I05",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "Gleiche Wortstücke der Vergangenheit und Zukunft verlangen $2^{H+1}3^u\\le \\lvert x_{i+t}-x_i\\rvert$. Bei $1\\le 2^h/3^t\\le R$ für die Verbindung ist der Abstand zudem $<2^W k/3$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:142",
+  "Einordnung": "Nur verschiedene Stellen. Unter der Faktorbedingung liegen additiver Beitrag und subtrahierter Verlust beide zwischen null und 2^W k/3, daher auch die absolute Differenz darunter."
+ },
+ {
+  "ID": "Alt-I06",
+  "Objekt": "O15",
+  "Kategorie": "B5",
+  "Aussage": "Bei Präfix $u$, Rest $(a,b)$ und $m\\mid D$, $m>1$, gilt $m\\mid B$ genau bei $2^a\\equiv-3-9\\cdot2^{-A(u)}B(u)\\bmod m$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:143",
+  "Einordnung": "B=9B(u)+2^A(u)(3+2^a). Modulo ungeradem Teiler von D darf man die Zweierpotenz invertieren."
+ },
+ {
+  "ID": "Alt-J01",
+  "Objekt": "O09",
+  "Kategorie": "B5",
+  "Aussage": "Auf den sortierten Werten ist die Nachfolgerpermutation eindeutig. Die Abbildung in die Menge zusammen mit genau einem Permutationszyklus genügt.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:149",
+  "Einordnung": "Nachfolger sind deterministisch. Eine einzige Permutationsbahn mit echten Werten über eins ist hinreichend."
+ },
+ {
+  "ID": "Alt-J02",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "Jeder echte Rangschwellenwert wird gleich oft aufwärts und abwärts und jeweils mindestens einmal überquert. Für $h$ kleinste Zustände und $c_h$ Übergänge je Richtung gilt die scharfe Austauschabschätzung in V4.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:150",
+  "Einordnung": "Ein nichtleeres echtes Rangpräfix hat gleich viele Ein- und Austritte. Ohne Übergang gäbe es zwei getrennte Träger."
+ },
+ {
+  "ID": "Alt-J03",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "Für die eingehenden Exponenten $\\beta_j$ an $y_j$ gilt $\\sum_{j=1}^h\\beta_j>hA/k$ für jedes $1\\le h<k$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:151",
+  "Einordnung": "Das Produkt der h Eingangsquellen 3x+1 ist mindestens das der h kleinsten. Die zugehörigen logarithmischen Korrekturen haben strikt größeres Mittel als global."
+ },
+ {
+  "ID": "Alt-J04",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "Für jede streng wachsende Funktion $f$ gilt $\\sum_j(\\beta_j-A/k)f(y_j)<0$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:152",
+  "Einordnung": "Partielle Summation über die positiven echten Präfixsummen von β−A/k multipliziert mit negativen Differenzen von f."
+ },
+ {
+  "ID": "Alt-J05",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$\\sum_i(2^{a_i}-3)x_{i+1}^2=P_1-\\frac32\\sum_i(x_{i+1}-x_i)^2$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:153",
+  "Einordnung": "Kante mit Ziel multiplizieren und 2xy=x²+y²−(x−y)² einsetzen."
+ },
+ {
+  "ID": "Alt-J06",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$M>2N$, sogar $M\\ge2N+3$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:154",
+  "Einordnung": "Bei M≤2N nur Tiefen eins und zwei. Zieltrennung durch (3M+1)/4 < (3N+1)/2. Läge eine fallende Quelle tiefer als eine steigende, wäre deren Bildverhältnis größer als zwei, Widerspruch J07. Restklassen ergeben mindestens +3."
+ },
+ {
+  "ID": "Alt-J07",
+  "Objekt": "O04",
+  "Kategorie": "B3",
+  "Aussage": "Bei ausschließlich 1 und 2 muss mindestens eine der beiden Rangtrennungen aus V5 scheitern.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:155",
+  "Einordnung": "Beide Trennungen ergäben Rotation um d Plätze mit Tiefen eins plus Übertrag. Summen gleicher Länge unterscheiden sich höchstens um eins, entgegen E08."
+ },
+ {
+  "ID": "Alt-J08",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "Das Produkt aller Paarabstände erfüllt die gemeinsame Schranke in V2. Sie gilt auch für jede Teilmenge mit ihrer eigenen Spannweite.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:156",
+  "Einordnung": "Vandermonde dividiert durch das Fakultätsprodukt ist eine ganzzahlige Binomialdeterminante. Mit den Zweier- und Dreierbewertungen das kgV bilden, nicht doppelt multiplizieren."
+ },
+ {
+  "ID": "Alt-J09",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "Mit $c_0=c_k=0$ gilt $\\lvert c_{h+1}-c_h\\rvert\\le1$. Die Summe aller $c_h$ ist der gesamte positive Ranggewinn.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:157",
+  "Einordnung": "Beim Hinzufügen eines Ranges ändert sich die Schnittzahl um höchstens eins. Eine Aufwärtskante wird je übersprungener Grenze einmal gezählt."
+ },
+ {
+  "ID": "Alt-O01",
+  "Objekt": "O15",
+  "Kategorie": "B9",
+  "Aussage": "Das Summenbudget beschränkt jeden Exponenten durch eine absolute Konstante. **WIDERLEGT.**",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:163",
+  "Einordnung": "k−1 Einsen und eine Tiefe k geben A=2k−1 und für k≥3 auch 2^A>3^k. Keine absolute Tiefengrenze allein aus diesem Budget."
+ },
+ {
+  "ID": "Alt-O02",
+  "Objekt": "O17",
+  "Kategorie": "B11",
+  "Aussage": "Beschränkte Einzelbewertungen begrenzen bereits $M/N$. **WIDERLEGT** für rationale Schleifen.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:164",
+  "Einordnung": "m Einsen und 2m Zweien erzeugen kontraktive rationale Schleife über eins mit M+1=(3/2)^m(N+1). Keine ganzzahlige Familie."
+ },
+ {
+  "ID": "Alt-O03",
+  "Objekt": "O04",
+  "Kategorie": "B10",
+  "Aussage": "Die Bedingungen schließen jedes neue primitive Wort aus. **OFFEN.**",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:165",
+  "Einordnung": "Keine universelle Widerlegung aller primitiven positiven Zusatzwörter."
+ },
+ {
+  "ID": "Alt-O04",
+  "Objekt": "O04",
+  "Kategorie": "B10",
+  "Aussage": "Es existiert eine Familie echter Perioden mit $M/N\\to\\infty$. **OFFEN.**",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:166",
+  "Einordnung": "Unbeschränkte Breite einer realen Familie würde bereits Zusatzzyklen voraussetzen."
+ },
+ {
+  "ID": "Alt-K01",
+  "Objekt": "O06",
+  "Kategorie": "B1",
+  "Aussage": "$N\\not\\equiv11\\bmod64$. Bei $N\\equiv11\\bmod12$ gilt $N\\ge23$ und $3M+1\\ge8N$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:172",
+  "Einordnung": "Rest 11 mod 64 liefert Tiefen 1,2,≥3 und x₃≤(27N+23)/64<N."
+ },
+ {
+  "ID": "Alt-K02",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$\\delta\\ge15$, bei $N\\equiv11\\bmod12$ sogar $\\delta\\ge19$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:173",
+  "Einordnung": "Für Rest elf modulo zwölf erzwingt letzte Tiefe ≥3 mit Rest δ≡7 mindestens 19. Bei Rest sieben ist δ=3 wegen des dreierteilbaren Vorgängers des Maximums ausgeschlossen."
+ },
+ {
+  "ID": "Alt-K03",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$(M+1)/(N+1)\\le(3/2)^{r_+}\\lambda^{d_+}2^{-E_+}$ und $L<(4/3)^{d_-}2^{E_-}(3/2)^{-r_-}$ mit $\\lambda=3(N+1)/(4N)$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:174",
+  "Einordnung": "Hinweg über y+1 mit 3(y+1)/(2^a y+2) und y≥N. Rückweg multipliziert x/y<2^a/3."
+ },
+ {
+  "ID": "Alt-K04",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$m$ Gipfel brauchen Spanne $P(m)$, $m$ Täler $V(m)$ mindestens. $M\\ge(3N+1)/2+P(s)$, $(2M-1)/3\\ge N+V(s)$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:175",
+  "Einordnung": "Gipfelklassen 17,29 modulo 36 und Talklassen 7,11 modulo zwölf liefern alternierende Mindestlücken. Jeder Gipfel folgt auf Anstieg, jedes Tal startet einen."
+ },
+ {
+  "ID": "Alt-K05",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$r\\le\\sum U_j$, $d+\\gamma E\\le\\sum D_j$ mit den gepackten Höhen aus K05",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:176",
+  "Einordnung": "Erst alle Phasen multiplizieren, dann Gipfel absteigend und Täler aufsteigend abschätzen. Keine Annahme gleichzeitiger Rangpaarung."
+ },
+ {
+  "ID": "Alt-K06",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$s(c\\log L+b_0)\\ge k+\\gamma E$, $18s\\le M-(3N+1)/2+24$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:177",
+  "Einordnung": "Ersetze in K05 die Quotienten durch L bzw. 7L/6 und summiere. P(s)≥18s−24 liefert die zweite Schranke."
+ },
+ {
+  "ID": "Alt-L01",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$c_j-c_{j-1}=\\mathbf1_{\\alpha_j=1}-\\mathbf1_{\\beta_j=1}$, Variation $2s$, in jedem unteren echten Präfix mehr Täler als Gipfel",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:183",
+  "Einordnung": "Schnittänderung ist Differenz der Anstiegsindikatoren. Nichtnull genau an den 2s Extrema."
+ },
+ {
+  "ID": "Alt-L02",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$2h-z_h+c_h+e_h>hA/k+3T_h/((3M+1)\\log 2)$ für $0<h<k$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:184",
+  "Einordnung": "Bei c_h Übergängen sind mindestens die nächsten c_h Ränge auszutauschen. Ableitung von ln(3y+1) mindestens 3/(3M+1). Der strikte Mittelüberschuss bleibt erhalten."
+ },
+ {
+  "ID": "Alt-L03",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$\\sum c_i w_i\\le s(M-N)-\\sum_{j=1}^s(P(j)+V(j))$ sowie rekursive Rundung der Abstände auf ungerade Vielfache für jede Teilmenge",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:185",
+  "Einordnung": "Aufstiegslänge ist Summe der Gipfel minus Summe der Täler. Packung liefert die erste Grenze. Für die rekursive Rundung ist die jeweilige exakte Zweierbewertung aus V2 erforderlich."
+ },
+ {
+  "ID": "Alt-L04",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$\\sum(A/k-\\beta_j)y_j>3\\sum c_h w_h^2/((3M+1)\\log 2)$ und $P_1-\\sum(2^{\\beta_j}-3)y_j^2\\ge3\\sum c_h w_h^2$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:186",
+  "Einordnung": "Summiere L02 partiell mit Ranglücken und verwende T_h≥c_h w_h. Für die zweite Grenze jede quadrierte Kante durch Summe der quadrierten Teillücken nach unten abschätzen und J05 anwenden."
+ },
+ {
+  "ID": "Alt-L05",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "Unter $(4N-1)/3$ liegen nur Täler, über $(3M+1)/4$ nur Gipfel. Dort steigen bzw. fallen die Schnittzahlen je Rang um eins.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:187",
+  "Einordnung": "Untere Zone erlaubt weder eingehenden Aufstieg noch ausgehenden Abstieg. Obere Zone schließt eingehenden Abstieg und ausgehenden Aufstieg aus."
+ },
+ {
+  "ID": "Alt-M01",
+  "Objekt": "O16",
+  "Kategorie": "B5",
+  "Aussage": "Bei $m$ Vorgängerschritten und $G$ künftigen Halbierungen bleiben zwei Kongruenzklassen modulo $2^{G+1}3^{m+1}$. Zusammen mit den Intervallen exakter offener Test für dreierfreien ältesten Start",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:193",
+  "Einordnung": "Rückweg fixiert eine Klasse modulo 3^m. Verbot eines durch drei teilbaren ältesten Wertes lässt zwei Hebungen. Die Zukunftsmaske ist teilerfremd dazu."
+ },
+ {
+  "ID": "Alt-M02",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$c$ gleiche beidseitige Kontexte verlangen Spanne mindestens $2^{G+1}3^m(3\\lfloor(c-1)/2\\rfloor+((c-1)\\bmod2))$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:194",
+  "Einordnung": "Zwei von drei Gitterplätzen erlauben abwechselnde Mindestlücken eins und zwei in Einheiten 2^(G+1)3^m."
+ },
+ {
+  "ID": "Alt-M03",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "Die zweite Grenze K05 trägt links zusätzlich mindestens $s\\log_{4/3}((M-1)/(M-1-4(2^{E/s}-1)/3))$",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:195",
+  "Einordnung": "Frühe Zusatzhalbierungen minimieren den rückwärtigen Verlust bei festem Gesamtbudget. Die logarithmische Verlustfunktion ist konvex auf dem positiven Nennerbereich, also Jensen über die s Phasen."
+ },
+ {
+  "ID": "Alt-M04",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "$N\\le4\\delta\\,3^{v_3(\\delta)}\\le4\\delta^2$. Bei $0<\\delta<N/2$ erste abweichende Eingangstiefe nach dem ersten Schritt bei $j=v_3(\\delta)$, gezählt ab den Extrema.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:196",
+  "Einordnung": "Im engen Fall sind nur 1,2 möglich. Erste verschiedene Eingänge liefern verschiedene Dreierreste und j=v₃(δ). Abstand des dyadisch-ternären Faktors zu 3/2 mindestens 1/(2·3^j), Fallgrenzen aus R9 M04."
+ },
+ {
+  "ID": "Alt-M05",
+  "Objekt": "O04",
+  "Kategorie": "B3",
+  "Aussage": "Falls $4M<9N+5$, dann $s=2k-A$, $M\\ge(3N+1)/2+36(s-1)$. Bei $L\\to2$ gilt $\\limsup k/N\\le1/(72(2-\\log_2 3))$.",
+  "Quelle": "COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:197",
+  "Einordnung": "Kein doppelter Anstieg unter der angegebenen Schranke und keine Tiefe ≥3. Jeder Gipfel hat eingehend eins und sein Vorgänger eingehend zwei, also eine gemeinsame Klasse modulo 36. s/k→2−log₂3 liefert die Grenzschranke."
+ },
+ {
+  "ID": "V1",
+  "Objekt": "O20",
+  "Kategorie": "B1",
+  "Aussage": "3∤x",
+  "Quelle": "COLLATZ_V01_DREIERFREIHEIT.md:5",
+  "Einordnung": "positiv T-periodisch / Teilbarkeit erzwingt reine Rückverdopplungen bis x=2^jx / 0"
+ },
+ {
+  "ID": "V2",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "3∤U(x)",
+  "Quelle": "COLLATZ_V01_DREIERFREIHEIT.md:3",
+  "Einordnung": "ungerade x>0 / 2^aU(x)≡1 mod 3 / Eingabe 3"
+ },
+ {
+  "ID": "V3",
+  "Objekt": "O10",
+  "Kategorie": "B12",
+  "Aussage": "unendlich viele x>N mit 3∣x und U(x)=N",
+  "Quelle": "COLLATZ_V01_DREIERFREIHEIT.md:9",
+  "Einordnung": "ungerades dreierfreies N im Gebiet / sechs Einheiten mod 9 und Rekursion 64x+21 / N=2"
+ },
+ {
+  "ID": "V4",
+  "Objekt": "O06",
+  "Kategorie": "B1",
+  "Aussage": "N≡3 mod 4",
+  "Quelle": "COLLATZ_M02_MINIMA.md:5",
+  "Einordnung": "D / N gerade fällt, Tiefe ≥2 unterschreitet N / 1"
+ },
+ {
+  "ID": "V5",
+  "Objekt": "O08",
+  "Kategorie": "B1",
+  "Aussage": "a≥2 und 4N,2N besucht",
+  "Quelle": "COLLATZ_V01_RUECKKEHR_4N.md:3",
+  "Einordnung": "D, letzter Vorgänger y / 3y+1>3N und Halbierungen / S überspringt bei a=2"
+ },
+ {
+  "ID": "V6",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "2^a N≡1 mod 3 aber ≢1 mod 9",
+  "Quelle": "COLLATZ_V01_RUECKKEHR_4N.md:9",
+  "Einordnung": "letzte Tiefe in D / 3y+1 mit dreierfreiem y / Gebiet erlaubt mod 9 gleich 1"
+ },
+ {
+  "ID": "V7",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "2^A x_k=3^kN+B",
+  "Quelle": "COLLATZ_RUNDE51_BEDINGUNGSKATALOG.md:5",
+  "Einordnung": "U-Präfix / Induktion B'=3B+2^S / offener Rest möglich"
+ },
+ {
+  "ID": "V8",
+  "Objekt": "O15",
+  "Kategorie": "B5",
+  "Aussage": "Rückkehr genau bei DN=B mit D=2^A−3^k",
+  "Quelle": "COLLATZ_V01_HYPOTHETISCHE_ZYKLEN.md:3",
+  "Einordnung": "N positiv ganz, k≥1, Tiefen positiv / Nenner vorwärts dyadisch, rückwärts triadisch, Ziel ungerade rückwärts induktiv / Wiederholung möglich"
+ },
+ {
+  "ID": "V9",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "2^(A+1) teilt Δ",
+  "Quelle": "COLLATZ_BEDINGUNGSKATALOG_RUNDE_50.md:5",
+  "Einordnung": "U-Präfix / ungerade Endpunkte differieren gerade / Null zulässig"
+ },
+ {
+  "ID": "V10",
+  "Objekt": "O09",
+  "Kategorie": "B1",
+  "Aussage": "Produkt und Summe bleiben erhalten",
+  "Quelle": "COLLATZ_RUNDE51_GEGENMODELLE.md:10",
+  "Einordnung": "U-Permutation / Reindizierung / X5a"
+ },
+ {
+  "ID": "V11",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "3^k<2^A≤(3+1/N)^k",
+  "Quelle": "COLLATZ_RUNDE47_ZERLEGUNG.md:5",
+  "Einordnung": "D / Produkt der Kantenquotienten / rationale Umläufe"
+ },
+ {
+  "ID": "V12",
+  "Objekt": "O04",
+  "Kategorie": "B5",
+  "Aussage": "K=A ln2−k ln3=Σln(1+1/(3x))",
+  "Quelle": "COLLATZ_RUNDE51_JENSEN.md:3",
+  "Einordnung": "D / Logarithmus der Produktgleichung / keine Trennung"
+ },
+ {
+  "ID": "V13",
+  "Objekt": "O09",
+  "Kategorie": "B1",
+  "Aussage": "jede U-Faser höchstens einmal",
+  "Quelle": "COLLATZ_M02_FORSCHUNGSARCHITEKTUR.md:10",
+  "Einordnung": "D / Injektivität zyklischer Verschiebung / 7 und 29 kollidieren"
+ },
+ {
+  "ID": "V14",
+  "Objekt": "O11",
+  "Kategorie": "B12",
+  "Aussage": "M≢2 mod 3 und ≢13 mod 18",
+  "Quelle": "COLLATZ_M02_MINIMA.md:5",
+  "Einordnung": "Zusatzgebiet / kleinerer Vorfahr (2M−1)/3 bzw. (8M−5)/9 / nicht auf N vererbt"
+ },
+ {
+  "ID": "V15",
+  "Objekt": "O10",
+  "Kategorie": "B12",
+  "Aussage": "jede Progression unendlich oft",
+  "Quelle": "COLLATZ_M02_EINZUGSGEBIETE.md:7",
+  "Einordnung": "nichtleer vollständig invariant, positiver Schritt, MM 4.1 / Verdopplungen und endlicher Worttransfer / keine gemeinsame Zahl"
+ },
+ {
+  "ID": "V16",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "E=8k−5A−m=c+r",
+  "Quelle": "COLLATZ_RUNDE47_ZERLEGUNG.md:9",
+  "Einordnung": "D ab 20000, Ersttreffer 12/19,17/27,29/46 / Abschnittspreise 1,1,2 summieren / 29 echt muss nicht virtuell 29 sein"
+ },
+ {
+  "ID": "V17",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "46k≤665v≤47k",
+  "Quelle": "COLLATZ_BEDINGUNGSKATALOG.md:23",
+  "Einordnung": "D ab vier Millionen, Phasenfenster / zyklisch jedes Fenster zählen, jede Stelle 665 mal / Fensterkosten überlappen"
+ },
+ {
+  "ID": "V18",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "4625740E>20863k",
+  "Quelle": "formal/lean/CollatzFormal/Quota47.lean:52",
+  "Einordnung": "D ab vier Millionen / R47 relative kombiniert Sektor und Phasen / relative Quote"
+ },
+ {
+  "ID": "V19",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "k≥79335 und E≥358",
+  "Quelle": "v01/Revision.lean:71",
+  "Einordnung": "D ab 1500000000 / Determinante eins und Quote / Boden extern"
+ },
+ {
+  "ID": "V20",
+  "Objekt": "O04",
+  "Kategorie": "B5",
+  "Aussage": "E≥141",
+  "Quelle": "v01/Revision.lean:71",
+  "Einordnung": "gleiche Schwelle wie V19 / 358≥141 / schwächere Folgerung"
+ },
+ {
+  "ID": "V21",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "V≥kμ²(N−1)/(5(7N+1))",
+  "Quelle": "formal/lean/CollatzFormal/Balance51.lean:90",
+  "Einordnung": "D, Kehrwertmittel μ, unnormierte Quadratsumme V / nichtnegative Kantenpolynome und Quadrate summieren / offene Kante reicht nicht"
+ },
+ {
+  "ID": "V22",
+  "Objekt": "O04",
+  "Kategorie": "B1",
+  "Aussage": "K<k ln(1+μ/3)−V/(2(3+1/N)²)",
+  "Quelle": "COLLATZ_RUNDE51_JENSEN.md:3",
+  "Einordnung": "D / strikte Tangente an korrigierten Logarithmus, Mittelterm fällt weg / konstante Liste"
+ },
+ {
+  "ID": "V23",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "W=0 oder W≥8",
+  "Quelle": "COLLATZ_RUNDE51_MINDESTTRANSPORT.md:5",
+  "Einordnung": "positive ungerade Listen gleicher Länge, Summe und Produkt / 4 teilt W, bei vier nur Tausch möglich / W=0 bei identischen Listen"
+ },
+ {
+  "ID": "V24",
+  "Objekt": "O09",
+  "Kategorie": "B5",
+  "Aussage": "ΣD(x)=ΣD(U(x))",
+  "Quelle": "COLLATZ_RUNDE51_BEDINGUNGSKATALOG.md:13",
+  "Einordnung": "U-Permutation / Reindizierung, Umkehrung über CO bei gleicher Masse / D(1)=0"
+ },
+ {
+  "ID": "V25",
+  "Objekt": "O09",
+  "Kategorie": "B5",
+  "Aussage": "Σ2^x=Σ2^U(x)",
+  "Quelle": "COLLATZ_M02_FORSCHUNGSARCHITEKTUR.md:15",
+  "Einordnung": "U-Permutation einer Menge / Binärübertrag senkt Ziffernsumme, Quelle bereits reduziert / zwei Multimengen erlauben Überträge"
+ },
+ {
+  "ID": "V26",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "665r≥Σe_s",
+  "Quelle": "COLLATZ_RUNDE51_BEDINGUNGSKATALOG.md:9",
+  "Einordnung": "k≥665 und zeitlich verschiedene Zielindizes in jedem Fenster / Hall-Defizit pro Fenster, jede Lücke höchstens 665 mal / gleicher Index kostet nur einmal"
+ },
+ {
+  "ID": "V27",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "R=9R_M+2^d(2^a+3)",
+  "Quelle": "COLLATZ_RUNDE51_BEDINGUNGSKATALOG.md:5",
+  "Einordnung": "echte Rückkehr, Restlänge ≥2, R_M Offset des Mittelteils / zweimal Offsetrekursion / reine Kongruenz reicht nicht"
+ },
+ {
+  "ID": "L001",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ {w : Collatz.Word} (C : Collatz.Cycle w) (N : ℕ),   C.x 0 = N →     (∀ (i : ℕ), N ≤ C.x i) →       ∀ (i : ℕ), 3 ^ i * N ≤ 2 ^ Collatz.S w.a i * C.x i ∧ N ^ i * (2 ^ Collatz.S w.a i * C.x i) ≤ (3 * N + 1) ^ i * N",
+  "Quelle": "formal/lean/CollatzFormal/Signs.lean:158",
+  "Einordnung": "Die beiden Hüllen benutzen den Boden an Index null und gelten für jedes i einschließlich null. Profil B verlangt separat Fehlerfreiheit."
+ },
+ {
+  "ID": "L002",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ {w : Collatz.Word} (C : Collatz.Cycle w) (j : ℕ), 2 ^ w.a j * ↑(C.x (j + 1)) - 3 * ↑(C.x j) - 1 = 0",
+  "Quelle": "formal/lean/CollatzFormal/Signs.lean:152",
+  "Einordnung": "Die exakte Cycle-Kante liefert nach Übertragung nach ℤ Fehler null unabhängig vom Minimum."
+ },
+ {
+  "ID": "L003",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {D x y z e : ℤ}, IsCoprime 3 (D + 3) → D * y = 3 * x + 1 + e → D * z = 3 * y + 1 + e → D + 3 ∣ z - x",
+  "Quelle": "formal/lean/CollatzFormal/Signs.lean:5",
+  "Einordnung": "Subtraktion mit gleichem e ergibt die erste Teilbarkeit unter Koprimheit, noch kein kgV."
+ },
+ {
+  "ID": "L004",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {D x y z e h : ℤ},   IsCoprime 3 (D + 3) → D * y = 3 * x + 1 + e → D * z = 3 * y + 1 + e → h ∣ z - x → lcm h (D + 3) ∣ z - x",
+  "Quelle": "formal/lean/CollatzFormal/Signs.lean:319",
+  "Einordnung": "h muss zusätzlich z−x teilen. Dann greifen beide Teiler an derselben Differenz."
+ },
+ {
+  "ID": "L005",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {q d L U : ℤ}, 0 < q → q ∣ d → d ≤ U - L → d ≤ q * ((U - L) / q)",
+  "Quelle": "formal/lean/CollatzFormal/Signs.lean:12",
+  "Einordnung": "Runden verlangt q positiv und die vorab bewiesene Gitterbindung."
+ },
+ {
+  "ID": "L006",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {D x y z e L δ : ℤ},   0 ≤ D →     D ≤ 3 →       L ≤ x →         z - x ≤ δ → D * y = 3 * x + 1 + e → D * z = 3 * y + 1 + e → (D + 3) * (1 + e) ≤ (D ^ 2 - 9) * L + D ^ 2 * δ",
+  "Quelle": "formal/lean/CollatzFormal/Signs.lean:17",
+  "Einordnung": "Für D≤3 ist der Koeffizient von x nichtpositiv, daher genügt der untere Rand."
+ },
+ {
+  "ID": "L007",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {D x y z e U δ : ℤ},   3 ≤ D →     z ≤ U → z - x ≤ δ → D * y = 3 * x + 1 + e → D * z = 3 * y + 1 + e → (D + 3) * (1 + e) ≤ (D ^ 2 - 9) * U + 9 * δ",
+  "Quelle": "formal/lean/CollatzFormal/Signs.lean:25",
+  "Einordnung": "Für D≥3 wird z oben eingesetzt. Gleichheit ist nicht Teil dieser Schranke."
+ },
+ {
+  "ID": "L008",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (D x t : ℤ),   ∃ y z e,     z - x = (D + 3) * t ∧       D * y = 3 * x + 1 + e ∧ D * z = 3 * y + 1 + e ∧ 1 + e = (D - 3) * x + D ^ 2 * t ∧ 1 + e = (D - 3) * z + 9 * t",
+  "Quelle": "formal/lean/CollatzFormal/Signs.lean:31",
+  "Einordnung": "Konstruktion auf dem D+3-Gitter, kein Beweis aller zusätzlichen Boxbedingungen. Schärfe verlangt Wahl des Extremalrandes und eines passenden t."
+ },
+ {
+  "ID": "L009",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {x y z e : ℤ},   5139 ≤ x → z ≤ 11623 → x % 12 = 11 → z % 12 = 11 → 2 * y = 3 * x + 1 + e → 2 * z = 3 * y + 1 + e → e ≤ -12",
+  "Quelle": "formal/lean/CollatzFormal/Signs.lean:38",
+  "Einordnung": "Die zwei Randreste und die Schranken erzwingen e≤−12, kein Minimum eines wirklichen Zyklus vorausgesetzt."
+ },
+ {
+  "ID": "L010",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {x y z : ℤ},   5139 ≤ x →     z ≤ 11623 →       x % 3 = 2 → z % 4 = 3 → 7709 ≤ y → y ≤ 7748 → y % 12 = 11 → 5 * y = 3 * x + 2 * z → 3 * x + 1 ≤ 2 * y → False",
+  "Quelle": "formal/lean/CollatzFormal/Signs.lean:205",
+  "Einordnung": "Andere Voraussetzungen als short77, insbesondere die enge mittlere Box. Schluss ist Unvereinbarkeit."
+ },
+ {
+  "ID": "L011",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ (xs : List (Finset ℤ × ℤ)) {a b : ℤ}, a ≤ b → Collatz.R34.Path xs b → Collatz.R34.Path xs a",
+  "Quelle": "formal/lean/CollatzFormal/Signs.lean:50",
+  "Einordnung": "Abschwächung des Anfangsbodens erhält einen Pfad. Die Umkehr folgt daraus nicht."
+ },
+ {
+  "ID": "L012",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (xs : List (Finset ℤ × ℤ)) (b : ℤ), Collatz.R34.Greedy xs b ↔ Collatz.R34.Path xs b",
+  "Quelle": "formal/lean/CollatzFormal/Signs.lean:58",
+  "Einordnung": "Äquivalenz Greedy und Path für genau die gegebene endliche Liste."
+ },
+ {
+  "ID": "L013",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {ι : Type} (I : Finset ι) (w d m : ι → ℤ) (B : ℤ),   (∀ i ∈ I, 0 ≤ w i) →     (∀ i ∈ I, 0 ≤ d i) →       (∀ i ∈ I, 0 ≤ m i) → ∑ i ∈ I, w i * (d i * m i) ≤ B → ∀ {j : ι}, j ∈ I → 0 < m j → w j * d j ≤ B",
+  "Quelle": "formal/lean/CollatzFormal/Signs.lean:97",
+  "Einordnung": "Der einzelne Summand kostet bei positiver ganzzahliger Multiplizität mindestens seine Stufe. Nullgewicht erlaubt Kosten null."
+ },
+ {
+  "ID": "L014",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {ι : Type} (I : Finset ι) (w e : ι → ℚ), (∀ i ∈ I, 0 ≤ w i) → ∑ i ∈ I, w i * e i < 0 → ¬∀ i ∈ I, 0 ≤ e i",
+  "Quelle": "formal/lean/CollatzFormal/Signs.lean:75",
+  "Einordnung": "Rationales nichtnegatives Gewicht und strikt negative Summe liefern eine negative Komponente."
+ },
+ {
+  "ID": "L015",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {a b c d p q : ℚ},   0 ≤ p →     0 ≤ q →       0 ≤ p * a + q * c →         0 ≤ p * b + q * d → ∀ {u v : ℚ}, 0 ≤ u → 0 ≤ v → u * a + v * b < 0 → u * c + v * d < 0 → p + q = 1 → False",
+  "Quelle": "formal/lean/CollatzFormal/Signs.lean:81",
+  "Einordnung": "Normierte nichtnegative Mischung schließt nur simultan strikt trennende nichtnegative Gewichte aus."
+ },
+ {
+  "ID": "L016",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {a b c d f e g : ℤ},   0 ≤ a ∧ a ≤ 14 →     0 ≤ b ∧ b ≤ 5 →       0 ≤ d ∧ d ≤ 2 →         0 ≤ f ∧ f ≤ 2 →           e = 2 * (407501 + 48 * b) - 3 * (271667 + 12 * a) - 1 →             g = 8 * (152819 + 12 * c) - 3 * (407501 + 48 * b) - 1 →               e = 2 * (229229 + 48 * d) - 3 * (152819 + 12 * c) - 1 →                 g = 8 * (85961 + 24 * f) - 3 * (229229 + 48 * d) - 1 → e + g ≤ -24",
+  "Quelle": "formal/lean/CollatzFormal/Signs.lean:120",
+  "Einordnung": "Fenster 1313 liefert in seinen konkreten Randbereichen e+g≤−24, keine Aussage außerhalb."
+ },
+ {
+  "ID": "L017",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {a b c d f e g : ℤ},   0 ≤ a ∧ a ≤ 3 →     0 ≤ b ∧ b ≤ 2 →       0 ≤ c ∧ c ≤ 2 →         0 ≤ d ∧ d ≤ 3 →           0 ≤ f ∧ f ≤ 2 →             e = 2 * (42665 + 24 * b) - 3 * (28447 + 12 * a) - 1 →               g = 4 * (31993 + 24 * c) - 3 * (42665 + 24 * b) - 1 →                 g = 4 * (23995 + 12 * d) - 3 * (31993 + 24 * c) - 1 →                   e = 2 * (35993 + 24 * f) - 3 * (23995 + 12 * d) - 1 → e = -12 ∧ g = 72 ∨ e = 48 ∧ g = -72",
+  "Quelle": "formal/lean/CollatzFormal/Signs.lean:134",
+  "Einordnung": "Parametrisierte 1221-Box hat nur die beiden Fehlerpaare unter Kopplung."
+ },
+ {
+  "ID": "L018",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {x y z u v e g : ℤ},   Collatz.R34.BoxB x y z u v → Collatz.R34.ErrorsB x y z u v = (e, g, g, e) → e = -12 ∧ g = 72 ∨ e = 48 ∧ g = -72",
+  "Quelle": "formal/lean/CollatzFormal/Signs.lean:346",
+  "Einordnung": "Abstrakte BoxB und symmetrischer Fehlervektor sind erforderlich."
+ },
+ {
+  "ID": "L019",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "(Collatz.R34.BoxB 28447 42665 32017 24031 36041 ∧     Collatz.R34.ErrorsB 28447 42665 32017 24031 36041 = (-12, 72, 72, -12)) ∧   (Collatz.R34.BoxB 28459 42713 32017 23995 36017 ∧       Collatz.R34.ErrorsB 28459 42713 32017 23995 36017 = (48, -72, -72, 48)) ∧     (Collatz.R34.BoxB 28447 42689 32017 24019 36041 ∧         Collatz.R34.ErrorsB 28447 42689 32017 24019 36041 = (36, 0, 24, 24)) ∧       (Collatz.R34.BoxB 28459 42689 32017 24019 36041 ∧           Collatz.R34.ErrorsB 28459 42689 32017 24019 36041 = (0, 0, 24, 24)) ∧         Collatz.R34.BoxB 28447 42665 31993 23995 35993 ∧           (Collatz.R34.ErrorsB 28447 42665 31993 23995 35993).2.2 = (0, 0)",
+  "Quelle": "formal/lean/CollatzFormal/Signs.lean:333",
+  "Einordnung": "Zeugen verhindern Vakuosität beider Zweige, keine echten U-Listen."
+ },
+ {
+  "ID": "L020",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {e f : ℤ}, e = -12 ∧ f = 72 ∨ e = 48 ∧ f = -72 → ¬(0 ≤ e ∧ 0 ≤ f)",
+  "Quelle": "formal/lean/CollatzFormal/Signs.lean:202",
+  "Einordnung": "Jede der beiden Alternativen hat ein negatives Glied."
+ },
+ {
+  "ID": "L021",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (p q : ℚ), 0 ≤ p → 0 ≤ q → ¬(p * -12 + q * 72 < 0 ∧ p * 48 + q * -72 < 0)",
+  "Quelle": "formal/lean/CollatzFormal/Signs.lean:147",
+  "Einordnung": "Addition der zwei strikten Preisforderungen mit passender Gewichtung verhindert einen gemeinsamen Preis. Kein Widerspruch zur diskreten Trennung."
+ },
+ {
+  "ID": "L022",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ {w : Collatz.Word} (C : Collatz.Cycle w),   C.x 0 = 16367 →     (∀ (i : ℕ), 16367 ≤ C.x i) →       Collatz.S w.a 80 = 126 → w.a 79 = 4 ∧ w.a 80 = 1 ∧ w.a 81 = 2 ∧ w.a 82 = 2 ∧ w.a 83 = 1 ∧ w.a 84 = 2 → False",
+  "Quelle": "formal/lean/CollatzFormal/Signs.lean:210",
+  "Einordnung": "Minimum 16367, Präfixsumme bei 80 und sechs fest vorgegebene Tiefen, nicht alle Minima."
+ },
+ {
+  "ID": "L023",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {D x y u v : ℤ}, D * v = 3 * u → D * (y + v) - 3 * (x + u) - 1 = D * y - 3 * x - 1",
+  "Quelle": "formal/lean/CollatzFormal/Signs.lean:111",
+  "Einordnung": "Fehler bleibt nur bei homogener Verschiebung unverändert."
+ },
+ {
+  "ID": "L024",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {x l h m r t : ℤ}, m ∣ t → (l ≤ x + t ∧ x + t ≤ h ∧ m ∣ x + t - r ↔ l - t ≤ x ∧ x ≤ h - t ∧ m ∣ x - r)",
+  "Quelle": "formal/lean/CollatzFormal/Signs.lean:114",
+  "Einordnung": "Beide Boxränder verschieben sich, die Restklasse nur bei Teilbarkeit."
+ },
+ {
+  "ID": "L025",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {v t : ℚ} {m : ℤ}, ↑m ≤ v → v < ↑m + 1 → ⌊v + t⌋ = m + ⌊t⌋ ∨ ⌊v + t⌋ = m + ⌊t⌋ + 1",
+  "Quelle": "formal/lean/CollatzFormal/Signs.lean:177",
+  "Einordnung": "Abrundung hat zwei mögliche Ausgänge. Keine allgemeine Bodenstabilität."
+ },
+ {
+  "ID": "L026",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {a b c : ℚ} {t : ℤ}, a ≤ b → b ≤ c → ⌊a⌋ = ⌊c⌋ → ⌊b + ↑t⌋ = ⌊c⌋ + t",
+  "Quelle": "formal/lean/CollatzFormal/Signs.lean:195",
+  "Einordnung": "Gleiche Endböden klemmen den Zwischenboden ein, Translation ganzzahlig."
+ },
+ {
+  "ID": "L027",
+  "Objekt": "O18",
+  "Kategorie": "B6",
+  "Aussage": "∀ (a m l u : ℚ), 0 < m → m ≤ u - l → ∃ t, l ≤ a + m * ↑t ∧ a + m * ↑t ≤ u",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:6",
+  "Einordnung": "Intervall mindestens eine Gitterweite liefert einen rational parametrisierten Gitterpunkt."
+ },
+ {
+  "ID": "L028",
+  "Objekt": "O18",
+  "Kategorie": "B14",
+  "Aussage": "∀ {i r : ℕ} (a m : ℚ),   0 < m →     m ≤ 18 * 3 ^ r →       6 + 54 * 3 ^ r ≤ i →         ∀ (T R U : ℕ → ℚ),           (∀ j ≤ r, 1 ≤ T j) →             (∀ j ≤ r, 0 ≤ R j ∧ R j ≤ ↑j / 3) →               (∀ j ≤ r, (↑i + ↑j) / 3 ≤ U j) → ∃ t, ∀ j ≤ r, 2 ≤ T j * (a + m * ↑t + R j) ∧ a + m * ↑t + R j ≤ U j",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:15",
+  "Einordnung": "Die späte Wahl benötigt sämtliche T-, R- und U-Hüllen und die Schwelle mit Summand sechs."
+ },
+ {
+  "ID": "L029",
+  "Objekt": "O18",
+  "Kategorie": "B14",
+  "Aussage": "∀ {i r : ℕ} (a m : ℚ), 0 < m → m ≤ 18 * 3 ^ r → 54 * 3 ^ r ≤ i → ∃ t, 0 < a + m * ↑t ∧ a + m * ↑t ≤ ↑i / 3",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:134",
+  "Einordnung": "Nur die eindimensionale Auswahl bis i/3 bei kleinerer Schwelle, nicht die vollständige simultane Bedingung."
+ },
+ {
+  "ID": "L030",
+  "Objekt": "O18",
+  "Kategorie": "B14",
+  "Aussage": "∀ {a b c d t u : ℚ}, a ≠ c → a * t + b = c * t + d → a * u + b = c * u + d → t = u",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:279",
+  "Einordnung": "Verschiedene Steigungen erlauben höchstens eine Kollision pro Paar. Für endlich viele Paare braucht man mehr Gitterpunkte als Paare."
+ },
+ {
+  "ID": "L031",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ {w : Collatz.Word} (C : Collatz.Cycle w) (N p d : ℕ),   (∀ (i : ℕ), N ≤ C.x i) →     3 ^ d * C.x p ≤ 2 ^ Collatz.S (fun i => w.a (p + i)) d * C.x (p + d) ∧       N ^ d * (2 ^ Collatz.S (fun i => w.a (p + i)) d * C.x (p + d)) ≤ (3 * N + 1) ^ d * C.x p",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:31",
+  "Einordnung": "Wiederverankerung bei beliebigem p und Länge d mit uniformem Boden N."
+ },
+ {
+  "ID": "L032",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {a b c d f e g : ℤ},   0 ≤ a ∧ a ≤ 2 →     0 ≤ b ∧ b ≤ 4 →       0 ≤ c ∧ c ≤ 2 →         0 ≤ f ∧ f ≤ 3 →           e = 4 * (311155 + 12 * b) - 3 * (414881 + 24 * a) - 1 →             g = 2 * (466745 + 24 * c) - 3 * (311155 + 12 * b) - 1 →               e = 4 * (350059 + 12 * d) - 3 * (466745 + 24 * c) - 1 →                 g = 2 * (525089 + 24 * f) - 3 * (350059 + 12 * d) - 1 → e + g ≤ -48",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:170",
+  "Einordnung": "Konkrete A-Box erzwingt Summenpreis höchstens −48."
+ },
+ {
+  "ID": "L033",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {a b c d f e g : ℤ},   0 ≤ a ∧ a ≤ 3 →     0 ≤ b ∧ b ≤ 5 →       0 ≤ c ∧ c ≤ 8 →         0 ≤ d ∧ d ≤ 5 →           0 ≤ f ∧ f ≤ 9 →             e = 4 * (76063 + 12 * b) - 3 * (101417 + 24 * a) - 1 →               g = 2 * (114083 + 12 * c) - 3 * (76063 + 12 * b) - 1 →                 g = 2 * (171137 + 24 * d) - 3 * (114083 + 12 * c) - 1 →                   e = 4 * (128347 + 12 * f) - 3 * (171137 + 24 * d) - 1 → ¬(0 ≤ e ∧ 0 ≤ g)",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:207",
+  "Einordnung": "B-Box verbietet gleichzeitige Nichtnegativität diskret."
+ },
+ {
+  "ID": "L034",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ (p q : ℚ), 0 ≤ p → 0 ≤ q → ¬(p * 144 + q * -12 < 0 ∧ p * -216 + q * 72 < 0)",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:220",
+  "Einordnung": "Bezieht sich nur auf zwei Preisvektoren, ihre Realisierung muss aus der Box stammen."
+ },
+ {
+  "ID": "L035",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {a b front back oldL oldU x : ℚ},   oldL ≤ a →     b ≤ oldU → back ≤ a → b ≤ front → (oldL ≤ x ∧ x ≤ oldU ∧ a ≤ x ∧ x ≤ front ∧ back ≤ x ∧ x ≤ b ↔ a ≤ x ∧ x ≤ b)",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:250",
+  "Einordnung": "Reduktion des Schnitts auf ein Intervall unter Randordnung. Kein Existenzquantor über unbeschränkt viele h."
+ },
+ {
+  "ID": "L036",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {l u x y d z t : ℤ},   0 < d →     x - d < l ∧ l ≤ x → y ≤ u ∧ u < y + d → d ∣ z - x → d ∣ y - x → (l + t ≤ z + t ∧ z + t ≤ u + t ↔ x ≤ z ∧ z ≤ y)",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:258",
+  "Einordnung": "Erhält Gitterzugehörigkeit bei mitverschobenen Grenzen. Konstruktion der h-Familie fehlt im Typ."
+ },
+ {
+  "ID": "L037",
+  "Objekt": "O18",
+  "Kategorie": "B14",
+  "Aussage": "∀ {x : ℚ}, 1 < x → 0 < (x - 1) / (4 * x) ∧ (x - 1) / (3 * x) = 4 / 3 * ((x - 1) / (4 * x))",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:145",
+  "Einordnung": "Normierungen unterscheiden sich um 4/3 bei x>1. Keine Rückkehrbehauptung."
+ },
+ {
+  "ID": "L038",
+  "Objekt": "O04",
+  "Kategorie": "B6",
+  "Aussage": "∀ {w : Collatz.Word} (C : Collatz.Cycle w) (j : ℕ),   4 * (2 ^ Collatz.S w.a j * C.x j) = 2 ^ Collatz.S w.a (j + 1) * C.x (j + 1) + 2 ^ Collatz.S w.a j * (C.x j - 1)",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:105",
+  "Einordnung": "Exakter Verlust eines Schritts nach Gewichtung, keine Monotonie von C.x."
+ },
+ {
+  "ID": "L039",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ {w : Collatz.Word} (C : Collatz.Cycle w) (k : ℕ),   4 ^ k * C.x 0 =     2 ^ Collatz.S w.a k * C.x k + ∑ j ∈ Finset.range k, 4 ^ (k - 1 - j) * 2 ^ Collatz.S w.a j * (C.x j - 1)",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:111",
+  "Einordnung": "Summenform für jeden Präfix einschließlich k=0. Bei Rückkehr ändert sich der Faktor vor dem Start."
+ },
+ {
+  "ID": "L040",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (v : ℕ → ℚ) {k : ℕ}, 0 < k → v k = v 0 → (∀ i < k, v (i + 1) < v i) → False",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:150",
+  "Einordnung": "Periodisches rationales Potential widerspricht striktem Fallen auf jeder Kante. Keine Aussage zu nichtstriktem Fall."
+ },
+ {
+  "ID": "L041",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (x : ℕ → ℤ) (N : ℤ) (k : ℕ), (∀ j < k, N + 2 * ↑j ≤ x j) → ↑k * (N + ↑k - 2) ≤ ∑ j ∈ Finset.range k, (x j - 1)",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:50",
+  "Einordnung": "Benötigt bereits sortierte Rangschranken N+2j. Injektivität und ungerade Werte liefern diese erst nach Sortierung."
+ },
+ {
+  "ID": "L042",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {ι σ : Type} [DecidableEq σ] (I : Finset ι) (V : Finset σ) (f : ι → σ) (u : ι → ℚ) (v : σ → ℚ) (cost : ι → σ → ℚ),   Set.InjOn f ↑I →     (∀ i ∈ I, f i ∈ V) →       (∀ s ∈ V, 0 ≤ v s) → (∀ i ∈ I, cost i (f i) ≤ u i + v (f i)) → ∑ i ∈ I, cost i (f i) ≤ ∑ i ∈ I, u i + ∑ s ∈ V, v s",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:62",
+  "Einordnung": "Injektion und zulässige Dualpreise liefern eine obere Kostenschranke, keine Existenz einer Zuordnung."
+ },
+ {
+  "ID": "L043",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {x y z : ℤ}, x = 119 ∨ x = 323 → y = 179 ∨ y = 323 → z = 293 ∨ z = 389 → x ≠ y → 4 - 13 * 79 + x + y + z ≤ -132",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:242",
+  "Einordnung": "Endliche Spezialisierung mit x≠y. Keine universelle Dualität."
+ },
+ {
+  "ID": "L044",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ {w : Collatz.Word} (C : Collatz.Cycle w),   ∑ i ∈ Finset.range w.k, (↑(C.x i) - 1) = ∑ i ∈ Finset.range w.k, (4 - 2 ^ w.a i) * ↑(C.x (i + 1))",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:227",
+  "Einordnung": "Summieren der Kanten über genau w.k tilgt den Rand."
+ },
+ {
+  "ID": "L045",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (x D b : ℕ → ℤ) (k : ℕ),   ∑ i ∈ Finset.range k, b i * (x i - 1) =     ∑ i ∈ Finset.range k, b i * ((4 - D i) * x (i + 1) + (D i * x (i + 1) - 3 * x i - 1)) +       4 * ∑ i ∈ Finset.range k, b i * (x i - x (i + 1))",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:76",
+  "Einordnung": "Gewichtete offene Bilanz enthält den vollständigen Differenzterm, kein freies Teleskop bei variablen Gewichten."
+ },
+ {
+  "ID": "L046",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ (x D : ℕ → ℤ) (k : ℕ),   ∑ i ∈ Finset.range k, (x i - 1) =     ∑ i ∈ Finset.range k, (4 - D i) * x (i + 1) + 4 * (x 0 - x k) +       ∑ i ∈ Finset.range k, (D i * x (i + 1) - 3 * x i - 1)",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:83",
+  "Einordnung": "Ungewichtete Fassung mit Endpunktterm. Bei verschiedenen Enden bleibt ein Rest."
+ },
+ {
+  "ID": "L047",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {x y D e : ℤ}, D * y = 3 * x + 1 + e → x - 1 = (4 - D) * y + 4 * (x - y) + e",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:166",
+  "Einordnung": "Algebra einer fehlerbehafteten Einzelkante."
+ },
+ {
+  "ID": "L048",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (x D : ℕ → ℤ) (k : ℕ),   ∑ i ∈ Finset.range k, (x i - 1) = ∑ i ∈ Finset.range k, (4 - D i) * x (i + 1) + 4 * (x 0 - x k) →     (∀ i < k, 3 * x i + 1 ≤ D i * x (i + 1)) → ∀ i < k, D i * x (i + 1) = 3 * x i + 1",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:93",
+  "Einordnung": "Exaktheit benötigt einseitige Fehler und Summengleichheit. Gegensinnige Fehler könnten sich sonst aufheben."
+ },
+ {
+  "ID": "L049",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {a b c d f e g : ℤ},   0 ≤ a ∧ a ≤ 4 →     0 ≤ b ∧ b ≤ 6 →       0 ≤ d ∧ d ≤ 8 →         0 ≤ f ∧ f ≤ 2 →           e = 4 * (338383 + 12 * b) - 3 * (451177 + 24 * a) - 1 →             g = 2 * (507563 + 12 * c) - 3 * (338383 + 12 * b) - 1 →               g = 2 * (761345 + 24 * d) - 3 * (507563 + 12 * c) - 1 →                 e = 4 * (571021 + 48 * f) - 3 * (761345 + 24 * d) - 1 → -2 * (e + g) ≤ -24",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:182",
+  "Einordnung": "Preis im ersten konkreten Fenster strikt negativ."
+ },
+ {
+  "ID": "L050",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {a b c d f e g : ℤ},   0 ≤ a ∧ a ≤ 9 →     0 ≤ b ∧ b ≤ 7 →       0 ≤ c ∧ c ≤ 5 →         e = 2 * (478073 + 24 * b) - 3 * (318719 + 12 * a) - 1 →           g = 4 * (358561 + 24 * c) - 3 * (478073 + 24 * b) - 1 →             g = 4 * (268927 + 12 * d) - 3 * (358561 + 24 * c) - 1 →               e = 2 * (403385 + 24 * f) - 3 * (268927 + 12 * d) - 1 → -2 * (e + g) ≠ 0",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:195",
+  "Einordnung": "Zweite Box gibt lediglich Ungleichheit zu null, kein Vorzeichen."
+ },
+ {
+  "ID": "L051",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {x y z u v e g : ℤ},   2 * y = 3 * x + 1 + e →     4 * z = 3 * y + 1 + g →       4 * u = 3 * z + 1 + g → 2 * v = 3 * u + 1 + e → 2 * y + 2 * v + 4 * (x - v) - (x + y + z + u - 4) = -2 * (e + g)",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:245",
+  "Einordnung": "Vier gekoppelte Gleichungen reduzieren den Preis auf −2(e+g)."
+ },
+ {
+  "ID": "L052",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {x y c D t : ℤ}, D * y = 3 * x + c → D * (t * y) = 3 * (t * x) + t * c",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:128",
+  "Einordnung": "Skalierung verändert zugleich c zu tc. Keine Selbstähnlichkeit für unverändertes c."
+ },
+ {
+  "ID": "L053",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {x y u v c d P A D : ℤ}, D * y = A * x + c * P → D * v = A * u + d * P → D * (y - v) = A * (x - u) + (c - d) * P",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:238",
+  "Einordnung": "Subtraktion allgemeiner affiner Operatoren behält den Term (c−d)P."
+ },
+ {
+  "ID": "L054",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {x y u v c d D : ℤ}, D * y = 3 * x + c → D * v = 3 * u + d → D * (y - v) = 3 * (x - u) + (c - d)",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:163",
+  "Einordnung": "Differenzgesetz für zwei Konstanten. Bei c=d entfällt nur der konstante Term."
+ },
+ {
+  "ID": "L055",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {x y c : ℤ}, x % 8 = 3 → y % 8 = 7 → 2 * y = 3 * x + c → c > 0 → 5 ≤ c",
+  "Quelle": "formal/lean/CollatzFormal/Capacity.lean:131",
+  "Einordnung": "Positive ganze Konstante in der angegebenen Restklasse ist mindestens fünf."
+ },
+ {
+  "ID": "L056",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (a b c d f E G H J t : ℤ),   E + 4 * b - 3 * a = J + 4 * f - 3 * d →     G + 8 * c - 6 * b = H + 4 * d - 6 * c →       t = -(E + 4 * b - 3 * a + (G + 8 * c - 6 * b)) →         (4 * t - 10 * (c - b) - (-4 * (E + G) + 12 * (J - E) + 3 * (G - H))) % 48 = 0",
+  "Quelle": "formal/lean/CollatzFormal/Phase.lean:6",
+  "Einordnung": "Allgemeiner gekoppelter Fehler ergibt Kongruenz modulo 48, keine Lösungsgarantie."
+ },
+ {
+  "ID": "L057",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (a b c d f t : ℤ),   -1 + 4 * b - 3 * a = -1 + 4 * f - 3 * d →     2 + 8 * c - 6 * b = 2 + 4 * d - 6 * c →       t = -(-1 + 4 * b - 3 * a + (2 + 8 * c - 6 * b)) → (c - b - 10 * (t + 1)) % 24 = 0",
+  "Quelle": "formal/lean/CollatzFormal/Phase.lean:15",
+  "Einordnung": "Spezialisierte Konstanten geben Phase modulo 24."
+ },
+ {
+  "ID": "L058",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (a b c d f : ℤ),   -7 ≤ c - b ∧ c - b ≤ 5 →     -1 + 4 * b - 3 * a = -1 + 4 * f - 3 * d →       2 + 8 * c - 6 * b = 2 + 4 * d - 6 * c → -1 + 4 * b - 3 * a + (2 + 8 * c - 6 * b) = 0 → False",
+  "Quelle": "formal/lean/CollatzFormal/Phase.lean:26",
+  "Einordnung": "Nullsumme und enges Differenzintervall schließen die erforderliche Phase aus."
+ },
+ {
+  "ID": "L059",
+  "Objekt": "O15",
+  "Kategorie": "B6",
+  "Aussage": "∀ {w : Collatz.Word},   (∀ i < 306, w.a i = Collatz.R36.digit i) →     ∀ (p j : ℕ), p + j ≤ 306 → Collatz.S (fun i => w.a (p + i)) j = Collatz.R36.block p j",
+  "Quelle": "formal/lean/CollatzFormal/Phase.lean:92",
+  "Einordnung": "Präfixdaten bestimmen nur enthaltene Blöcke bis 306."
+ },
+ {
+  "ID": "L060",
+  "Objekt": "O04",
+  "Kategorie": "B6",
+  "Aussage": "∀ {w : Collatz.Word} (C : Collatz.Cycle w),   w.k = 306 → (∀ i < 306, w.a i = Collatz.R36.digit i) → C.x 0 = 66943 → C.x 14 = 1221439 ∧ C.x 292 = 61555103917",
+  "Quelle": "formal/lean/CollatzFormal/Phase.lean:109",
+  "Einordnung": "Zwei erzwungene Zustände am fixierten Start, ohne Minimumsbehauptung."
+ },
+ {
+  "ID": "L061",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ {w : Collatz.Word} (C : Collatz.Cycle w),   w.k = 306 → (∀ i < 306, w.a i = Collatz.R36.digit i) → C.x 0 = 66943 → (∀ (i : ℕ), 66943 ≤ C.x i) → False",
+  "Quelle": "formal/lean/CollatzFormal/Phase.lean:228",
+  "Einordnung": "Konkretes 306-Wort bei 66943 am Minimum verworfen, keine Längenklassifikation."
+ },
+ {
+  "ID": "L062",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {ι : Type} (I : Finset ι) (p lhs rhs : ι → ℤ) (m v z : ℤ),   (∀ i ∈ I, lhs i = rhs i) → m ∣ v - ∑ i ∈ I, p i * lhs i → z = ∑ i ∈ I, p i * rhs i → m ∣ v - z",
+  "Quelle": "formal/lean/CollatzFormal/Phase.lean:32",
+  "Einordnung": "Kongruenz einer gewichteten Zeilenkombination bleibt bei Gleichheit erhalten."
+ },
+ {
+  "ID": "L063",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {ι : Type} (T : Finset ℤ) (B : Finset ι) (bad : ι → ℤ → Prop),   (∀ i ∈ B, ∀ x ∈ T, ∀ y ∈ T, bad i x → bad i y → x = y) → B.card < T.card → ∃ t ∈ T, ∀ i ∈ B, ¬bad i t",
+  "Quelle": "formal/lean/CollatzFormal/Phase.lean:40",
+  "Einordnung": "Zählargument verlangt eine endliche Kandidatenmenge und höchstens einen schlechten Punkt je Index. CRT-Konstruktion separat."
+ },
+ {
+  "ID": "L064",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {α : Type} (A B : Set α), Disjoint A B → ∀ y ∈ A, y ∈ B → False",
+  "Quelle": "formal/lean/CollatzFormal/Phase.lean:72",
+  "Einordnung": "Disjunkte Mengen schließen gemeinsame Randwerte aus. Die Disjunktheit ist Eingabe."
+ },
+ {
+  "ID": "L065",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (a b c d f g h i j : ℤ),   -3 * a + 4 * b + 3 * d - 2 * f = -2 →     -6 * b + 14 * c - 4 * d = 4 →       -3 * a - 2 * b + 2 * c + d + 2 * f = 0 →         -3 * f + 4 * g + 3 * i - 2 * j = 1 →           -6 * g + 14 * h - 4 * i = 0 →             -3 * f - 2 * g + 2 * h + i + 2 * j = -1 → -22 ≤ 2 * b - d ∧ 2 * b - d ≤ 40 → False",
+  "Quelle": "formal/lean/CollatzFormal/Cover36.lean:145",
+  "Einordnung": "Nur für die angegebenen linearen Gleichungen und beidseitige Schranke an 2b−d."
+ },
+ {
+  "ID": "L066",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ (a b c d f g h i j : ℤ),   -12 * a + 8 * b + 12 * c - 8 * d = -8 →     -3 * b + 8 * c + 3 * d - 2 * f = -4 →       -12 * a + 5 * b - 4 * c + 5 * d + 2 * f = 2 →         -3 * f + 16 * g + 3 * i - 2 * j = -7 →           -24 * g + 152 * h - 16 * i = 0 →             -3 * f - 8 * g + 104 * h + 13 * i + 2 * j = -21 →               (b - 80 * f - 631) % 228 = 0 ∧ (f - 1104 * j + 11998) % 3400 = 0",
+  "Quelle": "formal/lean/CollatzFormal/Cover36.lean:161",
+  "Einordnung": "Liefert zwei notwendige gekoppelte Reste, noch keine Unvereinbarkeit."
+ },
+ {
+  "ID": "L067",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (b f j : ℤ),   0 ≤ b ∧ b ≤ 209 →     0 ≤ f ∧ f ≤ 176 → 0 ≤ j ∧ j ≤ 13 → (b - 80 * f - 631) % 228 = 0 ∧ (f - 1104 * j + 11998) % 3400 = 0 → False",
+  "Quelle": "formal/lean/CollatzFormal/Cover36.lean:176",
+  "Einordnung": "Drei konkrete Indexintervalle schließen beide Reste gemeinsam aus."
+ },
+ {
+  "ID": "L068",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {α : Type} (R S T : α → α → Prop),   (∀ (b c : α), S b c → (∃ a, R a b) → ¬∃ d, T c d) → ¬∃ a b c d, R a b ∧ S b c ∧ T c d",
+  "Quelle": "formal/lean/CollatzFormal/Cover36.lean:154",
+  "Einordnung": "Fehlende Anschlussmöglichkeit an jeder mittleren Kante verhindert die Dreierkette."
+ },
+ {
+  "ID": "L069",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {ι σ : Type} [DecidableEq σ] (I : Finset ι) (V : Finset σ) (f : ι → σ) (u : ι → ℚ) (v : σ → ℚ) (cost : ι → σ → ℚ),   Set.InjOn f ↑I →     (∀ i ∈ I, f i ∈ V) →       (∀ s ∈ V, 1 ≤ v s) →         (∀ i ∈ I, 0 ≤ u i) →           (∀ i ∈ I, 0 ≤ cost i (f i)) →             (∀ i ∈ I, cost i (f i) ≤ u i * v (f i)) → ∏ i ∈ I, cost i (f i) ≤ (∏ i ∈ I, u i) * ∏ s ∈ V, v s",
+  "Quelle": "formal/lean/CollatzFormal/Phase.lean:54",
+  "Einordnung": "Multiplikative Preisgrenze erfordert Injektion und geeignete Vorzeichen auch für ungenutzte Plätze."
+ },
+ {
+  "ID": "L070",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (x y v w D t : ℤ), D * w = 3 * v → D * (y + t * w) - 3 * (x + t * v) - 1 = D * y - 3 * x - 1",
+  "Quelle": "formal/lean/CollatzFormal/Phase.lean:75",
+  "Einordnung": "Invarianz einer einzelnen Fehlerzeile. Gemeinsame Parameter beider Fenster sind gesondert nachzuweisen."
+ },
+ {
+  "ID": "L071",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ {w : Collatz.Word} (C : Collatz.Cycle w) (i : ℕ), C.x i = C.x (i % w.k)",
+  "Quelle": "formal/lean/CollatzFormal/Cover36.lean:13",
+  "Einordnung": "Periodizität reduziert jeden Index modulo positiver Wortlänge."
+ },
+ {
+  "ID": "L072",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ {w : Collatz.Word} (C : Collatz.Cycle w), (∀ (i : ℕ), C.x 0 ≤ C.x i) → Collatz.R36.budget w (C.x 0) C.x",
+  "Quelle": "formal/lean/CollatzFormal/Cover36.lean:73",
+  "Einordnung": "Budget für wirklichen Cycle am Minimum, nicht hinreichend für Existenz."
+ },
+ {
+  "ID": "L073",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "Collatz.R36.Cover → ∀ {w : Collatz.Word} (C : Collatz.Cycle w), False",
+  "Quelle": "formal/lean/CollatzFormal/Cover36.lean:91",
+  "Einordnung": "Cover ist die hinreichende globale Zusatzannahme, nicht bewiesen."
+ },
+ {
+  "ID": "L074",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R37.left.ok = true",
+  "Quelle": "formal/lean/CollatzFormal/Memory37.lean:88",
+  "Einordnung": "Zwei Auswertungen der Zulässigkeit, je eine Seite der Gegenkonstruktion."
+ },
+ {
+  "ID": "L075",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R37.right.ok = true",
+  "Quelle": "formal/lean/CollatzFormal/Memory37.lean:89",
+  "Einordnung": "Zwei Auswertungen der Zulässigkeit, je eine Seite der Gegenkonstruktion."
+ },
+ {
+  "ID": "L076",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R37.left.below = true ∧   Collatz.R37.left.above = false ∧ Collatz.R37.right.below = false ∧ Collatz.R37.right.above = true",
+  "Quelle": "formal/lean/CollatzFormal/Memory37.lean:90",
+  "Einordnung": "Entgegengesetzte Randlagen der zugelassenen Datensätze."
+ },
+ {
+  "ID": "L077",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "¬Collatz.R37.M",
+  "Quelle": "formal/lean/CollatzFormal/Memory37.lean:92",
+  "Einordnung": "Widerlegt M als konkrete Endklassenbehauptung, M ist hier keine Zahl."
+ },
+ {
+  "ID": "L078",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {α : Type} (opposite : α → α → Prop) (common : α → α → ℕ) (u v : α),   opposite u v →     (∀ (a b : α), opposite a b → common a b ≤ common u v) →       ∀ (L : ℕ), (∀ (a b : α), opposite a b → common a b < L) ↔ common u v + 1 ≤ L",
+  "Quelle": "formal/lean/CollatzFormal/Memory37.lean:98",
+  "Einordnung": "Schwelle folgt aus einem bereits maximalen Gegenpaar, die Maximierung ist Voraussetzung."
+ },
+ {
+  "ID": "L079",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (L : ℕ), List.take L Collatz.R37.left.w.reverse = List.take L Collatz.R37.right.w.reverse ↔ L ≤ 8",
+  "Quelle": "formal/lean/CollatzFormal/Memory37.lean:150",
+  "Einordnung": "Genau bis acht gleiche rückwärts gelesene Stellen für das benannte Paar."
+ },
+ {
+  "ID": "L080",
+  "Objekt": "O18",
+  "Kategorie": "B14",
+  "Aussage": "∀ (D l u b c : ℚ), 0 < b → 0 < c → (l ≤ D / b ∧ D / c ≤ u ↔ l * b ≤ D ∧ D ≤ u * c)",
+  "Quelle": "formal/lean/CollatzFormal/Memory37.lean:107",
+  "Einordnung": "Positive Nenner rechtfertigen beide gerichteten Multiplikationen."
+ },
+ {
+  "ID": "L081",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ (e f : ℤ), e = f → e + f = 0 → e = 0 ∧ f = 0",
+  "Quelle": "formal/lean/CollatzFormal/Memory37.lean:111",
+  "Einordnung": "Zwei gleiche ganze Fehler mit Summe null verschwinden."
+ },
+ {
+  "ID": "L082",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (I : Finset ℕ) (e : ℕ → ℤ) (p : ℤ), I.Nonempty → (∀ i ∈ I, e i = p) → ∑ i ∈ I, e i = 0 → p = 0",
+  "Quelle": "formal/lean/CollatzFormal/Memory37.lean:194",
+  "Einordnung": "Nichtleere des Blocks ist wesentlich, sonst gilt jede leere Summe."
+ },
+ {
+  "ID": "L083",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R37.left.a 16 = 1 ∧   Collatz.R37.left.a 17 = 1 ∧     Collatz.R37.right.a 16 = 1 ∧       Collatz.R37.right.a 17 = 1 ∧         Collatz.R37.triple Collatz.R37.left = false ∧ Collatz.R37.triple Collatz.R37.right = false",
+  "Quelle": "formal/lean/CollatzFormal/Memory37.lean:117",
+  "Einordnung": "Beide Beispielwörter haben die beiden Einsen, aber keine zulässige Dreierbelegung."
+ },
+ {
+  "ID": "L084",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (d : Collatz.R37.Data),   d = Collatz.R37.left ∨ d = Collatz.R37.right →     ∀ (x y z : ℕ),       x ∈ d.grid 16 →         y ∈ d.grid 17 →           z ∈ d.grid 18 → ∀ (e f : ℤ), e = 2 * ↑y - 3 * ↑x - 1 → f = 2 * ↑z - 3 * ↑y - 1 → e = f → e + f = 0 → False",
+  "Quelle": "formal/lean/CollatzFormal/Memory37.lean:133",
+  "Einordnung": "Nur die zwei Datensätze mit Gitterzugehörigkeit und beiden Fehlergleichungen."
+ },
+ {
+  "ID": "L085",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R37.single.ok = true ∧ Collatz.R37.single.below = false ∧ Collatz.R37.single.above = false",
+  "Quelle": "formal/lean/CollatzFormal/Memory37.lean:167",
+  "Einordnung": "Konkreter gültiger Einzelzeuge ohne eine der zwei Randlagen."
+ },
+ {
+  "ID": "L086",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "¬Collatz.R37.Individual",
+  "Quelle": "formal/lean/CollatzFormal/Memory37.lean:170",
+  "Einordnung": "Widerlegt die disjunktive Einzeldatenforderung."
+ },
+ {
+  "ID": "L087",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ (a b c : ℤ), 0 ≤ a ∧ a ≤ 3 → 0 ≤ b ∧ b ≤ 2 → 0 ≤ c ∧ c ≤ 1 → 16 * c - 2 * b - 3 * a ≠ 2",
+  "Quelle": "formal/lean/CollatzFormal/Memory37.lean:175",
+  "Einordnung": "Endlicher arithmetischer Ausschluss der projizierten Gleichung."
+ },
+ {
+  "ID": "L088",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "Collatz.R37.single.a 35 = 1 ∧   Collatz.R37.single.a 36 = 2 ∧     Collatz.R37.single.grid 35 = [1427, 1439, 1451, 1463] ∧       Collatz.R37.single.grid 36 = [2129, 2153, 2177] ∧         Collatz.R37.single.grid 37 = [1597, 1645] ∧           ((Collatz.R37.single.grid 35).any fun x =>               (Collatz.R37.single.grid 36).any fun y =>                 (Collatz.R37.single.grid 37).any fun z => 4 * z == 3 * x + y + 2) =             false",
+  "Quelle": "formal/lean/CollatzFormal/Memory37.lean:178",
+  "Einordnung": "Gemischter Block nur im angegebenen Datensatz, nicht für jedes 12-Wort."
+ },
+ {
+  "ID": "L089",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R37.joint.ok = true ∧   Collatz.R37.joint.above = false ∧     Collatz.R37.joint.below = false ∧       Collatz.R37.joint.a 24 = 1 ∧         Collatz.R37.joint.a 25 = 1 ∧           Collatz.R37.joint.grid 24 = [1055, 1067, 1079] ∧             Collatz.R37.joint.grid 25 = [1583, 1595, 1607, 1619] ∧               Collatz.R37.joint.grid 26 = [2363, 2375, 2387, 2399, 2411, 2423, 2435] ∧                 Collatz.R37.fixedLower Collatz.R37.joint 24 1055",
+  "Quelle": "formal/lean/CollatzFormal/Memory37.lean:208",
+  "Einordnung": "Fixierung und Listenwerte der konkreten Instanz."
+ },
+ {
+  "ID": "L090",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (x y z : ℕ),   x ∈ Collatz.R37.joint.grid 24 →     y ∈ Collatz.R37.joint.grid 25 →       z ∈ Collatz.R37.joint.grid 26 →         x ≠ 1055 → 2 * ↑y - 3 * ↑x - 1 = 2 * ↑z - 3 * ↑y - 1 → 2 * ↑y - 3 * ↑x - 1 + (2 * ↑z - 3 * ↑y - 1) = 0 → False",
+  "Quelle": "formal/lean/CollatzFormal/Memory37.lean:216",
+  "Einordnung": "Verbleibende Belegung verlangt x=1055 unter beiden Fehlerbindungen."
+ },
+ {
+  "ID": "L091",
+  "Objekt": "O16",
+  "Kategorie": "B14",
+  "Aussage": "∀ (x y c d m D : ℕ), D * y = 3 * x + 1 → D * d = 3 * c → D * (y + d * m) = 3 * (x + c * m) + 1",
+  "Quelle": "formal/lean/CollatzFormal/Memory37.lean:120",
+  "Einordnung": "Homogene Richtungsbedingung erhält die Gleichung. Exakte Bewertung braucht ungerades Ziel."
+ },
+ {
+  "ID": "L092",
+  "Objekt": "O15",
+  "Kategorie": "B14",
+  "Aussage": "∀ (s : Collatz.Schedule) (t : ℕ → ℕ),   (∀ (i : ℕ), i ≤ t i) →     (∀ (i : ℕ), ∃ j, t i ≤ j ∧ j < t (i + 1) ∧ s.rep j < s.rep (j + 1)) →       ¬∃ n, Odd n ∧ ∀ (i : ℕ), Collatz.v (Collatz.U^[i] n) = s.a i",
+  "Quelle": "formal/lean/CollatzFormal/Memory37.lean:125",
+  "Einordnung": "Unbeschränkt viele echte Sprünge unter der Zeitfolge schließen einen natürlichen Realisierer aus."
+ },
+ {
+  "ID": "L093",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ (i j x : ℕ), Collatz.R37.run (i + j) x = Collatz.R37.run j (Collatz.R37.run i x)",
+  "Quelle": "formal/lean/CollatzFormal/Table37.lean:11",
+  "Einordnung": "Zerlegung der verkürzten Uhr in Addition, Halbierungsstrecke und ungeraden Block. Kein Schluss auf Rückkehr."
+ },
+ {
+  "ID": "L094",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ (a y : ℕ), Collatz.R37.run a (2 ^ a * y) = y",
+  "Quelle": "formal/lean/CollatzFormal/Table37.lean:16",
+  "Einordnung": "Zerlegung der verkürzten Uhr in Addition, Halbierungsstrecke und ungeraden Block. Kein Schluss auf Rückkehr."
+ },
+ {
+  "ID": "L095",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ (x a y : ℕ), Odd x → 2 ^ (a + 1) * y = 3 * x + 1 → Collatz.R37.run (a + 1) x = y",
+  "Quelle": "formal/lean/CollatzFormal/Table37.lean:23",
+  "Einordnung": "Zerlegung der verkürzten Uhr in Addition, Halbierungsstrecke und ungeraden Block. Kein Schluss auf Rückkehr."
+ },
+ {
+  "ID": "L096",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ {w : Collatz.Word} (C : Collatz.Cycle w) (i : ℕ), Collatz.R37.run (Collatz.S w.a i) (C.x 0) = C.x i",
+  "Quelle": "formal/lean/CollatzFormal/Table37.lean:28",
+  "Einordnung": "Verkürzte Zeit S entspricht i ungeraden Schritten, volle Zeit wäre S+i."
+ },
+ {
+  "ID": "L097",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "((List.range' 3 384).all fun n => (List.range' 46 5).all fun a => Collatz.R37.run a n != n) = true",
+  "Quelle": "formal/lean/CollatzFormal/Table37.lean:38",
+  "Einordnung": "Endliche Tabelle N=3 bis 386 und A=46 bis 50."
+ },
+ {
+  "ID": "L098",
+  "Objekt": "O04",
+  "Kategorie": "B6",
+  "Aussage": "∀ (N A : ℕ), 3 ≤ N → 3 ^ 29 < 2 ^ A → N ^ 29 * 2 ^ A ≤ (3 * N + 1) ^ 29 → N < 387 ∧ 46 ≤ A ∧ A ≤ 50",
+  "Quelle": "formal/lean/CollatzFormal/Table37.lean:41",
+  "Einordnung": "Produktbedingungen reduzieren k=29 auf den Tabellenbereich."
+ },
+ {
+  "ID": "L099",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ {w : Collatz.Word} (C : Collatz.Cycle w), w.k = 29 → (∀ (i : ℕ), C.x 0 ≤ C.x i) → False",
+  "Quelle": "formal/lean/CollatzFormal/Table37.lean:60",
+  "Einordnung": "Kein Cycle der Länge 29 am Minimum. Rotation deckt alle Startlagen."
+ },
+ {
+  "ID": "L100",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "((List.range' 7 95 4).all fun n => Collatz.R37.H29.row n 46 && Collatz.R37.H29.row n 47) = true",
+  "Quelle": "formal/lean/CollatzFormal/HTable37.lean:59",
+  "Einordnung": "Explizite Zeilentabelle für zwei Exponentenwerte."
+ },
+ {
+  "ID": "L101",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (n A : ℕ), 7 ≤ n → n % 4 = 3 → 3 ^ 29 < 2 ^ A → n ^ 29 * 2 ^ A ≤ (3 * n + 1) ^ 29 → Collatz.R37.H29.row n A = true",
+  "Quelle": "formal/lean/CollatzFormal/HTable37.lean:62",
+  "Einordnung": "Unter den genannten Produkt- und Restbedingungen besteht der Zeilentest, Semantik des Tests separat."
+ },
+ {
+  "ID": "L102",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R37.H29.dead 103 175 0 39 18 1 1 [175] 0 [] = false ∧   Collatz.R37.H29.dead 103 175 3893 32 22 1 1 [175] 0 [] = true",
+  "Quelle": "formal/lean/CollatzFormal/HTable37.lean:84",
+  "Einordnung": "Positiv- und Negativkontrolle für dead, keine universelle Soundness."
+ },
+ {
+  "ID": "L103",
+  "Objekt": "O15",
+  "Kategorie": "B6",
+  "Aussage": "∀ {w : Collatz.Word},   (∀ i < 306, w.a i = Collatz.R37.wideDigit i) →     ∀ (p j : ℕ), p + j ≤ 306 → Collatz.S (fun i => w.a (p + i)) j = Collatz.R37.wideBlock p j",
+  "Quelle": "formal/lean/CollatzFormal/Wide37.lean:11",
+  "Einordnung": "Breites Wort nur bis zur Grenze 306 ausgelesen."
+ },
+ {
+  "ID": "L104",
+  "Objekt": "O04",
+  "Kategorie": "B6",
+  "Aussage": "∀ {w : Collatz.Word} (C : Collatz.Cycle w),   w.k = 306 → (∀ i < 306, w.a i = Collatz.R37.wideDigit i) → C.x 0 = 25727 → C.x 14 = 117359 ∧ C.x 292 = 11828202157",
+  "Quelle": "formal/lean/CollatzFormal/Wide37.lean:28",
+  "Einordnung": "Erzwingt zwei konkrete Werte beim Start 25727."
+ },
+ {
+  "ID": "L105",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ {w : Collatz.Word} (C : Collatz.Cycle w),   w.k = 306 → (∀ i < 306, w.a i = Collatz.R37.wideDigit i) → C.x 0 = 25727 → (∀ (i : ℕ), 25727 ≤ C.x i) → False",
+  "Quelle": "formal/lean/CollatzFormal/Wide37.lean:147",
+  "Einordnung": "Ausschluss nur des gebundenen Wortes mit diesem Minimum."
+ },
+ {
+  "ID": "L106",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (a b c d f : ℤ),   0 ≤ a →     0 ≤ b ∧ b ≤ 5 →       0 ≤ d ∧ d ≤ 6 →         f ≤ 5 →           2 + 4 * b - 3 * a = 4 * d - 3 * c →             2 * c - 3 * b = 1 + 4 * f - 3 * d →               b - d = 1 ∧ a = 4 + 2 * f ∧ 48 ∣ -2 * (24 + 48 * b - 36 * a + (48 * c - 72 * b))",
+  "Quelle": "formal/lean/CollatzFormal/Memory37.lean:184",
+  "Einordnung": "Teilbarkeit durch 48 für den angegebenen 1212-Ausdruck und dessen Gitter."
+ },
+ {
+  "ID": "L107",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ {x : ℕ}, Odd x → ∀ (k : ℕ), Collatz.C^[k + Collatz.budgetAt x k] x = Collatz.U^[k] x",
+  "Quelle": "formal/lean/CollatzFormal/Bridge39.lean:11",
+  "Einordnung": "Volle Zeit enthält neben den Halbierungen k ungerade Schritte."
+ },
+ {
+  "ID": "L108",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ {x : ℕ}, Odd x → ∀ (m : ℕ), Odd (Collatz.C^[m] x) → ∃ k, (0 < m → 0 < k) ∧ Collatz.U^[k] x = Collatz.C^[m] x",
+  "Quelle": "formal/lean/CollatzFormal/Bridge39.lean:20",
+  "Einordnung": "Kompression setzt ungerades Ende voraus, positive Zeit bleibt positiv."
+ },
+ {
+  "ID": "L109",
+  "Objekt": "O01",
+  "Kategorie": "B6",
+  "Aussage": "∀ {n : ℕ}, Collatz.R39.small n → ∀ (m : ℕ), Collatz.R39.small (Collatz.C^[m] n)",
+  "Quelle": "formal/lean/CollatzFormal/Bridge39.lean:43",
+  "Einordnung": "Vorwärtsabschluss der drei kleinen Werte, keine Aussage über weitere Perioden."
+ },
+ {
+  "ID": "L110",
+  "Objekt": "O20",
+  "Kategorie": "B14",
+  "Aussage": "Collatz.R39.ClassicalGoal ↔ Collatz.R39.OddGoal",
+  "Quelle": "formal/lean/CollatzFormal/Bridge39.lean:51",
+  "Einordnung": "Vergleich aller positiven periodischen Punkte mit dem ungeraden Ziel. Keine Konvergenzaussage."
+ },
+ {
+  "ID": "L111",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "Collatz.R39.OddGoal ↔ Collatz.R39.WordGoal",
+  "Quelle": "formal/lean/CollatzFormal/Bridge39.lean:73",
+  "Einordnung": "Die primitive Wortform ist äquivalent zum Ausschluss ungerader Rückkehr oberhalb eins."
+ },
+ {
+  "ID": "L112",
+  "Objekt": "O20",
+  "Kategorie": "B14",
+  "Aussage": "Collatz.R39.ClassicalGoal ↔ Collatz.R39.WordGoal",
+  "Quelle": "formal/lean/CollatzFormal/Bridge39.lean:92",
+  "Einordnung": "Verknüpft klassisches und Wortziel durch die gemeinsame ungerade Fassung."
+ },
+ {
+  "ID": "L113",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {T : Type} (bad : T → ℕ → Prop) (P : Finset ℕ),   Collatz.R39.conflict bad P →     ∀ {r : ℕ} (w : Fin r → T), (∀ (i j : Fin r) (p : ℕ), bad (w i) p → bad (w j) p → i = j) → r ≤ P.card",
+  "Quelle": "formal/lean/CollatzFormal/Conflict39.lean:10",
+  "Einordnung": "Untere Schranke aus Zeugen mit disjunkten Konfliktmöglichkeiten."
+ },
+ {
+  "ID": "L114",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {T : Type} (bad : T → ℕ → Prop) (P : Finset ℕ),   Collatz.R39.conflict bad P →     ∀ (pool : Set T),       (∀ (Q : Finset ℕ), Q.card < P.card → ∃ t ∈ pool, ∀ p ∈ Q, ¬bad t p) →         Collatz.R39.conflict bad P ∧ ∀ (Q : Finset ℕ), Collatz.R39.conflict bad Q → P.card ≤ Q.card",
+  "Quelle": "formal/lean/CollatzFormal/Conflict39.lean:22",
+  "Einordnung": "Konflikt und kleinste Kardinalität unter der Zeugenbedingung für alle kleineren Q."
+ },
+ {
+  "ID": "L115",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (a b c d e f : ℤ), 0 ≤ c → d ≤ 1 → 0 ≤ f → -a + 2 * b + c - d - e + f = 0 → e = 0 → b - 1 = 0 → a = 0 → False",
+  "Quelle": "formal/lean/CollatzFormal/Conflict39.lean:35",
+  "Einordnung": "Vier Bilanzen widersprechen den drei angegebenen Randungleichungen. Zeilenzuordnung extern."
+ },
+ {
+  "ID": "L116",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ (t : ℕ), t = 1121 ∨ t = 1145 → ¬229 ∣ t → ¬29 ^ 2 ∣ 3 * t + 1 → False",
+  "Quelle": "formal/lean/CollatzFormal/Conflict39.lean:39",
+  "Einordnung": "1121 trifft 3t+1=3364=4·841 und 1145 ist 5·229, also keine zulässige Zelle."
+ },
+ {
+  "ID": "L117",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.row9.grid 31 = [1121, 1145] ∧   Collatz.R39.cells9.length = 105 ∧ (Collatz.R39.cells9.all fun x => x % 841 != 0 && (3 * x + 1) % 229 != 0) = true",
+  "Quelle": "formal/lean/CollatzFormal/Square39.lean:9",
+  "Einordnung": "Geprüfte Liste mit 105 Zellen und beiden gerichteten Nichtteilungen. Keine allgemeine Umkehrung."
+ },
+ {
+  "ID": "L118",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "Collatz.R39.conflict Collatz.R39.Bad9 {229, 841} ∧   ∀ (Q : Finset ℕ), Collatz.R39.conflict Collatz.R39.Bad9 Q → 2 ≤ Q.card",
+  "Quelle": "formal/lean/CollatzFormal/Square39.lean:17",
+  "Einordnung": "Minimale Größe zwei für conflictBad9 mit Moduln 229 und 841."
+ },
+ {
+  "ID": "L119",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ {w : Collatz.Word} (c : Collatz.Cycle w) (F : ℕ → ℤ),   ∑ i ∈ Finset.range w.k, F (Collatz.U (c.x i)) = ∑ i ∈ Finset.range w.k, F (c.x i)",
+  "Quelle": "formal/lean/CollatzFormal/Conflict39.lean:65",
+  "Einordnung": "Alle ganzzahligen Testfunktionen sind erlaubt, Restindikatoren sind ein Spezialfall."
+ },
+ {
+  "ID": "L120",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ {w : Collatz.Word} (c : Collatz.Cycle w) (q r : ℕ),   (∑ i ∈ Finset.range w.k, if Collatz.U (c.x i) % q = r then 1 else 0) =     ∑ i ∈ Finset.range w.k, if c.x i % q = r then 1 else 0",
+  "Quelle": "formal/lean/CollatzFormal/Conflict39.lean:75",
+  "Einordnung": "Summen von Restindikatoren zählen exakt die Häufigkeiten."
+ },
+ {
+  "ID": "L121",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {n q x y : ℕ}, n ≤ y → x < n + q → x ≡ y [MOD q] → x ≤ y",
+  "Quelle": "formal/lean/CollatzFormal/Conflict39.lean:46",
+  "Einordnung": "Einseitiges Restintervall ordnet x und y ohne obere Grenze für y."
+ },
+ {
+  "ID": "L122",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {n q k : ℕ} (x y : ℕ → ℕ),   (∀ i < k, n ≤ y i) →     (∀ i < k, x i < n + q) →       (∀ i < k, x i ≡ y i [MOD q]) → ∑ i ∈ Finset.range k, y i ≤ ∑ i ∈ Finset.range k, x i → ∀ i < k, x i = y i",
+  "Quelle": "formal/lean/CollatzFormal/Conflict39.lean:53",
+  "Einordnung": "Punktweise Ordnung und umgekehrte Summengrenze erzwingen Gleichheit jeder Position."
+ },
+ {
+  "ID": "L123",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ (a x : ℕ) (g : List ℕ), x ∈ g → Collatz.R39.floorCost a g ≤ Collatz.R39.delta a x",
+  "Quelle": "formal/lean/CollatzFormal/Flow39.lean:16",
+  "Einordnung": "Untere Schranke auf jeder belegten Zelle, Mitgliedschaft verlangt."
+ },
+ {
+  "ID": "L124",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ (d : Collatz.R37.Data) (n : ℕ) (x : ℕ → ℕ),   (∀ i < n, x i ∈ d.grid i) →     (∀ i < n, Collatz.v (x i) = d.a i) →       Collatz.R39.score d n ≤ ∑ i ∈ Finset.range n, (Collatz.R39.F (Collatz.U (x i)) - Collatz.R39.F (x i))",
+  "Quelle": "formal/lean/CollatzFormal/Flow39.lean:26",
+  "Einordnung": "Addiert Preisuntergrenzen bei wirklicher Tiefe. Zyklische Summenaufhebung fehlt noch."
+ },
+ {
+  "ID": "L125",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ (d : Collatz.R37.Data),   0 < Collatz.R39.score d d.k →     ∀ {w : Collatz.Word} (c : Collatz.Cycle w),       d.k = w.k → (∀ i < w.k, w.a i = d.a i) → (∀ i < w.k, c.x i ∈ d.grid i) → False",
+  "Quelle": "formal/lean/CollatzFormal/Flow39.lean:38",
+  "Einordnung": "Positiver Score verbietet genau passende Zyklen mit Gitterbindung und übereinstimmenden Tiefen."
+ },
+ {
+  "ID": "L126",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row0 Collatz.R39.row0.k = 51",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:7",
+  "Einordnung": "Zeile 0, Score 51. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L127",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row1 Collatz.R39.row1.k = 76",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:9",
+  "Einordnung": "Zeile 1, Score 76. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L128",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row2 Collatz.R39.row2.k = 70",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:11",
+  "Einordnung": "Zeile 2, Score 70. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L129",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row3 Collatz.R39.row3.k = 84",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:13",
+  "Einordnung": "Zeile 3, Score 84. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L130",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row4 Collatz.R39.row4.k = 124",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:15",
+  "Einordnung": "Zeile 4, Score 124. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L131",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row5 Collatz.R39.row5.k = 93",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:17",
+  "Einordnung": "Zeile 5, Score 93. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L132",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row6 Collatz.R39.row6.k = 133",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:19",
+  "Einordnung": "Zeile 6, Score 133. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L133",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row7 Collatz.R39.row7.k = 52",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:21",
+  "Einordnung": "Zeile 7, Score 52. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L134",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row8 Collatz.R39.row8.k = 77",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:23",
+  "Einordnung": "Zeile 8, Score 77. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L135",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row9 Collatz.R39.row9.k = 60",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:25",
+  "Einordnung": "Zeile 9, Score 60. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L136",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row10 Collatz.R39.row10.k = 93",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:27",
+  "Einordnung": "Zeile 10, Score 93. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L137",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row11 Collatz.R39.row11.k = 84",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:29",
+  "Einordnung": "Zeile 11, Score 84. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L138",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row12 Collatz.R39.row12.k = 75",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:31",
+  "Einordnung": "Zeile 12, Score 75. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L139",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row13 Collatz.R39.row13.k = 81",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:33",
+  "Einordnung": "Zeile 13, Score 81. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L140",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row14 Collatz.R39.row14.k = 97",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:35",
+  "Einordnung": "Zeile 14, Score 97. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L141",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row15 Collatz.R39.row15.k = 117",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:37",
+  "Einordnung": "Zeile 15, Score 117. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L142",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row16 Collatz.R39.row16.k = 60",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:39",
+  "Einordnung": "Zeile 16, Score 60. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L143",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row17 Collatz.R39.row17.k = 63",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:41",
+  "Einordnung": "Zeile 17, Score 63. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L144",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row18 Collatz.R39.row18.k = 82",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:43",
+  "Einordnung": "Zeile 18, Score 82. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L145",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row19 Collatz.R39.row19.k = 60",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:45",
+  "Einordnung": "Zeile 19, Score 60. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L146",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row20 Collatz.R39.row20.k = 120",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:47",
+  "Einordnung": "Zeile 20, Score 120. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L147",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row21 Collatz.R39.row21.k = 120",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:49",
+  "Einordnung": "Zeile 21, Score 120. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L148",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row22 Collatz.R39.row22.k = 78",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:51",
+  "Einordnung": "Zeile 22, Score 78. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L149",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row23 Collatz.R39.row23.k = 79",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:53",
+  "Einordnung": "Zeile 23, Score 79. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L150",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row24 Collatz.R39.row24.k = 7",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:55",
+  "Einordnung": "Zeile 24, Score 7. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L151",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row25 Collatz.R39.row25.k = 95",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:57",
+  "Einordnung": "Zeile 25, Score 95. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L152",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row26 Collatz.R39.row26.k = 71",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:59",
+  "Einordnung": "Zeile 26, Score 71. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L153",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row27 Collatz.R39.row27.k = 89",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:61",
+  "Einordnung": "Zeile 27, Score 89. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L154",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row28 Collatz.R39.row28.k = 74",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:63",
+  "Einordnung": "Zeile 28, Score 74. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L155",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row29 Collatz.R39.row29.k = 67",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:65",
+  "Einordnung": "Zeile 29, Score 67. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L156",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row30 Collatz.R39.row30.k = 93",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:67",
+  "Einordnung": "Zeile 30, Score 93. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L157",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row31 Collatz.R39.row31.k = 125",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:69",
+  "Einordnung": "Zeile 31, Score 125. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L158",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R39.score Collatz.R39.row32 Collatz.R39.row32.k = 60",
+  "Quelle": "formal/lean/CollatzFormal/Tables39.lean:71",
+  "Einordnung": "Zeile 32, Score 60. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+ },
+ {
+  "ID": "L159",
+  "Objekt": "O18",
+  "Kategorie": "B14",
+  "Aussage": "∀ {k N : ℕ},   0 < k →     0 < N →       k ≤ 10 * (Nat.log 2 N + 2) →         Real.log ↑N < Collatz.kappa * (1 + Real.log 2) + Collatz.K * Real.log ↑k → k < 10 ^ 16",
+  "Quelle": "formal/lean/CollatzFormal/Length39.lean:7",
+  "Einordnung": "Matveev-Abschätzung für log N ist als Ungleichung Eingabe. Liefert nur k<10^16 unter kleiner Bitlänge."
+ },
+ {
+  "ID": "L160",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ (i : Fin 1750), Collatz.R30.down (4 * ↑i + 3) 200 (4 * ↑i + 3) = true",
+  "Quelle": "formal/lean/CollatzFormal/Length39.lean:29",
+  "Einordnung": "Testet genau 1750 Startwerte 4i+3 mit Budget 200."
+ },
+ {
+  "ID": "L161",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ {w : Collatz.Word} (c : Collatz.Cycle w) (u : ℕ), (∀ (i : ℕ), c.x u ≤ c.x i) → 7000 ≤ c.x u",
+  "Quelle": "formal/lean/CollatzFormal/Length39.lean:34",
+  "Einordnung": "Minimum darf an jeder Position u liegen, der Boden 7000 ist Ergebnis."
+ },
+ {
+  "ID": "L162",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ {w : Collatz.Word} (c : Collatz.Cycle w) (u : ℕ), (∀ (i : ℕ), c.x u ≤ c.x i) → 10 * (Nat.log 2 (c.x u) + 1) < w.k",
+  "Quelle": "formal/lean/CollatzFormal/Length39.lean:54",
+  "Einordnung": "k übersteigt zehnmal die Bitlänge, keine obere Periodenschranke."
+ },
+ {
+  "ID": "L163",
+  "Objekt": "O04",
+  "Kategorie": "B6",
+  "Aussage": "∀ {w : Collatz.Word} (c : Collatz.Cycle w) (u : ℕ), (∀ (i : ℕ), c.x u ≤ c.x i) → c.x u ^ 10 < 2 ^ w.k",
+  "Quelle": "formal/lean/CollatzFormal/Length39.lean:147",
+  "Einordnung": "Potenzfolge der Bitlängenschranke, Rückrichtung im Allgemeinen schwächer."
+ },
+ {
+  "ID": "L164",
+  "Objekt": "O04",
+  "Kategorie": "B6",
+  "Aussage": "∀ {w : Collatz.Word} (c : Collatz.Cycle w) (u : ℕ), (∀ (i : ℕ), c.x u ≤ c.x i) → c.x u < 2 ^ (w.k / 8)",
+  "Quelle": "formal/lean/CollatzFormal/Length39.lean:110",
+  "Einordnung": "Abgeschwächte Höhenschranke mit abgerundetem Achtel."
+ },
+ {
+  "ID": "L165",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {N M a b d : ℕ}, b.Coprime a → N < b → M < b → b ∣ a * N + d → b ∣ a * M + d → N = M",
+  "Quelle": "formal/lean/CollatzFormal/Length39.lean:115",
+  "Einordnung": "Eindeutigkeit kleinster nichtnegativer Repräsentanten bei invertierbarem Koeffizienten."
+ },
+ {
+  "ID": "L166",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ {w : Collatz.Word} (c : Collatz.Cycle w) (u : ℕ),   (∀ (i : ℕ), c.x u ≤ c.x i) →     ∀ (M s t d e : ℕ),       M < 2 ^ (w.k / 8) →         w.k / 8 ≤ s →           2 ^ s ∣ 3 ^ (w.k / 8) * c.x u + d ∧ 2 ^ s ∣ 3 ^ (w.k / 8) * M + d ∨               2 ^ t * c.x u ≡ e [MOD 3 ^ (w.k / 8)] ∧ 2 ^ t * M ≡ e [MOD 3 ^ (w.k / 8)] →             c.x u = M",
+  "Quelle": "formal/lean/CollatzFormal/Length39.lean:125",
+  "Einordnung": "Zweiter Kandidat muss unter der Achtelhöhe liegen. Jede der beiden Randkongruenzen reicht bei den angegebenen Parametern."
+ },
+ {
+  "ID": "L167",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ {w : Collatz.Word} (c : Collatz.Cycle w) (u : ℕ),   (∀ (i : ℕ), c.x u ≤ c.x i) → ∀ (r : ℕ), (∀ j < r, w.a (u + 2 * j) = 1 ∧ w.a (u + 2 * j + 1) = 2) → 30 * r < w.k",
+  "Quelle": "formal/lean/CollatzFormal/Length39.lean:153",
+  "Einordnung": "Gezählt werden 12-Paare ab dem Minimum, nicht alle Vorkommen des Musters."
+ },
+ {
+  "ID": "L168",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R38.cert 25 1607 (Collatz.R38.Z.set 25 1607) (((Collatz.R38.Z.set 25 1607).set 22 467).set 36 4375)",
+  "Quelle": "formal/lean/CollatzFormal/Pair38.lean:24",
+  "Einordnung": "Jeweils konkretes Paar von Listen als Preiszertifikat, kein Cycle."
+ },
+ {
+  "ID": "L169",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R38.cert 26 2411 ((Collatz.R38.Z.set 26 2411).set 36 4375)   (((Collatz.R38.Z.set 26 2411).set 22 467).set 36 4363)",
+  "Quelle": "formal/lean/CollatzFormal/Pair38.lean:29",
+  "Einordnung": "Jeweils konkretes Paar von Listen als Preiszertifikat, kein Cycle."
+ },
+ {
+  "ID": "L170",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {i y : ℕ} {a b : List ℕ}, Collatz.R38.cert i y a b → Collatz.R38.NoPrice i y",
+  "Quelle": "formal/lean/CollatzFormal/Pair38.lean:37",
+  "Einordnung": "Übersetzt die Zertifikatsprüfung in NoPrice nur bei fixierter Stelle und Wert."
+ },
+ {
+  "ID": "L171",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "Collatz.R38.NoPrice 25 1607 ∧ Collatz.R38.NoPrice 26 2411",
+  "Quelle": "formal/lean/CollatzFormal/Pair38.lean:54",
+  "Einordnung": "Beide Einzelfixierungen erlauben keine Trennung der definierten Preisart."
+ },
+ {
+  "ID": "L172",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "Collatz.R38.allValues.length = 122 ∧   Collatz.R38.allValues.Nodup ∧     Collatz.R37.joint.a 25 = 1 ∧       List.flatMap           (fun x => List.map (fun y => (x, y)) (List.filter (fun y => 3 * x + 1 == 2 * y) (Collatz.R37.joint.grid 26)))           (Collatz.R37.joint.grid 25) =         [(1583, 2375), (1607, 2411)]",
+  "Quelle": "formal/lean/CollatzFormal/Pair38.lean:58",
+  "Einordnung": "122 Listenwerte, zwei mögliche Nachbarpaare nach der Kantenprüfung."
+ },
+ {
+  "ID": "L173",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "have t := (Collatz.R38.Z.set 25 1607).set 26 2411; 10 ^ 12 * Collatz.R38.num t ≥ (10 ^ 12 + 726965) * Collatz.R38.den t ∧   Collatz.R38.num (Collatz.R38.Z.set 25 1583) > Collatz.R38.den (Collatz.R38.Z.set 25 1583)",
+  "Quelle": "formal/lean/CollatzFormal/Pair38.lean:63",
+  "Einordnung": "Ganzzahlig skalierte Untergrenze für die konkreten Extremallisten."
+ },
+ {
+  "ID": "L174",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "(Collatz.R38.allValues.all fun x =>       (3 * x + 1) % 1607 != 0 && x % 3617 != 0 && (x == 4837 || (3 * x + 1) % 907 != 0) && x % 907 != 0 &&         (3 * x + 1) % 4933 != 0) =     true ∧   Collatz.R37.joint.grid 38 = [4837, 4933]",
+  "Quelle": "formal/lean/CollatzFormal/Pair38.lean:67",
+  "Einordnung": "Teilbarkeitstest auf der vollständigen vorgegebenen Werteliste."
+ },
+ {
+  "ID": "L175",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ (p : ℕ), Nat.Prime p → ∀ (L : List ℕ), (∀ x ∈ L, ¬p ∣ x) → ¬p ∣ L.prod",
+  "Quelle": "formal/lean/CollatzFormal/Pair38.lean:72",
+  "Einordnung": "Primelementargument für Listenprodukte, keine solche Aussage für zusammengesetzte Teiler."
+ },
+ {
+  "ID": "L176",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ (i y : ℕ) (t : List ℕ), Collatz.R38.valid i y t → ∀ x ∈ t, x ∈ Collatz.R38.allValues",
+  "Quelle": "formal/lean/CollatzFormal/Pair38.lean:80",
+  "Einordnung": "Gültige Liste verwendet nur geprüfte Zellen."
+ },
+ {
+  "ID": "L177",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (i y : ℕ) (t : List ℕ), Collatz.R38.valid i y t → i = 25 ∧ y = 1607 ∨ i = 26 ∧ y = 2411 → ¬Collatz.R38.close t",
+  "Quelle": "formal/lean/CollatzFormal/Pair38.lean:88",
+  "Einordnung": "Jede der beiden angegebenen Fixierungen sperrt Produktabschluss durch Primkonflikt."
+ },
+ {
+  "ID": "L178",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (t : List ℕ), Collatz.R38.valid 38 (Collatz.R38.atRow t 38) t → ¬Collatz.R38.close t",
+  "Quelle": "formal/lean/CollatzFormal/Pair38.lean:118",
+  "Einordnung": "Alternative Fixierung an 38 verhindert Abschluss in derselben Relaxation."
+ },
+ {
+  "ID": "L179",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ (x y : List ℕ), List.Forall₂ (fun a b => 0 < a ∧ a ≤ b) x y → Collatz.R38.num y * x.prod ≤ Collatz.R38.num x * y.prod",
+  "Quelle": "formal/lean/CollatzFormal/Pair38.lean:151",
+  "Einordnung": "Produktvergleich unter komponentenweiser positiver Ordnung."
+ },
+ {
+  "ID": "L180",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ (x y : List ℕ),   List.Forall₂ (fun a b => 0 < a ∧ a ≤ b) x y →     Collatz.R38.den y < Collatz.R38.num y → 0 < x.prod → ¬Collatz.R38.close x",
+  "Quelle": "formal/lean/CollatzFormal/Pair38.lean:162",
+  "Einordnung": "Überträgt strikte Überschreitung vom größeren Vektor zurück."
+ },
+ {
+  "ID": "L181",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ (a b : ℕ),   a ∈ Collatz.R37.joint.grid 25 → b ∈ Collatz.R37.joint.grid 26 → 3 * a + 1 = 2 * b → Collatz.R38.upperCheck a b = true",
+  "Quelle": "formal/lean/CollatzFormal/Pair38.lean:180",
+  "Einordnung": "Alle zulässigen Nachbarpaare bestehen den oberen Test."
+ },
+ {
+  "ID": "L182",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ (x y : List ℕ), List.Forall₂ (fun a b => 0 < a ∧ a ≤ b) x y → 0 < x.prod",
+  "Quelle": "formal/lean/CollatzFormal/Pair38.lean:189",
+  "Einordnung": "Positive Einträge sichern positives Produkt."
+ },
+ {
+  "ID": "L183",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (a b : ℕ),   3 * a + 1 = 2 * b →     ∀ (t : List ℕ), Collatz.R38.valid 25 a t → Collatz.R38.valid 26 b t → Collatz.R38.den t < Collatz.R38.num t",
+  "Quelle": "formal/lean/CollatzFormal/Pair38.lean:195",
+  "Einordnung": "Gemeinsames Nachbarpaar erzwingt echte Produktüberschreitung in jeder gültigen Liste."
+ },
+ {
+  "ID": "L184",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ {w : Collatz.Word} (C : Collatz.Cycle w) (X : ℕ → Set ℕ),   (∀ (i : ℕ), C.x 0 ≤ C.x i) → (∀ i ≤ w.k, C.x i ∈ X i) → ∀ (u v : ℕ), Collatz.R38.reserved w X C.x u v",
+  "Quelle": "formal/lean/CollatzFormal/Reserve38.lean:16",
+  "Einordnung": "Zyklus am Minimum mit X-Belegung liefert Reservierungsbedingung für beliebige Grenzen."
+ },
+ {
+  "ID": "L185",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ (w : Collatz.Word) (X Y : ℕ → Set ℕ) (u v : ℕ),   (¬∃ x, (∀ i ∈ Finset.Icc u v, x i ∈ Y i) ∧ Collatz.R36.intervalOK w x u v) →     ¬∃ x, (∀ i ∈ Finset.Icc u v, x i ∈ Y i) ∧ Collatz.R36.intervalOK w x u v ∧ Collatz.R38.reserved w X x u v",
+  "Quelle": "formal/lean/CollatzFormal/Reserve38.lean:24",
+  "Einordnung": "Leere gelockerte Suche bleibt leer unter Reservierung."
+ },
+ {
+  "ID": "L186",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "Collatz.R36.Cover → Collatz.R38.JointCover",
+  "Quelle": "formal/lean/CollatzFormal/Reserve38.lean:39",
+  "Einordnung": "Cover impliziert JointCover, keine Behauptung ihrer Erfüllung."
+ },
+ {
+  "ID": "L187",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "Collatz.R38.JointCover → ∀ {w : Collatz.Word} (C : Collatz.Cycle w), False",
+  "Quelle": "formal/lean/CollatzFormal/Reserve38.lean:47",
+  "Einordnung": "JointCover wäre hinreichend. Die globale Überdeckung bleibt offen."
+ },
+ {
+  "ID": "L188",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {x y l u m : ℕ},   0 < m → l ≤ x → l ≤ y → x ≤ u → x ≡ y [MOD m] → x ∈ List.range' (l + (y - l) % m) ((u - (l + (y - l) % m)) / m + 1) m",
+  "Quelle": "formal/lean/CollatzFormal/Semantic38.lean:36",
+  "Einordnung": "Rekonstruktion einer Zelle aus einem kongruenten Wert, positive Schrittweite nötig."
+ },
+ {
+  "ID": "L189",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {n p z S : ℕ} (C : Collatz.R38.Interior n p z S) (Z B : ℕ),   Z = 0 ∧ S ≤ B ∨ Z = z ∧ S = B →     ∀ (fuel j : ℕ),       j + fuel ≤ 22 →         ∀ (X P : List ℕ) (a : ℕ),           (∀ x ∈ C.X j, x ∈ X) →             (j = 0 ∧ a = 0 ∨ 0 < j ∧ a = C.d (j - 1) ∧ ∀ x ∈ C.X (j - 1), x ∈ P) →               0 < Collatz.R37.H29.depth p → Collatz.R37.H29.dead n p Z B fuel (j + 1) (C.s (j + 1)) X a P = false",
+  "Quelle": "formal/lean/CollatzFormal/Semantic38.lean:51",
+  "Einordnung": "Bei erhaltener innerer Belegung kann dead keinen Ausschluss melden."
+ },
+ {
+  "ID": "L190",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {n p z S : ℕ} (C : Collatz.R38.Interior n p z S),   23 ≤ S →     p * 3 ^ 23 ≤ z * 2 ^ S →       n ^ 23 * (z * 2 ^ S) ≤ p * (3 * n + 1) ^ 23 →         0 < Collatz.R37.H29.depth p →           ∀ {k t b : ℕ}, Collatz.R38.Tail n z S k t b → 23 + k + S - 23 ≤ b ∧ Collatz.R37.H29.back n p k t b = false",
+  "Quelle": "formal/lean/CollatzFormal/Semantic38.lean:118",
+  "Einordnung": "Bindung der Rückwärtsrekursion an einen realisierbaren Restabschnitt."
+ },
+ {
+  "ID": "L191",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {n z S A : ℕ},   7 ≤ n →     n % 4 = 3 →       n % 3 ≠ 0 →         3 ^ 29 < 2 ^ A →           n ^ 29 * 2 ^ A ≤ (3 * n + 1) ^ 29 →             ∀ (x y p : ℕ),               Collatz.R37.H29.go n = x →                 Collatz.R37.H29.go x = y →                   Collatz.R37.H29.go y = p →                     n < x →                       n < y →                         n < p →                           0 < Collatz.R37.H29.depth p →                             ∀ (C : Collatz.R38.Interior n p z S),                               23 ≤ S →                                 p * 3 ^ 23 ≤ z * 2 ^ S →                                   n ^ 23 * (z * 2 ^ S) ≤ p * (3 * n + 1) ^ 23 →                                     Collatz.R38.Tail n z S 3 n                                         (A -                                           (Collatz.R37.H29.depth n + Collatz.R37.H29.depth x +                                             Collatz.R37.H29.depth y)) →                                       False",
+  "Quelle": "formal/lean/CollatzFormal/Semantic38.lean:142",
+  "Einordnung": "Widerspruch unter Interior und Tail bei vorgegebenen Randdaten, kein allgemeiner Suchalgorithmus."
+ },
+ {
+  "ID": "L192",
+  "Objekt": "O16",
+  "Kategorie": "B6",
+  "Aussage": "∀ (x y a b : ℕ), y % 2 = 1 → a ≤ b → 2 ^ a * y = 3 * x + 1 → Collatz.R37.H29.valuation b (3 * x + 1) = a",
+  "Quelle": "formal/lean/CollatzFormal/Semantic38.lean:168",
+  "Einordnung": "Beschränkte Bewertung ist exakt, wenn die wirkliche Tiefe unter der Schranke liegt und das Ziel ungerade ist."
+ },
+ {
+  "ID": "L193",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ (X : ℕ → Set ℕ) (d : ℕ → ℕ),   Collatz.R38.Local X d →     (∀ i ≤ 22, ∀ x ∈ X i, x % 2 = 1) →       (∀ i ≤ 22, d i ≤ 47) →         ∀ (j : ℕ),           j + 1 < 22 →             d j = d (j + 1) →               ∃ x ∈ X j, Collatz.R37.H29.go x ∈ X (j + 1) ∧ Collatz.R37.H29.go (Collatz.R37.H29.go x) ∈ X (j + 2)",
+  "Quelle": "formal/lean/CollatzFormal/Semantic38.lean:184",
+  "Einordnung": "Lokale Bedingungen geben eine Zweischrittkette bei gleichen Tiefen, nicht einen ganzen Pfad."
+ },
+ {
+  "ID": "L194",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {n p z S : ℕ},   7 ≤ n → Collatz.R38.bracket n p z S → p * 3 ^ 23 ≤ z * 2 ^ S ∧ n ^ 23 * (z * 2 ^ S) ≤ p * (3 * n + 1) ^ 23",
+  "Quelle": "formal/lean/CollatzFormal/Semantic38.lean:233",
+  "Einordnung": "Die 23er-Hülle folgt aus bracket."
+ },
+ {
+  "ID": "L195",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {n z S A : ℕ},   7 ≤ n →     n % 4 = 3 →       n % 3 ≠ 0 →         3 ^ 29 < 2 ^ A →           n ^ 29 * 2 ^ A ≤ (3 * n + 1) ^ 29 →             ∀ (x y p : ℕ),               Collatz.R37.H29.go n = x →                 Collatz.R37.H29.go x = y →                   Collatz.R37.H29.go y = p →                     n < x →                       n < y →                         n < p →                           ∀ (V : Collatz.R38.V2 n p z S),                             23 ≤ S →                               Collatz.R38.Tail n z S 3 n                                   (A - (Collatz.R37.H29.depth n + Collatz.R37.H29.depth x + Collatz.R37.H29.depth y)) →                                 Collatz.R38.bracket n p z S →                                   ∀ (Y : ℕ → Set ℕ), (∀ (i : ℕ), Y i ⊆ V.X i) → Collatz.R38.Local Y V.d → False",
+  "Quelle": "formal/lean/CollatzFormal/Semantic38.lean:257",
+  "Einordnung": "Ausschluss der lokalen Verfeinerung unter den expliziten Daten der 29er-Prüfung."
+ },
+ {
+  "ID": "L196",
+  "Objekt": "O17",
+  "Kategorie": "B14",
+  "Aussage": "∀ {n x : ℚ}, 0 < n → 0 < x → ∀ (a : ℕ), n / ((3 * x + 1) / 2 ^ a) = 2 ^ a * (n / x) / (3 + n / x / n)",
+  "Quelle": "formal/lean/CollatzFormal/Phase40.lean:19",
+  "Einordnung": "Algebra der reziproken Normierung bei positiven rationalen Werten, keine Bewertung vorausgesetzt."
+ },
+ {
+  "ID": "L197",
+  "Objekt": "O17",
+  "Kategorie": "B14",
+  "Aussage": "∀ {x : ℚ},   1 < x →     x / (3 * x + 1) - 1 / 4 = (x - 1) / (4 * (3 * x + 1)) ∧       0 < (x - 1) / (4 * (3 * x + 1)) ∧ (x - 1) / (4 * (3 * x + 1)) < 1 / 12",
+  "Quelle": "formal/lean/CollatzFormal/Phase40.lean:23",
+  "Einordnung": "Abstand von x/(3x+1) zu 1/4 liegt strikt zwischen null und 1/12. Keine universelle 25-Prozent-Lücke."
+ },
+ {
+  "ID": "L198",
+  "Objekt": "O18",
+  "Kategorie": "B14",
+  "Aussage": "∀ {x : ℝ},   1 < x →     Collatz.R40.q x = 1 - 3 / 4 * Collatz.R40.d x ∧       0 < Collatz.R40.d x ∧ Collatz.R40.d x < 1 / 3 ∧ 3 / 4 < Collatz.R40.q x ∧ Collatz.R40.q x < 1",
+  "Quelle": "formal/lean/CollatzFormal/Phase40.lean:29",
+  "Einordnung": "Lokaler Verlust d und Faktor q sind über 3/4 gekoppelt, x>1 nötig."
+ },
+ {
+  "ID": "L199",
+  "Objekt": "O18",
+  "Kategorie": "B6",
+  "Aussage": "∀ {x : ℝ}, 1 < x → 0 < Collatz.R40.turn x",
+  "Quelle": "formal/lean/CollatzFormal/Phase40.lean:35",
+  "Einordnung": "Positiver Einzelwinkel bei x>1."
+ },
+ {
+  "ID": "L200",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ {n k : ℕ},   1 < Collatz.U^[k] n →     Odd n →       Collatz.R40.F n k < Collatz.R40.F n (k + 1) ∧         Collatz.R40.theta n k < Collatz.R40.theta n (k + 1) ∧ Collatz.R40.Q n (k + 1) < Collatz.R40.Q n k",
+  "Quelle": "formal/lean/CollatzFormal/Phase40.lean:39",
+  "Einordnung": "Striktheit für F, theta und Q verlangt aktuellen Wert über eins, nicht bloß Start über eins."
+ },
+ {
+  "ID": "L201",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ {n : ℕ}, Odd n → ∀ (k : ℕ), 4 ^ k * ↑n * Collatz.R40.Q n k = 2 ^ Collatz.budgetAt n k * ↑(Collatz.U^[k] n)",
+  "Quelle": "formal/lean/CollatzFormal/Phase40.lean:54",
+  "Einordnung": "Exakte Produktform des skalierten Endwerts für jedes k."
+ },
+ {
+  "ID": "L202",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ {n : ℕ},   Odd n →     ∀ (k : ℕ), Collatz.R40.theta n k = 2 * ↑k - ↑(Collatz.budgetAt n k) - Real.log (Collatz.ratio n k) / Real.log 2",
+  "Quelle": "formal/lean/CollatzFormal/Phase40.lean:70",
+  "Einordnung": "Logarithmische Form mit Endquotient. Bei offener Bahn entfällt dieser Term nicht."
+ },
+ {
+  "ID": "L203",
+  "Objekt": "O16",
+  "Kategorie": "B6",
+  "Aussage": "∀ {x n : ℕ}, Odd x → Odd n → ∀ (m : ℕ), Real.log (↑x / ↑n) = ↑m * Real.log 2 → x = n",
+  "Quelle": "formal/lean/CollatzFormal/Phase40.lean:94",
+  "Einordnung": "Ein nichtnegativer ganzzahliger Zweierlogarithmus zweier ungerader Zahlen erzwingt Gleichheit."
+ },
+ {
+  "ID": "L204",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ {n : ℕ}, Odd n → ∀ (k : ℕ), Collatz.R40.distZ (Collatz.R40.theta n k) = 0 ↔ Collatz.U^[k] n = n",
+  "Quelle": "formal/lean/CollatzFormal/Phase40.lean:109",
+  "Einordnung": "Ganzzahlabstand der Phase null genau bei Rückkehr, kein Beweis positiver Distanz."
+ },
+ {
+  "ID": "L205",
+  "Objekt": "O16",
+  "Kategorie": "B14",
+  "Aussage": "∀ {x n : ℕ}, Odd x → Odd n → x ≠ n → 2 / ↑x ≤ |↑n / ↑x - 1|",
+  "Quelle": "formal/lean/CollatzFormal/Phase40.lean:142",
+  "Einordnung": "Ungleiche ungerade Enden vorausgesetzt. Absoluter Abstand mindestens zwei vor Division."
+ },
+ {
+  "ID": "L206",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ (n k : ℕ),   0 < n →     4 ^ k * n =       2 ^ Collatz.budgetAt n k * Collatz.U^[k] n +         ∑ i ∈ Finset.range k, 4 ^ (k - 1 - i) * 2 ^ Collatz.budgetAt n i * (Collatz.U^[i] n - 1)",
+  "Quelle": "formal/lean/CollatzFormal/Phase40.lean:154",
+  "Einordnung": "Die propagierte Identität verlangt nur positiven Start, nicht Periodizität oder ungeraden Start."
+ },
+ {
+  "ID": "L207",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {k b : ℕ},   7 ≤ b * k →     ∀ (x : ℕ → ℕ) (y : ℕ),       (∀ i < k, Collatz.R40.gap y (x i) < 2 ^ b) →         2 ^ Nat.log 2 (b * k) ∣ ∏ i ∈ Finset.range k, Collatz.R40.gap y (x i) →           (∀ (p : ℕ), Nat.Prime p → p ≠ 2 → ∃ i < k, p ^ Nat.log p (b * k) ∣ Collatz.R40.gap y (x i)) → ∃ i < k, y = x i",
+  "Quelle": "formal/lean/CollatzFormal/Phase40.lean:185",
+  "Einordnung": "Endliche Rekonstruktion braucht Höhenbindung, Zweierprodukt und alle ungeraden Primzahlbedingungen. Zeugenindizes dürfen variieren."
+ },
+ {
+  "ID": "L208",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {k b : ℕ},   7 ≤ b * k →     ∀ (x : ℕ → ℕ),       (∀ i < k, Odd (x i) ∧ 1 < x i) →         (∀ i < k, ∀ j < k, Collatz.R40.gap (Collatz.U (x i)) (x j) < 2 ^ b) →           (∀ i < k, 2 ^ Nat.log 2 (b * k) ∣ ∏ j ∈ Finset.range k, Collatz.R40.gap (Collatz.U (x i)) (x j)) →             (∀ i < k,                 ∀ (p : ℕ),                   Nat.Prime p → p ≠ 2 → ∃ j < k, p ^ Nat.log p (b * k) ∣ Collatz.R40.gap (Collatz.U (x i)) (x j)) →               ¬Collatz.R39.ClassicalGoal",
+  "Quelle": "formal/lean/CollatzFormal/Phase40.lean:217",
+  "Einordnung": "Odd, Werte über eins und die vollständige Restträgerdeckung mit Größenbindung erforderlich. Kein bloßer Abschluss beliebiger Mengen."
+ },
+ {
+  "ID": "L209",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ {n k : ℕ},   1 < n →     (∀ i < k, n ≤ Collatz.U^[i] n) →       ↑k * Collatz.R40.turn ↑n ≤ Collatz.R40.theta n k ∧ ↑k * Collatz.R40.d ↑n ≤ Collatz.R40.F n k",
+  "Quelle": "formal/lean/CollatzFormal/Phase40.lean:241",
+  "Einordnung": "Boden entlang der ersten k Werte liefert die beiden additiven Untergrenzen."
+ },
+ {
+  "ID": "L210",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ (n x : ℕ) (w : List (ℕ × ℕ)),   Collatz.R40.check n x w = true → Collatz.U^[w.length] x < n ∧ ∀ j < w.length, n ≤ Collatz.U^[j] x",
+  "Quelle": "formal/lean/CollatzFormal/Drop40.lean:11",
+  "Einordnung": "Soundness des Listenchecks einschließlich aller vorherigen Stellen."
+ },
+ {
+  "ID": "L211",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "Odd Collatz.R40.start ∧   Collatz.R40.start % 3 ≠ 0 ∧     10 * (Nat.log 2 Collatz.R40.start + 1) + 1 = 501 ∧       Collatz.U^[559] Collatz.R40.start < Collatz.R40.start ∧         ∀ j < 559, Collatz.R40.start ≤ Collatz.U^[j] Collatz.R40.start",
+  "Quelle": "formal/lean/CollatzFormal/Drop40.lean:590",
+  "Einordnung": "Dreierfreier konkreter Start bleibt bis vor 559 über dem Boden, Schwelle 501 überschritten. Keine beliebig lange Familie."
+ },
+ {
+  "ID": "L212",
+  "Objekt": "O20",
+  "Kategorie": "B14",
+  "Aussage": "Collatz.R39.OddGoal ↔ Collatz.R41.noClosed",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:12",
+  "Einordnung": "Kein endlicher abgeschlossener Träger ist äquivalent zum ungeraden Zyklusziel im definierten Bereich."
+ },
+ {
+  "ID": "L213",
+  "Objekt": "O20",
+  "Kategorie": "B14",
+  "Aussage": "Collatz.R41.noPerm ↔ Collatz.R39.WordGoal",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:47",
+  "Einordnung": "Keine zulässige Permutation genau beim Wortziel."
+ },
+ {
+  "ID": "L214",
+  "Objekt": "O20",
+  "Kategorie": "B14",
+  "Aussage": "(Collatz.R39.ClassicalGoal ↔ Collatz.R41.noClosed) ∧ (Collatz.R41.noClosed ↔ Collatz.R41.noPerm)",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:75",
+  "Einordnung": "Verbindet beide endlichen Ziele mit ClassicalGoal. Flucht bleibt davon getrennt."
+ },
+ {
+  "ID": "L215",
+  "Objekt": "O16",
+  "Kategorie": "B14",
+  "Aussage": "∀ (a x : ℕ → ℕ) (i : ℕ),   (∀ j < i, 2 ^ a j * x (j + 1) = 3 * x j + 1) → Collatz.R41.rest a (x 0) i = 2 ^ Collatz.S a i * (↑(x i) - ↑(x 0))",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:84",
+  "Einordnung": "Gerichtete Differenz nach exakten Kanten, weder Positivität noch Nichtnull garantiert."
+ },
+ {
+  "ID": "L216",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ {w : Collatz.Word} (C : Collatz.Cycle w),   (∀ (i : ℕ), C.x 0 ≤ C.x i) →     ∃ l ≤ w.k,       Collatz.R41.cut w.a l ∧         (l = w.k ∧ Collatz.R41.rest w.a (C.x 0) l = 0 ∨           l < w.k ∧ 2 ^ (Collatz.S w.a l + 1) ≤ Collatz.R41.rest w.a (C.x 0) l)",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:91",
+  "Einordnung": "Erster Schnitt besteht bei minimaler Rotation. Rückkehr am Periodenende oder echter ganzzahliger Abstand davor."
+ },
+ {
+  "ID": "L217",
+  "Objekt": "O15",
+  "Kategorie": "B14",
+  "Aussage": "∀ (a : ℕ → ℕ) (l : ℕ), Collatz.R41.cap a l = (∑ i ∈ Finset.range l, Collatz.R41.r a i) / 3",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:125",
+  "Einordnung": "Drittelgewicht für alle Präfixlängen, auch null."
+ },
+ {
+  "ID": "L218",
+  "Objekt": "O15",
+  "Kategorie": "B14",
+  "Aussage": "∀ (a : ℕ → ℕ) (l : ℕ), Collatz.R41.cap a l + ∑ i ∈ Finset.range l, (1 - Collatz.R41.r a i) / 3 = ↑l / 3",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:288",
+  "Einordnung": "Ergänzung zur Länge durch Defektterm. Vorzeichen der Einzeldefekte benötigt zusätzliche Schranken."
+ },
+ {
+  "ID": "L219",
+  "Objekt": "O15",
+  "Kategorie": "B14",
+  "Aussage": "∀ {a : ℕ → ℕ} {l : ℕ},   Collatz.R41.cut a l → Collatz.R41.cap a l ≤ (∑ i ∈ Finset.range l, 2 ^ Nat.log 2 (3 ^ i) / 3 ^ i) / 3",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:136",
+  "Einordnung": "Binäre Oberhülle vor dem ersten Koeffizientenschnitt."
+ },
+ {
+  "ID": "L220",
+  "Objekt": "O15",
+  "Kategorie": "B6",
+  "Aussage": "∀ {a : ℕ → ℕ} {l i : ℕ}, Collatz.R41.cut a l → i < l → Collatz.R41.r a i ≤ 1",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:145",
+  "Einordnung": "Einzelgrenze vor l durch die Schnittdefinition."
+ },
+ {
+  "ID": "L221",
+  "Objekt": "O15",
+  "Kategorie": "B6",
+  "Aussage": "∀ {a : ℕ → ℕ} {l i : ℕ}, Collatz.R41.cut a l → i + 1 < l → Collatz.R41.r a i + Collatz.R41.r a (i + 1) ≤ 7 / 4",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:149",
+  "Einordnung": "Zwei benachbarte Werte unter der 7/4-Grenze."
+ },
+ {
+  "ID": "L222",
+  "Objekt": "O15",
+  "Kategorie": "B6",
+  "Aussage": "∀ {a : ℕ → ℕ} {l : ℕ},   Collatz.R41.cut a l → ∀ (m : ℕ), 2 * m ≤ l → ∑ i ∈ Finset.range (2 * m), Collatz.R41.r a i ≤ 7 / 4 * ↑m",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:167",
+  "Einordnung": "Summiert nur disjunkte Paare bis 2m≤l."
+ },
+ {
+  "ID": "L223",
+  "Objekt": "O15",
+  "Kategorie": "B14",
+  "Aussage": "∀ {a : ℕ → ℕ} {m : ℕ}, Collatz.R41.cut a (2 * m) → Collatz.R41.cap a (2 * m) ≤ 7 * (2 * ↑m) / 24",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:175",
+  "Einordnung": "Gerade Schnittlänge liefert den Faktor 7/24."
+ },
+ {
+  "ID": "L224",
+  "Objekt": "O15",
+  "Kategorie": "B14",
+  "Aussage": "∀ {a : ℕ → ℕ} {m : ℕ}, Collatz.R41.cut a (2 * m + 1) → Collatz.R41.cap a (2 * m + 1) ≤ 7 * (2 * ↑m) / 24 + 1 / 3",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:180",
+  "Einordnung": "Ungerade Länge braucht zusätzlich ein Drittel."
+ },
+ {
+  "ID": "L225",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ (f : ℕ → ℚ) (L n : ℕ) (b : ℚ),   (∀ j < n, ∑ i ∈ Finset.range L, f (j * L + i) ≤ b) → ∑ i ∈ Finset.range (n * L), f i ≤ ↑n * b",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:185",
+  "Einordnung": "Zerlegung in gleich lange vollständige Blöcke."
+ },
+ {
+  "ID": "L226",
+  "Objekt": "O15",
+  "Kategorie": "B6",
+  "Aussage": "∀ (a : ℕ → ℕ) (i j : ℕ), Collatz.R41.r a (i + j) * 3 ^ j = Collatz.R41.r a i * 2 ^ (Collatz.S a (i + j) - Collatz.S a i)",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:214",
+  "Einordnung": "Exakter Quotient zweier Präfixfaktoren."
+ },
+ {
+  "ID": "L227",
+  "Objekt": "O15",
+  "Kategorie": "B6",
+  "Aussage": "∀ (a : ℕ → ℕ) (i p : ℕ),   Collatz.R41.r a i ≤ Collatz.R41.r a p → Collatz.R41.r a i ≤ Collatz.R41.r a p * Collatz.R41.roof i p",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:225",
+  "Einordnung": "Oberdach relativ zum gewählten größeren Faktor."
+ },
+ {
+  "ID": "L228",
+  "Objekt": "O15",
+  "Kategorie": "B14",
+  "Aussage": "∀ {a : ℕ → ℕ} {l : ℕ},   Collatz.R41.cut a l →     ∀ (s : Finset ℕ),       s.Nonempty → (∀ i ∈ s, i < l) → ∃ p ∈ s, ∑ i ∈ s, Collatz.R41.r a i ≤ ∑ i ∈ s, Collatz.R41.roof i p",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:252",
+  "Einordnung": "Endliche nichtleere Auswahl besitzt eine gemeinsame Dachposition."
+ },
+ {
+  "ID": "L229",
+  "Objekt": "O15",
+  "Kategorie": "B6",
+  "Aussage": "∀ (i j p : ℕ), Collatz.R41.roof (i + j) (i + p) = Collatz.R41.roof j p",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:259",
+  "Einordnung": "Verschiebung beider Dachindizes lässt das Dach unverändert."
+ },
+ {
+  "ID": "L230",
+  "Objekt": "O15",
+  "Kategorie": "B14",
+  "Aussage": "∀ {a : ℕ → ℕ} {l : ℕ},   Collatz.R41.cut a l →     ∀ (i m : ℕ),       0 < m →         i + m ≤ l →           ∀ (b : ℚ),             (∀ p < m, ∑ j ∈ Finset.range m, Collatz.R41.roof j p ≤ b) →               ∑ j ∈ Finset.range m, Collatz.R41.r a (i + j) ≤ b",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:262",
+  "Einordnung": "Überträgt eine vorgegebene endliche Dachschranke auf den ganzen Block vor dem Schnitt."
+ },
+ {
+  "ID": "L231",
+  "Objekt": "O15",
+  "Kategorie": "B14",
+  "Aussage": "∀ {a : ℕ → ℕ} {l : ℕ},   Collatz.R41.cut a l → ∀ (i : ℕ), i + 3 ≤ l → ∑ j ∈ Finset.range 3, Collatz.R41.r a (i + j) ≤ 23 / 9",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:276",
+  "Einordnung": "Dreierfenster bis einschließlich l begrenzt durch 23/9."
+ },
+ {
+  "ID": "L232",
+  "Objekt": "O15",
+  "Kategorie": "B14",
+  "Aussage": "∀ {a : ℕ → ℕ} {l : ℕ},   Collatz.R41.cut a l → ∀ (i : ℕ), i + 4 ≤ l → ∑ j ∈ Finset.range 4, Collatz.R41.r a (i + j) ≤ 119 / 36",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:282",
+  "Einordnung": "Viererfenster bis einschließlich l begrenzt durch 119/36."
+ },
+ {
+  "ID": "L233",
+  "Objekt": "O15",
+  "Kategorie": "B6",
+  "Aussage": "∀ {N k A : ℕ}, 7000 ≤ N → 0 < k → 3 ^ k < 2 ^ A → 3 * 2 ^ A * N ≤ 3 * 3 ^ k * N + 3 ^ k * k → 10 * (Nat.log 2 N + 1) < k",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:296",
+  "Einordnung": "Sektor und lineare Restgrenze mit N≥7000 geben Bitbarriere."
+ },
+ {
+  "ID": "L234",
+  "Objekt": "O15",
+  "Kategorie": "B14",
+  "Aussage": "∀ {a : ℕ → ℕ} {l n : ℕ}, Collatz.R41.cut a l → 7000 ≤ n → 0 ≤ Collatz.R41.rest a n l → 10 * (Nat.log 2 n + 1) < l",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:383",
+  "Einordnung": "Nichtnegativer Rest am Schnitt und n≥7000 sind erforderlich. Keine allgemeine Präfixlänge."
+ },
+ {
+  "ID": "L235",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ {w : Collatz.Word} (C : Collatz.Cycle w),   (∀ (i : ℕ), C.x 0 ≤ C.x i) → ∃ l ≤ w.k, Collatz.R41.cut w.a l ∧ 10 * (Nat.log 2 (C.x 0) + 1) < l",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:396",
+  "Einordnung": "Cycle am Minimum liefert einen Schnitt j≤k oberhalb der Bitgrenze."
+ },
+ {
+  "ID": "L236",
+  "Objekt": "O15",
+  "Kategorie": "B6",
+  "Aussage": "∀ {a : ℕ → ℕ} {l i : ℕ},   Collatz.R41.cut a l →     i < l → (Collatz.R41.r a i + if Collatz.S a i < Nat.log 2 (3 ^ i) then 1 / 4 else 0) ≤ 2 ^ Nat.log 2 (3 ^ i) / 3 ^ i",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:404",
+  "Einordnung": "Der lokale Verlust von mindestens 1/4 betrifft den ungedrittelten Summanden bei verfehlter Oberzelle."
+ },
+ {
+  "ID": "L237",
+  "Objekt": "O15",
+  "Kategorie": "B14",
+  "Aussage": "∀ {a : ℕ → ℕ} {l : ℕ},   Collatz.R41.cut a l →     Collatz.R41.cap a l + ↑{i ∈ Finset.range l | Collatz.S a i < Nat.log 2 (3 ^ i)}.card / 12 ≤       (∑ i ∈ Finset.range l, 2 ^ Nat.log 2 (3 ^ i) / 3 ^ i) / 3",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:421",
+  "Einordnung": "Nach Drittelgewicht mindestens 1/12 je Defekt ohne Doppelzählung."
+ },
+ {
+  "ID": "L238",
+  "Objekt": "O18",
+  "Kategorie": "B14",
+  "Aussage": "∀ (r s m v m' v' : ℚ), m' = r * m + s → v' = r ^ 2 * v + 2 * r * s * m + s ^ 2 → v' - m' ^ 2 = r ^ 2 * (v - m ^ 2)",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:194",
+  "Einordnung": "Affiner Momententransport multipliziert die zentrierte Varianz mit r²."
+ },
+ {
+  "ID": "L239",
+  "Objekt": "O18",
+  "Kategorie": "B6",
+  "Aussage": "∀ (v r : ℚ), v = r ^ 2 * v → 0 < r → r < 1 → v = 0",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:199",
+  "Einordnung": "Invarianz unter echter Kontraktion erzwingt Varianz null."
+ },
+ {
+  "ID": "L240",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {ι : Type} (s : Finset ι) (w x : ι → ℚ) (m : ℚ),   (∀ i ∈ s, 0 ≤ w i) → ∑ i ∈ s, w i * (x i - m) ^ 2 = 0 → ∀ i ∈ s, 0 < w i → x i = m",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:437",
+  "Einordnung": "Nur Stellen mit strikt positivem Gewicht werden durch die verschwindende Summe festgelegt."
+ },
+ {
+  "ID": "L241",
+  "Objekt": "O18",
+  "Kategorie": "B6",
+  "Aussage": "∀ (x z c l : ℚ),   l * ((z - c) ^ 2 - (x - c) ^ 2) = ((1 - l) * x + l * z - c) ^ 2 - (x - c) ^ 2 + l * (1 - l) * (z - x) ^ 2",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:203",
+  "Einordnung": "Quadratische Einzelidentität ohne Positivitätsbehauptung für beliebige Mischparameter."
+ },
+ {
+  "ID": "L242",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {ι : Type} (s : Finset ι) (w x z l : ι → ℚ) (c : ℚ),   ∑ i ∈ s, w i * ((1 - l i) * x i + l i * z i - c) ^ 2 = ∑ i ∈ s, w i * (x i - c) ^ 2 →     ∑ i ∈ s, w i * (l i * ((z i - c) ^ 2 - (x i - c) ^ 2)) = ∑ i ∈ s, w i * (l i * (1 - l i) * (z i - x i) ^ 2)",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:429",
+  "Einordnung": "Nach vorgegebener gewichteter Gleichheit verschwindet der gemeinsame Rand. Vorzeichen erfordert eigene Parametergrenzen."
+ },
+ {
+  "ID": "L243",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (x : ℕ) (a b : Multiset ℕ), x ::ₘ a = x ::ₘ b ↔ a = b",
+  "Quelle": "formal/lean/CollatzFormal/Cut41.lean:207",
+  "Einordnung": "Kürzung genau einer gemeinsamen Multimengenstelle, mit Vielfachheiten."
+ },
+ {
+  "ID": "L244",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ {f : ℕ → ℝ} {M : ℕ},   Collatz.R41.Falls f M →     ∀ (e s x : ℕ), x + 1 = 2 ^ e * (2 * s) → M < x → ∃ z, z + 1 = 3 ^ e * (2 * s) ∧ f z ≤ f x ∧ M < z",
+  "Quelle": "formal/lean/CollatzFormal/Potential41.lean:10",
+  "Einordnung": "Der Anstieg bleibt über M. Das Potential wächst entlang der segmentierten Einsenfolge nicht."
+ },
+ {
+  "ID": "L245",
+  "Objekt": "O15",
+  "Kategorie": "B6",
+  "Aussage": "∀ (Q : ℕ), Odd Q → ∃ h t, 0 < t ∧ 2 ^ h = Q * t + 1",
+  "Quelle": "formal/lean/CollatzFormal/Potential41.lean:28",
+  "Einordnung": "Potenz von zwei mit Rest eins für jeden ungeraden Modul, keine Rückkehraussage."
+ },
+ {
+  "ID": "L246",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ (f : ℕ → ℝ) (m M : ℕ),   0 < m → Collatz.R41.Falls f M → ∃ x y, M < y ∧ y < x ∧ Odd x ∧ Odd y ∧ m ∣ x + 1 ∧ m ∣ y + 1 ∧ f y < f x",
+  "Quelle": "formal/lean/CollatzFormal/Potential41.lean:40",
+  "Einordnung": "Für jedes positive m und jeden Boden liefert Falls ein absteigendes Paar in der Klasse −1."
+ },
+ {
+  "ID": "L247",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ (f : ℕ → ℝ) (m M : ℕ),   0 < m →     Collatz.R41.Falls f M →       have X := {x | M < x ∧ Odd x ∧ m ∣ x + 1};       ¬MonotoneOn f X ∧ ¬AntitoneOn f X",
+  "Quelle": "formal/lean/CollatzFormal/Potential41.lean:80",
+  "Einordnung": "In genau der Klasse −1 modulo m weder monoton noch antiton. Verbot betrifft klassenweise monotone Familien, nicht jede Klasse einzeln."
+ },
+ {
+  "ID": "L248",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ {w : Collatz.Word} {N : ℕ} {x : ℕ → ℕ},   Collatz.R36.boxes w N x →     7000 ≤ N → 10 * (Nat.log 2 N + 1) < w.k → ∀ i < w.k, x i < 2 ^ w.k ∧ Collatz.U (x i) < 2 ^ w.k",
+  "Quelle": "formal/lean/CollatzFormal/Support41.lean:8",
+  "Einordnung": "Höhe aus Boxen plus bereits vorausgesetzter Bitlängenbarriere. Kein Beweis der Barriere."
+ },
+ {
+  "ID": "L249",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ {w : Collatz.Word} {N : ℕ} {x : ℕ → ℕ},   Collatz.R36.boxes w N x →     7000 ≤ N → 10 * (Nat.log 2 N + 1) < w.k → Collatz.R41.support w x → ¬Collatz.R39.ClassicalGoal",
+  "Quelle": "formal/lean/CollatzFormal/Support41.lean:63",
+  "Einordnung": "Aus Boxen, Höhe, Länge und gemeinsamer Restdeckung folgt ein Gegenbeispiel zum Zyklusziel."
+ },
+ {
+  "ID": "L250",
+  "Objekt": "O20",
+  "Kategorie": "B14",
+  "Aussage": "Collatz.R39.ClassicalGoal ↔ Collatz.R41.excludeSupport",
+  "Quelle": "formal/lean/CollatzFormal/Support41.lean:106",
+  "Einordnung": "Äquivalenz zum Ausschluss dieser speziellen Restträger. Keine universelle Ablehnung bewiesen."
+ },
+ {
+  "ID": "L251",
+  "Objekt": "O21",
+  "Kategorie": "B12",
+  "Aussage": "∀ (j x : ℕ), Collatz.R42.stage j x ↔ ∃ i ≤ j, Collatz.C^[i] x = 1",
+  "Quelle": "formal/lean/CollatzFormal/Inverse42.lean:18",
+  "Einordnung": "Stufe j bedeutet Besuch der Eins bis einschließlich j, auch j=0."
+ },
+ {
+  "ID": "L252",
+  "Objekt": "O21",
+  "Kategorie": "B12",
+  "Aussage": "∀ (x : ℕ), Collatz.R42.R x ↔ Collatz.reachesOne x",
+  "Quelle": "formal/lean/CollatzFormal/Inverse42.lean:47",
+  "Einordnung": "Vereinigung der Stufen ist genau Erreichbarkeit."
+ },
+ {
+  "ID": "L253",
+  "Objekt": "O21",
+  "Kategorie": "B12",
+  "Aussage": "(∀ (x : ℕ), Collatz.R42.R x ↔ 0 < x) ↔ Collatz.R42.full",
+  "Quelle": "formal/lean/CollatzFormal/Inverse42.lean:55",
+  "Einordnung": "Abdeckung aller positiven Starts ist äquivalent zur vollen Vermutung."
+ },
+ {
+  "ID": "L254",
+  "Objekt": "O21",
+  "Kategorie": "B12",
+  "Aussage": "∀ (x : ℕ), Collatz.reachesOne x ↔ Collatz.reachesOne (Collatz.C x)",
+  "Quelle": "formal/lean/CollatzFormal/Inverse42.lean:67",
+  "Einordnung": "Volle Kante in beiden Richtungen, einschließlich der Rückkehr aus 1."
+ },
+ {
+  "ID": "L255",
+  "Objekt": "O12",
+  "Kategorie": "B14",
+  "Aussage": "∀ (x : ℕ), Collatz.R42.F x ↔ Collatz.R42.F (Collatz.C x)",
+  "Quelle": "formal/lean/CollatzFormal/Inverse42.lean:78",
+  "Einordnung": "Ausnahmemenge F ist entlang C invariant, keine Existenz einer Ausnahme."
+ },
+ {
+  "ID": "L256",
+  "Objekt": "O21",
+  "Kategorie": "B12",
+  "Aussage": "∀ (x i : ℕ), Collatz.reachesOne x ↔ Collatz.reachesOne (Collatz.C^[i] x)",
+  "Quelle": "formal/lean/CollatzFormal/Inverse42.lean:84",
+  "Einordnung": "Beliebige volle Schrittzahl erhält Erreichbarkeit."
+ },
+ {
+  "ID": "L257",
+  "Objekt": "O21",
+  "Kategorie": "B12",
+  "Aussage": "∀ {x : ℕ}, Odd x → ∀ (i : ℕ), Collatz.reachesOne x ↔ Collatz.reachesOne (Collatz.U^[i] x)",
+  "Quelle": "formal/lean/CollatzFormal/Inverse42.lean:89",
+  "Einordnung": "Entsprechung für U verlangt ungeraden Start."
+ },
+ {
+  "ID": "L258",
+  "Objekt": "O12",
+  "Kategorie": "B14",
+  "Aussage": "Collatz.R42.joins ↔ Collatz.R42.full",
+  "Quelle": "formal/lean/CollatzFormal/Inverse42.lean:94",
+  "Einordnung": "Kleinere Partner für jeden ungeraden Start über eins sind äquivalent zur Vermutung."
+ },
+ {
+  "ID": "L259",
+  "Objekt": "O12",
+  "Kategorie": "B14",
+  "Aussage": "∀ {n : ℕ}, Odd n → Collatz.R42.F n → (∀ (z : ℕ), Collatz.R42.F z → n ≤ z) → ¬Collatz.R42.join n",
+  "Quelle": "formal/lean/CollatzFormal/Inverse42.lean:115",
+  "Einordnung": "Ein kleinstes Element der Ausnahmemenge kann keinen kleineren Partner besitzen. Keine Gleichsetzung mit einem Zyklusminimum."
+ },
+ {
+  "ID": "L260",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ {n : ℕ}, Odd n → n % 3 = 2 → Collatz.R42.join n",
+  "Quelle": "formal/lean/CollatzFormal/Inverse42.lean:122",
+  "Einordnung": "Rest zwei modulo drei liefert eine kleinere Einmündung."
+ },
+ {
+  "ID": "L261",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ {n : ℕ}, Odd n → n % 9 = 4 → Collatz.R42.join n",
+  "Quelle": "formal/lean/CollatzFormal/Inverse42.lean:127",
+  "Einordnung": "Zweistufige Einmündung bei ungeradem Rest vier modulo neun."
+ },
+ {
+  "ID": "L262",
+  "Objekt": "O16",
+  "Kategorie": "B14",
+  "Aussage": "∀ {y a : ℕ}, Odd y → 0 < a → ((∃ x, Odd x ∧ Collatz.v x = a ∧ Collatz.U x = y) ↔ 2 ^ a * y % 3 = 1)",
+  "Quelle": "formal/lean/CollatzFormal/Synthesis42.lean:12",
+  "Einordnung": "Ungerades Ziel und a positiv sind explizit, also keine Lücke gemäß V01-01."
+ },
+ {
+  "ID": "L263",
+  "Objekt": "O16",
+  "Kategorie": "B14",
+  "Aussage": "∀ (x : ℕ), Collatz.U (4 * x + 1) = Collatz.U x ∧ Collatz.v (4 * x + 1) = Collatz.v x + 2",
+  "Quelle": "formal/lean/CollatzFormal/Inverse42.lean:137",
+  "Einordnung": "Nachfolgergleichheit und Tiefenzuwachs gelten in der technischen U-Definition sogar ohne Odd x."
+ },
+ {
+  "ID": "L264",
+  "Objekt": "O16",
+  "Kategorie": "B14",
+  "Aussage": "∀ (a : ℕ → ℕ) (n i b z : ℕ),   Odd n →     Odd z →       (∀ j < b, 0 < a j) →         (2 ^ Collatz.S a b * Collatz.U^[i] n = 3 ^ b * z + Collatz.B a b ↔           Collatz.U^[b] z = Collatz.U^[i] n ∧ ∀ j < b, Collatz.v (Collatz.U^[j] z) = a j)",
+  "Quelle": "formal/lean/CollatzFormal/Inverse42.lean:143",
+  "Einordnung": "Ganzzahlige Wortgleichung zu einem ungeraden Ziel erzwingt alle exakten Bewertungen, auch für leere Liste."
+ },
+ {
+  "ID": "L265",
+  "Objekt": "O15",
+  "Kategorie": "B6",
+  "Aussage": "∀ (A D u w n y z B G : ℕ), A * y = u * n + B → 0 < A → (D * y = w * z + G ↔ A * w * z + A * G = D * u * n + D * B)",
+  "Quelle": "formal/lean/CollatzFormal/Inverse42.lean:149",
+  "Einordnung": "Elimination eines Zwischenwerts mittels positivem A. Keine kleineren Partner allein daraus."
+ },
+ {
+  "ID": "L266",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ {n : ℕ},   Odd n →     (Collatz.R42.join n ↔       ∃ i b a,         (∀ j < b, 0 < a j) ∧           Collatz.B a b < 2 ^ Collatz.S a b * Collatz.U^[i] n ∧             2 ^ Collatz.S a b * Collatz.U^[i] n < 3 ^ b * n + Collatz.B a b ∧               3 ^ b ∣ 2 ^ Collatz.S a b * Collatz.U^[i] n - Collatz.B a b)",
+  "Quelle": "formal/lean/CollatzFormal/Synthesis42.lean:24",
+  "Einordnung": "Strikte Intervallgrenzen sichern positive kleinere Lösung, Teilbarkeit sichert Ganzzahligkeit."
+ },
+ {
+  "ID": "L267",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ {x y m : ℕ},   Collatz.v x = 1 →     Odd y →       0 < m →         m * Collatz.U x ≤ Collatz.U y → Collatz.U y < m * (Collatz.U x + 1) → ∃ d, 0 < d ∧ d * x ≤ y ∧ y < d * (x + 1)",
+  "Quelle": "formal/lean/CollatzFormal/Barrier42.lean:7",
+  "Einordnung": "Rücktransport einer halboffenen Schale braucht einfache Tiefe an x und ungerades y."
+ },
+ {
+  "ID": "L268",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ {n z K : ℕ} (r : ℕ), Odd z → 3 ^ r ∣ K → K < Collatz.U^[r] z → n * Collatz.U^[r] z < (n + 1) * K → n < z",
+  "Quelle": "formal/lean/CollatzFormal/Barrier42.lean:21",
+  "Einordnung": "Teilbarkeit von K durch 3^r und beide strikten Grenzen sind erforderlich."
+ },
+ {
+  "ID": "L269",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ {n z m : ℕ} (i b : ℕ),   Odd z →     (∀ j < i, Collatz.v (Collatz.U^[j] n) = 1) →       3 ^ (b - i) ∣ n →         0 < n → 0 < m → m * Collatz.U^[i] n ≤ Collatz.U^[b] z → Collatz.U^[b] z < m * (Collatz.U^[i] n + 1) → n ≤ z",
+  "Quelle": "formal/lean/CollatzFormal/Barrier42.lean:50",
+  "Einordnung": "Sperre unter Einserpräfix und 3^(b−i) mit abgeschnittener natürlicher Differenz."
+ },
+ {
+  "ID": "L270",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ {n z : ℕ},   0 < n →     ∀ (i b : ℕ),       Odd z → (∀ j < i, Collatz.v (Collatz.U^[j] n) = 1) → 3 ^ (b - i) ∣ n → Collatz.U^[b] z = Collatz.U^[i] n → n ≤ z",
+  "Quelle": "formal/lean/CollatzFormal/Barrier42.lean:94",
+  "Einordnung": "Kein kleinerer Partner zu genau den gebundenen Zeiten i und b."
+ },
+ {
+  "ID": "L271",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ {n : ℕ} (i : ℕ), 2 ^ (i + 1) ∣ n + 1 → ∀ j < i, Collatz.v (Collatz.U^[j] n) = 1",
+  "Quelle": "formal/lean/CollatzFormal/Barrier42.lean:99",
+  "Einordnung": "Anfangseinsen aus 2^(i+1) als Teiler von n+1."
+ },
+ {
+  "ID": "L272",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ (I R L : ℕ), ∃ n, L < n ∧ Odd n ∧ ∀ i ≤ I, ∀ b ≤ i + R, ∀ z < n, Odd z → Collatz.U^[b] z ≠ Collatz.U^[i] n",
+  "Quelle": "formal/lean/CollatzFormal/Barrier42.lean:117",
+  "Einordnung": "Für jedes feste I,R,L existiert ein passender Start, keine einheitliche Ausnahme für alle Fenster."
+ },
+ {
+  "ID": "L273",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ (m x : ℕ), 2 ^ m * Collatz.R42.short^[m] x = 3 ^ Collatz.R42.count m x * x + Collatz.R42.addend x m",
+  "Quelle": "formal/lean/CollatzFormal/Shell42.lean:19",
+  "Einordnung": "Verkürzte Zeit m und ungerade Teilzahl count sind verschiedene Exponenten."
+ },
+ {
+  "ID": "L274",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ (m x : ℕ), Collatz.R42.addend x m + 2 ^ m ≤ 3 ^ m",
+  "Quelle": "formal/lean/CollatzFormal/Shell42.lean:37",
+  "Einordnung": "Additiver Teil im Bereich von null bis 3^m−2^m."
+ },
+ {
+  "ID": "L275",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ (m x y : ℕ),   Collatz.R42.bitCode m x = Collatz.R42.bitCode m y →     Collatz.R42.count m x = Collatz.R42.count m y ∧ Collatz.R42.addend x m = Collatz.R42.addend y m",
+  "Quelle": "formal/lean/CollatzFormal/Shell42.lean:44",
+  "Einordnung": "Gleicher Code liefert gleiche Summanden und Exponenten. Keine Startgleichheit ohne Blockinformation."
+ },
+ {
+  "ID": "L276",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ (m x y : ℕ), Collatz.R42.bitCode m x = Collatz.R42.bitCode m y → x / 2 ^ m = y / 2 ^ m → x = y",
+  "Quelle": "formal/lean/CollatzFormal/Shell42.lean:55",
+  "Einordnung": "Gleicher ganzzahliger Quotient durch 2^m zusätzlich nötig, etwa 1 und 3 haben denselben ersten Code."
+ },
+ {
+  "ID": "L277",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ (m x : ℕ), ∏ i, Collatz.R42.wt (Collatz.R42.bitCode m x i) = (3 / 2) ^ Collatz.R42.count m x",
+  "Quelle": "formal/lean/CollatzFormal/Shell42.lean:73",
+  "Einordnung": "Codegewicht wird zu (3/2)^count."
+ },
+ {
+  "ID": "L278",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (m : ℕ) (P : Finset ℕ),   (∀ x ∈ P, 2 ^ m ≤ x) → (∀ x ∈ P, x < 32 * 2 ^ m) → ∑ x ∈ P, (3 / 2) ^ Collatz.R42.count m x ≤ 31 * (5 / 2) ^ m",
+  "Quelle": "formal/lean/CollatzFormal/Shell42.lean:81",
+  "Einordnung": "Endliche Menge im Band von 2^m bis exklusiv 32·2^m, keine Beschränkung auf eine einzelne Periode."
+ },
+ {
+  "ID": "L279",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (t : ℕ) (P : Finset ℕ),   (∀ x ∈ P, 32 ^ t ≤ x) →     (∀ x ∈ P, x < 32 ^ (t + 1)) → Set.InjOn Collatz.R42.short^[5 * t] ↑P → ↑P.card ≤ 32 ^ t * Collatz.R42.g t",
+  "Quelle": "formal/lean/CollatzFormal/Shell42.lean:108",
+  "Einordnung": "Bildinjektivität genau nach 5t verkürzten Schritten erforderlich, nicht Injektivität der Startliste allein."
+ },
+ {
+  "ID": "L280",
+  "Objekt": "O18",
+  "Kategorie": "B6",
+  "Aussage": "∀ (t : ℕ), Collatz.R42.tail t = Collatz.R42.g t + Collatz.R42.tail (t + 1)",
+  "Quelle": "formal/lean/CollatzFormal/Shell42.lean:173",
+  "Einordnung": "Zerlegung der geometrischen Majorante in Anfang und Rest."
+ },
+ {
+  "ID": "L281",
+  "Objekt": "O19",
+  "Kategorie": "B6",
+  "Aussage": "∀ (G T : ℕ → ℝ),   (∀ (j : ℕ), 0 ≤ T j) →     (∀ (j : ℕ), T j = G j + T (j + 1)) →       ∀ (P : Finset ℕ) (J : ℕ),         (∀ x ∈ P, 32 ^ J ≤ x) →           (∀ (t : ℕ), ∀ L ⊆ P, (∀ x ∈ L, 32 ^ t ≤ x) → (∀ x ∈ L, x < 32 ^ (t + 1)) → ↑L.card ≤ 32 ^ t * G t) →             ∑ x ∈ P, 1 / ↑x ≤ T J",
+  "Quelle": "formal/lean/CollatzFormal/Shell42.lean:178",
+  "Einordnung": "Aggregation verlangt die Schalenabschätzung für alle passenden Teilmengen und einen nichtnegativen Rest."
+ },
+ {
+  "ID": "L282",
+  "Objekt": "O18",
+  "Kategorie": "B14",
+  "Aussage": "Filter.Tendsto Collatz.R42.tail Filter.atTop (nhds 0)",
+  "Quelle": "formal/lean/CollatzFormal/Shell42.lean:385",
+  "Einordnung": "tail konvergiert gegen null, keine Aussage zum zeitlichen Verlauf einer konkreten Bahn."
+ },
+ {
+  "ID": "L283",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (P : Finset ℕ) (J : ℕ),   (∀ x ∈ P, 32 ^ J ≤ x) → (∀ (t : ℕ), Set.InjOn Collatz.R42.short^[5 * t] ↑P) → ∑ x ∈ P, 1 / ↑x ≤ Collatz.R42.tail J",
+  "Quelle": "formal/lean/CollatzFormal/Shell42.lean:214",
+  "Einordnung": "Einheitliche Kehrwertschranke für endliche Mengen über dem Boden unter allen geforderten Bildinjektionen."
+ },
+ {
+  "ID": "L284",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (P : Finset ℕ) (J : ℕ),   (∀ x ∈ P, 32 ^ J ≤ x) →     (∀ (t : ℕ), Set.InjOn Collatz.R42.short^[5 * t] ↑P) →       ∏ x ∈ P, (1 + 1 / (3 * ↑x)) ≤ Real.exp (Collatz.R42.tail J / 3)",
+  "Quelle": "formal/lean/CollatzFormal/Shell42.lean:220",
+  "Einordnung": "Produkt aus denselben Faktoren nach exponentieller Majorisierung. Keine zweite unabhängige Ressource."
+ },
+ {
+  "ID": "L285",
+  "Objekt": "O16",
+  "Kategorie": "B6",
+  "Aussage": "∀ (a x y : ℕ), Odd x → 0 < a → 2 ^ a * y = 3 * x + 1 → Collatz.R42.short^[a] x = y",
+  "Quelle": "formal/lean/CollatzFormal/Shell42.lean:232",
+  "Einordnung": "Umrechnung einer U-Kante in a verkürzte Schritte."
+ },
+ {
+  "ID": "L286",
+  "Objekt": "O04",
+  "Kategorie": "B2",
+  "Aussage": "∀ {w : Collatz.Word} (C : Collatz.Cycle w) (J : ℕ),   (∀ i < w.k, 32 ^ J ≤ C.x i) → 2 ^ Collatz.S w.a w.k / 3 ^ w.k ≤ Real.exp (Collatz.R42.tail J / 3)",
+  "Quelle": "formal/lean/CollatzFormal/Shell42.lean:247",
+  "Einordnung": "Die Periode besitzt die erforderliche Injektivität, 32^J ist der zusätzliche Boden."
+ },
+ {
+  "ID": "L287",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ {n : ℕ}, Odd n → ∀ (i : ℕ), Collatz.R42.short^[Collatz.budgetAt n i] n = Collatz.U^[i] n",
+  "Quelle": "formal/lean/CollatzFormal/Shell42.lean:288",
+  "Einordnung": "Kurzzeit budgetAt entspricht dem Index der ungeraden Bahn."
+ },
+ {
+  "ID": "L288",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ {n : ℕ},   Odd n →     ∀ (k t : ℕ),       t < Collatz.budgetAt n k → Odd (Collatz.R42.short^[t] n) → ∃ i < k, Collatz.R42.short^[t] n = Collatz.U^[i] n",
+  "Quelle": "formal/lean/CollatzFormal/Shell42.lean:296",
+  "Einordnung": "Jede ungerade Zwischenstelle vor dem Budget gehört zur Präfixliste."
+ },
+ {
+  "ID": "L289",
+  "Objekt": "O14",
+  "Kategorie": "B6",
+  "Aussage": "∀ {n : ℕ},   Odd n →     ∀ (m i j : ℕ),       i < j →         Collatz.R42.short^[m] (Collatz.U^[i] n) = Collatz.R42.short^[m] (Collatz.U^[j] n) →           ∃ a < j + m, Collatz.U^[a] n = Collatz.U^[j + m] n",
+  "Quelle": "formal/lean/CollatzFormal/Shell42.lean:329",
+  "Einordnung": "Bildkollision erzwingt Wiederholung spätestens am vorgegebenen späteren Index."
+ },
+ {
+  "ID": "L290",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ {n : ℕ},   Odd n →     ∀ (k J : ℕ),       Set.InjOn (fun i => Collatz.U^[i] n) ↑(Finset.range k) →         (∀ i < k, 32 ^ J ≤ Collatz.U^[i] n) →           ∑ i ∈ Finset.range k, 1 / ↑(Collatz.U^[i] n) ≤ Collatz.R42.tail J + Collatz.R42.edgeCost J",
+  "Quelle": "formal/lean/CollatzFormal/Shell42.lean:394",
+  "Einordnung": "Für injektives endliches Stück Reduktion nur mit edgeCost. Kein unendlicher Orbit vorausgesetzt."
+ },
+ {
+  "ID": "L291",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ {n : ℕ},   Odd n →     ∀ (k J : ℕ),       Set.InjOn (fun i => Collatz.U^[i] n) ↑(Finset.range k) →         (∀ i < k, 32 ^ J ≤ Collatz.U^[i] n) →           1 + ↑(Collatz.orbitOffset n k) / (3 ^ k * ↑n) ≤ Real.exp ((Collatz.R42.tail J + Collatz.R42.edgeCost J) / 3)",
+  "Quelle": "formal/lean/CollatzFormal/Synthesis42.lean:114",
+  "Einordnung": "Randkosten im Exponentialfaktor bleiben bestehen, der Offset ist auf 3^k n bezogen."
+ },
+ {
+  "ID": "L292",
+  "Objekt": "O13",
+  "Kategorie": "B13",
+  "Aussage": "∀ (n : ℕ), Odd n → Collatz.Free n → Collatz.Cap n",
+  "Quelle": "formal/lean/CollatzFormal/Shell42.lean:351",
+  "Einordnung": "Injektive U-Bahn impliziert beschränkte kumulierte Korrektur. Keine Schranke ihrer Zustände."
+ },
+ {
+  "ID": "L293",
+  "Objekt": "O13",
+  "Kategorie": "B13",
+  "Aussage": "(∀ (n : ℕ), Odd n → ¬Collatz.Free n) ↔ ∀ (s : Collatz.Schedule), s.Light → s.Jumps",
+  "Quelle": "formal/lean/CollatzFormal/Shell42.lean:382",
+  "Einordnung": "Äquivalenz von Fluchtfreiheit und Sprungbedingung auf leichten Plänen, nicht deren Erfüllung."
+ },
+ {
+  "ID": "L294",
+  "Objekt": "O13",
+  "Kategorie": "B13",
+  "Aussage": "Collatz.R42.full ↔ Collatz.R39.ClassicalGoal ∧ ∀ (s : Collatz.Schedule), s.Light → s.Jumps",
+  "Quelle": "formal/lean/CollatzFormal/Synthesis42.lean:66",
+  "Einordnung": "Volle Vermutung erfordert Zyklusziel und Sprungbedingung gemeinsam."
+ },
+ {
+  "ID": "L295",
+  "Objekt": "O21",
+  "Kategorie": "B12",
+  "Aussage": "(∀ (x : ℕ), Collatz.R42.R x ↔ 0 < x) ↔ Collatz.R39.WordGoal ∧ ∀ (s : Collatz.Schedule), s.Light → s.Jumps",
+  "Quelle": "formal/lean/CollatzFormal/Synthesis42.lean:110",
+  "Einordnung": "Dasselbe für inverse Abdeckung und Wortziel. Wiederum zwei Konjunkte."
+ },
+ {
+  "ID": "L296",
+  "Objekt": "O15",
+  "Kategorie": "B6",
+  "Aussage": "∀ {a : ℕ → ℕ} {l : ℕ}, Collatz.R41.cut a l → ∀ i < l, ¬Collatz.S a i < Nat.log 2 (3 ^ i) → Collatz.R42.fullCell a i",
+  "Quelle": "formal/lean/CollatzFormal/Window42.lean:13",
+  "Einordnung": "Vor dem Schnitt bedeutet Nichtunterschreitung die obere dyadische Zelle."
+ },
+ {
+  "ID": "L297",
+  "Objekt": "O15",
+  "Kategorie": "B14",
+  "Aussage": "∀ {a : ℕ → ℕ} {b i j : ℕ},   Collatz.R42.run a b i →     Collatz.R42.run a b j →       Collatz.R41.r a i ≤ Collatz.R41.r a j →         ∀ s ≤ b,           Collatz.R42.spanA a j s ≤ Collatz.R42.spanA a i s ∧ Collatz.R42.spanA a i s ≤ Collatz.R42.spanA a j s + 1",
+  "Quelle": "formal/lean/CollatzFormal/Window42.lean:24",
+  "Einordnung": "Ordnung der Anfangsquotienten bindet alle Teilspannweiten auf eine Einheit."
+ },
+ {
+  "ID": "L298",
+  "Objekt": "O15",
+  "Kategorie": "B14",
+  "Aussage": "∀ {a : ℕ → ℕ} {b i j : ℕ},   Collatz.R42.run a b i → Collatz.R42.run a b j → Collatz.R42.score a b i ≤ Collatz.R42.score a b j + b",
+  "Quelle": "formal/lean/CollatzFormal/Window42.lean:48",
+  "Einordnung": "Scores zweier maximaler Läufe differieren höchstens um b."
+ },
+ {
+  "ID": "L299",
+  "Objekt": "O15",
+  "Kategorie": "B14",
+  "Aussage": "∀ {a : ℕ → ℕ} {b i j : ℕ},   Collatz.R42.run a b i →     Collatz.R42.run a b j →       Collatz.R42.score a b i = Collatz.R42.score a b j → ∀ s ≤ b, Collatz.R42.spanA a i s = Collatz.R42.spanA a j s",
+  "Quelle": "formal/lean/CollatzFormal/Window42.lean:57",
+  "Einordnung": "Gleicher Score unter beiden Laufbedingungen erzwingt gleiche Teilspannen."
+ },
+ {
+  "ID": "L300",
+  "Objekt": "O15",
+  "Kategorie": "B6",
+  "Aussage": "∀ (a : ℕ → ℕ) (i s : ℕ), Collatz.R42.spanA a i (s + 1) = Collatz.R42.spanA a i s + a (i + s)",
+  "Quelle": "formal/lean/CollatzFormal/Window42.lean:75",
+  "Einordnung": "Folgedifferenz liest die nächste Tiefe aus."
+ },
+ {
+  "ID": "L301",
+  "Objekt": "O16",
+  "Kategorie": "B14",
+  "Aussage": "∀ {a x : ℕ → ℕ} {b : ℕ} (P : Finset ℕ),   (∀ (i : ℕ), 0 < a i) →     (∀ (i : ℕ), 2 ^ a i * x (i + 1) = 3 * x i + 1) →       (∀ i ∈ P, Collatz.R42.run a b i) → (∀ i ∈ P, x i < 2 ^ b) → Set.InjOn x ↑P → P.card ≤ b + 1",
+  "Quelle": "formal/lean/CollatzFormal/Window42.lean:82",
+  "Einordnung": "Höhengrenze für die Startstellen und Injektivität werden vorausgesetzt. Nur dann höchstens b+1 Plätze."
+ },
+ {
+  "ID": "L302",
+  "Objekt": "O16",
+  "Kategorie": "B14",
+  "Aussage": "∀ {a x : ℕ → ℕ} {b l : ℕ},   Collatz.R41.cut a l →     (∀ (i : ℕ), 0 < a i) →       (∀ (i : ℕ), 2 ^ a i * x (i + 1) = 3 * x i + 1) →         (∀ i < l, Collatz.R42.fullCell a i → x i < 2 ^ b) →           Set.InjOn x ↑(Finset.range l) →             l ≤ 2 * b + 1 + (b + 1) * {i ∈ Finset.range l | Collatz.S a i < Nat.log 2 (3 ^ i)}.card",
+  "Quelle": "formal/lean/CollatzFormal/Window42.lean:114",
+  "Einordnung": "Höhenprämisse an allen vollen Zellen und Injektivität über den Präfix nötig."
+ },
+ {
+  "ID": "L303",
+  "Objekt": "O16",
+  "Kategorie": "B14",
+  "Aussage": "∀ {a x : ℕ → ℕ} {b l : ℕ},   Collatz.R41.cut a l →     (∀ (i : ℕ), 0 < a i) →       (∀ (i : ℕ), 2 ^ a i * x (i + 1) = 3 * x i + 1) →         2 * (↑(x 0) + ↑l / 3) ≤ 2 ^ b →           Set.InjOn x ↑(Finset.range l) →             12 * ((∑ i ∈ Finset.range l, 2 ^ Nat.log 2 (3 ^ i) / 3 ^ i) / 3 - Collatz.R41.cap a l) * (↑b + 1) + 2 * ↑b +                 1 ≥               ↑l",
+  "Quelle": "formal/lean/CollatzFormal/Window42.lean:148",
+  "Einordnung": "Explizite Höhenwahl und Injektivität nötig, kein allgemeiner positiver Mindestpreis."
+ },
+ {
+  "ID": "L304",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ {n k : ℕ},   Odd n →     n ≤ Collatz.U^[k] n →       3 ^ k < 2 ^ Collatz.budgetAt n k →         ∑ i ∈ Finset.range k, 1 / ↑(Collatz.U^[i] n) ≤ 2 → Collatz.budgetAt n k = Nat.log 2 (3 ^ k) + 1",
+  "Quelle": "formal/lean/CollatzFormal/Synthesis42.lean:148",
+  "Einordnung": "Eindeutige nächste Zweierpotenz verlangt echten Faktorüberschuss und Kehrwertsumme höchstens zwei."
+ },
+ {
+  "ID": "L305",
+  "Objekt": "O21",
+  "Kategorie": "B6",
+  "Aussage": "∀ {n : ℕ}, Collatz.R43.P n → Collatz.reachesOne (n + 1) → Collatz.R43.P (n + 1)",
+  "Quelle": "formal/lean/CollatzFormal/Elimination43.lean:10",
+  "Einordnung": "Induktion um einen Schritt unter bereits gesicherter Erreichbarkeit des nächsten Starts."
+ },
+ {
+  "ID": "L306",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ {n : ℕ}, Collatz.R43.P (n - 1) → Odd n → Collatz.R42.join n → Collatz.reachesOne n",
+  "Quelle": "formal/lean/CollatzFormal/Elimination43.lean:16",
+  "Einordnung": "Kleinerer Partner und bestätigter kleinerer Bereich reichen per Determinismus."
+ },
+ {
+  "ID": "L307",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ (k : ℕ), 0 < k → Collatz.C (2 * k) = k ∧ k < 2 * k",
+  "Quelle": "formal/lean/CollatzFormal/Elimination43.lean:22",
+  "Einordnung": "Gerade Zahl fällt nach genau einem vollen Schritt."
+ },
+ {
+  "ID": "L308",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ (k : ℕ), 0 < k → Collatz.C^[3] (4 * k + 1) = 3 * k + 1 ∧ 3 * k + 1 < 4 * k + 1",
+  "Quelle": "formal/lean/CollatzFormal/Elimination43.lean:26",
+  "Einordnung": "Bei 4k+1 und k positiv ist der dritte volle Wert 3k+1 kleiner."
+ },
+ {
+  "ID": "L309",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ {n : ℕ}, Odd n → n % 3 = 2 → Collatz.R42.join n",
+  "Quelle": "formal/lean/CollatzFormal/Elimination43.lean:32",
+  "Einordnung": "Wiederverwendung des Einmündungstests Rest zwei, identischer Typ zu 260."
+ },
+ {
+  "ID": "L310",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ {n : ℕ}, Odd n → n % 9 = 4 → Collatz.R42.join n",
+  "Quelle": "formal/lean/CollatzFormal/Elimination43.lean:33",
+  "Einordnung": "Wiederverwendung des Tests Rest vier modulo neun, identischer Typ zu 261."
+ },
+ {
+  "ID": "L311",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ (k : ℕ), Collatz.C^[6] (16 * k + 3) = 9 * k + 2 ∧ 9 * k + 2 < 16 * k + 3",
+  "Quelle": "formal/lean/CollatzFormal/Elimination43.lean:35",
+  "Einordnung": "Für 16k+3 nach sechs vollen Schritten bei 9k+2, auch für k=0."
+ },
+ {
+  "ID": "L312",
+  "Objekt": "O12",
+  "Kategorie": "B14",
+  "Aussage": "∀ {n : ℕ}, 1 < n → Collatz.R43.P (n - 1) → ¬Collatz.R43.left5 n → Collatz.reachesOne n",
+  "Quelle": "formal/lean/CollatzFormal/Elimination43.lean:63",
+  "Einordnung": "Rückkehr außerhalb left5 unter Induktionshypothese für alle kleineren Starts. Kein universeller Schluss aus fünf Regeln."
+ },
+ {
+  "ID": "L313",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "∀ (n : ℕ), Collatz.R43.left4 n ↔ n % 36 ∈ [3, 7, 15, 19, 27]",
+  "Quelle": "formal/lean/CollatzFormal/Elimination43.lean:50",
+  "Einordnung": "Fünf Klassen modulo 36 für left4 vor der fünften Regel."
+ },
+ {
+  "ID": "L314",
+  "Objekt": "O19",
+  "Kategorie": "B7",
+  "Aussage": "(List.filter (fun n => decide (n % 2 ≠ 0 ∧ n % 4 ≠ 1 ∧ n % 3 ≠ 2 ∧ n % 9 ≠ 4)) (List.range 36)).length = 5 ∧   (List.filter (fun n => decide (n % 2 ≠ 0 ∧ n % 4 ≠ 1 ∧ n % 3 ≠ 2 ∧ n % 9 ≠ 4 ∧ n % 16 ≠ 3)) (List.range 144)).length =     15",
+  "Quelle": "formal/lean/CollatzFormal/Elimination43.lean:58",
+  "Einordnung": "Zählung modulo 144, keine Aussage über reale Gegenbeispiele."
+ },
+ {
+  "ID": "L315",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ {n : ℕ}, ¬3 ∣ n → ¬3 ∣ Collatz.C n",
+  "Quelle": "formal/lean/CollatzFormal/Elimination43.lean:84",
+  "Einordnung": "Dreierfreiheit bleibt unter einem vollen Schritt erhalten."
+ },
+ {
+  "ID": "L316",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ {n : ℕ}, n % 3 = 2 → Collatz.C n % 3 = 1",
+  "Quelle": "formal/lean/CollatzFormal/Elimination43.lean:88",
+  "Einordnung": "Rest zwei wechselt auf eins sowohl gerade als auch ungerade."
+ },
+ {
+  "ID": "L317",
+  "Objekt": "O14",
+  "Kategorie": "B14",
+  "Aussage": "∀ {x : ℕ} (k : ℕ), 3 ∣ Collatz.C^[k] x → 3 ∣ x ∧ 2 ^ k * Collatz.C^[k] x = x",
+  "Quelle": "formal/lean/CollatzFormal/Elimination43.lean:92",
+  "Einordnung": "Dreierteilbares Ende erzwingt reine Halbierungskette. Kein Ausschluss dreierteilbarer Vorfahren eines dreierfreien Endes."
+ },
+ {
+  "ID": "L318",
+  "Objekt": "O20",
+  "Kategorie": "B14",
+  "Aussage": "∀ {x k : ℕ}, 0 < x → 0 < k → Collatz.C^[k] x = x → ∀ (j : ℕ), ¬3 ∣ Collatz.C^[j] x",
+  "Quelle": "formal/lean/CollatzFormal/Elimination43.lean:102",
+  "Einordnung": "Alle zeitlichen Stellen jeder positiven echten Rückkehr sind dreierfrei."
+ },
+ {
+  "ID": "L319",
+  "Objekt": "O15",
+  "Kategorie": "B14",
+  "Aussage": "∀ {a b c d n z : ℕ}, 0 < a → a * z + b = c * n + d → (z < n ↔ c * n + d < a * n + b)",
+  "Quelle": "formal/lean/CollatzFormal/Elimination43.lean:111",
+  "Einordnung": "Affine Ungleichung äquivalent zum Größenvergleich bei schon erfüllter Gleichung und positivem a."
+ },
+ {
+  "ID": "L320",
+  "Objekt": "O12",
+  "Kategorie": "B6",
+  "Aussage": "∀ {j k n : ℕ}, j ≤ k → Collatz.R43.K k n → Collatz.R43.K j n",
+  "Quelle": "formal/lean/CollatzFormal/Elimination43.lean:118",
+  "Einordnung": "Größere Fenster haben weniger Kandidaten. Keine endliche Leerheit gezeigt."
+ },
+ {
+  "ID": "L321",
+  "Objekt": "O12",
+  "Kategorie": "B14",
+  "Aussage": "(∀ (n : ℕ), ¬∀ (j : ℕ), Collatz.R43.K j n) ↔ Collatz.R42.full",
+  "Quelle": "formal/lean/CollatzFormal/Elimination43.lean:123",
+  "Einordnung": "Leerer Durchschnitt aller Kandidatenmengen genau bei voller Rückkehr."
+ },
+ {
+  "ID": "L322",
+  "Objekt": "O12",
+  "Kategorie": "B14",
+  "Aussage": "(∀ (L : ℕ), ∃ j, ∀ (n : ℕ), Collatz.R43.K j n → L < n) → Collatz.R42.full",
+  "Quelle": "formal/lean/CollatzFormal/Elimination43.lean:137",
+  "Einordnung": "Gezeigte Richtung von der Flucht des Kandidatenminimums zur Vermutung. Umkehr auf Papier durch Maximum endlich vieler Zeugentiefen."
+ }
+]

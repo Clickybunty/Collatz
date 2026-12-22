@@ -1,0 +1,989 @@
+Bereich,Datei,Zeile,Text
+V1,27JanuarCollatzSchrankeDe.TeX,33,tätigt die empirisch gefundene Schranke von $d(n) \geq 0.00418$.
+V1,27JanuarCollatzSchrankeDe.TeX,112,und einzelne Werte unterhalb der Schranke \( d(n) \geq 0.00418 \) fallen können. Für \( n > 10^4 \) liegt dieser Einfluss unter 0.0033\% und ist vernachlässi
+V1,27JanuarCollatzSchrankeDe.TeX,119,    d(n) \geq 0.00418
+V1,27JanuarCollatzSchrankeDe.TeX,135,0 \quad \text{und} \quad \lim_{n \to \infty} d(n) \geq 0.00418.
+V1,27JanuarCollatzSchrankeDe.TeX,219,"Der Überschuss von \( 0.00418 \) stellt genau die Schranke dar, die wir in der Wachstumsanalyse von \( d(n) \) gefunden habe"
+V1,27JanuarCollatzSchrankeDe.TeX,226,"    \item Die minimale Differenz von \( 0.00418 \) ist genau die empirisch bestätigte Schranke, die eine zyklische Rückführung zu \( 2n \) ver"
+V1,27JanuarCollatzSchrankeDe.TeX,299,    d(n) \geq 0.00418 \cdot n
+V1,27JanuarCollatzSchrankeDe.TeX,314,    d(n) \geq n \cdot 0.00418
+V1,27JanuarCollatzSchrankeDe.TeX,356,    \lim_{n \to \infty} \frac{d(n)}{n} \geq 0.00418.
+V1,27JanuarCollatzSchrankeDe.TeX,366,        Median Wachstumsrate & 0.004181081014697286 \\
+V1,27JanuarCollatzSchrankeDe.TeX,367,        Untere Grenze (Min) & 0.004180673970898339 \\
+V1,27JanuarCollatzSchrankeDe.TeX,368,        1. Quartil (Q1) & 0.00418089901530431 \\
+V1,27JanuarCollatzSchrankeDe.TeX,369,        3. Quartil (Q3) & 0.004181546493252648 \\
+V1,27JanuarCollatzSchrankeDe.TeX,527,\lim_{n \to \infty} \frac{d(n)}{n} \geq 0.00418.
+V1,27JanuarCollatzSchrankeDe.TeX,532," \( d(n) \) stets wächst und die Schranke \( d(n) \geq 0.00418 \cdot n \) nicht unterschritten wird. Damit ist ausgeschlossen, dass sich Werte in neue Zyklen"
+V1,27JanuarCollatzSchrankeDe.TeX,550,anke für \( d(n) \) fälschlicherweise als \( d(n) \geq 0.00418 \cdot 2n \) angegeben. Die korrekte Form lautet:
+V1,27JanuarCollatzSchrankeDe.TeX,553,\lim_{n \to \infty} \frac{d(n)}{n} \geq 0.00418.
+V1,27JanuarCollatzSchrankeDe.TeX,562,\lim_{n \to \infty} \frac{d(n)}{n} \geq 0.00418.
+V3,27JanuarCollatzSchrankeDe.TeX,413,\subsubsection{Induktionsschritt}
+V3,27JanuarCollatzSchrankeDe.TeX,447, 1 \) unter den Ausgangswert zu bringen. Damit ist der Induktionsschritt bewiesen.
+V1,27JanuarCollatzSchrankeEn.TeX,33,d confirms the empirically derived bound of $d(n) \geq 0.00418$.
+V1,27JanuarCollatzSchrankeEn.TeX,107,"here some values may fall below the bound \( d(n) \geq 0.00418  \). For \( n > 10^4 \), this influence drops below 0.0033\% and becomes negligible."
+V1,27JanuarCollatzSchrankeEn.TeX,114,    d(n) \geq 0.00418
+V1,27JanuarCollatzSchrankeEn.TeX,130,0 \quad \text{und} \quad \lim_{n \to \infty} d(n) \geq 0.00418.
+V1,27JanuarCollatzSchrankeEn.TeX,211,The surplus of \( 0.00418 \) precisely corresponds to the bound identified in the growth analysis of \( d(n) \). This co
+V1,27JanuarCollatzSchrankeEn.TeX,218,    \item The minimal difference of \( 0.00418 \) is precisely the empirically confirmed bound that prevents a cyclical return to \( 2n \).  
+V1,27JanuarCollatzSchrankeEn.TeX,286,    d(n) \geq 0.00418 \cdot n
+V1,27JanuarCollatzSchrankeEn.TeX,299,    d(n) \geq n \cdot 0.00418
+V1,27JanuarCollatzSchrankeEn.TeX,340,    \lim_{n \to \infty} \frac{d(n)}{n} \geq 0.00418.
+V1,27JanuarCollatzSchrankeEn.TeX,350,        Median growth rate & 0.004181081014697286 \\
+V1,27JanuarCollatzSchrankeEn.TeX,351,        Lower bound (min) & 0.004180673970898339 \\
+V1,27JanuarCollatzSchrankeEn.TeX,352,        1st quartile (Q1) & 0.00418089901530431 \\
+V1,27JanuarCollatzSchrankeEn.TeX,353,        3rd quartile (Q3) & 0.004181546493252648 \\
+V1,27JanuarCollatzSchrankeEn.TeX,509,\lim_{n \to \infty} \frac{d(n)}{n} \geq 0.00418.
+V1,27JanuarCollatzSchrankeEn.TeX,514,s grows and does not fall below the bound \( d(n) \geq 0.00418 \cdot n \). This ensures that values cannot return to new cycles.
+V1,27JanuarCollatzSchrankeEn.TeX,532,d for \( d(n) \) was incorrectly given as \( d(n) \geq 0.00418 \cdot 2n \). The correct form is:
+V1,27JanuarCollatzSchrankeEn.TeX,535,\lim_{n \to \infty} \frac{d(n)}{n} \geq 0.00418.
+V1,27JanuarCollatzSchrankeEn.TeX,544,\lim_{n \to \infty} \frac{d(n)}{n} \geq 0.00418.
+V3,27JanuarCollatzSchrankeEn.TeX,396,\subsubsection{Inductive Step}
+V3,27JanuarCollatzSchrankeEn.TeX,430," bring \( m + 1 \) below the starting value. Thus, the inductive step is proven."
+M3,BEWEISVERSUCH_NULL_KONSTRUKTION.md,400,rt überprüfbare Ausschlüsse und positive rationale Rückkehrwerte. Ein Gegenbeispiel zur Collatz-Vermutung liegt nicht vor. Auch eine Lösung von (12) würde ers
+V6,BEWEISVERSUCH_NULL_KONSTRUKTION.md,13,"enicanin vermutet, dass die fortbestehende Asymmetrie $4N-(3N+1)=N-1>0$ bei $N>1$ jede weitere positive ganzzahlige Rückkehr verhindert. Hier setzen wir"
+M3,BEWEISVERSUCH_UNBESCHRAENKT.md,188,*Beweis.* In $32^{m-1}\le n<32^m$ beträgt jeder Kehrwert höchstens $32^{1-m}$. Nach (5) trägt das Intervall höchstens $96(29/32)^m$ bei. Summation über
+M3,BEWEISVERSUCH_UNBESCHRAENKT.md,190,*. Bei unendlicher Wiederholung eines Zyklus würde die Kehrwertsumme divergieren.
+M3,BEWEISVERSUCH_UNBESCHRAENKT.md,333,leitung ist in sich geschlossen. Für das Ergebnis über Kehrwerte und verwandte Ideen wird keine Priorität beansprucht.
+M3,BEWEISVERSUCH_UNBESCHRAENKT.md,336,"that-a-divergent-collatz-trajectory-must-have-summable-reciprocals) formuliert den Zusammenhang zwischen der Intervallabschätzung, der Kehrwertsumme und dem rei"
+M4,BEWEISVERSUCH_UNBESCHRAENKT.md,300,tabilisierung. Die Abschätzung $Q_k\to0$ und sogar die Summierbarkeit sind also rechnerisch verträglich mit jeder endlichen Restklassenbedingung. Die Verbindung
+M4,BEWEISVERSUCH_UNBESCHRAENKT.md,336,"it-known-that-a-divergent-collatz-trajectory-must-have-summable-reciprocals) formuliert den Zusammenhang zwischen der Intervallabschätzung, der Kehrwertsumm"
+M3,COLLATZ_ABHAENGIGKEITSGRAPH_RUNDE_46.md,14,"|H-Test, 1054/665, Produkt|665m≤47k, Kehrwertgrenze|Rangargument und Potenzzertifikate|"
+V5,COLLATZ_ABHAENGIGKEITSGRAPH_RUNDE_47.md,20,  A --> G[Dreierfreiheit und Fensterdeckung]
+V6,COLLATZ_ABHAENGIGKEITSGRAPH_RUNDE_48.md,28,en außerhalb des Kernels. Die Anwendung von D braucht P4 nur zur Beurteilung der Schärfe. Das allgemeine Summenlemma hängt nicht von der Erschöpfung ab. 
+M4,COLLATZ_ABHAENGIGKEITSGRAPH_RUNDE_50.md,19, V[W23 und Injektivität] --> S[Summierbarkeit]
+V6,COLLATZ_ABSCHLUSS_RUNDE_27.md,19,"trenger als die alleinige Verwendung des Minimums, da $4N-1>3N$. Sie verwendet keine Annahme über das Nichttreffen. Eine konkrete Klasse scheidet aus, s"
+V6,COLLATZ_ABSTAND_ZU_2N_RUNDE_20.md,15,"3d_t+4N+1,&\epsilon_t=1 ."
+V6,COLLATZ_ABSTAND_ZU_2N_RUNDE_20.md,20,". Die möglichen unmittelbaren Vorgänger von $2N$ sind $4N$ sowie $(2N-1)/3$, falls letzterer ganzzahlig ist. Der zweite liegt unter N und ist im Zyklus "
+V6,COLLATZ_ABSTAND_ZU_2N_RUNDE_20.md,57,öhnliche Maximum liefert dagegen $d_{\tau_m+1}=3M+1-2N=4N+3\delta+1$. Für die l ungeraden Schritte vom Maximum zum Minimum gilt
+V6,COLLATZ_ASYMMETRIEFORMEL_RUNDE_26.md,7,"$D_0=4N-Y_0=N-1$, $\mathcal A_0=D_0/(4N)=1/4-1/(4N)$ und $L_0=\log_2(3/4+1/(4N))$. Bei 1 verschwinden "
+V6,COLLATZ_ASYMMETRIEFORMEL_RUNDE_26.md,13,"D_k=4N-Y_k=\frac{(4N-1)2^{A_k}-3^{k+1}N-3B_k}{2^{A_k}},"
+V6,COLLATZ_ASYMMETRIEFORMEL_RUNDE_26.md,14,"\qquad \boxed{\mathcal A_k=d_k=\frac{D_k}{4N}},\quad L_k=\log_2(1-d_k)."
+V6,COLLATZ_ASYMMETRIE_N_GROESSER_1_RUNDE_25.md,28," Periode liegt die ganze Zahl strikt zwischen $k\log_2(4N/(3N+1))$ und $k\log_2(4M/(3M+1))$, weil der Summand streng wächst. Ein ganzzahlfreies offenes "
+M4,COLLATZ_AUSNAHMEMENGE_BESUCHSDICHTE_RUNDE_23.md,46,"lung, da $(1+z+u)((1-p)/p)^z$ ab $-u$ eine gleichmäßig summierbare Folge liefert. Das Endwertgitter darf mit b verschoben sein."
+M4,COLLATZ_AUSNAHMEMENGE_RUNDE_22.md,53, denn $p>1/2$ und die Gewichte $(z+2)((1-p)/p)^z$ sind summierbar. Für $b=\lfloor\log_2 X\rfloor$ gehört jedes Wort zu genau einer ungeraden Klasse modulo $2^{b
+M13,COLLATZ_AUSNAHMEMENGE_RUNDE_22.md,39,$ und $E Y_b^4=b E Y_1^4+3b(b-1)(E Y_1^2)^2=O_p(b^2)$. Hölder liefert $E|Y_b|\ge(E Y_b^2)^{3/2}/(E Y_b^4)^{1/2}$. Das beweist die Hilfsabschätzung.
+V5,COLLATZ_BEDINGUNGSKATALOG.md,48,"3/catalog.json) erfassen Induktion, elementare Regeln, Dreierfreiheit, Kandidatenmengen und die Grenzen adaptiver Suchfenster. Insgesamt 395 Datensätze mit 393 "
+V5,COLLATZ_BEDINGUNGSKATALOG.md,262," Zusammen mit den Intervallen exakter offener Test für dreierfreien ältesten Start | 02, 03, C01, F03 | Lokales Kriterium, liefert M02 | Wie erzwingt man die Id"
+V6,COLLATZ_BEDINGUNGSKATALOG.md,188,"| G08 · Z · N | $R\le(1+1/(2N+1))^{A-k-E}(1+1/(4N+1))^E$ | F08. Vor jeder der $A-k$ Zusatzhalbierungen steht $w\ge2N$, bei $E$ davon $w\ge4N$. T"
+V6,COLLATZ_BEDINGUNGSKATALOG.md,253,"L<(4/3)^{d_-}2^{E_-}(3/2)^{-r_-}$ mit $\lambda=3(N+1)/(4N)$ | 01, D01–D03, B03 | Synergie, separate Mindestzeiten für Hinweg und Rückweg | Wo erzwingt d"
+V6,COLLATZ_BEDINGUNGSKATALOG.md,261,"| L05 · Z · N | Unter $(4N-1)/3$ liegen nur Täler, über $(3M+1)/4$ nur Gipfel. Dort steigen bzw. fallen die Schnittzahlen"
+V6,COLLATZ_BEDINGUNGSKATALOG.md,306," Restschranke bereits für einen Einzelzyklus gültig. N04 nennt nun beide Höhenannahmen ausdrücklich, P03 den engen Bereich aus P01. Die Formeln und die Z"
+M3,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md,132,tiven Rest zweiter Ordnung. H06 + N10 kontrolliert den Kehrwertsummengrenzwert. | Der Hauptterm fixiert kein einzelnes x. | Welche Momentenschranken verschärf
+M8,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md,18,- **J03 und J04.** Partielle Summation liefert für jedes streng wachsende Gewicht eine positive Linearkombination der Präfixüberschüs
+M8,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md,152, | J03 und Summation nach Teilen in V4 | **BEWIESEN**. Partielle Summation nutzt sämtliche positiven Präfixüberschüsse. J04 + L04 → N06 verknüpft gewichtete Lücken. | Fü
+M8,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md,186,"e3\sum c_h w_h^2$ | L02, L03, J04, J05 | **BEWIESEN**. Partielle Summation und positive Lückenquadrate liefern zwei Untergrenzen. L04 + N05 → N06 ergänzt die gemischten "
+V5,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md,193," Zusammen mit den Intervallen exakter offener Test für dreierfreien ältesten Start | 02, 03, C01, F03 | **BEWIESEN**. CRT und die Suffixhebungen genügen lokal b"
+V6,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md,119,"| G08 · Z · N | $R\le(1+1/(2N+1))^{A-k-E}(1+1/(4N+1))^E$ | F08. Vor jeder der $A-k$ Zusatzhalbierungen steht $w\ge2N$, bei $E$ davon $w\ge4N$. T"
+V6,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md,174,"L<(4/3)^{d_-}2^{E_-}(3/2)^{-r_-}$ mit $\lambda=3(N+1)/(4N)$ | 01, D01–D03, B03 | **BEWIESEN**. Hin- und Rückzeiten folgen aus verschiedenen Koordinaten."
+V6,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md,187,"| L05 · Z · N | Unter $(4N-1)/3$ liegen nur Täler, über $(3M+1)/4$ nur Gipfel. Dort steigen bzw. fallen die Schnittzahlen"
+M3,COLLATZ_EXTERNE_LEAN_FORSCHUNG.md,133,".lean) heißt der Kurzschritt C, T bezeichnet dort eine Kehrwertsumme. nextMin läuft bis zum ersten geraden Wert und entfernt dann Zweierfaktoren. [CFBestAppro"
+V6,COLLATZ_FENSTER_RUNDE_27.md,28,"Wert $b=\alpha+c(N)-3/2$ und die zweite Höhenschwelle $4N/(3+1/N)$. Die exakte Nachbarrechnung unten ist schärfer, denn $(4N-1)/3>4N/(3+1/N)$ für $N>1$."
+V6,COLLATZ_FENSTER_RUNDE_27.md,34,Schreibe $x\to y$. Bei Tiefe 1 gilt $y\ge(3N+1)/2>(4N-1)/3$. Andernfalls gilt $3x+1\ge4N$. Also ist jeweils mindestens ein Wert $\ge(4N-1)/3$. Multi
+V6,COLLATZ_FENSTER_RUNDE_27.md,37,\left[(1+1/(3N))(1+1/(4N-1))\right]^k.
+V6,COLLATZ_FENSTER_RUNDE_27.md,41,2^{2A_k}\le (9+5/N)^t (9+21/(4N-1))^{k-t}.
+V6,COLLATZ_FENSTER_RUNDE_27.md,43,"2/(3N+1))$ und das andere Paar höchstens $(3+1/N)(3+3/(4N-1))$. Es gilt $t\ge2k-A_k$ durch Summieren der Tiefen. Der erste Faktor ist kleiner, also darf"
+M4,COLLATZ_FLUCHT_100_PROZENT_RUNDE_25.md,21,"## A, B · Summierbarer Preis für abweichende Vorzeichen"
+M4,COLLATZ_FLUCHT_100_PROZENT_RUNDE_25.md,34,räfix in genau solch einem Fenster. Daraus folgt keine Summierbarkeit über alle derartigen Minima ohne Kontrolle der Überlappungen. Auch bei inneren Abschnitten
+M3,COLLATZ_GEGEBENHEITEN_REGISTER.md,144,ptterm höchstens $1/(6N)$ | H06 + N10 kontrolliert den Kehrwertsummengrenzwert. |
+M8,COLLATZ_GEGEBENHEITEN_REGISTER.md,164," G-J04 · Z · N | J03 und Summation nach Teilen in V4 | Partielle Summation nutzt sämtliche positiven Präfixüberschüsse. Folge, in der Gesamtheit verwandt mit den Rangung"
+M8,COLLATZ_GEGEBENHEITEN_REGISTER.md,198,"| G-L04 · Z · N | L02, L03, J04, J05 | Partielle Summation und positive Lückenquadrate liefern zwei Untergrenzen. Synergie, gemeinsame quadratische Unter"
+V6,COLLATZ_GEGEBENHEITEN_REGISTER.md,131," Zusatzhalbierungen steht $w\ge2N$, bei $E$ davon $w\ge4N$. Teleskopieren gibt $R=\prod(1+1/(w+1))$. | Zusatzhalbierungen liegen auf verschiedenen Höhen"
+V6,COLLATZ_GEGEBENHEITEN_REGISTER.md,228," Restschranke bereits für einen Einzelzyklus gültig. N04 nennt nun beide Höhenannahmen ausdrücklich, P03 den engen Bereich aus P01. Die Formeln und die Z"
+V5,COLLATZ_GEMEINSAME_ERFUELLBARKEIT_RUNDE_11.md,17,hlägigen Abschnittsidentitäten gleichzeitig. Für einen dreierfreien ältesten Start wähle eine passende Hebung modulo 3. Wo eine vorgegebene Untergrenze für alle
+M3,COLLATZ_GESAMTSYSTEM_RUNDE_11.md,171,iven Rest zweiter Ordnung | H06 + N10 kontrolliert den Kehrwertsummengrenzwert | Grenzteil nur für F | Welche Momentenschranken verschärfen das? |
+M8,COLLATZ_GESAMTSYSTEM_RUNDE_11.md,191,A/k)f(y_j)<0$. | J03 und Summation nach Teilen in V4 | Partielle Summation nutzt sämtliche positiven Präfixüberschüsse | J04 + L04 → N06 verknüpft gewichtete Lücken | Zy
+M8,COLLATZ_GESAMTSYSTEM_RUNDE_11.md,225,"a_j}-3)y_j^2\ge3\sum c_h w_h^2$ | L02, L03, J04, J05 | Partielle Summation und positive Lückenquadrate liefern zwei Untergrenzen | L04 + N05 → N06 ergänzt die gemischten"
+V5,COLLATZ_GESAMTSYSTEM_RUNDE_11.md,232," Zusammen mit den Intervallen exakter offener Test für dreierfreien ältesten Start | 02, 03, C01, F03 | CRT und die Suffixhebungen genügen lokal bei eingeschlos"
+V6,COLLATZ_GESAMTSYSTEM_RUNDE_11.md,158," Z · N · **BEWIESEN** | $R\le(1+1/(2N+1))^{A-k-E}(1+1/(4N+1))^E$ | F08. Vor jeder der $A-k$ Zusatzhalbierungen steht $w\ge2N$, bei $E$ davon $w\ge4N$. T"
+V6,COLLATZ_GESAMTSYSTEM_RUNDE_11.md,213,"L<(4/3)^{d_-}2^{E_-}(3/2)^{-r_-}$ mit $\lambda=3(N+1)/(4N)$ | 01, D01–D03, B03 | Hin- und Rückzeiten folgen aus verschiedenen Koordinaten | K03 + K04 → "
+V6,COLLATZ_GESAMTSYSTEM_RUNDE_11.md,226,"| L05 · Z · N · **BEWIESEN** | Unter $(4N-1)/3$ liegen nur Täler, über $(3M+1)/4$ nur Gipfel. Dort steigen bzw. fallen die Schnittzahlen"
+M4,COLLATZ_HALBIERUNGSTIEFE_RUNDE_21.md,44,chtesatz für jedes feste k. Auf dem Haarraum folgt aus summierbaren Abweichungen per Borel–Cantelli fast sicher $A_k/k\to2$. Bei natürlicher Dichte gibt es kein
+M3,COLLATZ_HISTORISCHE_BEWEISANSAETZE.md,557,rt überprüfbare Ausschlüsse und positive rationale Rückkehrwerte. Ein Gegenbeispiel zur Collatz-Vermutung liegt nicht vor. Auch eine Lösung von (12) würde ers
+M3,COLLATZ_HISTORISCHE_BEWEISANSAETZE.md,924,28a41f3) | Runde 03: Konstruiere rationale Collatz-Rückkehrwerte und beweise Ausschlüsse für Exponentenwörter |
+M4,COLLATZ_HISTORISCHE_BEWEISANSAETZE.md,754,chtesatz für jedes feste k. Auf dem Haarraum folgt aus summierbaren Abweichungen per Borel–Cantelli fast sicher $A_k/k\to2$. Bei natürlicher Dichte gibt es kein
+V1,COLLATZ_HISTORISCHE_BEWEISANSAETZE.md,345,"    \item Die minimale Differenz von \( 0.00418 \) ist genau die empirisch bestätigte Schranke, die eine zyklische Rückführung zu \( 2n \) ver"
+V1,COLLATZ_HISTORISCHE_BEWEISANSAETZE.md,400,The old bound assumed that d(n) could not fall below 0.00418.
+V1,COLLATZ_HISTORISCHE_BEWEISANSAETZE.md,424,cknahme bezieht sich im Wortlaut auf die alte Schranke 0.00418. Die Paper wurden in diesen README-Commits nicht neu geschrieben. Der nächste erhaltene Commit
+V3,COLLATZ_HISTORISCHE_BEWEISANSAETZE.md,151,\subsubsection{Induktionsschritt (erweitert)}
+V3,COLLATZ_HISTORISCHE_BEWEISANSAETZE.md,181,"Da sowohl der Induktionsanfang als auch der Induktionsschritt gezeigt wurden, folgt durch vollständige Induktion, dass \( k \) für alle \( n \in \mathbb{N} "
+V6,COLLATZ_HISTORISCHE_BEWEISANSAETZE.md,476,erkennung eines Beweises? Wir verfolgen die Differenz $4n-(3n+1)=n-1$ über eine ganze Periode. Sie beweist die Einzigartigkeit des bekannten Zyklus unte
+M8,COLLATZ_KATALOG_AUDIT_RUNDE_12.md,28,"\log(3y+1)$ ist auf jedem ausgetauschten Paar positiv. Partielle Summation über positive Lücken liefert J04, aber keine paarweise Monotonie. N05 gewinnt die Permutation "
+V5,COLLATZ_KATALOG_AUDIT_RUNDE_12.md,30,"en. Seine Ganzzahligkeit ist modulo 3 zu prüfen, seine Dreierfreiheit modulo 9. Bei mehreren Schritten ist der älteste Zähler durch $3^m$, aber für dreierfreien"
+V5,COLLATZ_KATALOG_AUDIT_RUNDE_12.md,60,heit | Reduktion der eingehenden Kante modulo 3. Keine Dreierfreiheit beliebiger offener Starts. | **BEWIESEN** |
+V5,COLLATZ_KATALOG_AUDIT_RUNDE_12.md,152, und bestimmtes $a\ge1$. Der Modulo-9-Zusatz prüft nur Dreierfreiheit des Vorgängers. | **BEWIESEN** |
+V5,COLLATZ_KATALOG_AUDIT_RUNDE_12.md,176," Zusammen mit den Intervallen exakter offener Test für dreierfreien ältesten Start | R9 M01. 02, 03, C01, F03 | Festes Vergangenheits- und Zukunftswort mit mind"
+V6,COLLATZ_KATALOG_AUDIT_RUNDE_12.md,75,"| G08 · Z · N | $R\le(1+1/(2N+1))^{A-k-E}(1+1/(4N+1))^E$ | K + EP. F08. Vor jeder der $A-k$ Zusatzhalbierungen steht $w\ge2N$, bei $E$ davon $w\"
+V6,COLLATZ_KATALOG_AUDIT_RUNDE_12.md,87,"L<(4/3)^{d_-}2^{E_-}(3/2)^{-r_-}$ mit $\lambda=3(N+1)/(4N)$ | R9 K03. 01, D01–D03, B03 | Beide tatsächlichen gerichteten Wege zwischen N und M. Hinweg i"
+V6,COLLATZ_KATALOG_AUDIT_RUNDE_12.md,122,"| L05 · Z · N | Unter $(4N-1)/3$ liegen nur Täler, über $(3M+1)/4$ nur Gipfel. Dort steigen bzw. fallen die Schnittzahlen"
+V6,COLLATZ_KATALOG_AUDIT_RUNDE_12.md,177,chtleeren Teilmengen. Strikte Verbesserung gegenüber L04 nur bei mehrfacher Querung. | **BEWIESEN** |
+V6,COLLATZ_KONSTANTENSTRUKTUR_RUNDE_19.md,50,"en $2^{1+\eta}<3$ ist die Intervallbreite kleiner als $4N$. Die $m=(1-p)k\ge k/2$ Fenster der Länge l, deren **Ende** in I liegt, sind verschieden, denn"
+V6,COLLATZ_LEAN_PRUEFUNG_RUNDE_18.md,27,"der Vorgänger p von M mit Eingangsexponent 1 zu M, $3p+4N=3y+2M$ und $3y+2cN<3p$. |"
+V6,COLLATZ_LEAN_PRUEFUNG_RUNDE_18.md,29,"| `binaryOfLow`, `terminalClass` | Bei $27M+37<64N$ sind alle Exponenten binär, die letzten drei vor N lauten 1,2,2 und $N\bmod108=91$. |"
+V6,COLLATZ_LEAN_PRUEFUNG_RUNDE_18.md,31,| `lowOfTight` | $4M<9N+5$ impliziert $27M+37<64N$ unter den Zyklusannahmen. |
+V6,COLLATZ_LEAN_PRUEFUNG_RUNDE_19.md,29,"| `Cycle.adjacentBarrier`, `Cycle.suffixResidual` | $4N\le3\max(x_i,x_{i+1})+1$ sowie der genaue affine Suffixrest $3^h(x_i-N)$ für jeden Weg von i zu"
+V6,COLLATZ_LEAN_PRUEFUNG_RUNDE_19.md,30,rmal/Longer.lean) · `Cycle.fourFromMax` | Bei $27M+37<64N$ gilt $128U^4(M)=81M+143$ in der zeitlichen Zyklusdarstellung. |
+M4,COLLATZ_LEAN_PRUEFUNG_RUNDE_24.md,31,"zung, die Klassifikation aller Längen, die analytische Summierbarkeit und der Dreierrest-Test außerhalb dieses Lean-Audits. Die Python-Enumeration ist keine zus"
+V6,COLLATZ_LEAN_PRUEFUNG_RUNDE_27.md,15,"destens n, positive Tiefe a, exakte Schrittgleichung. $4n\le3x+1$ oder $4n\le3y+1$ | Monotonie der Potenzen, Fall a=1 |"
+V5,COLLATZ_LEAN_STATUS_156.md,109," Zusammen mit den Intervallen exakter offener Test für dreierfreien ältesten Start | 02, 03, C01, F03 | NOCH NICHT FORMALISIERT | – | – | 3 | Originalaussage un"
+V6,COLLATZ_LEAN_STATUS_156.md,70,"| G08 · Z · N | $R\le(1+1/(2N+1))^{A-k-E}(1+1/(4N+1))^E$ | F08. Vor jeder der $A-k$ Zusatzhalbierungen steht $w\ge2N$, bei $E$ davon $w\ge4N$. T"
+V6,COLLATZ_LEAN_STATUS_156.md,100,"L<(4/3)^{d_-}2^{E_-}(3/2)^{-r_-}$ mit $\lambda=3(N+1)/(4N)$ | 01, D01–D03, B03 | NOCH NICHT FORMALISIERT | – | – | 3 | Originalaussage und Herleitung vo"
+V6,COLLATZ_LEAN_STATUS_156.md,108,"| L05 · Z · N | Unter $(4N-1)/3$ liegen nur Täler, über $(3M+1)/4$ nur Gipfel. Dort steigen bzw. fallen die Schnittzahlen"
+V6,COLLATZ_LOGARITHMISCHE_VIERFACHSCHRANKE_RUNDE_26.md,5,\log_2(x_k/(4N))=k\alpha-A_k+R_k-2.
+V6,COLLATZ_LOGARITHMISCHE_VIERFACHSCHRANKE_RUNDE_26.md,19, ein explizites Intervall. Schärfer gilt $\log_2(l(S)/(4N))\le L_k\le\log_2(u(S)/(4N))$ mit den [Extremalformeln](COLLATZ_VORHERSAGEFORMEL_RUNDE_26.md).
+V6,COLLATZ_LOGARITHMISCHE_VIERFACHSCHRANKE_RUNDE_26.md,25,"reie Schranke $|D|\ge h$ erzwingt $|L_k|\ge\log_2(1+h/(4N))$. Auf der unteren Seite ist der Betrag mindestens $-\log_2(1-h/(4N))$ für $h<4N$, was wegen "
+M10,COLLATZ_M01_BEWERTUNGSMATRIX.md,44,|36|Majorisierung und Schur-Konvexität|2|1|1|0|1|1|0|1|1|1|1|0|
+M11,COLLATZ_M01_BEWERTUNGSMATRIX.md,44,|36|Majorisierung und Schur-Konvexität|2|1|1|0|1|1|0|1|1|1|1|0|
+M1,COLLATZ_M01_DYNAMISCHE_SYSTEME.md,7,"iner injektiven Bahn wächst die letzte Summe höchstens harmonisch, unter W23 bleibt sie beschränkt. Es folgen $\liminf k_j/j\ge1/\log_2 3$ und $\lambda=(\log_2 "
+M6,COLLATZ_M01_EIGENE_FORSCHUNGSIDEEN.md,10,"8. **Hilfswerkzeuge.** Taylor, Euler–Maclaurin, Fourier-Kodierungen, Solver und numerische Kurven. Sie sind wertvoll für Zertifikate, Kandida"
+V5,COLLATZ_M01_EMPFEHLUNG_RUNDE51.md,9,"Prüft Ganzzahligkeit, Paritäten, Dreierfreiheit, Höhen und alle Überschneidungen mit dem Hinweg. Der Mittelteil benötigt $2^{s-a-b}z-3^{t-"
+V6,COLLATZ_M01_EMPFEHLUNG_RUNDE51.md,11,"enige vorab festgelegte Schwellen, etwa N, $21N/20$, $(4N-1)/3$ mit richtiger offener Grenze, $2N$, y und z. Verlangt an jeder Schwelle eine gemeinsame "
+V6,COLLATZ_M01_ERGAENZUNG.md,68,1-(3n+1)/(4n)
+V6,COLLATZ_M01_EXAKTE_NULL_UND_POSITIVITAET.md,10,|1−(3n+1)/(4n)|Vergleiche n−1 mit 0. Abstand zu 1/4 genau 1/(4n).|Bei 73 Bit erscheint das Ergebnis als 1/4.
+M1,COLLATZ_M01_FORSCHUNGSAUFTRAG.md,674,- Harmonischen Reihen
+M6,COLLATZ_M01_FORSCHUNGSAUFTRAG.md,374,- Euler-Maclaurin-Formel
+M6,COLLATZ_M01_FORSCHUNGSAUFTRAG.md,959,     + Euler-Maclaurin-Formel.
+M8,COLLATZ_M01_FORSCHUNGSAUFTRAG.md,373,- Partielle Summation
+M10,COLLATZ_M01_FORSCHUNGSAUFTRAG.md,635,36. Majorisierung und Schur-Konvexität
+M10,COLLATZ_M01_FORSCHUNGSAUFTRAG.md,967,K14. Majorisierung + ganzzahlige Extremalverteilungen
+M11,COLLATZ_M01_FORSCHUNGSAUFTRAG.md,635,36. Majorisierung und Schur-Konvexität
+V5,COLLATZ_M01_FORSCHUNGSAUFTRAG.md,195,- Dreierfreiheit
+V6,COLLATZ_M01_FORSCHUNGSAUFTRAG.md,513,N ≤ x < (4N-1)/3
+M3,COLLATZ_M01_GEGENMODELL_17.md,28,"iv, positiv, ungerade und dreierfrei. Die Streuung der Kehrwerte ist strikt positiv, der exakte Bruch steht im Datensatz. Wegen $\prod(3x+1)=2^A\prod Y$ gilt "
+V5,COLLATZ_M01_GEGENMODELL_17.md,28,"er Listen sind jeweils injektiv, positiv, ungerade und dreierfrei. Die Streuung der Kehrwerte ist strikt positiv, der exakte Bruch steht im Datensatz. Wegen $\p"
+V5,COLLATZ_M01_GRAPHENTHEORIE.md,9,$ und unbenutzten Quellen beschränkt werden. Nur ganze dreierfreie x sind möglich. Eine global gültige Unterlegenheit der rechten Seite ist offen.
+V6,COLLATZ_M01_GRAPHENTHEORIE.md,7,Verlange $Y\ge N$ bei jedem gewählten Bild. Für $3x+1<4N$ kann die Tiefe nicht mindestens zwei sein. Daher sind alle Quellen unter $(4N-1)/3$ zwingend 
+M6,COLLATZ_M01_INTEGRALRECHNUNG.md,15,"züberschuss ist $\frac12\int_a^b(t-a)(b-t)f''(t)dt>0$. Euler–Maclaurin korrigiert regelmäßige Gitter mit kontrolliertem Rest, verbessert keine schon exakt summierte "
+M8,COLLATZ_M01_INTEGRALRECHNUNG.md,15," keine schon exakt summierte Liste. Exakte Zellsummen, partielle Summation und die duale Optimierung des Gewichtes sind bei diskreten Verboten vorrangig. Eine positive Q"
+V5,COLLATZ_M01_INTEGRALRECHNUNG.md,11,"ltreppe null oder eins an ungeraden, auf einer Periode dreierfreien Stellen. Mindesthöhe, feste Randplätze und Gitter streichen weitere Werte. Bei k Plätzen ist"
+M3,COLLATZ_M01_INTERNATIONALE_LITERATUR.md,27,"Varianz bei starker Konvexität. Auf −g im beschränkten Kehrwertintervall anwendbar, kein Zusatz zur bereits exakt ausgewerteten Summe."
+V6,COLLATZ_M01_INTERNATIONALE_LITERATUR.md,95,rag war unter anderem über [MaRDI](https://portal.mardi4nfdi.de/wiki/On_the_%223x_%2B_1%22_Problem) auffindbar. Die gezielte Suche nach einem schon iden
+M1,COLLATZ_M01_KURVEN_UND_VERTEILUNGEN.md,8,"|Geometrische und harmonische Reihe|Wachstumsfaktor 3/2 in x+1, Halbierung in x. Korrekturen bei verschiedenen Quellen durc"
+V5,COLLATZ_M01_METHODENGRENZEN.md,5,"Beide Seiten sind disjunkt, positiv, ungerade und dreierfrei. Ihre Produkte sind $c^{|A|}\prod A\prod B$. Die Potenzsummendifferenz der Ordnung j ist $(1-c"
+M3,COLLATZ_M01_METHODENKATALOG.md,9,"nung|R35/51 RW|Krümmung von ln(1+u/3) auf beschränkten Kehrwerten|nein|Rationale Kanten streuen ebenfalls|B mit 24, Intervallkrümmung als Preis|Hilfswerkzeug|"
+M3,COLLATZ_M01_METHODENKATALOG.md,44,"vexe Ordnung bei gleicher Summe, Richtung wechselt bei Kehrwerten|bedingt|10er mit gleicher Summe und gleichem Logprodukt ist nicht strikt majorisierbar|Mit 3"
+M10,COLLATZ_M01_METHODENKATALOG.md,44,"|36|Majorisierung und Schur-Konvexität|R49/51 RW|Konvexe Ordnung bei gleicher Summe, Richtung wechselt bei"
+M11,COLLATZ_M01_METHODENKATALOG.md,44,"|36|Majorisierung und Schur-Konvexität|R49/51 RW|Konvexe Ordnung bei gleicher Summe, Richtung wechselt bei Kehrwerten|bedingt|1"
+V6,COLLATZ_M01_METHODENKATALOG.md,31,thöhe|fern|Große Nenner und kleine positive Lücke|Mit 24 nur wenn der neue Preis die Lücke übertrifft|Hilfswerkzeug|
+V5,COLLATZ_M01_NUMERISCHES_INTEGRITAETSAUDIT.md,18,d illustrativ.|Exakt gilt für dy=cx+b und beliebiges θ durch Dreiecksungleichung modulo eins ‖bθ‖≤d‖yθ‖+c‖xθ‖. R25 prüft u.a. Wortvergleiche durch Potenzen und 
+M3,COLLATZ_M01_SYNERGIEMATRIX.md,18,"ung, Endtiefen|Erst y,z reservieren. Dann verbleibende Kehrwerte und benötigte Plätze gemeinsam optimieren. Keine Addition von W und Varianz in unterschiedlic"
+M6,COLLATZ_M01_SYNERGIEMATRIX.md,17,"|K11|Integral, Differenzen, Euler–Maclaurin|Gerichtete Fehler verbessern kontinuierliche Näherungen. Auf einer exakt summierten Liste lief"
+M10,COLLATZ_M01_SYNERGIEMATRIX.md,20,"|K14|Majorisierung, diskrete Extrema, Logkorrektur|Bei gleicher Summe führt strikte Majorisierung zu streng"
+M8,COLLATZ_M01_WASSERSTEIN.md,11,fangswert null und konstante Fortsetzung. Dann liefert partielle Summation exakt W. Die Rechnung ist gleichzeitig ein elementarer Beweis der hier benötigten Kantorovich-
+M3,COLLATZ_M02_ABSCHLUSS.md,9,a<1. Dasselbe Zählargument erzwingt Summierbarkeit der Kehrwerte einer injektiven Bahn. Überschneidungen mit Garcia und Tal und der öffentlichen Diskussion si
+M4,COLLATZ_M02_ABSCHLUSS.md,9,len mit explizitem a<1. Dasselbe Zählargument erzwingt Summierbarkeit der Kehrwerte einer injektiven Bahn. Überschneidungen mit Garcia und Tal und der öffentlic
+V5,COLLATZ_M02_ABSCHLUSS.md,8,d) und [Minima](COLLATZ_M02_MINIMA.md). Eine injektive dreierfreie Auswahl kann asymptotisch höchstens 9/16 aller ungeraden Plätze nutzen. Das Minimum eines Geb
+V5,COLLATZ_M02_AEQUIVALENZKLASSEN.md,5,"Periode gehört. 7 und 117 zeigen sogar den Verlust der Dreierfreiheit. Auch die induzierte Abbildung ist nicht injektiv, da 7 und 29 beide dreierfreie Bildwerte"
+M3,COLLATZ_M02_ALGEBRAISCHE_UNABHAENGIGKEIT.md,7,"te logarithmische Höhe von α_n gleich ln(n)/n (für den Kehrwert als ganzalgebraische Zahl sind alle konjugierten Beträge n^(1/n), Höhe invariant unter Inversi"
+V6,COLLATZ_M02_BESTANDSAUFNAHME.md,7,"h Ausnahmen. Für u=1/x, v=1/U(x) gilt v/u<2/3 oder v/u≥4N/(3N+1) bei x≥N. Summiert man das nichtnegative Produkt (3v−2u)((3N+1)v−4Nu) zweimal plus (18N+"
+M8,COLLATZ_M02_EINZUGSGEBIETE.md,19,"benutzt man Σ1/n über die Treffer geteilt durch log X. Partielle Summation schreibt dies bis o(1) als logarithmisches Mittel von b(t)/t, also zwischen den natürlichen Gr"
+V5,COLLATZ_M02_EINZUGSGEBIETE.md,9,"    # {n≤KX in B, n≡a mod d} ≥ # {x≤X in B, 3∤x} / L."
+V5,COLLATZ_M02_EINZUGSGEBIETE.md,11," al., Satz 4.1 (Literatur MM). Für T gibt es von jedem dreierfreien x eine Rückfolge zur Klasse mit beschränkter Zahl h von inversen ungeraden Schritten. Die Za"
+V5,COLLATZ_M02_EINZUGSGEBIETE.md,13,"Jedes B enthält einen dreierfreien Wert, nämlich 3m+1 für einen ungeraden Kern m eines Elements. Seine Verdopplungen liefern un"
+V5,COLLATZ_M02_EINZUGSGEBIETE.md,17,"iedene ungerade Kerne m≤X. Die verschiedenen 3m+1 sind dreierfrei und ≤4X. Das Lemma liefert für jede Progression eine untere natürliche Dichte ≥c/(8JKL), durch"
+M3,COLLATZ_M02_FORSCHUNGSARCHITEKTUR.md,12,"|M02.4|injektive T-Iteration|Intervallkapazität, Kehrwertreihe|Papier und endliche Stichprobe, an R51|"
+M9,COLLATZ_M02_FORSCHUNGSAUFTRAG.md,627,- Dirichlet-Reihen.
+V5,COLLATZ_M02_FORSCHUNGSAUFTRAG.md,345,der Dreierfreiheit und weiteren Restklassen.
+V5,COLLATZ_M02_FORSCHUNGSAUFTRAG.md,420,Ein durch drei teilbares Element kann außerhalb
+V5,COLLATZ_M02_FORSCHUNGSAUFTRAG.md,424,Die Dreierfreiheit der Zykluszustände darf nicht
+M3,COLLATZ_M02_INTERNATIONALE_LITERATUR.md,33,that a divergent Collatz trajectory must have summable reciprocals?](https://mathoverflow.net/questions/513539/). Öffentliche Fachfrage vom 24. Juli.
+M3,COLLATZ_M02_INTERNATIONALE_LITERATUR.md,37,"rl Frinkle, Fatemeh Bagherzadeh (2026). [On Bounds for Reciprocal Sums and Residues in Collatz Orbits, and Their Consequences](https://hexagonmath.org/2611.0003"
+M3,COLLATZ_M02_INTERNATIONALE_LITERATUR.md,65,"n zu unterscheiden. Die gezielte Nachsuche zu summable reciprocals ergab dagegen MO und NF. Zusätzliche Suchfelder waren predecessor density, strong sufficiency"
+M4,COLLATZ_M02_INTERNATIONALE_LITERATUR.md,33,it known that a divergent Collatz trajectory must have summable reciprocals?](https://mathoverflow.net/questions/513539/). Öffentliche Fachfrage vom 24. Jul
+M4,COLLATZ_M02_INTERNATIONALE_LITERATUR.md,35,"Leitet Summierbarkeit und additive Abweichung aus GT ab. Direkte Überschneidung mit V9, kein begutachteter Neuhe"
+M4,COLLATZ_M02_INTERNATIONALE_LITERATUR.md,65,"sind davon zu unterscheiden. Die gezielte Nachsuche zu summable reciprocals ergab dagegen MO und NF. Zusätzliche Suchfelder waren predecessor density, stron"
+V5,COLLATZ_M02_INTERNATIONALE_LITERATUR.md,11,Satz 4.1 für dreierfreie Starts. Beschränkt inverse ungerade Schritte. V1 ergänzt die Auswahl endlich vieler Wörter fü
+V5,COLLATZ_M02_INTERNATIONALE_LITERATUR.md,15,"Für festes dreierfreies Ziel und große X mindestens X^0,84 Vorgänger. Eingabe für schwache V1-Variante. Schwellen zi"
+V5,COLLATZ_M02_INTERNATIONALE_LITERATUR.md,19,Positiver unterer natürlicher Anteil für jedes feste dreierfreie Ziel. Keine einheitliche Konstante. V1 verstärkt dies auf einzelne Progressionen. Keine lokal
+M3,COLLATZ_M02_MATHEMATISCHE_VERWANDTSCHAFTEN.md,5,"abschätzung von Garcia und Tal (GT). Die Folgerung für Kehrwerte und die additive Abweichung wurde auch öffentlich diskutiert (MO, NF). Keine Prioritätsbehaup"
+M3,COLLATZ_M02_MATHEMATISCHE_VERWANDTSCHAFTEN.md,27, E --> F[Summierbare Kehrwerte]
+M4,COLLATZ_M02_MATHEMATISCHE_VERWANDTSCHAFTEN.md,27, E --> F[Summierbare Kehrwerte]
+V5,COLLATZ_M02_MATHEMATISCHE_VERWANDTSCHAFTEN.md,13,zusätzliche Kapazität. Sie kann schwächer als einfache Dreierfreiheit sein. Die 16er-Tabelle allein rechtfertigt keinen Vorteil.
+V5,COLLATZ_M02_MATHEMATISCHE_VERWANDTSCHAFTEN.md,17, passen weniger periodische Punkte hinein als ungerade dreierfreie Plätze. Dasselbe gilt für ℓ≥500 durch Division durch 2^ℓ und Monotonie beider Exponentialterm
+V5,COLLATZ_M02_METHODENGRENZEN.md,3,"geninjektivität fester Basen (V7), die Übertragung von Dreierfreiheit auf alle Gebietsmitglieder (3→10→5→16→8→4→2→1) und der universelle feste Fensterabstieg fü"
+V5,COLLATZ_M02_MINIMA.md,5,"iben möglich. Jeder weitere ungerade Wert x=U^i(M) ist dreierfrei für i≥1. Ist x≡2 mod 3, gilt x≥(3M+1)/2. Ist x≡13 mod 18, gilt x≥(9M+5)/8. Wendet man dies auf"
+M10,COLLATZ_M02_NEUBEWERTUNG_M01.md,42,|36|Majorisierung und Schur-Konvexität|Hilfswerkzeug|–|–|−|X10 verbietet strikte Majorisierung als Pauscha
+M11,COLLATZ_M02_NEUBEWERTUNG_M01.md,42,|36|Majorisierung und Schur-Konvexität|Hilfswerkzeug|–|–|−|X10 verbietet strikte Majorisierung als Pauschaltest|
+V6,COLLATZ_M02_NEUBEWERTUNG_M01.md,12,|06|Informationstheorie|Hilfswerkzeug|–|–|+|V4 nutzt Anzahl statt Beschreibungsaufwand|
+V5,COLLATZ_M02_NEUE_METHODEN.md,62,"56|Mathematische Invarianten in Programmschleifen.|T26|Dreierfreiheit nach U ist induktiv, kein Rang|"
+V5,COLLATZ_M02_ORGANISCHE_STRUKTUREN.md,5,"rahlen. Auf jedem bleibt die Farbe konstant, weil neun durch drei teilbar ist. Für irrationalen Winkel wiederholt sich keine Richtung. Beim goldenen Winkel sind"
+V5,COLLATZ_M02_ORGANISCHE_STRUKTUREN.md,9,edene Reste. Beim Rückwärtsschritt kostet die Division durch drei eine weitere ternäre Stelle. Auf endlicher Tiefe kann man entsprechend feinere Symbole verwend
+V5,COLLATZ_M02_SYNERGIEMATRIX.md,15," + natürliche Realisierbarkeit + Mindestwachstum.|Jede dreierfreie Faser hat unendlich viele fortsetzbare Kinder, keine unabhängigen Zufallsäste|"
+V5,COLLATZ_M02_SYNERGIEMATRIX.md,21, Graphen.|V2 liefert scharfe Unabhängigkeitszahl unter Dreierfreiheit|
+V5,COLLATZ_M02_TERMINIERUNGSBEWEISE.md,22,ssene Überapproximation plus Fortschritt erforderlich. Dreierfreiheit nach U ist induktiv. Ein Bandpreis unter angenommener Periodizität gilt nicht allgemein au
+M3,COLLATZ_M02_VERTIEFTE_UNTERSUCHUNGEN.md,61,handelt werden. Für den Zyklus der Eins divergiert die Kehrwertreihe. Kontrolle durch endliche Produktidentität und dyadische Summenmajorante. Lean benötigt V
+V5,COLLATZ_M02_VERTIEFTE_UNTERSUCHUNGEN.md,7," Die Probe im kleinen Modul benutzt echte Rückwege von dreierfreien Starts, kein Zufallsmodell. Für endliche oder bloß vorwärts abgeschlossene Mengen versagt de"
+V5,COLLATZ_M02_VERTIEFTE_UNTERSUCHUNGEN.md,11,"ildmengen. Der Wechsel von 3/4 auf 9/16 berücksichtigt Dreierfreiheit und ist gegenüber bloßer Injektivität eigenständig. Das Paar 7,29 verbietet gleichzeitige "
+V5,COLLATZ_M02_VORGAENGERFAMILIEN.md,3,"+v₃(t). Letzteres folgt durch Kubieren von 1+3^r u mit 3∤u, danach Potenzieren mit einem dreierfreien Exponenten. Diese exakte Verzweigung ist unabhängi"
+V5,COLLATZ_M02_VORGAENGERFAMILIEN.md,5,"eines Zyklusziels liegt genau ein Zyklusvorgänger. Nur dreierfreie Vertreter ≥N kommen dafür infrage. Alle anderen gehören dennoch zum Gebiet, einschließlich al"
+V5,COLLATZ_M02_VORGAENGERFAMILIEN.md,9,"ulo 8, also asymptotisch 3/4 der ungeraden Zahlen. Mit Dreierfreiheit zählen nur die dreierfreien p und zusätzlich die durch drei teilbaren p mit 4p+1≤H. Der er"
+V6,COLLATZ_MODULARE_RUECKKEHRMARKEN_RUNDE_26.md,15,"18$ und ein Treffer braucht $T\equiv4,16\bmod18$. Für $4N$ bleiben nur $N\equiv1,4\bmod9$. Auch bei $N\equiv1\bmod3$ kann damit ein direkter Treffer aus"
+M1,COLLATZ_MUSTER_VALIDIERUNG_RUNDE_24.md,38,\sum e^{i\theta}|/m$ für m Punkte. Sie misst die erste Harmonische und kann mehrarmige Muster übersehen.
+M8,COLLATZ_NEUE_HYPOTHETISCHE_BEDINGUNGEN.md,116,$Q_h=\sum_{j\le h}(\beta_j-A/k)>0$ und $Q_k=0$ liefert partielle Summation
+V5,COLLATZ_NEUE_NOTWENDIGKEITEN_RUNDE_13.md,46,z_j$ liegen sämtlich in der Klasse 3 modulo 4 und sind dreierfrei. Das Gitterargument aus Q02 mit Schritt 4 liefert $z_j\ge N+V(j)$. Hier sind $z_1=N$ und $z_r=
+M8,COLLATZ_NEUE_VORAUSSETZUNGEN_RUNDE_9.md,179,Partielle Summation ergibt links $\sum Q_h g_h$. L02 liefert die strikte Grenze und $T_h\ge c_h g_h$. Dieselben Ge
+V5,COLLATZ_NEUE_VORAUSSETZUNGEN_RUNDE_9.md,218,as System für einen offenen Abschnitt im Intervall mit dreierfreiem ältestem Start. Identifikationen über Periodenränder oder Verschiedenheit werden dabei nicht
+V6,COLLATZ_NEUE_VORAUSSETZUNGEN_RUNDE_9.md,28,"y=(4N-1)/3,\qquad p=(2M-1)/3=y+2."
+V6,COLLATZ_NEUE_VORAUSSETZUNGEN_RUNDE_9.md,41,"\lambda=\frac{3(N+1)}{4N},\quad L=\frac MN."
+V6,COLLATZ_NEUE_VORAUSSETZUNGEN_RUNDE_9.md,190,1$. Für die Ausgänge gelten dagegen $\alpha=1$ bei $y<(4N-1)/3$ und $\alpha\ge2$ bei $y>(2M-1)/3$. Alle vier Aussagen folgen durch Einsetzen der kleinst
+V6,COLLATZ_NEUE_VORAUSSETZUNGEN_RUNDE_9.md,192,Somit sind **alle** Werte unter $(4N-1)/3$ Täler und **alle** Werte über $(3M+1)/4$ Gipfel. Ist die Zahl der ersten solchen Werte $
+V6,COLLATZ_NEUE_VORAUSSETZUNGEN_RUNDE_9.md,277,"p_1=(4N-1)/3,\qquad q_1=(4N+2\delta-1)/3."
+V6,COLLATZ_NUMERISCHE_VALIDIERUNG_RUNDE_26.md,11,"Die rechte Achse läuft abwärts, da $100Y/(4N)=100(1-D/(4N))$. Die horizontale Linie liegt bei 100 %. Verbundene Punkte sind diskrete Beobac"
+V6,COLLATZ_PI_STRUKTURPRUEFUNG_RUNDE_20.md,11,"b M ergaben $v_4=(81M+143)/128$. Die Forderung $3v_4+1<4N$ ist genau (I), mit $557=3\cdot143+128$. Die Zahl 26 ist $512-2\cdot243$."
+V6,COLLATZ_PI_STRUKTURPRUEFUNG_RUNDE_20.md,33,tten dieser Werte liegt das Dreifache plus eins unter $4N$ wegen $20x\le31N$ und $N\ge19963$. Am zweiten und vierten liegt es über $2M$ wegen $3x+1>2M$.
+V3,COLLATZ_PLUS_EINS_AKKUMULATION_RUNDE_26.md,14,Im Induktionsschritt multipliziert man die vorige Zeile mit 4 und subtrahiert $2^{A_{k+1}}(x_{k+1}-1)$. Der erste V
+V6,COLLATZ_PLUS_EINS_AKKUMULATION_RUNDE_26.md,18,Y_k/(4N)=2^{2k-S}\prod_{i=0}^k\left(1-\frac{x_i-1}{4x_i}\right).
+V6,COLLATZ_PLUS_EINS_AKKUMULATION_RUNDE_26.md,20,/4$ (offen) und 1. Für $N>1$ und $S\ge2k$ folgt $D_k\ge4N-2^{2k-S}(3N+1)\ge N-1$. Gleichheit in der ersten Schranke verlangt $x_i=1$ für $1\le i\le k$. 
+M4,COLLATZ_PLUS_EINS_STRUKTUR_RUNDE_25.md,35,$. Er existiert wegen $A_i\ge i$. Für Wörter mit reell summierbarem $2^{A_i}/3^i$ gilt außerdem $0<C_\infty<\infty$. Dann hat H genau zwei mögliche Grenztypen. 
+M3,COLLATZ_REANALYSE_121_BEDINGUNGEN_RUNDE_13.md,44,iven Rest zweiter Ordnung | H06 + N10 kontrolliert den Kehrwertsummengrenzwert | Der Hauptterm fixiert kein einzelnes x · Welche Momentenschranken verschärfen
+M8,COLLATZ_REANALYSE_121_BEDINGUNGEN_RUNDE_13.md,49, unbedingte Umkehr ist nicht verwendet. **BEWIESEN** | Partielle Summation nutzt sämtliche positiven Präfixüberschüsse | J04 + L04 → N06 verknüpft gewichtete Lücken | Fü
+M8,COLLATZ_REANALYSE_121_BEDINGUNGEN_RUNDE_13.md,61,il. Keine Gleichsetzung beider Momente. **BEWIESEN** | Partielle Summation und positive Lückenquadrate liefern zwei Untergrenzen | L04 + N05 → N06 ergänzt die gemischten
+V5,COLLATZ_REANALYSE_121_BEDINGUNGEN_RUNDE_13.md,27,heit | Reduktion der eingehenden Kante modulo 3. Keine Dreierfreiheit beliebiger offener Starts. **BEWIESEN** | Modulo 3 entscheidet die Eingangsparität exakt |
+V5,COLLATZ_REANALYSE_121_BEDINGUNGEN_RUNDE_13.md,119," und bestimmtes $a\ge1$. Der Modulo-9-Zusatz prüft nur Dreierfreiheit des Vorgängers. **BEWIESEN** | Der gewählte Exponent fixiert das Urbild, modulo 9 scheidet"
+V5,COLLATZ_REANALYSE_121_BEDINGUNGEN_RUNDE_13.md,143," Zusammen mit den Intervallen exakter offener Test für dreierfreien ältesten Start | R9 M01. 02, 03, C01, F03 | Festes Vergangenheits- und Zukunftswort mit mind"
+V6,COLLATZ_REANALYSE_121_BEDINGUNGEN_RUNDE_13.md,42,"| G08 · Z · N · $R\le(1+1/(2N+1))^{A-k-E}(1+1/(4N+1))^E$ | K + EP. F08. Vor jeder der $A-k$ Zusatzhalbierungen steht $w\ge2N$, bei $E$ davon $w\"
+V6,COLLATZ_REANALYSE_121_BEDINGUNGEN_RUNDE_13.md,54,"L<(4/3)^{d_-}2^{E_-}(3/2)^{-r_-}$ mit $\lambda=3(N+1)/(4N)$ | R9 K03. 01, D01–D03, B03 | Beide tatsächlichen gerichteten Wege zwischen N und M. Hinweg i"
+V6,COLLATZ_REANALYSE_121_BEDINGUNGEN_RUNDE_13.md,84,N$ bei echten neuen Perioden universal beschränkt? | Q04 nutzt das Fehlen von 2 statt großer Einzelwerte. Beide Mechanismen sind auseinanderzuhalten. |
+V6,COLLATZ_REANALYSE_121_BEDINGUNGEN_RUNDE_13.md,89,"| L05 · Z · N · Unter $(4N-1)/3$ liegen nur Täler, über $(3M+1)/4$ nur Gipfel. Dort steigen bzw. fallen die Schnittzahlen"
+V6,COLLATZ_REANALYSE_121_BEDINGUNGEN_RUNDE_13.md,144,"chtleeren Teilmengen. Strikte Verbesserung gegenüber L04 nur bei mehrfacher Querung. **BEWIESEN** | Alle echten Teilmengen müssen einen Austritt haben, ä"
+V5,COLLATZ_RESTKLASSEN_RUNDE_19.md,26,quiv R\bmod3^s$. Der älteste Vorgänger muss zusätzlich dreierfrei sein. Die Module beider Richtungen sind teilerfremd. Eine neue Stelle verschärft das System nu
+V6,COLLATZ_RESTKLASSEN_RUNDE_19.md,7,"| Weiter | $27M+37<64N$ | $M\equiv161\bmod256$, $N\equiv199\bmod324$ |"
+V6,COLLATZ_RESTKLASSEN_RUNDE_19.md,20,| Ausgang | $3x+1<4N$ | 1 |
+V6,COLLATZ_RESTKLASSEN_RUNDE_19.md,30," Abstiege ab M. Der dritte Schritt muss wegen $27M+37<64N$ steigen und der vierte wieder fallen, weil $3v_3+1>2M$. Damit"
+V6,COLLATZ_RESTKLASSEN_RUNDE_19.md,35,ie Methode auch auf $4M\ge9N+5$ bei weiterhin $27M+37<64N$.
+V6,COLLATZ_RESTKLASSEN_RUNDE_19.md,43,"Konkret liegen $3u_2+1$ und $3u_4+1$ unter $4N$ wegen $5N>23$ und $13N>319$. Für $u_3,u_5$ liegt $3u_j+1$ über $2M$ nach der engen Annahme. D"
+V6,COLLATZ_RESTKLASSEN_RUNDE_19.md,55,R=243M+557-512N=128(3v_4+1-4N)=81(3M+1-4l)
+V6,COLLATZ_RESTKLASSEN_RUNDE_19.md,57,"zwei Tests. Außerdem $R=384(v_4-y)=324(v_1-l)$ mit $y=(4N-1)/3$. Da alle verglichenen Zustände ungerade sind, ist $R$ durch $\operatorname{kgV}(768,648)"
+V6,COLLATZ_RUECKKEHRABWEICHUNG_RUNDE_19.md,26,"3\max(x_i,x_{i+1})+1\ge4N."
+V6,COLLATZ_RUECKKEHRABWEICHUNG_RUNDE_19.md,28,"Bei einem Abstieg ist der linke Zustand mindestens $(4N-1)/3$, bei einem Anstieg ist der rechte mindestens $(3N+1)/2$. Damit"
+M3,COLLATZ_RUECKKEHRSTRUKTUR_RUNDE_21.md,19,"j\ge0\}$ hat bis X höchstens $1+\log_2 X$ Elemente und Kehrwertsumme höchstens $2/n$. Ihre natürliche und logarithmische Dichte sind null, ebenso für jede end"
+V5,COLLATZ_RUECKKEHR_2N_RUNDE_18.md,26,"ie. Die Liste entscheidet die Kante mit $N<y\le M$ und Dreierfreiheit, nicht die Einbettung. Bei $y<M$ gilt sogar $2^aN\le3M-5$ wegen der ungeraden Ranglücke. G"
+V5,COLLATZ_RUECKKEHR_2N_RUNDE_18.md,71,er Q gilt sogar $2^LN-Q\equiv\pm3^l\bmod3^{l+1}$ wegen Dreierfreiheit des Starts. Bei vorgegebener Geschichte und Zukunft koppelt der chinesische Restsatz diese
+V5,COLLATZ_RUECKKEHR_2N_RUNDE_18.md,78,"1=2M$, $3M+1=8N$, $N<p<M$. Alle drei sind ungerade und dreierfrei. Wegen $c\le1/2$ und $M>(5/2)N$ ist T03 als Zahlenungleichung erfüllt. Das ist eine affine Fam"
+V6,COLLATZ_RUNDE28_P2_E08.md,41,"Somit $8N^2\le M^2$, also $14N\le5M$ und $\delta\ge6$ wegen $N\ge7$. Insbesondere $4(3\delta-2)>3M$ aus $M\le7\delta/2$. Ande"
+V6,COLLATZ_RUNDE28_P4_HOEHENVERTEILUNG.md,19,Setze $D=(4N-1)/3$ und $t=\alpha-p/q$. Bei positiven Tiefen liegt in jedem Nachbarpaar mindestens ein Wert 
+V6,COLLATZ_RUNDE29_P2_HOEHEN.md,31,"x_{v+j}\le r^2\rho N/4 <1.23N,\qquad x_{u+j}\ge4N/(r\rho)>1.68N ."
+V6,COLLATZ_RUNDE29_P2_HOEHEN.md,33,"fe über zwei, denn $3M+1<8N$. Niedrige Werte mit $3x+1<4N$ haben nach lowClass Tiefe eins und Rest 7 oder 11 modulo 12. Werte über $1.68N$ haben Tiefe z"
+V6,COLLATZ_RUNDE29_P2_HOEHEN.md,47,"\min((4N-1)/3,N+4i+4\lfloor i/2\rfloor)\}."
+V6,COLLATZ_RUNDE29_TREFFERZAHL.md,13,Also $M<4N$. Aus density folgt
+V6,COLLATZ_RUNDE30_LEAN_PRUEFUNG.md,30,"| powerLimit | Positive D,N, $l\ge10$, $4N\le M$, $2E\le3D$, Produktvergleich mit Exponenten $l+2,2$. Widerspruch. | Induktion über Poten"
+V6,COLLATZ_RUNDE30_P3_LEAN_ABSCHLUSS.md,45,"Bei $M\ge4N$ folgt $2E\le3D$, was dem Produktvergleich widerspricht, da $3^{l+2}<4^l$ für $l=k-4\ge10$. Da"
+M10,COLLATZ_RUNDE31_P2_EXTERNE_METHODEN.md,48,tive Reihe $2\sum z^{2j+1}/(2j+1)$ und den geometrisch majorisierten Rest eingeschlossen. Beide Intervallenden ergeben dieselbe Rundung. Das entfernt tatsäch
+V5,COLLATZ_RUNDE31_P3_GANZZAHLIGE_MATRIX.md,21,"ache erhält das. Die Breite wird dagegen $\lambda qW$. Dreierfreiheit verlangt $3\nmid\lambda$, die gerichteten Dreierreste für Zustände verlangen $\lambda q\eq"
+M3,COLLATZ_RUNDE31_P4_100_PROZENT.md,1,# Runde 31 · Ein gemeinsamer Rückkehrwert
+V6,COLLATZ_RUNDE31_P4_100_PROZENT.md,14,"i-1\ge2/N$. Für $N\ge13$ sogar $4/N$. Denn bei $x_i\ge(4N-1)/3$ ist die Differenz mindestens $(N-1)/3\ge4$. Darunter muss die Tiefe 1 sein, sonst folgt "
+V6,COLLATZ_RUNDE31_P4_100_PROZENT.md,21,der Rückweg über $2^aN$ passiert im klassischen Modell 4N und 2N. Die direkte Erzeugung von 4N durch Verdreifachung ist genau der Fall a=2. Siehe [Runde
+V6,COLLATZ_RUNDE31_P6_EXTERNE_ERWEITERUNGEN.md,21,"anzzahliger Zyklen. Dagegen hat die P5-Familie $c(D_1)=4n$, $c(D_2)=2n+1$. Alle Einsen verbinden sich und die übrigen Positionen bleiben isoliert. Der G"
+V6,COLLATZ_RUNDE32_LEAN_PRUEFUNG.md,26,| weakCounter | klassische Rückkehr der 4 nach drei Schritten im eigenen Modell |
+V6,COLLATZ_RUNDE32_P10_FALSIFIKATION.md,7,mtreffer | σ | $X_\sigma/N$ | τ | kleinster Abstand zu 4N |
+V6,COLLATZ_RUNDE32_P10_FALSIFIKATION.md,27,"rpotenzmarke mit Exponent mindestens 2. Der Abstand zu 4N wird über alle positiven klassischen Zeiten minimiert, einschließlich gerader Zwischenzustände"
+V6,COLLATZ_RUNDE32_P10_FALSIFIKATION.md,37, untersucht. Die alten Abstände zu 2N werden nicht als 4N-Abstände interpretiert. Frühe oder späte Vielfache im historischen Ausschnitt ergeben sich für
+V6,COLLATZ_RUNDE32_P11_GESAMTAUDIT.md,22," 397 die Liste propext, Classical.choice, Quot.sound, 24 nur propext und Quot.sound, acht nur propext, drei keine Axiome. Keine eigene Axiomdeklaration u"
+V5,COLLATZ_RUNDE32_P1_TEILBARKEIT.md,27,(2^{S_i}m-3^i)$. Der Faktor m ist positiv ungerade und dreierfrei. Vor Unterschreitung ist entweder m=1 oder $m\ge5$. Ein innerer Treffer einer primitiven Perio
+V5,COLLATZ_RUNDE32_P3_MULTIPLIKATIVE_STRUKTUR.md,7,"EWIESEN.** $|2^S-3^k|$ ist positiv, ungerade und nicht durch drei teilbar. Bei $S\ge3$ gilt $2^S-3^k\equiv5$ für ungerades k und 7 für gerades k modulo 8. Auf d"
+V5,COLLATZ_RUNDE32_P4_STAUBKORN_ASYMMETRIE.md,22,"* P und positives G sind beide ungerade und dreierfrei. $P\equiv2^{S_{k-1}}\bmod3$, $G\equiv2^{S_k}\bmod3$. Die Gleichheit reproduziert die letzte Ei"
+V5,COLLATZ_RUNDE32_P6_ERSTWIEDERHERSTELLUNG.md,13,"den positiven Korrektur. Ein Intervall ohne zulässigen dreierfreien ungeraden Quotienten schließt die ganze Trefferlage aus. Enthält es nur 1, muss der Treffer "
+V5,COLLATZ_RUNDE32_P6_ERSTWIEDERHERSTELLUNG.md,27,hinzu. Für die Dreierfreiheit des vorvorletzten Zustands ist Gleichheit modulo 27 auszuschließen. Allgemein setzt ein En
+V6,COLLATZ_RUNDE32_P6_ERSTWIEDERHERSTELLUNG.md,18,"achen. Der letzte klassische Abschnitt passiert genau $4N,2N,N$ nacheinander."
+V6,COLLATZ_RUNDE32_P6_ERSTWIEDERHERSTELLUNG.md,29,n Zweien erzwingt $3^b\mid N-1$. Direkte Erzeugung von 4N ist nur a=2. Die letzte Strecke hat mindestens die relative vorgelagerte Höhe $(2^a-1/N)/3$. D
+V6,COLLATZ_RUNDE32_P9_EXTERNE_LEAN_ANALYSE.md,17,ch rein syntaktischer Anpassung im Speicher sind reach_4n1_from_4n3 und generation_lt_value mit Standardaxiomen geprüft. Das beim fehlgeschlagenen Lauf 
+V6,COLLATZ_RUNDE33_K4_BLOCKFAMILIE.md,5,e Dreierstellen bilden n getrennte Gruppen. Man erhält 4n offene Positionen und n symbolische Fehler. Die Nullsetzung der anderen Komponenten wird vorau
+V6,COLLATZ_RUNDE33_K4_BLOCKFAMILIE.md,16,$$n x+4n+2\sum_j H_{<j}+2h/5+4\sum_j e_j\equiv0\pmod5.$$
+V6,COLLATZ_RUNDE33_K4_BLOCKFAMILIE.md,33,"$k=3(4n+h)$, $S_k=16n+5h$, $\rho=(16/27)^{4n}(32/27)^h$. Ein positiver rationaler Fixpunkt des exakten"
+V6,COLLATZ_RUNDE33_STRATEGIEVORSCHLAG.md,90,"efe 2 oder 3 legen die Dreierblockphase fest. Es gibt $4n+h$ lokale Minima der ungeraden Folge im hypothetischen Zusatzzyklus, da auf jede Tiefe mindest"
+V5,COLLATZ_RUNDE34_100_PROZENT.md,7,.** Aus $3y+1=2^aN$ und $y>N$ folgt $a\ge2$. Für einen dreierfreien Vorgänger braucht man $2^aN=1\bmod3$ und $2^aN\ne1\bmod9$. Für beide 306er-Wörter sind $N=5\
+V5,COLLATZ_RUNDE34_AUSWEICHBEDINGUNGEN.md,14,"g trifft jede geprüfte Tiefe, der Suffix besitzt einen dreierfreien ganzzahligen Rückweg | Das festgelegte Budget prüft nur zwölf Schritte und zwei direkte Endr"
+V5,COLLATZ_RUNDE34_FEHLENDES_LEMMA.md,3," letzten h Schritte rückwärts ganzzahlig, ungerade und dreierfrei über N liegen, und dazwischen ein inneres gemischtes L4-Fenster mit mindestens einem unbestimm"
+V5,COLLATZ_RUNDE34_L4_VORZEICHENTRENNUNG.md,53,Die erste Ergänzung von Versuch 2274 hatte einen durch drei teilbaren Anker und wurde ausgesondert. Bei 6761 war zunächst die letzte Tiefe 2 unverträglich
+V5,COLLATZ_RUNDE34_L5_TRANSFER.md,22,iefe bleibt 3 und $N\equiv N_0\bmod3$. Die zusätzliche Dreierfreiheit des letzten Vorgängers bleibt bei Bedarf für $3\mid t$ erhalten.
+V6,COLLATZ_RUNDE34_VERGLEICHSGRUNDLAGE.md,23,nsame Fehlersummen der Wege 25–30 und 40–47 modulo 5. K4 nutzt die Identität von vier L-Blöcken modulo 5 und die Translation um 2 je H. Siehe [alte Zerti
+V5,COLLATZ_RUNDE35_AUSWEICHBEDINGUNGEN.md,9,"| V3 | Die geordnete dreierfreie Packung, erforderliche hohe Ränge und die logarithmische Mindestmasse müssen in die gemeinsam"
+V5,COLLATZ_RUNDE35_AUSWEICHBEDINGUNGEN.md,12,"n müssen eins zulassen, die Rückwärtsklassen denselben dreierfreien Vorgänger. |"
+V6,COLLATZ_RUNDE35_LEAN_PRUEFUNG.md,16,"rwenden 458 propext, Classical.choice und Quot.sound, 44 nur propext und Quot.sound, neun nur propext, eines nur Classical.choice und fünf keines. Keine "
+V5,COLLATZ_RUNDE35_PROTOKOLL.md,7,"5, ungerades N zwischen 1001 und 99001 einschließlich, dreierfrei. Am Anfang und rückwärts mindestens h richtige Schritte oberhalb N, ungerade und dreierfrei. Z"
+V5,COLLATZ_RUNDE35_STRATEGIEVORSCHLAG.md,51,ade und alle außer dem ältesten bereits als Nachfolger dreierfrei. Für den ältesten Zustand schließe von den drei Hebungen modulo $3^{h+1}$ diejenige mit $x_q=0
+V5,COLLATZ_RUNDE35_STRATEGIEVORSCHLAG.md,65,"Aussage.** Seien die k Zustände verschieden, ungerade, dreierfrei und mindestens N mit Minimum N. Bezeichne $b_j$ für $j=0,\ldots,k-1$ die aufsteigenden ungerad"
+V5,COLLATZ_RUNDE35_STRATEGIEVORSCHLAG.md,67,en Ränge darf man zusätzlich die m kleinsten ungeraden dreierfreien Zahlen ab $(3N+1)/2$ als koordinatenweise Untergrenzen ansetzen und je Rang das Maximum nehm
+V6,COLLATZ_RUNDE35_STRATEGIEVORSCHLAG.md,59," M02-Test. Dieses Beispiel löst weder lokale D03 noch L4 noch die Gesamtbilanz. Eine unabhängige Familie für beide Enden ist also leicht, deren Verbindun"
+V5,COLLATZ_RUNDE35_STREIFENTRANSFER.md,44,"erte $1+(4/3)^j(N-1)$ sind für $1\le j\le2h$ ungerade, dreierfrei und größer N. Alle geforderten Randwerte können paarweise verschieden gewählt werden. Je zwei "
+V5,COLLATZ_RUNDE35_UEBERDECKUNG.md,31,"$1+(4/3)^j(N-1)$ für $1\le j\le H$. Sie sind ungerade, dreierfrei, strikt wachsend und größer als N. Für $q=k-h$ folgt"
+V5,COLLATZ_RUNDE35_V2_VERANKERUNG.md,11,s auf einen invertierbaren Faktor. Genau zwei erlauben Dreierfreiheit. Die übrigen rückwärtigen Zustände sind bereits Nachfolger und daher automatisch dreierfre
+V5,COLLATZ_RUNDE35_V3_MINDESTMASSEN.md,5,## Dreierfreiheit und hohe Ränge
+V5,COLLATZ_RUNDE35_V3_MINDESTMASSEN.md,7,"eder Nachfolger ist modulo 3 gleich $(-1)^{a_i}$, also dreierfrei. Schreibe $b_{2t}=N+6t$, $b_{2t+1}=N+6t+\delta$ mit $\delta=4$ bei N gleich 1 modulo 6 und 2 b"
+V5,COLLATZ_RUNDE35_V4_KOMPENSATION.md,17,"gelten ungerade dreierfreie Werte, passende lokale Eingangs- und Ausgangsklassen sowie ein nichtnegativer Weg (79,119,179"
+V5,COLLATZ_RUNDE35_V6_OPERATOR.md,16,"n gemeinsamen Teiler. Nach vollständiger Kürzung ist c dreierfrei. Modulo $3^m$ gilt über m Schritte $y\equiv cP\,2^{-s}$. Für positives m ist P modulo 3 gleich"
+V5,COLLATZ_RUNDE35_V6_OPERATOR.md,18,"lassische Schleifen. Sie zeigen, dass Teilerfremdheit, Dreierfreiheit und positive lokale Verluste allein die Nennerfrage nicht entscheiden. Im zweiten Beispiel"
+V5,COLLATZ_RUNDE36_ASYMMETRIE.md,9,"Klassenmodell gleich. Ist $3\mid c$, können Nachfolger durch drei teilbar sein. Dann ist eine getrennte Dreierfreiheitsforderung aus dem klassischen System unzu"
+V5,COLLATZ_RUNDE36_HYPOTHESE_H.md,9," Scheitern geforderte Tiefen, Ganzzahligkeit, Parität, Dreierfreiheit, Mindesthöhe $N+2$ an inneren Stellen oder gemeinsame Verschiedenheit, ist das Wort an die"
+V5,COLLATZ_RUNDE36_HYPOTHESE_H.md,33,"d4$, da ab Tiefe zwei der Nachfolger kleiner wäre. Mit Dreierfreiheit ist $N\ge7$. Alle $A<2k$ mit $3^k<2^A$ werden durchlaufen, alle N bis zur exakten monotone"
+V6,COLLATZ_RUNDE36_HYPOTHESE_H.md,50,bleiben von 16710 möglichen Anker-Summen-Paaren noch 114 nach 38 Schritten. Diese sind keine Zeugen für H oder gegen H. Die 306er-Nahtbeispiele benutzen 
+V5,COLLATZ_RUNDE36_K6_GLOBALE_KAPAZITAET.md,29,"9,47,65,y)$, $y\in\{13,253\}$ sind die Werte ungerade, dreierfrei, injektiv, in passenden Klassen und über dem Minimum. Die beiden Werte von D sind 108 und −132"
+V5,COLLATZ_RUNDE36_K7_TRANSFER.md,25,"rtigen Zustände sind $1+(4/3)^j(N-1)$, bis H ungerade, dreierfrei und größer N. Die Randformen haben unterschiedliche Steigungen bis auf den gemeinsamen Anker. "
+V5,COLLATZ_RUNDE36_STRATEGIEVORSCHLAG.md,55,"s ein primitives positives Bilanzwort, einen ungeraden dreierfreien Anker $N>900+h$, $h\in\{14,20\}$, exakte V2-Endstücke und zwei benachbarte innere Viererfens"
+V5,COLLATZ_RUNDE36_STRATEGIEVORSCHLAG.md,93," Scheitern geforderte Tiefen, Ganzzahligkeit, Parität, Dreierfreiheit, Mindesthöhe $N+2$ an inneren Stellen oder gemeinsame Verschiedenheit, ist das Wort an die"
+V5,COLLATZ_RUNDE37_GEGENBELEG_M.md,3,"sbereinigung. Fixiert sind k, Gesamttiefe A, ungerades dreierfreies Minimum N>1, beide exakten Endstücke der Länge h=floor(k/8), Position und bisherige Tiefensu"
+V6,COLLATZ_RUNDE37_GITTERWEITEN.md,27,"gangstiefe von y gleich zwei), e=12. Damit sind weder 24 noch 48 universell. Eine Normierung in Zwölfern ist in den gerichteten Gittern möglich, die sema"
+V5,COLLATZ_RUNDE37_HYPOTHESE_H.md,3," bleibt nur Tiefe eins, also N gleich 3 modulo 4. Nach Dreierfreiheit beginnt die Suche bei 7. Bei h>0 gilt dies schon im exakten Präfix. Eine natürliche obere "
+V5,COLLATZ_RUNDE37_HYPOTHESE_H.md,9,"ten ganzzahligen Rückwärtsschritten mit verschiedenen, dreierfreien Randwerten gebildet. Die genaueren [M2-Intervalle](COLLATZ_RUNDE37_M2_PRODUKTSCHNITT.md) sch"
+V6,COLLATZ_RUNDE37_LEAN_PRUEFUNG.md,21,"choice und Quot.sound, 54 mit propext und Quot.sound, 24 nur mit propext, acht ohne Axiome und einer nur mit Classical.choice. Alle 548 öffentlichen eige"
+M3,COLLATZ_RUNDE37_M5_SPRUNGZERTIFIKAT.md,21,"_k/x_0=3^k2^{-S_k}\prod(1+1/(3x_i))$. Bei summierbaren Kehrwerten ist die Korrektur beschränkt, also muss der multiplikative Faktor divergieren. Ohne diese Zu"
+M4,COLLATZ_RUNDE37_M5_SPRUNGZERTIFIKAT.md,21,"nitte gilt $x_k/x_0=3^k2^{-S_k}\prod(1+1/(3x_i))$. Bei summierbaren Kehrwerten ist die Korrektur beschränkt, also muss der multiplikative Faktor divergieren. Oh"
+V5,COLLATZ_RUNDE37_STRATEGIEVORSCHLAG.md,9,"N stimmen, mit den verlangten Tiefen, ganzen ungeraden dreierfreien Zuständen, innen mindestens N+2 und paarweise verschiedenen Randwerten bis auf die Rückkehr."
+M3,COLLATZ_RUNDE38_STRATEGIEVORSCHLAG.md,86,ge Grenze $\limsup S_k/k\le\log_2 3$. Bei summierbaren Kehrwerten muss der reine multiplikative Gewinn gegen unendlich gehen. Ohne diese Zusatzannahme bleibt 
+M4,COLLATZ_RUNDE38_STRATEGIEVORSCHLAG.md,86, die notwendige Grenze $\limsup S_k/k\le\log_2 3$. Bei summierbaren Kehrwerten muss der reine multiplikative Gewinn gegen unendlich gehen. Ohne diese Zusatzanna
+V5,COLLATZ_RUNDE38_STRATEGIEVORSCHLAG.md,12,"nur bestandene Endtests mit positiven ganzen ungeraden dreierfreien Zuständen, den verlangten Tiefen, inneren Werten mindestens N+2 und paarweiser Verschiedenhe"
+V5,COLLATZ_RUNDE38_STRATEGIEVORSCHLAG.md,35,Die tatsächlichen ungeraden Werte sind verschieden und dreierfrei. Ein kürzer periodisches Tiefenwort hätte an zwei Stellen denselben Fixpunkt der affinen Perio
+V5,COLLATZ_RUNDE39_EIGENE_ANSATZE.md,7,". Jede besteht aus verschiedenen ungeraden, positiven, dreierfreien Zahlen $x_0=N,\dots,x_{k-1}$ mit $x_k=N$."
+V5,COLLATZ_RUNDE39_EIGENE_ANSATZE.md,31,se ungeraden Primzahlen invertierbar ist. Für 3 genügt Dreierfreiheit. Alle späteren Brüche liegen an alten Stellen.
+V6,COLLATZ_RUNDE39_EXTERNER_ABGLEICH.md,7,"s 64 (2000), Teil II](https://doi.org/10.1070/IM2000v064n06ABEH000314), Fachaufsatz|Explizite untere Schranken für nichtverschwindende Linearformen in L"
+V5,COLLATZ_RUNDE39_GEGENMODELLE.md,7,"38}$. Alle identifizierten Randwerte sind verschieden, dreierfrei, ungerade und oberhalb des Minimums außer am Minimum selbst. Die Gesamtproduktgrenzen, die bin"
+V5,COLLATZ_RUNDE39_KOMPENSATION.md,15,ungenen Werte. Sortiere die noch verfügbaren ungeraden dreierfreien ganzen Zahlen zwischen N und der zulässigen Höchstgrenze M ohne R als $u_1<\cdots<u_l$. Sind
+V5,COLLATZ_RUNDE39_NUMERISCHE_PRUEFUNG.md,28,"hmodule. Es enumeriert $1\le A<2k$ mit $3^k<2^A$, alle dreierfreien $N\equiv3\bmod4$ ab 7 bis zur monotonen Produktgrenze und alle zulässigen inversen Endstücke"
+V5,COLLATZ_RUNDE39_PRIMFAKTORBILANZEN.md,13, ab 5 bzw. Potenzen solcher Primzahlen werden erfasst. Dreierfreiheit und die Tiefen behandeln 3 und 2.
+V6,COLLATZ_RUNDE40_25_PROZENT.md,7," von der festen 25-Prozent-Linie ist $(p-1)/4+pD_{25}=(4N-Y)/(4Y)$. Gegenüber dem Rohziel $4N$ beträgt die absolute, gerichtete Differenz $4N-Y=(x-1)-4("
+V6,COLLATZ_RUNDE40_25_PROZENT.md,9,"/4$ genau $2^r pD_{25}$. Die absolute Rohdifferenz zu $4N/2^r$ wird dagegen durch $2^r$ geteilt. Für $r=2$ ist lokal $4x/Y-1=4D_{25}\in(0,1/3)$, doch zw"
+V5,COLLATZ_RUNDE40_ABSCHLUSS.md,14,chranke](COLLATZ_RUNDE40_AUFENTHALTSDAUER.md) auch für dreierfreie Starts widerlegt. [Rationale Gegenprobe](COLLATZ_RUNDE40_GEGENMODELLE.md) zur rein gerichtete
+V5,COLLATZ_RUNDE40_AUFENTHALTSDAUER.md,3,"/Drop40.lean) prüft für **1008932249296231** ungerade, dreierfrei, K=501, die ersten 559 Schritte und den erstmaligen strikten Abstieg bei 559. Die 559 Paare au"
+V5,COLLATZ_RUNDE40_AUFENTHALTSDAUER.md,15,"ung. Selbst $N\equiv7\bmod12$, N≥7000 und ein größerer dreierfreier Vorgänger helfen beim Lean-Zeugen nicht. Der Vorgänger 5380971996246565 hat Tiefe vier. Beli"
+V5,COLLATZ_RUNDE40_FEHLENDES_LEMMA.md,3,"en primitiven Tiefenwörter der Länge k, alle ungeraden dreierfreien $N\ge7000$ mit $10\,\mathrm{bitlength}(N)<k$ sowie die [Produktklammer und exakten V2-Anker]"
+V5,COLLATZ_RUNDE40_GEGENMODELLE.md,5,(COLLATZ_RUNDE40_AUFENTHALTSDAUER.md) scheitert selbst dreierfrei.
+M3,COLLATZ_RUNDE40_LEAN_PRUEFUNG.md,18,"**Geltung.** reciprocal und quarter sind rationale Formeln. localLoss, turnPos, accum, productPath, telescope, oddLog,"
+M3,COLLATZ_RUNDE40_REZIPROKE_DYNAMIK.md,5,"igen Tiefe, die $3m+1\equiv2^a\bmod 2^{a+1}$ erfüllt. [reciprocal](formal/lean/CollatzFormal/Phase40.lean) prüft den rationalen Rechenschritt, uniqueStep die Ei"
+V5,COLLATZ_RUNDE40_REZIPROKE_DYNAMIK.md,9,rlangt $a\ge2$ und $(-1)^aN\equiv1\bmod3$. Die weitere Dreierfreiheit verlangt $2^aN\not\equiv1\bmod9$. Siehe [Runde 26](COLLATZ_MODULARE_RUECKKEHRMARKEN_RUNDE_
+V5,COLLATZ_RUNDE40_WIDERSPRUCHSMATRIX.md,14,"|dreierfreier Start, Tiefe eins|$S<K$ für alle|559 gegen 501|F mit A-Zertifikat|"
+V5,COLLATZ_RUNDE40_WINKELABSTAND.md,15,nze Zahlen. Wähle N beliebig groß in dieser Klasse und dreierfrei.
+V5,COLLATZ_RUNDE41_DRITTELBILANZ.md,13,"SCHNITT.md). Chinesische Reste erlauben beliebig große dreierfreie Starts. Bei ℓ>1 ist die erste Tiefe eins. Alle echten Präfixwerte sind größer als N, Kollisio"
+V5,COLLATZ_RUNDE41_FEHLENDES_LEMMA.md,5,"iefen bis zum ersten Schnitt, $N>206178386$, ungerade, dreierfrei, $N\equiv3\bmod4$, $10\,\mathrm{bit}(N)<\ell$. Verlange die binäre Startklasse und verschieden"
+V5,COLLATZ_RUNDE41_GANZZAHLIGKEIT.md,3,"rationale Fixpunkt $B/D$ eindeutig. D ist ungerade und dreierfrei. Unter Rotation um eine Stelle gilt $2^{a_0}B'=3B+D$, durch Einsetzen des Fixpunkts. Daher gil"
+V5,COLLATZ_RUNDE41_GLEICHHEITSFALL.md,7,"endig. Verlange denselben N, exakte Rückwärtsschritte, Dreierfreiheit einschließlich des hinteren Ankers, verschiedene Innenwerte über N und alle Präfixgrenzen."
+V5,COLLATZ_RUNDE41_GLEICHHEITSFALL.md,17,t T strikt in der Lücke. Wähle beliebig große ungerade dreierfreie x mit $3^{2m}x+T\equiv2^{3m}\pmod{2^{3m+1}}$. Dann ist $y=(3^{2m}x+T)/2^{3m}$ ungerade ganz u
+V5,COLLATZ_RUNDE41_KOEFFIZIENTENSCHNITT.md,14,"Zyklusminimum sind die Filter notwendig, weil ein Bild dreierfrei ist und Tiefe mindestens zwei sofort absteigen würde. Die endliche Suche prüft eine Obermenge "
+V5,COLLATZ_RUNDE41_KOMPENSATION.md,27,"prod_{i<\ell}(1+1/(3x_i))$. Sortiere die verschiedenen dreierfreien ungeraden Werte. Sei $s_j$ die j-te erlaubte Zahl ab N, Zählbeginn null. Dann $x_{(j)}\ge s_"
+V5,COLLATZ_RUNDE41_KOMPENSATION.md,29,s aufeinanderfolgenden Zahlen liegen nur zwei ungerade dreierfreie Werte. Beim Paar j sind beide daher mindestens $s=N+6j$. Ergänze ein fehlendes letztes Produk
+V5,COLLATZ_RUNDE41_RUECKKOPPLUNGEN.md,8,|Rangprodukt|Dreierfreiheit und gemeinsames Minimum|B · neunte Potenz begrenzt beide Fälle|
+V5,COLLATZ_RUNDE41_STRATEGIEVORSCHLAG.md,51,"- $N\ge7000$, ungerade, dreierfrei, $N\equiv3\bmod4$."
+V5,COLLATZ_RUNDE41_STRATEGIEVORSCHLAG.md,150,"hligen Überschuss|Tiefen, Minimalität bis zum Schnitt, Dreierfreiheit und Randkompatibilität getrennt prüfen. Den Gegenzeugen auf die tatsächlich widerlegte Fas"
+M3,COLLATZ_RUNDE42_ABHAENGIGKEITSGRAPH.md,18,logBudget + Kehrwertmasse ≤ 2 → uniquePower
+M3,COLLATZ_RUNDE42_ABSCHLUSS.md,13,ter endlicher Rechnung für Zyklen ab Minimum 2^62 eine Kehrwertsumme unter 2. Damit ist bei positivem Koeffizientenschnitt nur der jeweils kleinste über 3^j l
+V5,COLLATZ_RUNDE42_AUSNAHMEMENGE.md,5, endlichen Abstieg in der relevanten Klasse. Der Start durch drei teilbar ist weiterhin zulässig. Eine solche Zahl hat keinen U-Vorgänger und erreicht im ersten
+V5,COLLATZ_RUNDE42_AUSNAHMEMENGE.md,11,|Minimum eines Zyklus|Jeder Umlaufpunkt ist dreierfrei. Seitliche Vorgänger dürfen unter das Zyklusminimum fallen.|
+V5,COLLATZ_RUNDE42_AUSNAHMEMENGE.md,15,"n einen Punkt in jedem $[X,2X)$ für $X\ge N$. Ab einem dreierfreien ungeraden y der Komponente liefern die ersten drei erlaubten Tiefen ab zwei jeweils zwei dre"
+V5,COLLATZ_RUNDE42_BIDIREKTIONAL.md,21," Einserkante ein. Beispiel $n=207,\ z=175$. Hier ist n durch drei teilbar und besitzt keinen eigenen ungeraden Vorgänger."
+V5,COLLATZ_RUNDE42_EINMUENDUNGSLEMMA.md,17,"links ist unmöglich, weil $3^r\mid K$, ein U-Bild aber dreierfrei ist. Es gilt $K<U^r z$ und $nU^r z<(n+1)K$."
+M3,COLLATZ_RUNDE42_EXPONENTENDEFEKTE.md,9,"Liegt die gesamte Kehrwertmasse der betrachteten Quellen unter oder auf W, dann gilt zugleich"
+M3,COLLATZ_RUNDE42_EXPONENTENDEFEKTE.md,11,"Denn jeder der gezählten Punkte hat Kehrwert größer als der Kehrwert der gemeinsamen Höhenobergrenze. Wird die Menge leer, gilt die nichtst"
+V5,COLLATZ_RUNDE42_GEGENMODELLE.md,10,Nach 1113 ist ein kleinerer Einser-Vorgänger verfügbar|Durch drei teilbare Starts wären der Seitensuche entzogen.|
+M3,COLLATZ_RUNDE42_GLEICHHEITSFALL.md,5,"gen $x_\ell\ge N+2$, also $c\ge dN+2(1+d)$. Jede obere Kehrwertgrenze W verlangt $(1+d)(1+2/N)\le\exp(W/3)$."
+M3,COLLATZ_RUNDE42_KOMPENSATION.md,9,"ze Wege oft günstiger. Mit fester Obergrenze W für die Kehrwertmasse gewinnt die Exponentialschranke genau dann gegenüber der neunten Wurzel, wenn $6\lceil k/"
+M3,COLLATZ_RUNDE42_KOMPENSATION.md,26,"dreierfreien ganzen Werte im obigen Intervall ist. Die Kehrwertmasse bis zur Schale L−1 ist höchstens $\sum_{h,s}2^{-h}m_{hs}$. Für jedes s zuerst die kleinst"
+V5,COLLATZ_RUNDE42_KOMPENSATION.md,9,41](COLLATZ_RUNDE41_KOMPENSATION.md) bei verschiedenen dreierfreien Quellen ab $N=n>3$ und die zusätzliche [Fenstergrenze](COLLATZ_RUNDE42_FENSTERZAEHLUNG.md) v
+V5,COLLATZ_RUNDE42_KOMPENSATION.md,13,"Bei U-injektiver Auswahl aus ungeraden dreierfreien Zahlen in $[N,X]$ ist die maximale Zahl belegbarer Bildfasern die Anzahl dieser Zahlen minus"
+V5,COLLATZ_RUNDE42_KOMPENSATION.md,16,"Ab einem erlaubten p ist der nächste dreierfreie Vertreter der Faser im ersten Fall $4p+1$, im zweiten wegen eines übersprungenen Vielfachen v"
+V5,COLLATZ_RUNDE42_KOMPENSATION.md,22,einern ihn. Nach dem ersten ungeraden Schritt bleibt y dreierfrei.
+V5,COLLATZ_RUNDE42_KOMPENSATION.md,26,"h ist $\sum_h m_{hs}\le D_s$, wobei $D_s$ die Zahl der dreierfreien ganzen Werte im obigen Intervall ist. Die Kehrwertmasse bis zur Schale L−1 ist höchstens $\s"
+V6,COLLATZ_RUNDE42_KOMPENSATION.md,16,des maximalen Korrekturprodukts höchstens 3/32. Bei $X<4N+1$ fällt keine Faser doppelt an. Dieses Rangargument allein ergibt noch keine uniform beschrän
+M3,COLLATZ_RUNDE42_LITERATURVERGLEICH.md,13, keine solche obere Schranke für F und kein fester Rückkehrwert.
+M3,COLLATZ_RUNDE42_LITERATURVERGLEICH.md,15,rd daraus abgeleitet. Die [MathOverflow-Diskussion zur Kehrwertsumme](https://mathoverflow.net/questions/513539/is-it-known-that-a-divergent-collatz-trajector
+M4,COLLATZ_RUNDE42_LITERATURVERGLEICH.md,15,it-known-that-a-divergent-collatz-trajectory-must-have-summable-reciprocals) enthält ausdrücklich den Ansatz gemeinsamer Endbilder bei fester Odd-Zahl. Das 
+V5,COLLATZ_RUNDE42_LITERATURVERGLEICH.md,7,ige Grenze der Zahl inverser ungerader Kurzschritte ab dreierfreien Wurzeln. Satz 6.4 betrifft die Klasse 20 modulo 27 auf divergenten Kurzbahnen und nichttrivi
+V5,COLLATZ_RUNDE42_LITERATURVERGLEICH.md,13,"erische Zertifikate für den Exponenten 0,84 bei festem dreierfreiem positivem Ziel und hinreichend großer Zählgrenze. Ein hinreichender Gegentest wäre eine eige"
+V5,COLLATZ_RUNDE42_RUECKWAERTSFAMILIEN.md,7,"=7 entstehen 9,37,149,597,2389. Jedes dritte Glied ist durch drei teilbar und beendet den U-Ast. Verdopplungen bleiben klassische Vorgänger."
+V5,COLLATZ_RUNDE42_RUECKWAERTSFAMILIEN.md,17,"iv2^{-S}B_w\bmod3^b$. Für eine weitere U-Umkehr muss z dreierfrei sein, also ist zusätzlich die entsprechende Gleichheit modulo $3^{b+1}$ zu verbieten. Ein posi"
+M3,COLLATZ_RUNDE42_STRATEGIEVORSCHLAG.md,37,hnt sich an [Paritätskodierung und die Diskussion über Kehrwertsummen](https://mathoverflow.net/questions/513539/is-it-known-that-a-divergent-collatz-trajecto
+M4,COLLATZ_RUNDE42_STRATEGIEVORSCHLAG.md,37,it-known-that-a-divergent-collatz-trajectory-must-have-summable-reciprocals) an. Der Beweis benötigt keine numerische Behauptung aus der Diskussion.
+M8,COLLATZ_RUNDE42_STRATEGIEVORSCHLAG.md,29,ist der lineare Koeffizient $1/3-1/24-1/96=9/32$. Über partielle Summation ergibt sich für die erste ℓ-Faserauswahl ein oberer Logarithmus des Korrekturprodukts von $(3/
+V5,COLLATZ_RUNDE42_STRATEGIEVORSCHLAG.md,21,ngverbesserung.** Zähle für $N\le z\le X$ nur ungerade dreierfreie z. Behalte je Faser den kleinsten erlaubten Vertreter im Intervall. Wegen der Verschiebung de
+V5,COLLATZ_RUNDE42_STRATEGIEVORSCHLAG.md,67," $N>3$ und sämtliche Quellen verschieden, ungerade und dreierfrei sind. Bei einem durch drei teilbaren Komponentenminimum die erste Quelle separat bewerten. Der"
+V5,COLLATZ_RUNDE42_STRATEGIEVORSCHLAG.md,74,"us Anzahl Paritätswörter, Höhe der erreichbaren Enden, Dreierfreiheit und reservierten Werten gegen das einfache Minimum der Schranken testen. Die obere Grenze "
+V5,COLLATZ_RUNDE42_STRATEGIEVORSCHLAG.md,114,"nd tatsächliche Tiefen durch maskIff abgesichert. Auch durch drei teilbare z dürfen die Suche erfolgreich beenden. Ist y durch drei teilbar, endet die U-Rückwär"
+V5,COLLATZ_RUNDE42_STRATEGIEVORSCHLAG.md,131,tlicher Start zählt auch ohne direkten Abstieg. 27 ist durch drei teilbar.|
+V6,COLLATZ_RUNDE42_STRATEGIEVORSCHLAG.md,29,akte Zählformel ist für variables N maßgeblich. Bei $X<4N+1$ gibt es hier überhaupt keinen Gewinn.
+V5,COLLATZ_RUNDE43_ABSCHLUSS.md,9,2916t besitzt einen expliziten kleineren Seitenstart. [Dreierfreiheit](COLLATZ_RUNDE43_DREIERFREIHEIT.md) gilt überall im Zyklus. Sie verbietet dreierteilbare V
+V5,COLLATZ_RUNDE43_ADAPTIVE_LAENGEN.md,56,"Für j<c ist die Differenz durch drei teilbar. Der nächste inverse Schritt (2^a t−1)/3 ist deshalb auch auf der Kopie ganzzahlig, po"
+V6,COLLATZ_RUNDE43_AUSSCHLUSSREGELN.md,6,* D. Ungerades N≡4 modulo 9. x=(4N−1)/3 und z=(8N−5)/9 sind positive ungerade ganze Zahlen. 3z+1=2x und 3x+1=4N liefern die Tiefe
+V5,COLLATZ_RUNDE43_DREIERFREIHEIT.md,3," 2x modulo 3. Für ungerade x gilt 3x+1≡1. Daher bleibt Dreierfreiheit erhalten, und Rest 2 geht in beiden Fällen auf 1. Insbesondere gibt es keine zwei benachba"
+V5,COLLATZ_RUNDE43_DREIERFREIHEIT.md,7,r hat keinen U-Vorgänger. Sein erster U-Nachfolger ist dreierfrei. Ab dort sind Einmündungen möglich. Neben 207→… aus [Runde 42](COLLATZ_RUNDE42_BIDIREKTIONAL.m
+V5,COLLATZ_RUNDE43_EINMUENDUNG.md,20,## Neue Familie durch drei teilbarer Quellen
+V4,COLLATZ_RUNDE43_INDUKTION.md,3,"ade positive x. In Lean heißt T gleich C. H(x) bedeute ∃t≥0 mit T^t(x)=1. Setze P(n)=∀x∈[1,n] H(x) und F={x>0 | ¬H(x)}. P(0) gilt leer, P(1) durch t=0. Für den Schritt reicht H(n+1)"
+V5,COLLATZ_RUNDE43_INDUKTION.md,12,"|D · beliebiges Zyklusglied|Periodisch, dreierfrei. Keine Minimumseigenschaft erforderlich.|"
+V5,COLLATZ_RUNDE43_LEAN_PRUEFUNG.md,9,"|Dreierfreiheit und Übergang|irreversible, backwards, cycleFree, classC|"
+V5,COLLATZ_RUNDE43_SYNERGIEN.md,7,n nicht genügt. Die [Höhenbedingungen](COLLATZ_RUNDE43_DREIERFREIHEIT.md) geben an einem Komponentenminimum zusätzlich
+V5,COLLATZ_RUNDE43_SYNERGIEN.md,20,/(3xᵢ))≤∏_{j=0}^{k−1}(1+1/(3(M+2j))) durch Sortierung. Dreierfreiheit lässt die Rangfolge weiter ausdünnen. Dies sind notwendige Längen- und Produktbedingungen 
+V5,COLLATZ_RUNDE44_AUTORENBEITRAEGE.md,18,"srechnung, vollständige Überdeckung, starke Induktion, Dreierfreiheit, Sperren beschränkter Suchzeiten. Die [Beratung 42](FORSCHUNGSBERATUNG_RUNDE_42.md) trennt"
+V6,COLLATZ_RUNDE44_AUTORENBEITRAEGE.md,13,"er großen Lean-Kette, klassische Rückkehrmarken 2N und 4N, Lage von Quellen und Modulo-Bedingungen. Der Uhrwechsel wird formal kontrolliert. |"
+M4,COLLATZ_RUNDE44_FORSCHUNGSLUECKEN.md,24,ahn ist injektiv und verlässt jede endliche Menge. Die summierbare Korrektur begrenzt nur die Abweichung vom linearen logarithmischen Hauptterm. Sie verhindert 
+M3,COLLATZ_RUNDE44_GESAMTAUDIT.md,12,"geänderte Aufteilung die geometrische Schranke für die Kehrwertmasse von über 2,15 auf unter 1,661. Das ist eine Papierverbesserung einer konkreten Formel. Di"
+M4,COLLATZ_RUNDE44_GESAMTAUDIT.md,11,iefern über ihre Intervallschranke bereits qualitative Summierbarkeit. [Rozier und Terracol](https://arxiv.org/pdf/2502.00948#page=4) decken für echte paradoxe 
+M8,COLLATZ_RUNDE44_HAUPTSAETZE.md,57,"t Dichte 1/3−1/24−1/96=9/32 und Koeffizient 3/32 durch partielle Summation. Papierbeweise, keine globale Optimalität für Bahnen."
+V5,COLLATZ_RUNDE44_HAUPTSAETZE.md,57,Für k verschiedene ungerade dreierfreie Werte ab N>3 und b=⌈k/2⌉ gilt P^9≤(N+6b−3)/(N−3). Sortiert sind die beiden Einträge des j-ten
+V5,COLLATZ_RUNDE44_HAUPTSAETZE.md,75,itten mit Tiefensumme Hⱼ die Differenz m·2^Hⱼ(n−1)/3^j durch drei teilbar bleibt. Positive ungerade Kopien folgen bei jedem Schritt aus der inversen Formel. Am 
+V5,COLLATZ_RUNDE44_KLASSIFIZIERUNG.md,11,"| E Dreierfreiheit | 18 | Elimination43, einschließlich Induktionsregeln. Vorwärts kann eine verlorene Dreier"
+M3,COLLATZ_RUNDE44_LITERATUR.bib,150,"  title = {{On Bounds for Reciprocal Sums and Residues in Collatz Orbits, and Their Consequences}},"
+M3,COLLATZ_RUNDE44_LITERATUR.bib,157,"that a divergent Collatz trajectory must have summable reciprocals?}},"
+M3,COLLATZ_RUNDE44_LITERATUR.bib,159,that-a-divergent-collatz-trajectory-must-have-summable-reciprocals/516809}
+M4,COLLATZ_RUNDE44_LITERATUR.bib,157,"it known that a divergent Collatz trajectory must have summable reciprocals?}},"
+M4,COLLATZ_RUNDE44_LITERATUR.bib,159,it-known-that-a-divergent-collatz-trajectory-must-have-summable-reciprocals/516809}
+V6,COLLATZ_RUNDE44_LITERATUR.bib,82,  url = {https://doi.org/10.1070/im2000v064n06ABEH000314}
+M3,COLLATZ_RUNDE44_LITERATURVERGLEICH.md,3,"h den Funktionen und ihren Varianten unter anderem mit reciprocal sums, residue products, paradoxical sequences, coefficient stopping time, coalescence, merging"
+M3,COLLATZ_RUNDE44_LITERATURVERGLEICH.md,9,"**Kehrwerte.** In [Garcia und Tal, S. 249](https://matwbn.icm.edu.pl/ksiazki/aa/aa90/aa9033.pdf#page=5) i"
+M3,COLLATZ_RUNDE44_LITERATURVERGLEICH.md,11,that-a-divergent-collatz-trajectory-must-have-summable-reciprocals/516809) erlauben die getrennte Überprüfung. Die Schranken mit Eingaben >1 dürfen nicht unverä
+M3,COLLATZ_RUNDE44_LITERATURVERGLEICH.md,48,"rl Frinkle, Fatemeh Bagherzadeh (2026). [On Bounds for Reciprocal Sums and Residues in Collatz Orbits, and Their Consequences](https://hexagonmath.org/pdf/2611."
+M3,COLLATZ_RUNDE44_LITERATURVERGLEICH.md,49,that a divergent Collatz trajectory must have summable reciprocals?](https://mathoverflow.net/questions/513539/is-it-known-that-a-divergent-collatz-trajectory-m
+M4,COLLATZ_RUNDE44_LITERATURVERGLEICH.md,9,dichte null allein hätte nicht genügt. Die qualitative Summierbarkeit ist nach diesem Vergleich keine tragfähige Neuheitsbehauptung. Bei einem bloß endlichen in
+M4,COLLATZ_RUNDE44_LITERATURVERGLEICH.md,11,it-known-that-a-divergent-collatz-trajectory-must-have-summable-reciprocals/516809) erlauben die getrennte Überprüfung. Die Schranken mit Eingaben >1 dürfen
+M4,COLLATZ_RUNDE44_LITERATURVERGLEICH.md,37,eden. Die Potenzersparnis trägt die unten hergeleitete Summierbarkeit. |
+M4,COLLATZ_RUNDE44_LITERATURVERGLEICH.md,49,it known that a divergent Collatz trajectory must have summable reciprocals?](https://mathoverflow.net/questions/513539/is-it-known-that-a-divergent-collatz
+V5,COLLATZ_RUNDE44_LITERATURVERGLEICH.md,42,"ps://arxiv.org/pdf/1204.3904) | Preprint, Satz 4.1 für dreierfreie Ziele und gegebenes Modul mit Schranke für die Zahl ungerader Rückschritte. Satz 6.4 zu 20 mo"
+V6,COLLATZ_RUNDE44_LITERATURVERGLEICH.md,38,"lgebraic numbers. II](https://doi.org/10.1070/im2000v064n06ABEH000314) | Izv. Math. 64, 1217–1269, Hauptabschätzung. In der Projektanwendung sind die Ba"
+M1,COLLATZ_RUNDE44_NEUHEITSPRUEFUNG.md,8,"nt 1/9 und 3/32 bei injektiven Bildfasern | Elementare harmonische Summation, verwandt mit Eli93 und RT. Die Verbesserung ist innerhalb definierter Mengenmodell"
+M4,COLLATZ_RUNDE44_NEUHEITSPRUEFUNG.md,7,chranke an hohen Quellen | GT99 impliziert qualitative Summierbarkeit. NFB nennt stärkere absolute Zahlen. Als Beitrag bleiben ein expliziter höhenabhängiger Re
+V5,COLLATZ_RUNDE44_SATZINDEX.md,19,| T11 | necessary | Jedes positive Zyklusglied ist dreierfrei | Lean | [R43.cycleFree](formal/lean/CollatzFormal/Elimination43.lean#L102) |
+V5,COLLATZ_RUNDE44_SATZINDEX.md,24,essary | Rangprodukt mit Exponent 1/9 für verschiedene dreierfreie ungerade Quellen ab N>3 | paper | [R41](COLLATZ_RUNDE41_KOMPENSATION.md) |
+V5,COLLATZ_RUNDE44_SATZINDEX.md,52,| F02 | family | 4k+1 für k≥1 durch drei klassische Schritte | Lean | [R43.ruleB](formal/lean/CollatzFormal/Elimination43.lean#L26) |
+V6,COLLATZ_RUNDE44_SATZINDEX.md,22,"| T14 | necessary | Im selben Umlauf wird 4N vor 2N erreicht, da der ungerade Vorgänger größer als N ist | paper | [R26](formal/lean/Collat"
+M3,COLLATZ_RUNDE44_UNABHAENGIGKEIT.md,17,  A[Injektive Kurzschrittbilder] --> M[Schalen und Kehrwertmasse]
+V5,COLLATZ_RUNDE44_UNABHAENGIGKEIT.md,30,"xakten Kanten und erster Periode liefert Injektivität, Dreierfreiheit, Minimalrotation und die Rückkehr über 2N. Der letzte ungerade Vorgänger y>N erfüllt 3y+1>"
+V6,COLLATZ_RUNDE44_UNABHAENGIGKEIT.md,30,"amit ist der Exponent mindestens zwei, also folgt auch 4N. Die beiden Marken sind verschachtelt."
+V2,COLLATZ_RUNDE44_WIDERLEGUNGSPRUEFUNG.md,21,"stract vollständige Konvergenz. Der beobachtete Faktor 3^53/2^83≈2,00418 ist ein konkreter Quotient. Auf einem exakten positiven Umlauf gilt 3^k/2^A<1 weg"
+V5,COLLATZ_RUNDE44_WIDERLEGUNGSPRUEFUNG.md,23,Restregel 2→1 modulo 3 nur für C gilt. Die eigentliche Dreierfreiheit auf periodischen Bahnen bleibt korrekt.
+M4,COLLATZ_RUNDE44_WISSENSCHAFTLICHE_BEWERTUNG.md,11,s Verhalten sind klassisch oder elementar. Qualitative Summierbarkeit folgt aus [Garcia und Tal (6)](https://matwbn.icm.edu.pl/ksiazki/aa/aa90/aa9033.pdf#page=5
+V5,COLLATZ_RUNDE45_FORSCHUNGSLUECKEN.md,3,Station 178 schon eine bedingte Dichteschranke auf der dreierfreien Schicht mit unbeschränkter Besucherzeit? Der grobe Anteil reicht nicht. Zu untersuchen ist d
+V5,COLLATZ_RUNDE45_LITERATURRECHERCHE.md,14,"ttps://arxiv.org/pdf/1204.3904#page=7)|T, Rückwege von dreierfreien Zielen zu vorgeschriebenen Klassen, Zahl ungerader Rückoperationen kontrolliert.|r=0 als Zie"
+V5,COLLATZ_RUNDE45_NEUHEITSPRUEFUNG.md,13, allein folgt keine positive Schnittmenge mit den zwei dreierfreien Dritteln. Denkbar wäre eine Konzentration im übrigen Drittel. Umgekehrt bedeutet eine große 
+V4,COLLATZ_RUNDE45_RUECKKOPPLUNGEN.md,5,"    ∀ ungerade n>1 ∃ i, m(U^i(n))<n."
+V5,COLLATZ_RUNDE46_100_PROZENT.md,7,"te einzelne Treffer sind möglich, etwa 9→7 unter U und dreierfrei 17→13. Die logarithmischen Schrittänderungen summieren sich zur Endabweichung mit Vorzeichen. "
+V2,COLLATZ_RUNDE46_12_17_STRUKTUREN.md,7,e wächst der Endwert strikt um mindestens den Faktor G=3^53/2^84>1. Plus eins verstärkt diese Richtung. Der Abschnitt kann über mehrere Perioden gehen.
+V5,COLLATZ_RUNDE46_FEHLENDES_LEMMA.md,3,"fen ab ungeradem n passen, mit paarweise verschiedenen dreierfreien Quellen ≥n und erster Quelle n. Verlange für die ersten k Quellen die bewiesenen Belegungsgr"
+V5,COLLATZ_RUNDE46_FORSCHUNGSAUFTRAG.md,646,"- die Dreierfreiheit sämtlicher Zykluszustände,"
+V6,COLLATZ_RUNDE46_FORSCHUNGSAUFTRAG.md,356,"4N,\;8N,\;16N,\;32N,\;64N,\ldots"
+V6,COLLATZ_RUNDE46_FORSCHUNGSAUFTRAG.md,522,4N\rightarrow2N\rightarrow N
+V6,COLLATZ_RUNDE46_FORSCHUNGSAUFTRAG.md,645,"- die Rückkehrbedingungen über \(4N\) beziehungsweise \(2^aN\),"
+M4,COLLATZ_RUNDE46_KOMPENSATION.md,28,rodukt sind am selben Pfad auszuwerten. Sie sind keine summierbaren unabhängigen Verluste.
+V5,COLLATZ_RUNDE46_MATHEMATISCHE_ANLAGE.md,35," für den ersten Wert s legale Rückschritte mit jeweils dreierfreiem Ergebnis. Das geht, da unter den drei gleichparitären Tiefen in sechs aufeinanderfolgenden p"
+V5,COLLATZ_RUNDE46_MATHEMATISCHE_ANLAGE.md,43,"116.640 sind dreierteilbar, 71.604 dreierfrei. Alle erfüllen n≡3 mod 4, n mod 16 in {7,11,15}. Alle sieben Bilder sind strikt größer als n. "
+V5,COLLATZ_RUNDE46_MATHEMATISCHE_ANLAGE.md,49,    Z = {x mod 12288 : x mod 4096 in B₇ und 3∤x}.
+V5,COLLATZ_RUNDE46_MATHEMATISCHE_ANLAGE.md,51,"odul teilen sich in 164.754 dreierteilbare und 329.508 dreierfreie Klassen. Die drei Werte ergeben sich aus 226 mal 2.187, 729 bzw. 1.458. Der zulässige Zyklus-"
+V5,COLLATZ_RUNDE46_MATHEMATISCHE_ANLAGE.md,59,ikt kleiner als die nächste Zweierpotenz über 3^j. Die Dreierfreiheit folgt aus dem Umlauf. Umgekehrt verspricht ein passender Rest nur die sieben lokalen Minde
+V6,COLLATZ_RUNDE46_MATHEMATISCHE_ANLAGE.md,25,    81z = 64n − 33.
+M3,COLLATZ_RUNDE46_NEUHEITSPRUEFUNG.md,3,"rgleiche der Runden 44 und 45 gezielt um Zykluslängen, Kehrwertsummen, die Näherung 1054/665 und Phasen in kurzen Höhenintervallen. Sie ist keine umfassende i"
+M3,COLLATZ_RUNDE46_NEUHEITSPRUEFUNG.md,5,inition 5 und Satz 16. Dort zählt m lokale Minima. Die Kehrwertkontrolle für die Exponentensumme ist eng verwandt. Unsere m zählen alle Bandbesuche. Die hier 
+M3,COLLATZ_RUNDE46_NEUHEITSPRUEFUNG.md,6, annähernd äquidistante logarithmische Phasen und eine Kehrwertgrenze 3611/5000 für höhere Ausgangsschwellen. Das Phasenprinzip ist somit vorbeschrieben. Die 
+V5,COLLATZ_RUNDE46_NIEDRIGBAND.md,13,te modulo 4096. Jeder Umlaufpunkt ist U-Bild und damit dreierfrei. CRT liefert genau 452 Gitterreste Z modulo 12288. Die unabhängige Aufzählung steht in Z.json.
+V5,COLLATZ_RUNDE46_RESTPFADE.md,12,|Dreierfreiheit des Starts und interner Vorgänger|bedingt|bedingt|ja|ja|nein|nein|
+V5,COLLATZ_RUNDE46_RESTPFADE.md,18,"ertragung. Jede positive U-Bahn ist ab dem ersten Bild dreierfrei. K1 impliziert K2, K2 kann vor einer Periode liegen. K3∩K2 muss beide Filter bestehen. Auf dem"
+V5,COLLATZ_RUNDE46_STRATEGIEVORSCHLAG.md,61,"s Mindesthöhe, Maximalhöhe, exakte Zweierbewertung und Dreierfreiheit. Prüfe N, M_odd, den klassischen Höchstwert 3M_odd+1, 2N, 4N und die tatsächlichen höheren"
+V5,COLLATZ_RUNDE46_STRATEGIEVORSCHLAG.md,77," der Test zirkulär. Nutze das Beispiel N≡7 mod 9, a=2, dreierfreies P aus der Beratung als Positivkontrolle."
+V6,COLLATZ_RUNDE46_STRATEGIEVORSCHLAG.md,23,bereits im Siebenerfenster identifizierten Zeugen 81z=64n−33. Suche gezielt ein Gegenbeispiel zur Fortsetzung der Zweiprofilstruktur. Ohne Beweis keine 
+V6,COLLATZ_RUNDE46_STRATEGIEVORSCHLAG.md,61,"üfe N, M_odd, den klassischen Höchstwert 3M_odd+1, 2N, 4N und die tatsächlichen höheren Marken. Nur die letzte Rohmarke verlangt einen ungeraden unmitte"
+V5,COLLATZ_RUNDE46_SYNERGIEN.md,21,"te das reduzierte System aus N≡7 mod 9, a=2 und ganzem dreierfreiem P=(2^aN−1)/3. Wegen 4·7≡1 mod 9 unmöglich. Ohne Startrest wähle N=13,P=17. Ohne a=2 wähle N="
+V5,COLLATZ_RUNDE46_UEBERGANGSGRAPH.md,3,"gt dieselbe Relation über positive a mit P ganzzahlig, dreierfrei und in der Höhe. Die Rückkehr setzt die Speicher nach vollständiger Prüfung zurück. Bandkanten"
+V5,COLLATZ_RUNDE46_VORWAERTS_RUECKWAERTS.md,7,"le Hebungen, Startgleichheit, sämtliche Zwischenhöhen, Dreierfreiheit, Injektivität und das gemeinsame Budget. Gemeinsame Wortpositionen dürfen nicht zweimal in"
+V5,COLLATZ_RUNDE46_VORWAERTS_RUECKWAERTS.md,13," Genau 2^a N mod 9 in {4,7} sichert Ganzzahligkeit und 3∤P. Für jede Einheit N mod 9 bleiben zwei Exponentenklassen modulo sechs, denn die Zweierpotenze"
+V6,COLLATZ_RUNDE46_VORWAERTS_RUECKWAERTS.md,15,"/27 ist jedes N mit 2^11N mod 9 in {4,7}, aber 3^17∤1024N+1. Wähle N≡8 mod 9. Dann ist 2^11N≡4, aber 1024N+1≡3 mod 9. Damit entfällt eine ganze Klasse t"
+M3,COLLATZ_RUNDE46_WIDERLEGUNGSPRUEFUNG.md,6,ft wird für höchstens 664 Übergänge angesetzt. Bei der Kehrwertsumme wird nach Phase sortiert. Sie benötigt keine vorherige zeitliche Sortierung der Höhen.
+V6,COLLATZ_RUNDE47_ABSCHLUSS.md,14,geordnete Zählung verlangt getrennte Stufenfolgen. Für 4N und 8N wurde im Test kein positiver Zwang gewonnen.
+V5,COLLATZ_RUNDE47_FEHLENDES_LEMMA.md,3,"2−k ln 3>0. Fixiere ungerades N≥1008755705, N≡3 mod 4, 3∤N. Betrachte k verschiedene dreierfreie ungerade Zahlen Xᵢ≥N, X₀=N. Für jedes zyklische Teilwor"
+V5,COLLATZ_RUNDE47_FENSTERZAEHLUNG.md,13,**Dreierfreiheit.** Pro Wort liegen die Endwerte im Abstandsgitter M. Dessen aufeinanderfolgende Plätze ent
+M3,COLLATZ_RUNDE47_FORSCHUNGSAUFTRAG.md,562,## 8. P6 – Verschärfung der Kehrwertbilanz
+M3,COLLATZ_RUNDE47_FORSCHUNGSAUFTRAG.md,900,"- gemeinsamer Kehrwertschranken,"
+M3,COLLATZ_RUNDE47_FORSCHUNGSAUFTRAG.md,1036,- `COLLATZ_RUNDE47_KEHRWERTBILANZ.md`
+V5,COLLATZ_RUNDE47_FORSCHUNGSAUFTRAG.md,586,"- Dreierfreiheit,"
+V6,COLLATZ_RUNDE47_FORSCHUNGSAUFTRAG.md,421,"2N,\;4N,\;8N,\;16N,\;32N,\ldots"
+V6,COLLATZ_RUNDE47_FORSCHUNGSAUFTRAG.md,441,2. Welche Mindestanzahl muss oberhalb von \(4N\) liegen?
+V5,COLLATZ_RUNDE47_GANZZAHLIGKEIT.md,5,"edingung, dass 3^i X+Bᵢ nach Division durch 2^Sᵢ nicht durch drei teilbar ist. Für einen eingehenden Abschnitt der Länge d zum Ziel Y fordert die Rückwärtsrechn"
+V5,COLLATZ_RUNDE47_HOEHENBEDARF.md,3,"b=max(0,⌈(k−P_b)/(b+1)⌉)≤u. Minimiere P_b aus Endrang, Dreierfreiheit, gegebenenfalls fünf Schnitten und der folgenden exakten Intervallrechnung. Maximiere U_b "
+V5,COLLATZ_RUNDE47_HOEHENBEDARF.md,9,"r und rückwärts stets ungerade Zähler. Entferne Starts durch drei. Übrig sind genau die dreierfreien ungeraden Starts mit diesem guten Fenster, auch wenn sie ke"
+V6,COLLATZ_RUNDE47_HOEHENSTUFEN.md,9, Bei den Vergleichsgrößen geben diese groben Tests für 4N und 8N nur null. Sie erzwingen keine unendliche Stufenfolge. Für ein einzelnes feineres Interv
+M3,COLLATZ_RUNDE47_KOMPENSATIONSKAPAZITAET.md,3,xᵢ))>0. Sei Q=∑N(1/yᵢ−1/xᵢ). Nach [P6](COLLATZ_RUNDE47_KEHRWERTBILANZ.md) gilt
+V6,COLLATZ_RUNDE47_KOMPENSATIONSKAPAZITAET.md,7,unabhängige Untergrenze der linken Seite ist max_b U_b/4 nach [P3](COLLATZ_RUNDE47_HOEHENBEDARF.md). Die folgenden stärkeren Tests beziehen sich direkt a
+V6,COLLATZ_RUNDE47_KOMPENSATIONSKAPAZITAET.md,11,"Bei 2N≤x≤3N ist der Preis ≥1/3, ab 4N mindestens 3/8. Nur 3N<x<4N ist kritisch. Sein unmittelbarer Vorgänger p=(2^a x−1)/3 liegt bei"
+M3,COLLATZ_RUNDE47_NEUHEITSPRUEFUNG.md,3,"Gezielte Suche nach „Collatz 665 1054 phase“, „reciprocal sum“, „cycle length“, „parity vectors“, „rational cycles“, „ordered windows“, „high states“ un"
+M3,COLLATZ_RUNDE47_NEUHEITSPRUEFUNG.md,6,"age=10) verknüpft das Verhältnis der Schrittsummen mit Kehrwerten entlang der aufsteigenden Abschnitte. Sein K zählt ungerade Zahlen, unser K ist die logarith"
+V5,COLLATZ_RUNDE47_NEUHEITSPRUEFUNG.md,11,"iplikation der Plätze mit der Wortzahl, den Zusatz für Dreierfreiheit und die gemeinsame Hochlaufbelastung wurde bei dieser Suche kein identischer Satz verifizi"
+V5,COLLATZ_RUNDE47_OPERATIONSABWEICHUNG.md,3," gegeben, D>0, n=⌊B/D⌋, ρ=B−Dn. Gerade, zu kleine oder durch drei teilbare n scheiden als Zyklusminimum unmittelbar aus. Bei ungeradem n und ρ>0 sei t=v₂(ρ). De"
+V5,COLLATZ_RUNDE47_PARAMETERBEREICHE.md,7,"en Abstiegstest stammen. Zusätzlich sind N≡3 mod 4 und 3∤N nötig. Für eine konstante Last auf einem Intervall [a,b] genügt zum Ausschluss 3aK+L≥480k/665"
+V5,COLLATZ_RUNDE47_PARAMETERBEREICHE.md,27,|Rang mit Dreierfreiheit b=11|1016000902|
+M3,COLLATZ_RUNDE47_STRATEGIEVORSCHLAG.md,24,|Höhenfenster gegen Kehrwertkapazität|aussichtsreiche Forschungshypothese|P1|Strikter Gewinn gegenüber allen Einzelgrenzen 
+M3,COLLATZ_RUNDE47_STRATEGIEVORSCHLAG.md,48, ihr Abstand teilbar sein. Anschließend die reduzierte Kehrwertmasse mit der tatsächlichen vergleichen. Die Grenze für u verwendet ausschließlich Ordnung und 
+M3,COLLATZ_RUNDE47_STRATEGIEVORSCHLAG.md,94,i nichtleerer Lockerung. Dann braucht man eine bessere Kehrwertobergrenze oder einen anderen Konflikt.
+M3,COLLATZ_RUNDE47_STRATEGIEVORSCHLAG.md,105,"|4|L2, Kehrwertgrenze 480/665, quantitativer Rand für injektive endliche Mengen|hoch, größere strukturelle Rei"
+M3,COLLATZ_RUNDE47_STRATEGIEVORSCHLAG.md,123,und erlaubt die Messung der bei realer Höhe verlorenen Kehrwertmasse.
+M3,COLLATZ_RUNDE47_STRATEGIEVORSCHLAG.md,134,en. Kopple diese Untergrenze ohne Doppelzählung an die Kehrwertkapazität derselben Bahn. Untersuche den Preis Q und die Reichweite der linearen Untergrenze. L
+M3,COLLATZ_RUNDE47_WIDERLEGUNGSPRUEFUNG.md,20,Die Kehrwertbilanz darf am offenen Pfad nur mit Restblock verwendet werden. Die Negativkontrollen des Kerne
+V5,COLLATZ_RUNDE47_WIDERLEGUNGSPRUEFUNG.md,11,|Dreierfreiheit des Starts vergessen|Getrennte Rückwärtszählung modulo 6 reproduziert alle 40 Tabelleneint
+V5,COLLATZ_RUNDE47_ZERLEGUNG.md,3,"1. Sei A die Summe der aᵢ. Jede Quelle ist Bild, daher dreierfrei. Schreibe xᵢ=2^hᵢ yᵢ mit ganzem hᵢ≥0 und N≤yᵢ<2N. Im Band bis λN, λ=21/20, zählen wir y als vi"
+V5,COLLATZ_RUNDE48_ASYMMETRIE.md,9,"*Eigenständige Information.** Gittermitgliedschaft und Dreierfreiheit beschränken die möglichen diskreten Kosten, Injektivität deren gemeinsame Wahl. $E=c+r$ tr"
+V5,COLLATZ_RUNDE48_FEHLENDES_LEMMA.md,5,1. Wähle $x_0=N$ und verschiedene ungerade dreierfreie $x_i\ge N$ unter der Vorwärtshülle $x_i+1\le(3/2)^i(N+1)$. Schalen und Treffer sind durch die
+V2,COLLATZ_RUNDE48_FORSCHUNGSAUFTRAG.md,563,3^53 > 2^84
+V5,COLLATZ_RUNDE48_FORSCHUNGSAUFTRAG.md,81, Verschärfte Fensterzählung unter Berücksichtigung der Dreierfreiheit.
+V5,COLLATZ_RUNDE48_FORSCHUNGSAUFTRAG.md,130,"- zwingende Dreierfreiheit,"
+V5,COLLATZ_RUNDE48_GEGENMODELLE.md,3," Potenzen auf, traversiert dann rückwärts mit Division durch drei und ermittelt alle Paare über sortierte Endwerte und binäre Suche. Der Nenner ist $G=2^{75235}"
+V5,COLLATZ_RUNDE48_GEMEINSAME_BELEGUNG.md,9,h an Zwischenstellen. Prüfe den ältesten Vorgänger auf Dreierfreiheit. Minima und wiederholte Indizes im Weg sind konsistent zu identifizieren. Ohne Identifikat
+V6,COLLATZ_RUNDE48_INJEKTIVITAET.md,10,"d $[N,\lambda N]$ genügt $(3/2)^{d-1}(\lambda N+1)-1\le4N$. Schärfer ist das Resteverfahren P4 mit $m_j=\lfloor\log_2(\lambda(3+1/N)^j)\rfloor$ und eind"
+M3,COLLATZ_RUNDE48_KOMPENSATIONSVERLUST.md,16,eparater Optima. Aus [P6 der Runde 47](COLLATZ_RUNDE47_KEHRWERTBILANZ.md) folgt $Q<C_{\max}=480k/665-3NK$. Eine größere Spannweite allein zahlt nicht automati
+V5,COLLATZ_RUNDE48_LOKALE_GRENZE.md,8,"jede Position i existiert ein ganzzahliger, ungerader, dreierfreier offener Weg von $i-H$ bis $i+H$ mit genau diesen Tiefen, Stufen und Trefferentscheidungen, d"
+V5,COLLATZ_RUNDE48_LOKALE_GRENZE.md,20," modulo $2^{S_F+1}3^{2H+1}$ zu, wenn der älteste Start dreierfrei bleibt. Der Modul ist durch eine Konstante nur in H begrenzt. Wähle N daraus zwischen $k^{3/2}"
+V5,COLLATZ_RUNDE48_LOKALE_GRENZE.md,22,"Mittelpunkt auf den nächsten zulässigen Gitterwert mit dreierfreiem ältestem Start, also um $O_H(1)$ in absoluter Höhe. Rekonstruiere beide Richtungen. Die verb"
+V6,COLLATZ_RUNDE48_LOKALE_GRENZE.md,20," seiner Inversen, da alle idealen Werte zwischen N und 4N liegen und nur endlich viele Tiefen möglich sind. Alle Fenster mit Index null erhalten ihre We"
+V6,COLLATZ_RUNDE48_LOKALE_GRENZE.md,26,"en ist $\sum_i\ln(1+1/(3x_i))\ge k/(12N+1)$, weil $x_i<4N$ und $\ln(1+t)\ge t/(1+t)$. Das übersteigt K für große k. Die vollständige Produktprüfung verw"
+M3,COLLATZ_RUNDE48_MATHEMATISCHE_ANLAGE.md,63,"4\,000\,000$ liefert die [Phasensumme](COLLATZ_RUNDE47_KEHRWERTBILANZ.md)"
+V4,COLLATZ_RUNDE48_MATHEMATISCHE_ANLAGE.md,65,"Q_{\min}\ge480k/665-3NK$ in jedem Parameterzweig. Eine gleichmäßige solche Schranke ist **offen**. Für eine strikte Verbesserung in einer Lockerung mit $N=7$ verwende $\{7,17\},\"
+V5,COLLATZ_RUNDE48_MATHEMATISCHE_ANLAGE.md,13,"$2^{S_P+S_F+1}$. Die Forderung, dass auch dieser Start dreierfrei ist, streicht genau eine Restklasse von n modulo drei. Alle späteren Punkte sind automatisch d"
+V5,COLLATZ_RUNDE48_MATHEMATISCHE_ANLAGE.md,45," Tiefe eins im Intervall [7,11] haben jeweils die zwei dreierfreien Kandidaten 7 und 11. Jedes Paar hat verschiedene Vertreter, alle drei zusammen nicht. Dies i"
+V5,COLLATZ_RUNDE48_MEHRSTUFIGE_NACHFOLGER.md,3,"jektiv. Die Schranke ist gleichmäßig scharf, sogar für dreierfreie Starts. Bei d=21 bleiben genau drei mögliche Paare von Präfixen der Länge 20. Bei jeder solch"
+V5,COLLATZ_RUNDE48_MEHRSTUFIGE_NACHFOLGER.md,30,schiedenen Werte bis zur Vereinigung sind ungerade und dreierfrei. Addition von $3\cdot2^{34}t$ an beide Starts und $3\cdot2^{34}t$ an N erhält für $t\ge0$ nich
+V5,COLLATZ_RUNDE48_MEHRSTUFIGE_NACHFOLGER.md,34,"d. Etwa $u=29$ gibt $x=1237,y=1251$ ohne Forderung der Dreierfreiheit. Mit $u=11$ erhält man $x=469,y=483$. Für beide dreierfrei muss $x\equiv2\bmod3$ gelten, e"
+V5,COLLATZ_RUNDE48_MINDESTABSTAENDE.md,5,sich der älteste Start um $2^{S_P+S_F+1}$ pro Einheit. Dreierfreiheit streicht genau eine von drei n-Klassen. Für t Kopien braucht man daher mindestens $D(3\lfl
+M3,COLLATZ_RUNDE48_NEUHEITSPRUEFUNG.md,11,.uwaterloo.ca/journals/JIS/VOL26/Hercher/hercher5.pdf)|Kehrwertkosten und Zyklusparameter. m zählt dort lokale Minima. Der vorliegende Preis betrifft Hochlauf
+M3,COLLATZ_RUNDE48_NEUHEITSPRUEFUNG.md,14,ers/231)|Online-Manuskript mit dem Raster 1054/665 und Kehrwerten. Kein Erstanspruch für das Raster. Kein vorausgesetztes Peer Review.|
+V2,COLLATZ_RUNDE48_PHASEN665.md,16,**53er-Schritt.** $3^{53}/2^{84}\approx1.002090314$ ist größer als eins. Mit $R^{53}/2^{84}$ als oberer Grenze entsteht
+V5,COLLATZ_RUNDE48_PHASENVERSCHIEBUNG.md,8,"gerichtete Schranken benutzen. Zusätzlich Ungeradheit, Dreierfreiheit und P5-Gitter verlangen. Bei exakt gleicher Phase zweier ungerader ganzer Werte wäre ihr Q"
+V5,COLLATZ_RUNDE48_PHASENVERSCHIEBUNG.md,16,ichen Anfangszahlen $2^m-1$ für ungerade $m\ge23$ sind dreierfrei und demonstrieren die lokalen Voraussetzungen unbeschränkt. Es wird keine Zyklusexistenz behau
+M3,COLLATZ_RUNDE48_WIDERLEGUNGSPRUEFUNG.md,20,ten Grenzen im Kernel?|Nein. Abdeckung und analytische Kehrwertbrücke sind weiterhin getrennte Aufgaben.|
+V5,COLLATZ_RUNDE49_ADDITIVE_KONSTANTE.md,7,der Logsumme mit d im Zähler. Der ganzzahlige Rangtest dreierfreier Quellen überträgt sich nicht automatisch. Eine universelle Forderung $d_{\min}>1$ für primit
+V6,COLLATZ_RUNDE49_EINZIGARTIGKEIT_DER_EINS.md,9,"|C, abschnittsweise|Die Marken $4N,2N,N$ kommen etwa hinter 9 mit $N=7$ vor. Der zugehörige Dreischritt beginnt bei 9.|"
+V5,COLLATZ_RUNDE49_FEHLENDES_LEMMA.md,3,"$, $k\le A<2k$, $G=2^A-3^k>0$, $N\ge4000000$ ungerade, dreierfrei, $N\equiv3\bmod4$, $3NK<kD_0$. Entferne alle durch den 665er-Preis mit P aus P8 ausgeschlossen"
+M8,COLLATZ_RUNDE49_FORSCHUNGSAUFTRAG.md,686,"- partielle Summation,"
+V6,COLLATZ_RUNDE49_FORSCHUNGSAUFTRAG.md,50,3N + 1 < 4N.
+V6,COLLATZ_RUNDE49_FORSCHUNGSAUFTRAG.md,54,4N − (3N + 1) = N − 1 > 0.
+V6,COLLATZ_RUNDE49_FORSCHUNGSAUFTRAG.md,185,N → 4N → 2N → N.
+V6,COLLATZ_RUNDE49_FORSCHUNGSAUFTRAG.md,193,3N+1 = 4N
+V6,COLLATZ_RUNDE49_FORSCHUNGSAUFTRAG.md,242,3N+N = 4N.
+V6,COLLATZ_RUNDE49_FORSCHUNGSAUFTRAG.md,246,N → 4N → 2N → N.
+V6,COLLATZ_RUNDE49_FORSCHUNGSAUFTRAG.md,423,4N → 2N → N
+V6,COLLATZ_RUNDE49_FORSCHUNGSAUFTRAG.md,1229,3N + 1 < 4N.
+V5,COLLATZ_RUNDE49_INJEKTIVITAET.md,3,"n die Starts im Abstand vier. Setze sie x und x+4. Bei Dreierfreiheit gilt $x\equiv1\bmod3$. Die eingehenden Tiefen sind daher beim kleineren gerade, beim größe"
+V6,COLLATZ_RUNDE49_MULTIPLIKATIVE_ASYMMETRIE.md,5,"Damit $1\le H<k\log_2(4/3)$ und $H\ge k\log_2(4N/(3N+1))$, bei verschiedenen Höhen sogar strikt für die untere reelle Grenze. Der Wert zwei trä"
+M3,COLLATZ_RUNDE49_NEUHEITSPRUEFUNG.md,3,"nalen Zyklen, affinen Wörtern, logarithmischen Phasen, Kehrwertgrenzen und ausführbaren Lean-Quellen. Er ergänzt die [Recherche aus Runde 48](COLLATZ_RUNDE48_"
+M3,COLLATZ_RUNDE49_NEUHEITSPRUEFUNG.md,7,"nals/JIS/VOL26/Hercher/hercher5.pdf#page=10) verknüpft Kehrwertabschätzungen und Zyklenverhältnisse. Die Parameter K,L dort sind Anzahlen. Die hiesige logarit"
+M3,COLLATZ_RUNDE49_OBERGRENZE_N.md,14,"giert. Die Iteration rundet die Potenz nach unten, den Kehrwert nach oben. Jede Zelle des konstanten e bis 1050000000 wird einzeln geschnitten, darüber reicht"
+V2,COLLATZ_RUNDE49_OBERGRENZE_N.md,3,B. für $A/k\ge8/5$ bereits unter vier Millionen. Auch $3^{53}>2^{84}$ beseitigt $53A\le84k$. Bei guten oberen Approximationen geht $K/k$ gegen null. Die [M
+V5,COLLATZ_RUNDE49_POSITIVES_R.md,9,"e sind 27, 31, 47, 63 und 71. Jede hat unendlich viele dreierfreie Vertreter per CRT. Dies erweitert $N\equiv-1\bmod8192$. Bei 24 bleiben 7033104 von 3611535862"
+V5,COLLATZ_RUNDE49_VARIABLENELIMINATION.md,3,"it $N=x_0>1$, $M=\max x_i$, k verschiedenen ungeraden, dreierfreien Quellen. $a_i=v_2(3x_i+1)$, $S_i=\sum_{j<i}a_j$, $A=S_k$, $K=A\ln2-k\ln3$, $h_i=\lfloor\log_"
+V6,COLLATZ_RUNDE50_ARBEITSSTATUS.md,5, öffentliche und 20 private Theoreme. Nanoda hat alle 24 neuen Wurzeln angenommen und die Kontrolle ohne propext abgewiesen. Zwei Innenlücken 637 und 853
+V5,COLLATZ_RUNDE50_ENERGIEBILANZ.md,51,"geraden Eingänge aufsteigend. Sie sind verschieden und dreierfrei, denn T erhält Dreierfreiheit und jede Periode enthält einen ungeraden Schritt. Sei $b_j$ die "
+V6,COLLATZ_RUNDE50_ENERGIEBILANZ.md,25,"R49 und der Mindesthöhe folgt zusätzlich $H\ge k\log_2(4N/(3N+1))$. Die ganze Zahl H zählt den Saldo der Kurzschritte, die Größe h ist hier keine dyadis"
+M3,COLLATZ_RUNDE50_EXPONENTIALFUNKTION.md,11,E50_KOMPENSATION.md) nutzen die andere Krümmung in der Kehrwertvariablen.
+V5,COLLATZ_RUNDE50_FEHLENDES_LEMMA.md,3,"ahl](COLLATZ_RUNDE49_FEHLENDES_LEMMA.md) mit ungeradem dreierfreiem $N\ge4000000$, $N\equiv3\bmod4$, $k\ge7621$, $k\le A<2k$, G positiv und tatsächlichem versch"
+V5,COLLATZ_RUNDE50_FEHLENDES_LEMMA.md,9,"n und ganzzahligen Zustände. Dabei teilt man rückwärts durch drei, dessen Teilbarkeit der vollständige Offset modulo sukzessiver Dreierpotenzen garantiert. Äqui"
+M3,COLLATZ_RUNDE50_FLIPPER_HYPOTHESE.md,28,abgeschlossene Mengen. Daraus folgt Summierbarkeit der Kehrwerte und damit der Korrekturen. Für die Kurzbahn kann man auch jede zusätzliche Halbierungskette e
+M4,COLLATZ_RUNDE50_FLIPPER_HYPOTHESE.md,19,"len als null gesetzt, gehen gegen null. Cesàro genügt, Summierbarkeit wird hier nicht gebraucht. Damit $\liminf p_m\ge1/\gamma=0{,}63092975357\ldots$. Das ist d"
+M4,COLLATZ_RUNDE50_FLIPPER_HYPOTHESE.md,28,injektive vorwärts abgeschlossene Mengen. Daraus folgt Summierbarkeit der Kehrwerte und damit der Korrekturen. Für die Kurzbahn kann man auch jede zusätzliche H
+M4,COLLATZ_RUNDE50_FLIPPER_HYPOTHESE.md,34,"e Verschiebung des Logarithmus ändert dies nur um eine summierbare Folge. Die [Lean-Bausteine](formal/lean/CollatzFormal/OrbitDrift.lean) decken escape, logBudg"
+M3,COLLATZ_RUNDE50_FORSCHUNGSAUFTRAG.md,750,Kehrwertreihen auf injektiven positiven Bahnen.
+M4,COLLATZ_RUNDE50_FORSCHUNGSAUFTRAG.md,749,Untersuche die Summierbarkeit geeigneter
+V6,COLLATZ_RUNDE50_FORSCHUNGSAUFTRAG.md,121,4n-(3n+1) = n-1 > 0.
+V6,COLLATZ_RUNDE50_FORSCHUNGSAUFTRAG.md,126,3n+n = 4n.
+V6,COLLATZ_RUNDE50_FORSCHUNGSAUFTRAG.md,401,d(n) = 1-(3n+1)/(4n)
+V6,COLLATZ_RUNDE50_FORSCHUNGSAUFTRAG.md,403,     = (n-1)/(4n).
+M4,COLLATZ_RUNDE50_GESAMTSYNTHESE.md,9,"nzzahlige Realisierung ein, die Höhenrechnung begrenzt summierbare Kosten. Eigenständige Wirkung wird beim Vergleich gemeinsamer und getrennter Extrema belegt. "
+V5,COLLATZ_RUNDE50_KOMPENSATION.md,15,"Eine explizite Lockerung ohne Listen nutzt die Dreierfreiheit. Seien $z_i$ aufsteigend die ungeraden dreierfreien Zahlen ab N, und $b_i$ die absteigend "
+V5,COLLATZ_RUNDE50_KOMPENSATION.md,22,"tellen sind jeweils verschieden, mit korrekten Tiefen, dreierfrei und über der erforderlichen Untergrenze außer dem Ziel N. Setze $D=27(u+1)=32076+1990656j$. De"
+V5,COLLATZ_RUNDE50_KOMPENSATION.md,24," es fünf freie Quellen $2N+i$ für i=4,6,10,12,16, alle dreierfrei und unter 4N. Ihr Produkt ist mindestens $1+5/(2N+17)>1+180/D$. Beide Vergleiche folgen durch "
+V6,COLLATZ_RUNDE50_KOMPENSATION.md,24,"n $2N+i$ für i=4,6,10,12,16, alle dreierfrei und unter 4N. Ihr Produkt ist mindestens $1+5/(2N+17)>1+180/D$. Beide Vergleiche folgen durch Einsetzen der"
+M4,COLLATZ_RUNDE50_LEMMA_L1_BIS_L6.md,7,"|L3|Summierbarkeit am Entropieexponenten und quantitative zeitliche Zählgrenze.|Papier aus W23, W24, W25, W34"
+M3,COLLATZ_RUNDE50_LITERATURVERGLEICH.md,6,L26/Hercher/hercher5.pdf#page=10) behandelt Längen und Kehrwertabschätzungen. Ein Vergleich von Periodenlängen erfordert dieselbe Zählweise und dieselbe vorau
+V5,COLLATZ_RUNDE50_MATHEMATISCHE_ANLAGE.md,67,"+1)$ notwendig, wobei Y die ersten $h'$ freien geraden dreierfreien Quellen ab 2N bezeichnet. Entferne nur tatsächlich verbrauchte Quellen. Bei $h'=0$ gilt $Z=1"
+V5,COLLATZ_RUNDE50_METHODENGRENZEN.md,3,"\ge0$ gibt es eine Summe s und beliebig große ungerade dreierfreie $N\equiv3\bmod4$, für die bei $M=2^b3^p$ zwei Restprobleme mit demselben N,t,s und kongruente"
+V5,COLLATZ_RUNDE50_METHODENGRENZEN.md,13,"v3\bmod4$. R ist modulo drei eine Zweierpotenz, also N dreierfrei. Bei Anhebung um $4\cdot3^t$ durchläuft $X=(2^sN-R)/3^t$ alle Dreierreste. Vermeide sowohl nul"
+M3,COLLATZ_RUNDE50_PUBLIKATIONSSTRATEGIE.md,15,f#page=10)|Bekannte extremale rationale Wortlage sowie Kehrwert- und Längenabschätzungen. Ein möglicher Projektbeitrag muss den zusätzlichen arithmetischen Ve
+V5,COLLATZ_RUNDE50_RESTEXTREMA.md,21,"F prüft die erste exakte Tiefe, den letzten dreierfreien Vorgänger, vier verschiedene Randwerte, Mindesthöhe und eine obere Korrekturschranke für die"
+V5,COLLATZ_RUNDE50_RESTEXTREMA.md,27,"+2916j,x+49152j)$ für $j\ge0$. Damit bleiben R und die Dreierfreiheit erhalten, denn die Verschiebung ist $12j(3^5,2^{12})$. Dieselben vier Decken sind schon du"
+V5,COLLATZ_RUNDE50_RUECKKEHRABWEICHUNG.md,5," gerade T-Eingänge. Alle späteren ungeraden Ziele sind dreierfrei. Für einen Zusatzzyklus wäre auch $3\nmid N$, $N\equiv3\bmod4$, da sonst der erste Schritt fäl"
+M1,COLLATZ_RUNDE50_STRATEGIEVORSCHLAG.md,38,"nd geometrischer Halbierungsketten, dann Vergleich mit harmonischer Reihe. R23 W24 und W34 prüfen, der Wechsel zur Kurzzeit ist der Zusatz. Testwort mit Wurzelü"
+M3,COLLATZ_RUNDE50_STRATEGIEVORSCHLAG.md,38,"**Beweis und Kontrolle.** Endliche Korrektur mittels Kehrwertreihe und geometrischer Halbierungsketten, dann Vergleich mit harmonischer Reihe. R23 W24 und W"
+M4,COLLATZ_RUNDE50_STRATEGIEVORSCHLAG.md,38,"ft, VisitCover, GrowthMasks. 3–6 Tage unter expliziter Summierbarkeit. Die formale Entladung von W24 separat kalkulieren. Quantitative Diagnose, kein zweiter un"
+M4,COLLATZ_RUNDE50_STRATEGIEVORSCHLAG.md,65,. Suche eine quantitative Unvereinbarkeit zwischen der Summierbarkeit und der Stabilisierung der kleinsten natürlichen Vertreter. Fordere eine gesonderte Analys
+M4,COLLATZ_RUNDE50_UNBESCHRAENKTE_BAHNEN.md,12,})$. Rückgewichtung der Wortmasse gibt den geometrisch summierbaren Faktor $((1-p)/p)^z$ mal $2^{b\theta}$. Also erfüllen nur $O(2^{b\theta}b^{-3/2})$ Wörter al
+M4,COLLATZ_RUNDE50_UNBESCHRAENKTE_BAHNEN.md,15, kritische Potenz der Logkorrektur im Zählergebnis ist summierbar. Der Satz ist ein Papierbeweis. Die formalen Übergänge stehen unter anderem in [VisitCover](fo
+V5,COLLATZ_RUNDE50_VORWAERTS_RUECKWAERTS.md,3,)^az\equiv1\bmod3$ ganz und dann positiv ungerade. Für Dreierfreiheit zusätzlich $2^az\not\equiv1\bmod9$. Jede zugelassene Höhe beschränkt a durch $3L+1\le2^az\
+M3,COLLATZ_RUNDE51_ABHAENGIGKEITSGRAPH.md,7,  U --> B[Kehrwertlücken]
+V6,COLLATZ_RUNDE51_ABSCHLUSS.md,38,"30. **Lean.** 14 neue Sätze einschließlich cycleSpread, jensen, sortedArea, cyclePrice, pair und split. Umfang in"
+V6,COLLATZ_RUNDE51_ABSCHLUSS.md,39,31. **Nanoda.** Sämtliche 14 neuen Wurzeln mit Abhängigkeiten wurden angenommen. Die Negativkontrolle scheiterte erwartungsge
+V5,COLLATZ_RUNDE51_ALLGEMEINER_BEWEISVERSUCH.md,15,"efe ist positiv und höchstens s−t+1. Inverse Division, Dreierfreiheit, Kollision und Resthöhe lassen den wahren Suffix übrig."
+M3,COLLATZ_RUNDE51_ALLGEMEINVERSTAENDLICH.md,9,"etischen Umlauf konnten wir aber zeigen, wie stark die Kehrwerte mindestens schwanken müssten. Diese Schwankung verringert die mögliche logarithmische Korrekt"
+V5,COLLATZ_RUNDE51_EXTREMALVERTEILUNGEN.md,3," eine gesicherte obere Höhe, D[a,b] die Zahl ungerader dreierfreier ganzer Werte in [a,b]. Dazu für r=1,5 die Differenzen der Anzahlen in r+6ℤ summieren. Dann i"
+V5,COLLATZ_RUNDE51_EXTREMALVERTEILUNGEN.md,9,"zusätzliche Dreier durch Quellen hätten, die hier aber dreierfrei sind. Genau k Dreier im gekürzten Nenner sind nötig. Eine konvergente Folge solcher k-Produkte"
+M6,COLLATZ_RUNDE51_FORSCHUNGSAUFTRAG.md,825,- Euler-Maclaurin-Formel
+M8,COLLATZ_RUNDE51_FORSCHUNGSAUFTRAG.md,823,- Partielle Summation
+M10,COLLATZ_RUNDE51_FORSCHUNGSAUFTRAG.md,827,- Majorisierung
+V5,COLLATZ_RUNDE51_FORSCHUNGSAUFTRAG.md,340,- Dreierfreiheit
+V5,COLLATZ_RUNDE51_FORSCHUNGSAUFTRAG.md,779,- Dreierfreiheit
+V5,COLLATZ_RUNDE51_FORSCHUNGSAUFTRAG.md,1166,3. Dreierfreiheit.
+V6,COLLATZ_RUNDE51_FORSCHUNGSAUFTRAG.md,185,4n-(3n+1) = n-1 > 0.
+V6,COLLATZ_RUNDE51_FORSCHUNGSAUFTRAG.md,193,3n+n = 4n.
+V6,COLLATZ_RUNDE51_FORSCHUNGSAUFTRAG.md,600,"(4N-1)/3,"
+V6,COLLATZ_RUNDE51_FORSCHUNGSAUFTRAG.md,606,"4N,"
+V6,COLLATZ_RUNDE51_FORSCHUNGSAUFTRAG.md,619,N ≤ x < (4N-1)/3
+V5,COLLATZ_RUNDE51_GANZZAHLIGE_ZIRKULATION.md,3,",a,y) mit y=U(x), a exakt, N≤x,y, Wachstumsdecke ab N, Dreierfreiheit und ungeraden Werten. Setze binäre Auswahl z pro Tripel, Summe eins je Position, Kapazität"
+V5,COLLATZ_RUNDE51_GEGENMODELLE.md,12,"Klassifikation für 1≤k≤9.** Produktgleichheit verlangt Dreierfreiheit, da kein Bild durch drei teilbar ist. Für das tatsächliche A gilt 3^k<2^A<4^k. Für jede so"
+M6,COLLATZ_RUNDE51_INTEGRALRECHNUNG.md,7,"ur das Maximum. Direkte Summation ist hier exakt, eine Euler-Maclaurin-Approximation bringt keinen Ausschlussvorteil."
+M6,COLLATZ_RUNDE51_INTEGRALRECHNUNG_VORPRUEFUNG.md,30, kontrollierte Korrekturen auch bei variablen Maschen. Euler–Maclaurin ist für lange reguläre Listen sinnvoll mit zertifiziertem Rest. Für endliche Sprünge ist die e
+M8,COLLATZ_RUNDE51_INTEGRALRECHNUNG_VORPRUEFUNG.md,30,rtifiziertem Rest. Für endliche Sprünge ist die exakte partielle Summation vorzuziehen.
+V5,COLLATZ_RUNDE51_INTEGRALRECHNUNG_VORPRUEFUNG.md,9," strikt bei k>1. Die exakte Rangsumme ist stärker. Bei Dreierfreiheit benutze die ersten k ungeraden Nichtvielfachen von drei ab N, also wechselnde Schritte zwe"
+M3,COLLATZ_RUNDE51_JENSEN.md,7,ie Substitution und die Kombination mit den rationalen Kehrwerten sind Papieranschlüsse.
+V6,COLLATZ_RUNDE51_JENSEN.md,5,schranke liefert k g(μ)−Σg≤V/18. Aus u²≤u/N folgt V≤k/(4N²).
+V6,COLLATZ_RUNDE51_KOMPENSATION.md,9,"ischen 2N und 3N kostet eine Stelle mindestens 1/3, ab 4N mindestens 3/8. Für 3N<x<4N liegt der Vorgänger bei Tiefe eins zwischen 2N und 8N/3, sonst übe"
+V6,COLLATZ_RUNDE51_LEAN_PRUEFUNG.md,17,"e und 20 private Sätze wurden transitiv geprüft. Alle 14 neuen Wurzeln verwenden propext, Classical.choice und Quot.sound. Der Export mit Abhängigkeiten "
+M3,COLLATZ_RUNDE51_LITERATURVERGLEICH.md,9,tzlich die tatsächliche Relation zwischen benachbarten Kehrwerten.
+M3,COLLATZ_RUNDE51_MATHEMATISCHE_ANLAGE.md,30,rung die Summe der konvexen f. Bei gegebener Summe der Kehrwerte vermindert sie hingegen die Summe der konkaven g. Diese Ordnungen dürfen nicht vertauscht wer
+M10,COLLATZ_RUNDE51_MATHEMATISCHE_ANLAGE.md,30,egebener Summe der x erhöht eine Spreizung im Sinn der Majorisierung die Summe der konvexen f. Bei gegebener Summe der Kehrwerte vermindert sie hingegen die 
+V5,COLLATZ_RUNDE51_MATHEMATISCHE_ANLAGE.md,3,"k ungeraden Quellen verschieden, positiv, ungerade und dreierfrei. Das kleinste N ist 3 modulo 4, sonst fällt die erste Kante."
+V5,COLLATZ_RUNDE51_MATHEMATISCHE_ANLAGE.md,7,tze $P(X)=\prod_{x\in X}(3x+1)/(3x)$. Auf Mengen von k dreierfreien Quellen gilt $v_3(P)=-k$. Bei einer beschränkten Höhe gibt es nur endlich viele Summen. **Au
+V5,COLLATZ_RUNDE51_MATHEMATISCHE_ANLAGE.md,13,cheidungsbaum für feste Daten auch ohne Bahniteration. Dreierfreiheit und Abstände schärfen jede Fortsetzung. Seine Größe ist nicht uniform gebunden. Bei vorgeg
+V5,COLLATZ_RUNDE51_MATHEMATISCHE_ANLAGE.md,24,"Die beiden Listen sind jeweils injektiv, ungerade und dreierfrei, mit demselben Minimum. Die tatsächliche Tiefensumme ist 27. Beide Produkte sind"
+V5,COLLATZ_RUNDE51_MATHEMATISCHE_ANLAGE.md,28,"ausch von 499 durch 487 oder 503, beide 3 modulo 4 und dreierfrei. Lässt man im Vergleich nur die zwei Alternativen zu, liegt K in einer echten Innenlücke der e"
+V5,COLLATZ_RUNDE51_MATHEMATISCHE_ANLAGE.md,36,"ind dann ungerade, positiv und die Tiefen exakt. y ist dreierfrei durch die Kante aus z. Für dreierfreies z ist zusätzlich $2^{a+b}N\not\equiv2^a+3\bmod27$ nöti"
+M3,COLLATZ_RUNDE51_MINDESTSTREUUNG.md,3,"man mindestens (v−r)H(20/21−1/2)²/(kN²). Für feste Rückkehrwerte lassen sich sämtliche zugehörigen Paare exakt einsetzen. Bei Abstand d und Obergrenzen B_i,B_"
+M3,COLLATZ_RUNDE51_MINDESTSTREUUNG.md,5,kV). Das beweist V≥kμ²((N−1)/(6N−2))². Bei n fallenden Kehrwertkanten gilt auch 4V≥T²(1/n+1/(k−n)) durch Cauchy und Zentrierung. Beide Richtungen müssen bei N
+V6,COLLATZ_RUNDE51_MINDESTSTREUUNG.md,7,"Kantenformel.** Bei Tiefe eins gilt v/u<2/3, sonst v/u≥4N/(3N+1). Also ist P=(3v−2u)((3N+1)v−4Nu)≥0. Summiere"
+V5,COLLATZ_RUNDE51_MOMENTE.md,5," Produktgleichheit verlangt. Betrachte alle x≡0 mod 5, dreierfrei, mit x≡3 mod 4 oder x≡1 mod 8. Beide Klassen sind unbeschränkt, die Tiefen eins bzw. zwei. Säm"
+V5,COLLATZ_RUNDE51_RESTEXTREMA.md,3,"n lässt alle 102. y=125, z=83 bzw. 1333 sind ungerade, dreierfrei, ohne Kollision und erfüllen beide Kanten. q=8 und (d,R_M)=(13,4153),(9,6713). Im ersten Fall "
+V5,COLLATZ_RUNDE51_RESTEXTREMA.md,18,"E verwendet pro Position alle ungeraden dreierfreien Quellen über N im Wachstumsbereich mit richtiger Bewertung des gewählten Wortes, U-Bild ≥N, "
+V5,COLLATZ_RUNDE51_RUECKKEHRTIEFEN.md,5,"keit von y, dann folgt aus der zweiten Division dessen Dreierfreiheit. Positive Tiefen erzwingen ungerade Quotienten und damit exakte Bewertungen. Die Potenzen "
+V6,COLLATZ_RUNDE51_SCHWELLENERHALTUNG.md,3,"<x}. Summation gibt D=A−B. Bei Minimum N gilt für N≤x<(4N−1)/3 zwingend a=1, denn 4U(x)≤3x+1 würde U(x)<N erzwingen. Gleichheit am rechten Rand erlaubt "
+M3,COLLATZ_RUNDE51_STRATEGIEVORSCHLAG.md,33,"z auf offenen Wegen ohne Randterm. Lean über rationale Kehrwerte, zyklische Summen und danach Mathlib Jensen für die Kombination. Cut41.variance nur als algeb"
+M3,COLLATZ_RUNDE51_STRATEGIEVORSCHLAG.md,41,"n plus beschränkten Korrekturterm ersetzen, sofern die Kehrwertreihe konvergiert. Gegenprobe sind periodisch gleiche Zustände und Wörter mit kurzen Wiederholu"
+M8,COLLATZ_RUNDE51_STRATEGIEVORSCHLAG.md,29,"tauschbeweis wäre erforderlich. Aufwand hoch, endliche partielle Summation vor reellen Integralen. **Priorität 1.**"
+V5,COLLATZ_RUNDE51_STRATEGIEVORSCHLAG.md,37,Für festes k und dreierfreie positive ganzzahlige Quellen ist $2^A/3^k$ bei positivem ganzem A kein Häufungswert verschied
+V5,COLLATZ_RUNDE51_STRATEGIEVORSCHLAG.md,45," Forschungshypothese.** Für jedes Tripel mit ungeradem dreierfreiem $N\equiv3\bmod4$, $N\ge4000000$, $k\ge7621$, $k\le A<2k$, $K>0$ betrachte $j=\lfloor k/2\rfl"
+V5,COLLATZ_RUNDE51_STRATEGIEVORSCHLAG.md,47,"ktive Belegung innerhalb der unabhängigen Bahnhöhe mit Dreierfreiheit, festen Randstellen und den in W möglichen lokalen Tiefen. Das Bild jeder Quelle liegt in "
+M3,COLLATZ_RUNDE51_STREUUNG_VORPRUEFUNG.md,3,"garithmen sind natürlich. $u_i=1/x_i$ bezeichnet einen Kehrwert, U die ungerade Abbildung und H hier die Anzahl der Stellen $x_i\ge2N$. Die frühere Bezeichnun"
+M3,COLLATZ_RUNDE51_STREUUNG_VORPRUEFUNG.md,13,ektunterlagen fand sich diese konkrete Kombination für Kehrwerte nicht.
+M3,COLLATZ_RUNDE51_STREUUNG_VORPRUEFUNG.md,22, liefert die Distanz allein keine positive universelle Kehrwerttrennung. Verschiedene Schnitte desselben Wortes nicht addieren.
+V5,COLLATZ_RUNDE51_STREUUNG_VORPRUEFUNG.md,20,"* Sind $d_j$ die aufsteigenden ungeraden dreierfreien Zahlen ab N, $d_0=N$, so liefert der Stern um N bereits $kV\ge\sum_{j=1}^{k-1}(1/N-1/d_j)^2$"
+V5,COLLATZ_RUNDE51_SYNERGIEN.md,11,"|L5|Dreierfreie Quellen, festes k,A, keine gleichmäßige Lücke|"
+V5,COLLATZ_RUNDE51_SYNERGIEN.md,21,"ungen des Auftrags. Erzeuge erst Minimum, verschiedene dreierfreie Stellen und echten Hinweg (1–4), erzeuge Endzweige, Masken, Offsets und Höhen (5–8). Kopple H"
+M1,COLLATZ_RUNDE51_UNBESCHRAENKTE_BAHNEN.md,7," schließt unter beschränkter Korrektur Flucht aus, mit harmonischer Schranke allein zunächst nur exponentielle Flucht. Ein strikt negativer mittlerer Gewinn gen"
+M4,COLLATZ_RUNDE51_UNBESCHRAENKTE_BAHNEN.md,7, Injektivität und f(x)≤1/(3x). Unter der stärkeren R50-Summierbarkeit ist sie beschränkt. Daher liminf a_j/j≥1/log₂3 und für lineare Komplexität limsup a_j/j≥(1
+V5,COLLATZ_RUNDE51_VORWAERTSPRAEFIXE.md,3,"j}aᵢ, A=Sₖ, G=2^A−3^k und K=ln(2^A/3^k). Kein Ziel ist durch drei teilbar. Am Minimum muss a₀=1 gelten, also N≡3 mod 4."
+M4,COLLATZ_STRUKTURELLE_KOMPENSATION_RUNDE_25.md,43,für k positiv. Insbesondere besteht es den gewichteten Summierbarkeitstest aus [Runde 24](COLLATZ_SYNERGIEN_RUNDE_24.md). Alle endlichen Masken besitzen positiv
+M3,COLLATZ_SYNERGIEN_ABHAENGIGKEITEN_RUNDE_10.md,211,eichung mit relativem Fehler höchstens $1/(6N)$ in die Kehrwertsumme. | Die beiden Grenzen erzwingen keinen Widerspruch. |
+V6,COLLATZ_SYNERGIEN_ABHAENGIGKEITEN_RUNDE_10.md,25,"n Abstiegsstart. Folglich $X_h\le(2M-1)/3$ und $Y_h\ge(4N-1)/3$, unabhängig von der Zuordnung. Bei $C>4/3$ folgt $(C-4/3)N<2\delta/3$. Bei $C<4/3$ folgt"
+M3,COLLATZ_SYNERGIEN_ABHAENGIGKEITEN_RUNDE_13.md,56,au $2^j y$ für $0\le j\le\beta$. Für die Summe $H$ der Kehrwerte aller gewöhnlichen Zustände folgt
+V6,COLLATZ_SYNERGIEN_GESAMTSYSTEM_RUNDE_11.md,9,lartikel von Matveev](https://doi.org/10.1070/IM2000v064n06ABEH000314) behandelt logarithmische Linearformen. Hier wird ausdrücklich die in beiden Folge
+M3,COLLATZ_SYNERGIEN_RUNDE_14.md,46,eins. Q06 liefert zugleich verschwindende Summe der Talkehrwerte. Q05 verlangt trotzdem eine gemeinsame Schwelle mit linear in k wachsender Zahl von Querungen
+V5,COLLATZ_SYNERGIEN_RUNDE_18.md,76,"| C01–C08, D01–D07 | Dreierfreiheit, gleiche Fenster und zugehörige Abstände, Vorzeichen und Phasenzahlen. Ein eingehender Exp"
+V6,COLLATZ_SYNERGIEN_RUNDE_18.md,12,"egen $N\equiv3\bmod4$ gilt $4M\le9N+1$, daher $27M+37<64N$. Diese letzte Bedingung allein erzwingt bereits ein binäres Wort und schließt drei aufeinande"
+V6,COLLATZ_SYNERGIEN_RUNDE_18.md,25,"Für $i=u,v$ gilt $9i+7<16N$ aus $N\ge19$ bzw. $27M+37<64N$. Eine zweite 2 ist unmöglich. Daher sind $U(u),U(v)$ beide $3\bmod4$. Mit ganzen x und y folg"
+V5,COLLATZ_SYNERGIEN_RUNDE_19.md,21,"| C01–C08, D01–D07 | Dreierfreiheit, Fensterabstände, Richtungen und Lauflängen. Die vier Extremtests dürfen nur im bewiesenen"
+V5,COLLATZ_SYNERGIEN_RUNDE_20.md,43,"| C01–C08, D01–D07 | Dreierfreiheit, Fensterabstände, Richtungswechsel und Phasenzahlen. Ein gewöhnliches negatives Abstandser"
+M3,COLLATZ_SYNERGIEN_RUNDE_21.md,23,ligen Start enthält. Dichte null und sogar summierbare Kehrwerte sind mit einer nichtleeren Menge vereinbar.
+M4,COLLATZ_SYNERGIEN_RUNDE_21.md,23,iven ganzzahligen Start enthält. Dichte null und sogar summierbare Kehrwerte sind mit einer nichtleeren Menge vereinbar.
+M8,COLLATZ_SYNERGIEN_RUNDE_21.md,19,ibt die Behauptung. Der Exponent liegt strikt unter 1. Partielle Summation zeigt sogar $\sum_{n\in E}1/n<\infty$. Die variable Länge wurde hier über vollständige Periode
+M4,COLLATZ_SYNERGIEN_RUNDE_24.md,9,## Summierbarkeit über Blockformen
+M4,COLLATZ_SYNERGIEN_RUNDE_24.md,24,Für die nach der Summierbarkeit verbleibenden Wörter ist der [Dreierrest-Test](COLLATZ_BLOCKVERKETTUNG_RUNDE_24.md) ein ko
+M3,COLLATZ_UNENDLICHES_WACHSTUM_RUNDE_21.md,16,"ur $6j+1,6j+5$ in diesen beiden Klassen. Die Summe der Kehrwerte ist folglich höchstens die der ersten l zulässigen Werte plus 1 für den möglichen ersten Sond"
+M3,COLLATZ_UNENDLICHES_WACHSTUM_RUNDE_21.md,35,"ilt gleichmäßig auf verschobenen Abschnitten, weil die Kehrwertschranke uniform ist. Die ganzzahligen Exponenten fallen im Kreischarakter heraus. Die Aussage "
+V6,COLLATZ_VIERFACHABSTAND_RUNDE_26.md,3,"Setze $T=4N$, $Y=3x_k+1$ und $z_j=Y/2^j$ für $0\le j\le a_k=v_2(Y)$. Nur $z_{a_k}=x_{k+1}$ ist ungerade. F"
+V6,COLLATZ_VIERFACHABSTAND_RUNDE_26.md,7,"Daher trifft die Kette $4N$ genau dann, wenn $x_{k+1}=N$ und $a_k\ge2$. Der eindeutige Treffer liegt bei $j=a_k-2$. Unmit"
+V6,COLLATZ_VORHERSAGEFORMEL_RUNDE_26.md,38,"Speziell für $T=4N$ setze $s=\lfloor\log_2(3p)\rfloor-1$. Es gilt $s>k$ und $2^{s+1}<3p<2^{s+2}$, da $3^{k+1}>2^{"
+V6,COLLATZ_VORHERSAGEFORMEL_RUNDE_26.md,42,Beide Steigungen sind positiv. Bei $S<s$ ist $Y_k-4N>bN$ durch die positive Korrektur. Bei $S\ge s$ ist $4N-Y_k\ge eN-C$ durch $u(s)$. Folglich
+V6,COLLATZ_VORHERSAGEFORMEL_RUNDE_26.md,54,Kompositionen und die Startklasse. Der Überschuss $Y_k>4N$ hat daher Grenzanteil der Summen $k\le S<s$ mit s aus dem vorigen Abschnitt. Der Vorzeichenbe
+M4,COLLATZ_WACHSTUMSBEDINGUNGEN_RUNDE_23.md,55,"_i(2^{A_i}/3^i)^\theta<\infty$ | M | W09,W24 → W33 | unsummierbare kritische Wörter |"
+V6,COLLATZ_WACHSTUMSSERIEN_RUNDE_26.md,21,"x_r+1=(3/2)^r(N+1),\qquad D_r=4N+2-3(3/2)^r(N+1)."
+V6,COLLATZ_WACHSTUMSSERIEN_RUNDE_26.md,23,Die relative Abweichung ist $D_r/(4N)$ und die logarithmische $\log_2((3(3/2)^r(N+1)-2)/(4N))$. Bei $r\ge1$ ist der Überschuss stre
+M3,COLLATZ_WIDERSPRUCHSMATRIX_RUNDE_23.md,48,ps://hexagonmath.org/2611.00033v1) behandelt ebenfalls Kehrwertsummen auf nicht wiederholenden Abschnitten. Seine konkreten Konstanten werden hier nicht übern
+M4,COLLATZ_WIDERSPRUCHSMATRIX_RUNDE_23.md,20,| W31–34 × W05–06 | Dasselbe Wort muss reell summierbare Gewichte und einen positiven 2-adischen Wert tragen. | Schließlich periodische kritische Wört
+M4,COLLATZ_WIDERSPRUCHSMATRIX_RUNDE_23.md,24,nmal. Bei W43 zusätzlich eng und externe Linearform. | Summierbare Überschüsse und bis auf endlich viele obere Rundung. W43 ist kein Eingang für den Fluchtbewei
+M4,COLLATZ_WIDERSPRUCHSPRUEFUNG_RUNDE_25.md,35,gkeit. Das Ausschlussbeispiel erfüllt den rein reellen Summierbarkeitstest aus Runde 24. Eine logische Unabhängigkeit von sämtlichen früheren Bedingungen wird n
+M4,COLLATZ_WIDERSPRUCHSPRUEFUNG_RUNDE_25.md,36, die gesamte verfügbare Korrektur. Für die analytische Summierbarkeit wird der Besuchssatz der Runde 23 vorausgesetzt. Er ist in diesem Audit nicht als allgemei
+M4,COLLATZ_ZWEIADISCHE_REALISIERBARKEIT_RUNDE_23.md,45,"ann hier sogar entfallen, weil jede fliehende Bahn die Summierbarkeit erfüllt. Äquivalent dürfen Wörter mit $d_k\to0$ betrachtet werden. Die reelle Summe mit Mi"
+M4,COLLATZ_ZWEIADISCHE_REALISIERBARKEIT_RUNDE_23.md,49,A gilt $d_{j+l}/d_j=2^A/3^l$ im periodischen Teil. Für Summierbarkeit braucht man $2^A<3^l$. Der 2-adische Fixpunkt am Beginn des Schwanzes ist dann $B/(2^A-3^l
+V6,COLLATZ_ZYKLENFILTER_RUNDE_26.md,11,\boxed{Y=3x+1\le4N-810\quad\text{oder}\quad Y=4N\quad\text{oder}\quad Y\ge4N+4374.}
+V6,COLLATZ_ZYKLENFILTER_RUNDE_26.md,13,"Damit ist ein Rohwert im offenen Intervall $(4N-810,4N+4374)$ eindeutig der Rückkehr zur Minimalstelle zugeordnet. In einer primitiven Periode"
+V6,COLLATZ_ZYKLENFILTER_RUNDE_26.md,17,mod2592$ und $128N=81t+119$ für ein ganzes t. Setze $D=4N-Y$ und nehme $-4374<D<810$ an. Für die Vorgänger $r\to q\to p\to x$ muss gelten
+V6,COLLATZ_ZYKLEN_100_PROZENT_RUNDE_25.md,34,"RGIEN_RUNDE_20.md) binden die gewöhnliche Rückkehr an $4N,2N,N$ und prüfen die ganzzahlige Schließung. Die Verschiebung der 100-Prozent-Referenz ändert "
+V6,COLLATZ_ZYKLEN_2N_RUNDE_22.md,51,"Die letzte Strecke enthält $4N,2N,N$. Ihr Budget bis zum Treffer verbraucht alle k ungeraden Schritte und $A-1$ Halbierungen."
+M4,COLLATZ_ZYKLEN_SYNERGIEN_RUNDE_23.md,13,## Summierbare Überschüsse über die gesamte Periodenfamilie
+V6,COLLATZ_ZYKLEN_SYNERGIEN_RUNDE_23.md,31,tHit` und `hitUnique` liefern ab der Minimumsrotation $4N\to2N\to N$ und den einzigen Treffer von $2N$ im ersten gewöhnlichen Umlauf nach $k+A-1$ Schrit
+V6,COLLATZ_ZYKLEN_UND_DRIFT_RUNDE_21.md,39,"2^{a_{k-1}}N$, die letzte gewöhnliche Strecke enthält $4N,2N,N$. Daraus folgen für die Trefferzeit die obigen offenen Grenzen für A, jeweils um $k-1$ ve"
+V1,DAS_PARADOXON_DER_EINS.md,168,"nuarCollatzSchrankeDe.TeX#L549-L565) bezieht den Wert $0{,}00418$ auf $n$. Die [Messwerttabelle, Z. 329–378](27JanuarCollatzSchrankeDe.TeX#L329-L378) führt sie"
+V2,DAS_PARADOXON_DER_EINS.md,174,"den Schritten und 83 Halbierungen. Der lineare Faktor $3^{53}/2^{83}$ beträgt ungefähr $2{,}004180628$. Die Beiträge der Additionen kommen hinzu. Die gefil"
+V6,DAS_PARADOXON_DER_EINS.md,8,erkennung eines Beweises? Wir verfolgen die Differenz $4n-(3n+1)=n-1$ über eine ganze Periode. Sie beweist die Einzigartigkeit des bekannten Zyklus unte
+V1,Das_Paradoxon_der_Eins_DE.tex,240,"orrektur in Version 3.1, Z. 549–565} bezieht den Wert $0{,}00418$ auf $n$. Die \href{https://github.com/Clickybunty/Collatz/blob/9813cf9a62eb6166a0e23a2b1dec8c"
+V2,Das_Paradoxon_der_Eins_DE.tex,247,"den Schritten und 83 Halbierungen. Der lineare Faktor $3^{53}/2^{83}$ beträgt ungefähr $2{,}004180628$. Die Beiträge der Additionen kommen hinzu. Die gefil"
+V6,Das_Paradoxon_der_Eins_DE.tex,77,erkennung eines Beweises? Wir verfolgen die Differenz $4n-(3n+1)=n-1$ über eine ganze Periode. Sie beweist die Einzigartigkeit des bekannten Zyklus unte
+V5,FALSIFIKATION_T3_RUNDE_12.md,105,kwärtsrelationen folgen durch Subtraktion und Division durch drei. Wegen der ungeraden Zähler und des ungeraden Nenners stimmen sogar die rationalen Zweierbewer
+V6,FALSIFIKATION_T3_RUNDE_12.md,80,| 6 | $4N=3x_6+1$ | $x_6=(4N-1)/3$ |
+V6,FORSCHUNGSBERATUNG_RUNDE_28.md,125,**Zur ursprünglichen Symmetrie.** Die Marke $4n$ erklärt besonders gut den Fixpunkt 1. Nach Verkettung ist der Überschuss exakt $B_k-GN$. Der 
+V6,FORSCHUNGSBERATUNG_RUNDE_29.md,90,ch ist.** Bei zwei Treffern mit $d_j=2$ gilt direkt $M<4N$ durch Summieren von $T_v(j)\le4T_u(j)$ mit striktem Nullindex. Zusammen mit den beiden versch
+V6,FORSCHUNGSBERATUNG_RUNDE_29.md,136,$B_{(s)}^\circ\ge G L_s$ folgen. Der neue Vergleich $M<4N$ im Zweitrefferfall liefert dabei eine obere Grenze für den Aufwand expandierender Blöcke und 
+V6,FORSCHUNGSBERATUNG_RUNDE_29.md,148," r prüfen. Ein Folgelemma soll $h=2,k\ge8\Rightarrow M<4N$ liefern. Die beiden Vorsprünge bleiben frei."
+V5,FORSCHUNGSBERATUNG_RUNDE_35.md,22, zulässigen Hebungen modulo $3^{h+1}$ für den ältesten dreierfreien Vorgänger. Dazu kommen feste Fenster- und Vergleichsmoduli. [V2](COLLATZ_RUNDE35_STRATEGIEVO
+V5,FORSCHUNGSBERATUNG_RUNDE_35.md,25,"5. **Notwendig oder gewählt.** Exakte Übergänge, Dreierfreiheit, Injektivität innerhalb der primitiven Periode, Mindesthöhe, positive Bilanz, alle korrekt"
+V5,FORSCHUNGSBERATUNG_RUNDE_35.md,60,* **Dreierfreiheit.** [V3](COLLATZ_RUNDE35_STRATEGIEVORSCHLAG.md) summiert die ersten k Vertreter der Klassen
+V5,FORSCHUNGSBERATUNG_RUNDE_35.md,92,"1,3). Die Zustände sind verschiedene positive ungerade dreierfreie Zahlen, die Ausgangsbewertungen und eingehenden Dreierreste stimmen. $2^5>3^3$. Es gilt $-59-"
+V5,FORSCHUNGSBERATUNG_RUNDE_35.md,176,"le(1+1/(3N))^k$, exakte Endstücke oberhalb N, ungerade dreierfreie Rückwärtszustände, Maximalrun sechs, die [globale M02-Variante](COLLATZ_RUNDE34_VERGLEICHSGRU"
+V6,FORSCHUNGSBERATUNG_RUNDE_35.md,43,| festes Vierfachziel | $4N-(3x_i+1)=N-1-3(x_i-N)$ | kann wechseln |
+V6,FORSCHUNGSBERATUNG_RUNDE_35.md,124," der zweite Rohwert $(9N+5)/2$. Die Abstände zum Ziel $4N$ sind $N-1$ und $(N+5)/2$. Gleichheit ergibt eindeutig N=7, tatsächlich mit erster Tiefe eins."
+V6,FORSCHUNGSBERATUNG_RUNDE_36.md,39,"quiv10\bmod24$. Das Intervall $[-7,5]$ enthält weder −14 noch 10 noch einen anderen Vertreter. **Die verbotene Restphase der Indexdifferenz im begrenzten"
+M3,FORSCHUNGSBERATUNG_RUNDE_37.md,85,"e Bahn hat strikte zukünftige Minima. Bei summierbaren Kehrwerten bleibt die logarithmische additive Korrektur wegen $\log(1+1/(3x))\le1/(3x)$ beschränkt, der"
+M4,FORSCHUNGSBERATUNG_RUNDE_37.md,85, divergierende Bahn hat strikte zukünftige Minima. Bei summierbaren Kehrwerten bleibt die logarithmische additive Korrektur wegen $\log(1+1/(3x))\le1/(3x)$ besc
+V5,FORSCHUNGSBERATUNG_RUNDE_37.md,89,"same Primzahligkeit mehrerer Werte folgt daraus nicht. Dreierfreiheit auf Zyklusstellen, feste Faktoren in einer Progression und gekoppelte Primzahlpotenzreste "
+V5,FORSCHUNGSBERATUNG_RUNDE_38.md,88,"ngaben bereits A. Die Dreierbewertung verschwindet bei Dreierfreiheit. Für p≥5 sind einseitige Träger, erzwungene Überschüsse oder Lücken in der Menge erreichba"
+V6,FORSCHUNGSBERATUNG_RUNDE_38.md,82,unkte darüber. Sie ist weder der lineare Fehlbetrag 1054 noch unmittelbar der logarithmische Abstand. Sie entsteht aus der kleinsten verfügbaren gemeinsa
+M3,FORSCHUNGSBERATUNG_RUNDE_42.md,86,edu.pl/ksiazki/aa/aa90/aa9033.pdf) und [Diskussion zur Kehrwertsummierbarkeit](https://mathoverflow.net/questions/513539/is-it-known-that-a-divergent-collatz-
+M3,FORSCHUNGSBERATUNG_RUNDE_42.md,101,ensation|Die Injektivität späterer Bilder begrenzt die Kehrwertmasse. Für Untergrenzen müssen tatsächlich notwendige Besuche in kleinen Höhen bewiesen werden.
+M4,FORSCHUNGSBERATUNG_RUNDE_42.md,86,siazki/aa/aa90/aa9033.pdf) und [Diskussion zur Kehrwertsummierbarkeit](https://mathoverflow.net/questions/513539/is-it-known-that-a-divergent-collatz-trajectory
+V3,FORSCHUNGSBERATUNG_RUNDE_42.md,15,"ber j gibt $R_j=\{n>0:\exists i\le j,\ T^i(n)=1\}$. Im Induktionsschritt sind die beiden angegebenen Vorgängertypen vollständig. Also ist $R=\mathbb N_{>0}$ genau die "
+V5,FORSCHUNGSBERATUNG_RUNDE_42.md,37,gt durch Kubieren eines Werts $1+3u$ und Abspalten des dreierfreien Exponenten über die geometrische Summe. Modulo $2^r$ stabilisiert sich p ab $a_0+2j\ge r$ au
+V5,FORSCHUNGSBERATUNG_RUNDE_42.md,47,ens N.|N muss weder periodisch noch als ungerader Wert dreierfrei vorausgesetzt werden.|
+V5,FORSCHUNGSBERATUNG_RUNDE_42.md,49,"|Z Minimum eines zusätzlichen U-Zyklus|Dreierfrei als U-Bild, primitive Umlaufwerte verschieden, exakte Rückkehr.|Ein seitlicher Vorgänger kann "
+V5,FORSCHUNGSBERATUNG_RUNDE_42.md,52,ann die Untersuchung an $U(M)$ fortgesetzt werden. Aus Dreierfreiheit von $U(M)$ folgt keine Dreierfreiheit von M. Ein ungerades Vielfaches von drei kann Vorläu
+V5,FORSCHUNGSBERATUNG_RUNDE_42.md,58,orlauf und spätestens einer U-Kante zu einem ungeraden dreierfreien y in F. Von y aus kann man in jedem Schritt die ersten drei zulässigen Tiefen ab zwei nehmen
+V5,FORSCHUNGSBERATUNG_RUNDE_42.md,82,ntere Zählschranke für den inversen Orbit eines festen dreierfreien Ziels.|Kein oberer Ausnahmesatz und keine positive Dichte daraus.|
+V5,FORSCHUNGSBERATUNG_RUNDE_42.md,84,"/arxiv.org/pdf/1204.3904), §§3–6|Satz 4.1 begrenzt für dreierfreie Wurzeln die Zahl inverser ungerader Kurzschritte zu vorgegebenen Progressionen. Satz 6.4 erzw"
+V5,FORSCHUNGSBERATUNG_RUNDE_46.md,38,"|B Dreierteilbarkeit|116.640 ja, 71.604 nein. Dreierfreiheit am Start wäre für K1 und K2 eine unzulässige pauschale Zusatzannahme.|"
+V5,FORSCHUNGSBERATUNG_RUNDE_46.md,47,**Besonderheit der dreierfreien Schicht.** Die einzige fehlende Teilmenge des Produkts beginnt ternär bei 60 modulo 81 und i
+V5,FORSCHUNGSBERATUNG_RUNDE_46.md,59,|T11 Dreierfreiheit des Starts|bei Zykluslage|bei Zykluslage|ja|ja|offen|offen|
+V5,FORSCHUNGSBERATUNG_RUNDE_46.md,73,rmenge Z₇ für K3 ergibt sich aus fehlendem Abstieg und Dreierfreiheit. Sie hat **329.508** Zellen auf dem Vergleichsmodul. Das Weglassen der 257.904 Zellen auße
+V5,FORSCHUNGSBERATUNG_RUNDE_46.md,75,"## 5. Dreierfreiheit, Rückkehr und Häufigkeiten"
+V5,FORSCHUNGSBERATUNG_RUNDE_46.md,77,i. Auf U-Ebene ist x_(i+1)≡(−1)^a_i mod 3. Die gesamte Dreierfreiheit folgt bereits aus echten zyklischen Kanten. Sie liefert keine unabhängigen Ausschlussfakto
+V5,FORSCHUNGSBERATUNG_RUNDE_46.md,79," Rohwert am Beginn der Kette ist genau 2^aN. Für einen dreierfreien Vorgänger gilt 2^aN mod 9 in {4,7}. Exhaustion nach der Ordnung sechs von 2 modulo 9 ergibt"
+V5,FORSCHUNGSBERATUNG_RUNDE_46.md,86,Jeder dreierfreie Rest erlaubt lokal unendlich viele Tiefen. Bei zusätzlicher oberer Höhe M muss 2^aN≤3M+1 gelt
+V5,FORSCHUNGSBERATUNG_RUNDE_46.md,88,"n der lokalen Lockerung besteht aus N≡7 mod 9, a=2 und dreierfreiem ganzzahligem P bei festgehaltener Vorgängerformel. N=7 liefert P=9, a=4 liefert bei N=7 den "
+V5,FORSCHUNGSBERATUNG_RUNDE_46.md,96,R für alle R würde n=1 erzwingen. Endliche Glieder der dreierfreien Familien sind damit nicht als K3 oder K4 ausgeschlossen. Die Anker 3 und 9 des Papierzusatze
+V6,FORSCHUNGSBERATUNG_RUNDE_46.md,38,"|B Dreierteilbarkeit|116.640 ja, 71.604 nein. Dreierfreiheit am Start wäre für K1 und K2 eine unzulässige pauschale Zusatzannahme.|"
+V6,FORSCHUNGSBERATUNG_RUNDE_46.md,43,ehlendes Rechteck erklärt die Kopplung. Der Zeuge 81z=64n−33 erfasst die Differenz bei Anfang 12 und n≡60 mod 81. Spätere Schritte dürfen die hier redun
+V6,FORSCHUNGSBERATUNG_RUNDE_46.md,61,|T13–14 terminale Marke ≥4N am eigenen Start|bei K3|bei K3|ja|am Minimum|am späteren Minimum|entfällt|
+V6,FORSCHUNGSBERATUNG_RUNDE_46.md,79,"ger kleiner wäre. Die absteigende Kette enthält 2N und 4N, bei a≥3 zusätzlich 8N. Der Rohwert am Beginn der Kette ist genau 2^aN. Für einen dreierfreien"
+V1,FORSCHUNGSBERATUNG_RUNDE_47.md,73,"Der lineare Abstand beträgt ungefähr 0,00418062808217 relativ zum Start oder 0,00209031404109 relativ zum Ziel. Die 0,2090314 Prozent sind "
+V2,FORSCHUNGSBERATUNG_RUNDE_47.md,48,"r(ℓⱼ/4), f gleich der Zahl nichtleerer Reste und g=log(3^53/2^84)>0 ist die elementare Gesamtbilanz mindestens Fg−f log λ. Ein Restblock besitzt selbst zw"
+V2,FORSCHUNGSBERATUNG_RUNDE_47.md,70,"    y/n−2 = (3^53/2^83−2) + B′/(2^83 n),"
+V2,FORSCHUNGSBERATUNG_RUNDE_47.md,71,    3^53/2^83−2 = 2(3^53/2^84−1).
+V6,FORSCHUNGSBERATUNG_RUNDE_47.md,23,"3. **Gegenseitiger Ausschluss.** Auch 24 neben 24 und 29 neben 29 scheitern, jeweils an entgegengesetzten Bandrändern. Eine allgemeine Mi"
+M3,FORSCHUNGSBERATUNG_RUNDE_48.md,47,"g, lokale Markenrechnung|Schärfere Hochlaufdeckung und Kehrwertsumme an tatsächliche Cycle-Quellen anbinden|"
+M3,FORSCHUNGSBERATUNG_RUNDE_48.md,64,"42869/10^9$ und $10001/10000$ aus [P6](COLLATZ_RUNDE47_KEHRWERTBILANZ.md), geometrische Summe <480, zyklische Summation, Produkt und Logarithmus, Q und Schale"
+M3,FORSCHUNGSBERATUNG_RUNDE_48.md,77,"26/Hercher/hercher5.pdf) verbindet Zyklusparameter und Kehrwerte. Sein m zählt lokale Minima. [Barina, Improved verification limit](https://link.springer.com/"
+M4,FORSCHUNGSBERATUNG_RUNDE_50.md,36,as Wurzelbeispiel im Flipper-Dokument besteht auch den Summierbarkeitstest.
+M1,FORSCHUNGSBERATUNG_RUNDE_51.md,39,log_2 T^m n=\log_2 n+g_m+O_n(1)$. Ohne W23 genügt eine harmonische Korrektur $O(\log(j+1))$ aus der Verschiedenheit der ersten j Werte. Bei subexponentieller Fl
+M3,FORSCHUNGSBERATUNG_RUNDE_51.md,39,"\max(g_i,g_j)+O_n(1)$ unter der R50-Summierbarkeit der Kehrwerte. Denn $\log_2 T^m n=\log_2 n+g_m+O_n(1)$. Ohne W23 genügt eine harmonische Korrektur $O(\log("
+M4,FORSCHUNGSBERATUNG_RUNDE_51.md,39,"Quellen sogar $L\le\max(g_i,g_j)+O_n(1)$ unter der R50-Summierbarkeit der Kehrwerte. Denn $\log_2 T^m n=\log_2 n+g_m+O_n(1)$. Ohne W23 genügt eine harmonische K"
+V5,FORSCHUNGSBERATUNG_RUNDE_51.md,49,nen Kanten. 5–7 sind globale Belegungsbedingungen. Die Dreierfreiheit folgt für alle echten Ziele direkt.
+M3,FORSCHUNGSSTATUS.md,185, werden für keinen Schluss benötigt. Die Literatur zur Kehrwertsumme und zur Unterscheidung der Abstiegszeiten steht am Ende von Versuch B.
+V1,FORSCHUNGSSTATUS.md,183,"156-L305) ordnet die frühere Abstandszahl von ungefähr 0,00418 ein und konstruiert beliebig gute relative Annäherungen mit wechselnden Starts. Eine solche Ko"
+V6,FORSCHUNGSSTATUS.md,82,| Nur bei $n=1$ ist $3n+1=4n$. Nur 1 kehrt nach einem ungeraden Schritt zurück. | Bewiesen | $4n-(3n+1)=n-1$ und $(2^a-3)n=
+V1,FORSCHUNG_BRUCHREKONSTRUKTION_COLLATZ.md,225,"die ganze Bahn. Die auf S. 14–15 diskutierte Schranke $0{,}00418$ wird hier nicht vorausgesetzt."
+V6,FORSCHUNG_BRUCHREKONSTRUKTION_COLLATZ.md,171,\ge\frac{T-4N-9}{24}.
+V6,FORSCHUNG_BRUCHREKONSTRUKTION_COLLATZ.md,177,"j+1\le\frac{T-N+4}{3}-\frac{T-4N-9}{24},"
+V6,FORSCHUNG_BRUCHREKONSTRUKTION_COLLATZ.md,178,\qquad 7T\ge24j+4N-17.
+V1,PRUEFBERICHT_PLUS_EINS.md,190,"**Herkunft der Zahl 0,00418.** In 29.788 Zeilen tritt der nächste Wert nach $u=53$, $h=83$ auf. Damit ist $u/h=53/83\appro"
+V1,PRUEFBERICHT_PLUS_EINS.md,193,"ac yn-2=\underbrace{\frac{3^{53}}{2^{83}}-2}_{\approx\,0{,}004180628082172345}"
+V1,PRUEFBERICHT_PLUS_EINS.md,199,"93-L29799)). Genau diese unterschreiten $g=209/50\,000=0{,}00418$. Das Minimum aller Zeilen liegt bei $2/4617$, mit nächstem Wert 9232 statt 9234. Die übrigen "
+V1,PRUEFBERICHT_PLUS_EINS.md,203,"ed_collatz_results.csv#L790)) | $203474/48670143\approx0{,}004180673970898339$ |"
+V1,PRUEFBERICHT_PLUS_EINS.md,204,"| Erstes Quartil / Median / drittes Quartil | 0,004180899015304310 / 0,004181081014697286 / 0,004181546493252649 |"
+V1,PRUEFBERICHT_PLUS_EINS.md,206,"ression von $d$ auf $n$ mit Achsenabschnitt | $d\approx0{,}004180622623318672\,n+11{,}7164493194$ |"
+V2,PRUEFBERICHT_PLUS_EINS.md,193,"\frac yn-2=\underbrace{\frac{3^{53}}{2^{83}}-2}_{\approx\,0{,}004180628082172345}"
+V6,PRUEFBERICHT_PLUS_EINS.md,188,"Schritte bis zur ersten 1, maximal 690 pro Start. Nur 14 nächste Werte liegen unter $2n$, die übrigen darüber."
+V6,PRUEFBERICHT_PLUS_EINS.md,335,e $s$. Für das Mittel werden die Einzelquotienten auf 24 Nachkommastellen abgerundet. Beide Enden der so erhaltenen Fehlerschranke runden auf dieselben 1
+M3,README.md,16,efert eine Mindestzahl hoher Quellen. Zusammen mit der Kehrwertbilanz entsteht ein parametrisierter Ausschlusstest. Das allgemeine Zyklusproblem bleibt offen.
+V1,README.md,133,12 February 2025 proposed a lower bound of 0.00418 for the smallest distance
+V1,README.md,138,"12. Februar 2025 schlug 0,00418 als natürliche Untergrenze für den kleinsten"
+V6,README.md,92,> 4n − (3n + 1) = n − 1
+M3,THESE_ANTITHESE_ZYKLUSSTRUKTUR.md,69,**Zweiter Teil.** Betrachte rückwärts den Kehrwert des homogenen Faktors eines Suffixes. Der kleinste mögliche Wert an jeder festen Suffixpositio
+M3,THESE_ANTITHESE_ZYKLUSSTRUKTUR.md,76,^8>3^5$. Jedes nichtleere Suffix dieses Abschnitts hat Kehrwert mindestens $4/3$. Im letzten Zweierlauf steigt der Kehrwert rückwärts mit jeder Ziffer. Beim R
+M3,THESE_ANTITHESE_ZYKLUSSTRUKTUR.md,78,Jeder nichtleere Suffix im zweiten Teil hat somit Kehrwert mindestens $4/3>R$. Der homogene Faktor des komplementären Präfixes ist dieser Kehrwert geteil
+V1,The_Paradox_of_One_EN.tex,241,"L565}{correction in version 3.1, lines 549–565} takes $0.00418$ relative to $n$. The \href{https://github.com/Clickybunty/Collatz/blob/9813cf9a62eb6166a0e23a"
+V2,The_Paradox_of_One_EN.tex,248,after 53 odd steps and 83 halvings. The linear factor $3^{53}/2^{83}$ is approximately $2.004180628$. The contributions from the additions come on top of t
+V4,The_Paradox_of_One_EN.tex,302,at we learn from the refutation is how much stronger a uniform lower bound on distance is than the requirement that each individual orbit miss its target.
+V6,The_Paradox_of_One_EN.tex,77,ements for accepting a proof? We trace the difference $4n-(3n+1)=n-1$ over an entire period. It establishes the uniqueness of the known cycle among all 
+V1,UEBERGABE_AN_CHATGPT_BRUCHREKONSTRUKTION.md,24,"(1,1,3)$ schließt ab $19/5$. Die historische Schranke $0{,}00418$ scheitert auch an wechselnden ganzzahligen Starts mit Annäherung von oben (§ 7). Das lokale O"
+M3,UEBERGABE_AN_CHATGPT_COLLATZ.md,176,## 6. Entscheidende Zählung und Kehrwertsumme
+M3,UEBERGABE_AN_CHATGPT_COLLATZ.md,191,$32^{m-1}\le n<32^m$ trägt höchstens $96(29/32)^m$ zur Kehrwertsumme bei. Summation über $m\ge s+1$ liefert für jede ganze Zahl $s\ge0$
+M3,UEBERGABE_AN_CHATGPT_COLLATZ.md,287,ischen Massentests. Die Zählidee und die Verbindung zu Kehrwertsummen haben Vorläufer. Die selbständige Herleitung erhebt keinen Prioritätsanspruch.
+M3,UEBERGABE_AN_CHATGPT_COLLATZ.md,290,that-a-divergent-collatz-trajectory-must-have-summable-reciprocals) und [Antwort 516809](https://mathoverflow.net/questions/513539/is-it-known-that-a-divergent-
+M4,UEBERGABE_AN_CHATGPT_COLLATZ.md,267,"k\le3k/2$, also $Q_k^2\le(8/9)^k$. Sowohl (V) als auch Summierbarkeit sind erfüllt. Mit $i=2^t+1$ und $L=2^t-1$ folgt jedoch $r_{2^{t+1}}+1\ge(2/3)(4/3)^{2^t}\t"
+M4,UEBERGABE_AN_CHATGPT_COLLATZ.md,290,it-known-that-a-divergent-collatz-trajectory-must-have-summable-reciprocals) und [Antwort 516809](https://mathoverflow.net/questions/513539/is-it-known-that
+V3,UEBERGABE_AN_CHATGPT_COLLATZ.md,28," über 1 diesen unterschritten. Umgekehrt liefert D den Induktionsschritt von allen kleineren positiven Starts auf $n$, mit Basis 1. Die volle Vermutung erzwingt A und "
+M3,UEBERGABE_AN_CHATGPT_COLLATZ_03.md,57,"eich $2^aP$ ist, liefern nach C1 echte ganzzahlige Rückkehrwerte. Alternativ löse $Qr+b\equiv P\pmod{2P}$ mit $1\le r<2P$. Die Lösung ist eindeutig. Alle real"
+V6,UEBERGABE_AN_CHATGPT_COLLATZ_04.md,66,20 und den Start 4. Die Hypothese des Autors betrifft $4N-(3N+1)=N-1$. Aus $2^{a_i}(x_{i+1}-1)=3(x_i-1)+4-2^{a_i}$ folgt durch Ausrollen
+V6,UEBERGABE_AN_CHATGPT_RUNDE_12.md,29,liche Restabschätzung bereits für einzelne Perioden. N04 nennt beide erforderlichen Höhenschranken ausdrücklich. P03 nennt den engen Bereich $0<\delta<N/
+M3,UEBERGABE_AN_CHATGPT_RUNDE_13.md,9," Q06 gilt $2^A/3^k\to1$ genau dann, wenn die Summe der Kehrwerte der lokalen Minima gegen null geht. Dazu ist keine beschränkte Höhe nötig. Dieselbe Aussage g"
+V6,UEBERGABE_AN_CHATGPT_RUNDE_15.md,22,rn eine logarithmische Bilanz an derselben Schwelle. S04 nutzt die Symbole vor und nach gleichen Läufen und kann auch bei größeren Alphabeten den vollen 
+V6,UEBERGABE_AN_CHATGPT_RUNDE_19.md,17,7664$ und $N\ge3145517$. Für die weitere Zone $27M+37<64N$ bleibt die Vier-Schritt-Gleichung ab M gültig.
+V6,UEBERGABE_AN_CHATGPT_RUNDE_20.md,21,0.md) ergibt $d'=d/2-N$ bei geradem Zustand und $d'=3d+4N+1$ bei ungeradem. Negative Stellen sind im Zyklus isoliert. An geraden Stellen gilt $d=0$ oder
+V6,UEBERGABE_AN_CHATGPT_RUNDE_20.md,22," letzte Halbierung vor N möglich. Der Block endet mit $4N,2N,N$ und der letzte ungerade Vorgänger erfüllt $3y+1=2^aN$, $a\ge2$."
+M3,UEBERGABE_AN_CHATGPT_RUNDE_21.md,34,l scheitert dies für jedes k. Dichte null und endliche Kehrwertsumme schließen ein einzelnes solches n nicht aus.
+M4,UEBERGABE_AN_CHATGPT_RUNDE_23.md,16,"ektivität ergeben die Höhenzählung. Daraus folgen eine summierbare Korrektur, Wachstum des Hauptgewinns und kritische Schwanzstellen. Die [Matrix](COLLATZ_WIDER"
+M4,UEBERGABE_AN_CHATGPT_RUNDE_23.md,31,j}/3^{j+1}$ keine positive ganze Zahl sein. Die reelle Summierbarkeit erlaubt keine Identifikation der beiden Grenzwerte.
+M4,UEBERGABE_AN_CHATGPT_RUNDE_23.md,34,"\theta$ über alle primitiven Perioden bis auf Rotation summierbar. Deshalb gilt bis auf höchstens endlich viele $A=\lceil k\alpha\rceil$. G03, $q=1\iff m_{3k}=m"
+V6,UEBERGABE_AN_CHATGPT_RUNDE_23.md,34," den bisherigen Voraussetzungen und die Rückkehr über $4N,2N,N$ bleiben bestehen. [Zyklensynergien](COLLATZ_ZYKLEN_SYNERGIEN_RUNDE_23.md)"
+M4,UEBERGABE_AN_CHATGPT_RUNDE_25.md,13,die kritischen Blöcke 1 und 12 und erfüllt den reellen Summierbarkeitstest aus Runde 24. Dennoch gibt es keinen gemeinsamen positiven ganzzahligen Start. [Bewei
+M4,UEBERGABE_AN_CHATGPT_RUNDE_25.md,30,Flucht.** Kann irgendein durchgehend leichtes Wort mit summierbaren Korrekturen und ausreichender Wortvielfalt einen schließlich konstanten positiven Vertreter 
+M4,UEBERGABE_AN_CHATGPT_RUNDE_25.md,37,ter](COLLATZ_FLUCHT_100_PROZENT_RUNDE_25.md) verlangen summierbare Rundungslücken bei begrenzter Überlappung.
+V6,UEBERGABE_AN_CHATGPT_RUNDE_26.md,3,**Die unmittelbare Erzeugung von 4N ist quantitativ vorhersagbar.** Für jedes feste k lässt sich die Suche nach beliebig kleinen d
+V6,UEBERGABE_AN_CHATGPT_RUNDE_26.md,7,"s N und k.** Für $Y_k=3U^k(N)+1$ liegt der Abstand zu $4N$ mindestens bei $\max(0,\min(bN,eN-C))$ mit expliziten positiven Steigungen b und e. Zwei bena"
+V6,UEBERGABE_AN_CHATGPT_RUNDE_26.md,8,"imum M und Minimum $N>1$ muss jeder Rohwert höchstens $4N-810$, genau $4N$ oder mindestens $4N+4374$ sein. Die [Herleitung samt Lean-Satz](COLLATZ_ZYKLE"
+V6,UEBERGABE_AN_CHATGPT_RUNDE_26.md,15,hrtiefe a ist die direkte Zielmarke $2^aN$. Die Marke $4N$ erscheint nach $a-2$ Halbierungen. [Modulare Bedingungen](COLLATZ_MODULARE_RUECKKEHRMARKEN_RU
+V6,UEBERGABE_AN_CHATGPT_RUNDE_28.md,17,n Höhen mit den Klassen 7 und 11 modulo 12 unterhalb $(4N-1)/3$.
+V6,UEBERGABE_AN_CHATGPT_RUNDE_29.md,9," gezählt. Im Zweitrefferfall folgt für $k\ge8$ erst $M<4N$, danach $k<100(2+\log_3(2N))$."
+V6,UEBERGABE_AN_CHATGPT_RUNDE_32.md,13,tt 91. Bei $671=11\cdot61$ tritt im Schritt 54 sogar $44N$ vor der ersten Unterschreitung im Schritt 63 auf. Beide Zeitangaben sind im klassischen Model
+V6,UEBERGABE_AN_CHATGPT_RUNDE_37.md,12,E37_HYPOTHESE_H.md) ohne offenen Restfall. Unter den 124 neuen Eingaben blieben bei 46 genau 33 vollständige Wörter zur Abschnittsprüfung. Es genügten ze
+M3,UEBERGABE_AN_CHATGPT_RUNDE_42.md,14, Teilbarkeit samt Minimumsrotation auszuschließen. Bei Kehrwertmasse höchstens 2 schränkt uniquePower jeden positiven Schnitt auf A_j = floor(log₂(3^j))+1 ein
+M4,UEBERGABE_AN_CHATGPT_RUNDE_44.md,7,ks verlangt diese Größenordnung nicht. Die qualitative Summierbarkeit ist wegen Garcia–Tal (6) kein belastbarer Prioritätsanspruch.
+V5,UEBERGABE_AN_CHATGPT_RUNDE_45.md,9,80/v1) vergleichen. Lässt sich die bedingte Dichte bei 3∤n unmittelbar sichern? Erst danach die Neuheit einstufen.
+V4,audit_44/Escape44.lean,13,"theorem escapeIff : (∀ L : ℕ, ∃ j, ∀ n, R43.K j n → L < n) ↔ R42.full := by"
+M3,audit_44/data/axioms.txt,465,"'Collatz.R40.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]"
+V5,audit_44/survey.py,9,"         'Menicanin','Staubkorn','Dreierfreiheit','100 Prozent','4N','2N','Asymmetrie']"
+V6,audit_44/survey.py,9,"Menicanin','Staubkorn','Dreierfreiheit','100 Prozent','4N','2N','Asymmetrie']"
+V6,audit_runde33.py,123,"enge Höhen, 4779 mod 5184 nur unter Vorbedingung"
+V6,audit_runde33.py,131,direkte 4N-Nähe bei festem k
+V6,audit_runde33.py,144,"A6 Am Minimum endet die klassische Periode mit 4N,2N,N und 3y+1=2^a N für a≥2"
+V6,audit_runde33.py,150,"B6 Für festes k gilt |3U^k(N)+1-4N|≥max(0,min(bN,eN-C)) mit Parametern nach R26"
+V5,audit_runde35.py,70,A | Mindestmasse durch dreierfreie und hohe Ränge
+V4,formal/lean/AXIOMS.txt,72,"  (Collatz.U^[k] n = n ∧ ∀ (j : ℕ), 0 < j → j < k → Collatz.U^[j] n ≠ n) ↔ ∃ w c, w.k = k ∧ c.x 0 = n"
+V4,formal/lean/AXIOMS18.txt,60,"  (b : ∀ (j : ℕ), c.x u ≤ c.x j ∧ c.x j ≤ c.x m) (low : 27 * c.x m + 37 < 64 * c.x u) : ∃ t, 128 * c.x u = 81 * t + 119"
+V4,formal/lean/AXIOMS21.txt,3,"  ∃ r < 2 ^ Collatz.S a k, ∀ (j : ℕ), Collatz.pattern a k (2 * j + 1) ↔ j % 2 ^ Collatz.S a k = r"
+V4,formal/lean/AXIOMS21.txt,37,"  (∀ (n : ℕ), 0 < n → Collatz.reachesOne n) ↔ ∀ (n : ℕ), Odd n → 1 < n → ∃ k, 10 ^ k < 3 ^ k * 2 ^ Collatz.budgetAt n k"
+V4,formal/lean/AXIOMS22.txt,15,"  s.Stable ↔ ∃ n, Odd n ∧ ∀ (i : ℕ), Collatz.v (Collatz.U^[i] n) = s.a i"
+V4,formal/lean/AXIOMS22.txt,38,"    ∀ (n : ℕ), Odd n → 1 < n → ∃ k, (3 * n + 1) ^ k < n ^ k * 2 ^ Collatz.budgetAt n k"
+V4,formal/lean/AXIOMS23.txt,10,"  ∃ i ≥ K, Collatz.Ground (Collatz.U^[i] n) ∧ ∀ (l : ℕ), 0 < l → Collatz.U^[i] n < Collatz.U^[i + l] n"
+V4,formal/lean/AXIOMS25.txt,32,"  s.Stable ↔ ∃ K, ∀ k ≥ K, 3 * Collatz.B s.a k * s.rep (k + 1) < Collatz.B s.a (k + 1) * s.rep k"
+V4,formal/lean/AXIOMS27.txt,38,"  (Collatz.U^[k] n = n ∧ ∀ (j : ℕ), 0 < j → j < k → Collatz.U^[j] n ≠ n) ↔ ∃ w c, w.k = k ∧ c.x 0 = n"
+V4,formal/lean/AXIOMS28.txt,91,"  ∃ z, ∀ i < q, max 0 (↑(Collatz.R28.rank q p z i) / ↑q - (↑q - 1) * b) ≤ y i"
+V4,formal/lean/AXIOMS30.txt,6,"  ∃ n, Odd n ∧ ∀ i ≤ L, D i = 2 ^ (m + Collatz.S a L - Collatz.S a i) * 3 ^ i * n"
+V4,formal/lean/AXIOMS33.txt,1," E] {X : J → Type} (R : (j : J) → X j → E → Prop) (h : ∀ (j : J), ∃ x, R j x 0) :"
+V4,formal/lean/AXIOMS33.txt,2,"  ∃ f, ∀ (j : J), R j (f j) 0"
+V4,formal/lean/AXIOMS35.txt,5,"  ∃ t, ∀ j ≤ r, 2 ≤ T j * (a + m * ↑t + R j) ∧ a + m * ↑t + R j ≤ U j"
+V4,formal/lean/AXIOMS36.txt,25,"  (few : ∀ i ∈ B, ∀ x ∈ T, ∀ y ∈ T, bad i x → bad i y → x = y) (many : B.card < T.card) : ∃ t ∈ T, ∀ i ∈ B, ¬bad i t"
+V4,formal/lean/AXIOMS36.txt,57,".R36.chainCut {α : Type} (R S T : α → α → Prop) (bad : ∀ (b c : α), S b c → (∃ a, R a b) → ¬∃ d, T c d) :"
+V4,formal/lean/AXIOMS37.txt,30,"  (jump : ∀ (i : ℕ), ∃ j, t i ≤ j ∧ j < t (i + 1) ∧ s.rep j < s.rep (j + 1)) :"
+V4,formal/lean/AXIOMS37.txt,31,"  ¬∃ n, Odd n ∧ ∀ (i : ℕ), Collatz.v (Collatz.U^[i] n) = s.a i"
+M3,formal/lean/AXIOMS40.txt,412,"'Collatz.R40.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]"
+M3,formal/lean/AXIOMS41.txt,412,"'Collatz.R40.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]"
+M3,formal/lean/AXIOMS42.txt,412,"'Collatz.R40.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]"
+M3,formal/lean/AXIOMS43.txt,412,"'Collatz.R40.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]"
+M3,formal/lean/Audit40.lean,413,#print axioms Collatz.R40.reciprocal
+M3,formal/lean/Audit41.lean,413,#print axioms Collatz.R40.reciprocal
+M3,formal/lean/Audit42.lean,413,#print axioms Collatz.R40.reciprocal
+M3,formal/lean/Audit43.lean,413,#print axioms Collatz.R40.reciprocal
+V4,formal/lean/CollatzFormal.lean,82,"    ∃ u v : ℕ, (∀ i, U^[u] n ≤ U^[i] n ∧ U^[i] n ≤ U^[v] n) ∧"
+V4,formal/lean/CollatzFormal/Balance51.lean,165,"  have aux : ∀ u v : ℝ, 0<u → u<v → ∃ t ∈ Set.Ioo u v, G t = (F v-F u)/(v-u) := by"
+V6,formal/lean/CollatzFormal/Balance51.lean,50,    (3/(y:ℚ)-2/x)*((3*(N:ℚ)+1)/y-4*N/x) ≥ 0 := by
+V6,formal/lean/CollatzFormal/Balance51.lean,77,"    (gap : ∀ i, (3*u (i+1)-2*u i)*((3*N+1)*u (i+1)-4*N*u i) ≥ 0) :"
+V6,formal/lean/CollatzFormal/Balance51.lean,84,"  simp only [show ∀ x y : ℚ, 2*((3*y-2*x)*((3*N+1)*y-4*N*x))+(18*N+2)*(x+y-2*m)^2 ="
+V6,formal/lean/CollatzFormal/Balance51.lean,85,"    (34*N+2)*x^2+(36*N+8)*y^2-(72*N+8)*m*x-(72*N+8)*m*y+(72*N+8)*m^2 by intros; ring,"
+V6,formal/lean/CollatzFormal/Band48.lean,35,  exact narrow (L:=N) (H:=4*N) le_rfl a.1 (by omega) b.1 (by omega) e
+V4,formal/lean/CollatzFormal/Barrier42.lean,118,"    ∃ n : ℕ, L<n ∧ Odd n ∧ ∀ i≤I, ∀ b≤ i+R, ∀ z<n, Odd z → U^[b] z≠U^[i] n := by"
+V4,formal/lean/CollatzFormal/Capacity.lean,21,"    ∃ t : ℤ, ∀ j ≤ r, 2 ≤ T j*(a+m*t+R j) ∧ a+m*t+R j ≤ U j := by"
+V4,formal/lean/CollatzFormal/Conflict39.lean,8,"  ∀ t, ∃ p ∈ P, bad t p"
+V4,formal/lean/CollatzFormal/Conflict39.lean,24,"    (lower : ∀ Q : Finset ℕ, Q.card < P.card → ∃ t ∈ pool, ∀ p ∈ Q, ¬bad t p) :"
+V4,formal/lean/CollatzFormal/Cover36.lean,68,"    ∃ Y : ℕ → Set ℕ, (∀ x, budget w N x → ∀ i ≤ w.k, x i ∈ Y i) ∧"
+V4,formal/lean/CollatzFormal/Cover36.lean,71,"      ¬∃ x, (∀ i ∈ Icc u v, x i ∈ Y i) ∧ intervalOK w x u v)"
+V4,formal/lean/CollatzFormal/Cover36.lean,155,"    (bad : ∀ b c, S b c → (∃ a, R a b) → ¬∃ d, T c d) :"
+V4,formal/lean/CollatzFormal/Definitions.lean,86,"    ∃ i < k, ∃ j < k, ∀ n < k, x i ≤ x n ∧ x n ≤ x j := by"
+V4,formal/lean/CollatzFormal/Distribution.lean,18,"    ∃ r < m, ∀ j : ℕ, (c*j+b)%m = y%m ↔ j%m = r := by"
+V4,formal/lean/CollatzFormal/Distribution.lean,53,"    ∃ r < 2^S a k, ∀ j : ℕ, pattern a k (2*j+1) ↔ j % 2^S a k = r := by"
+V4,formal/lean/CollatzFormal/Elimination43.lean,137,"theorem escape (h : ∀ L : ℕ, ∃ j, ∀ n, K j n → L<n) : full := by"
+V6,formal/lean/CollatzFormal/Elimination43.lean,48,def left5 (n : ℕ) := left4 n ∧ n%16 ≠ 3
+V6,formal/lean/CollatzFormal/Elimination43.lean,50,"theorem classify (n : ℕ) : left4 n ↔ n%36 ∈ ([3,7,15,19,27] : List ℕ) := by"
+V4,formal/lean/CollatzFormal/Energy50.lean,80,"theorem sufficient (fall : ∀ x : ℕ, Odd x → 1<x → ∃ j, U^[j] x < x) :"
+V4,formal/lean/CollatzFormal/Energy50.lean,81,"    ∀ x : ℕ, Odd x → ∃ k, U^[k] x=1 := by"
+V4,formal/lean/CollatzFormal/EscapeTest.lean,75,"    ∃ i ≥ K, Ground (U^[i] n) ∧ ∀ l : ℕ, 0 < l → U^[i] n < U^[i+l] n := by"
+V4,formal/lean/CollatzFormal/Extremes.lean,11,"theorem limits : ∃ i j, ∀ n, c.x i ≤ c.x n ∧ c.x n ≤ c.x j := by"
+V6,formal/lean/CollatzFormal/FourMark.lean,16,    (fourMiss n 0 : ℝ)/(4*n) = ((n:ℝ)-1)/(4*n) := by
+V6,formal/lean/CollatzFormal/FourMark.lean,65,    log ((burst n k:ℝ)/(4*n)) =
+V6,formal/lean/CollatzFormal/FourMark.lean,127,    (lo : 4*n < 3*x+1+810) (hi : 3*x+1 < 4*n+4374)
+V6,formal/lean/CollatzFormal/FourMark.lean,141,    (cl : n%2592=1819) (lo : 4*n < 3*x+1+810) (hi : 3*x+1 < 4*n+4374)
+V6,formal/lean/CollatzFormal/FourMark.lean,151,    by_cases h : 3*x+1 < 4*n
+V4,formal/lean/CollatzFormal/Gate50.lean,98,"    ∃ n : ℕ, H<n ∧ (∀ i ≤ J, gate ((visits r)^[i] n) ∧ m ∣ reserve r ((visits r)^[i] n)) ∧"
+V4,formal/lean/CollatzFormal/GrowthMasks.lean,8,"def Cap (n : ℕ) := ∃ b : ℝ, ∀ k, (∑ i ∈ range k, correction (U^[i] n)) ≤ b"
+V4,formal/lean/CollatzFormal/Height47.lean,107,"    (h : ∀ t : ℕ, t≤5 → ∃ s : ℕ, 3^t*N≤2^s*X ∧ 2^s*20000^t*Y≤60001^t*(2*N)) :"
+V6,formal/lean/CollatzFormal/Height47.lean,136,  have t4 : 81*N ≤ 64*X ∨ 64000*Y < 81064*N := by
+V4,formal/lean/CollatzFormal/Inner.lean,6,"    (h : ∀ j, ∃ x, R j x 0) : ∃ f : (j : J) → X j, ∀ j, R j (f j) 0 :="
+V6,formal/lean/CollatzFormal/Inverse42.lean,128,  let x := (4*n-1)/3
+V4,formal/lean/CollatzFormal/Jump47.lean,16,"    (stop : ∀ i,∃ j<22,long t s (i+j)) :"
+V4,formal/lean/CollatzFormal/Lifts.lean,17,"def Stable := ∃ n K, ∀ k ≥ K, s.rep k = n"
+V4,formal/lean/CollatzFormal/Lifts.lean,18,"def Jumps := ∀ K, ∃ k ≥ K, s.rep k < s.rep (k+1)"
+V4,formal/lean/CollatzFormal/Lifts.lean,103,"theorem stableIff : s.Stable ↔ ∃ n, Odd n ∧ ∀ i, v (U^[i] n) = s.a i := by"
+V4,formal/lean/CollatzFormal/Locations.lean,13,"    ∃ b : ℝ, ∀ i, b ≤ drift r i ∧ drift r i ≤ b+excess w := by"
+V6,formal/lean/CollatzFormal/Longer.lean,62,private theorem maxCRT (n t x : ℕ) (p : 64*n = 81*t+119) (q : 81*n+15 = 256*x) :
+V4,formal/lean/CollatzFormal/Memory37.lean,126,"    (jump : ∀ i, ∃ j, t i ≤ j ∧ j < t (i+1) ∧ s.rep j < s.rep (j+1)) :"
+V4,formal/lean/CollatzFormal/Memory37.lean,127,"    ¬ ∃ n, Odd n ∧ ∀ i, v (U^[i] n) = s.a i := by"
+V4,formal/lean/CollatzFormal/MinimumBudget.lean,57,"      ∀ n : ℕ, Odd n → 1 < n → ∃ k : ℕ, (3*n+1)^k < n^k * 2^budgetAt n k := by"
+V4,formal/lean/CollatzFormal/Occupy48.lean,66,"    (cert : ∀ s < w.k, ∃ (I : Finset ℕ) (A : ℕ → Finset ℕ) (d : ℕ),"
+V4,formal/lean/CollatzFormal/OffsetMass.lean,632,"    ∃ z : ℤ, ∀ i < q, max 0 ((rank q p z i:ℝ)/q - ((q:ℝ)-1)*b) ≤ y i := by"
+V6,formal/lean/CollatzFormal/OffsetMass.lean,444,  · have ratio : 14*N ≤ 5*M := by
+V6,formal/lean/CollatzFormal/OffsetMass.lean,446,"ith only [s, Nat.mul_lt_mul_of_pos_right h' (show 0 < 14*N+5*M by omega)]"
+V6,formal/lean/CollatzFormal/OffsetMass.lean,763,    (low : 3*x+1 < 4*N) (unit : x%3 ≠ 0) :
+V4,formal/lean/CollatzFormal/OrbitDrift.lean,85,"      ∀ n : ℕ, Odd n → 1 < n → ∃ k : ℕ, 10^k < 3^k * 2^budgetAt n k := by"
+V6,formal/lean/CollatzFormal/PairBound.lean,39,    4*n ≤ 3*x+1 ∨ 4*n ≤ 3*y+1 := by
+V6,formal/lean/CollatzFormal/PairBound.lean,59,  have high (i) (h : 4*n ≤ 3*c.x i+1) : c.factor i ≤ 1+1/(4*(n:ℝ)-1) := by
+V4,formal/lean/CollatzFormal/Phase.lean,42,"    (many : B.card < T.card) : ∃ t ∈ T, ∀ i ∈ B, ¬bad i t := by"
+M3,formal/lean/CollatzFormal/Phase40.lean,19,theorem reciprocal {n x : ℚ} (p : 0<n) (h : 0<x) (a : ℕ) :
+V4,formal/lean/CollatzFormal/Phase40.lean,188,"    (hit : ∀ p : ℕ, p.Prime → p ≠ 2 → ∃ i < k, p^(Nat.log p (b*k)) ∣ gap y (x i)) :"
+V4,formal/lean/CollatzFormal/Potentials.lean,22,"    ∃! z : ℕ → ℤ, z 0 = 0 ∧ (∀ i, Even (z i)) ∧ (∀ i, z (i+k) = z i) ∧"
+V4,formal/lean/CollatzFormal/Potentials.lean,55,"    ∃ n : ℤ, Odd n ∧ ∀ i ≤ L,"
+V6,formal/lean/CollatzFormal/Potentials.lean,206,  have he : 4*(N:ℚ) ≤ 3*y+1 := by exact_mod_cast (show 4*N ≤ 3*y+1 by omega)
+V4,formal/lean/CollatzFormal/Prefix45.lean,93,"    ∃ a : ℕ, ∀ t : ℕ,"
+V6,formal/lean/CollatzFormal/Recovery.lean,309,"    refine ⟨154663*(p+w*e-g*N)+144448-6204*N,?_⟩"
+V4,formal/lean/CollatzFormal/Relative.lean,208,"    s.Stable ↔ ∃ K : ℕ, ∀ k ≥ K, 3*B s.a k*s.rep (k+1) < B s.a (k+1)*s.rep k := by"
+V4,formal/lean/CollatzFormal/RelativeGap.lean,94,"theorem universalGap : ∃ ε : ℝ, 0 < ε ∧ ∀ (w : Word) (c : Cycle w) (u v : ℕ),"
+V4,formal/lean/CollatzFormal/Reserve38.lean,25,"    (fail : ¬∃ x, (∀ i ∈ Icc u v, x i ∈ Y i) ∧ intervalOK w x u v) :"
+V4,formal/lean/CollatzFormal/Reserve38.lean,26,"    ¬∃ x, (∀ i ∈ Icc u v, x i ∈ Y i) ∧ intervalOK w x u v ∧ reserved w X x u v := by"
+V4,formal/lean/CollatzFormal/Reserve38.lean,33,"    ∃ X Y : ℕ → Set ℕ, (∀ x, budget w N x → ∀ i ≤ w.k, x i ∈ Y i) ∧"
+V4,formal/lean/CollatzFormal/Reserve38.lean,37,"      ¬∃ x, (∀ i ∈ Icc u v, x i ∈ Y i) ∧ intervalOK w x u v ∧ reserved w X x u v)"
+V4,formal/lean/CollatzFormal/Run46.lean,18,"    (leg : ∀ j k, j<k → k≤22 → ∃ d s, D k=D j+d ∧ S k=S j+s ∧"
+V4,formal/lean/CollatzFormal/Run46.lean,33,"    (leg : ∀ j k, j<k → k≤22 → ∃ d s, D k=D j+d ∧ S k=S j+s ∧"
+V4,formal/lean/CollatzFormal/Semantic38.lean,32,"  edge : ∀ j, j<22 → ∃ x ∈ X j, go x ∈ X (j+1)"
+V4,formal/lean/CollatzFormal/Semantic38.lean,162,"  (∀ j, j<22 → ∃ x ∈ X j, go x ∈ X (j+1)) ∧"
+V4,formal/lean/CollatzFormal/Semantic38.lean,163,"  ∀ j, j+1<22 → ∃ x ∈ X j, ∃ y ∈ X (j+1), ∃ z ∈ X (j+2),"
+V4,formal/lean/CollatzFormal/Semantic38.lean,225,"  directed : ∀ i≤22, ∀ x ∈ X i, ∃ y, y%2=1 ∧ 2^d i*y=3*x+1"
+V4,formal/lean/CollatzFormal/Semantic38.lean,230,"  ∃ x y : ℕ → ℕ, (∀ i<23, n≤x i ∧ n≤y i) ∧"
+V4,formal/lean/CollatzFormal/ShiftRuns.lean,22,"    ∃ n : ℤ, Odd n ∧ ∀ i ≤ L, D i = 2^(m+S a L-S a i)*3^i*n := by"
+V4,formal/lean/CollatzFormal/ShiftRuns.lean,54,"    ∃ n : ℤ, Odd n ∧ ∀ i ≤ L, (c.x (b+t+i):ℤ)-c.x (b+i) ="
+V4,formal/lean/CollatzFormal/Signs.lean,48,"  | (X,D)::xs, b => ∃ x ∈ X, b ≤ D*x ∧ (∀ y ∈ X, b ≤ D*y → x ≤ y) ∧ Greedy xs (3*x+1)"
+V4,formal/lean/CollatzFormal/Stronger.lean,71,"    ∃ u v : ℕ, (∀ i, U^[u] n ≤ U^[i] n ∧ U^[i] n ≤ U^[v] n) ∧"
+V4,formal/lean/CollatzFormal/Synthesis42.lean,25,"    join n ↔ ∃ (i b : ℕ) (a : ℕ → ℕ), (∀ j<b, 0<a j) ∧"
+V6,formal/lean/CollatzFormal/Three.lean,104,    (hi : 4*N ≤ M) (small : 2*E ≤ 3*D)
+V6,formal/lean/CollatzFormal/Three.lean,113,  have a : (4*N)^l ≤ M^l := Nat.pow_le_pow_left hi _
+V6,formal/lean/CollatzFormal/Three.lean,127,  have a : M < 4*N := by
+V6,formal/lean/CollatzFormal/Three.lean,137,  have h : 0 ≤ (4*(M:ℤ)-9*N)*(4*N-M) := mul_nonneg (by omega) (by omega)
+V4,formal/lean/CollatzFormal/Visits46.lean,30,"    ∃ x ∈ X, ∀ y, Edge N x y → y ∉ X := by"
+M3,manuscript49/Kern_DE.tex,44,ie Anfänge mindestens $p_j$ und der mittlere normierte Kehrwert ist höchstens D mit
+M3,manuscript49/Kern_EN.tex,44,"entry costs are at least $p_j$ and the mean normalized reciprocal is at most D, where"
+V4,manuscript49/Kern_EN.tex,68,"py}, \texttt{recheck.py} and the verification notes. A uniform lower bound on losses above the available capacity remains open."
+M3,manuscript51/Kern_DE.tex,17,beweisen eine relative Varianzschranke für periodische Kehrwerte und klassifizieren kleine offene Mengen mit Produkt- und Summengleichheit. Eine einzelne alge
+V5,manuscript51/Kern_DE.tex,75,\lead{Rechenbeweis} Kein Ziel ist durch drei teilbar. Also sind alle Quellen dreierfrei. Für die Gesamttiefe $A$ gilt $3^k<2^A<4^k$. Starte
+V6,manuscript51/Kern_DE.tex,27,"v/u$ bei Tiefe eins unter $2/3$, sonst mindestens bei $4N/(3N+1)$. Daher gilt"
+V6,manuscript51/Kern_DE.tex,29, P_i=(3v-2u)((3N+1)v-4Nu)\geq0.
+M3,manuscript51/Kern_EN.tex,17,We give a relative variance bound for periodic reciprocals and classify small open sets preserving sum and product. One algebraic test function detects 
+V6,manuscript51/Kern_EN.tex,27,o $v/u$ lies below $2/3$ at depth one and is at least $4N/(3N+1)$ otherwise. Hence
+V6,manuscript51/Kern_EN.tex,29, P_i=(3v-2u)((3N+1)v-4Nu)\geq0.
+V6,methodM01/TransportM.lean,59,    (pos : 1 ≤ a) (lo : N ≤ y) (band : 3*x+1 < 4*N) : a = 1 := by
+M3,methodM02/sources.bib,67,"that a divergent Collatz trajectory must have summable reciprocals?}},"
+M3,methodM02/sources.bib,75,"  title = {{On Bounds for Reciprocal Sums and Residues in Collatz Orbits, and Their Consequences}},"
+M4,methodM02/sources.bib,67,"it known that a divergent Collatz trajectory must have summable reciprocals?}},"
+V6,pruefe_numerische_integritaet.py,23,"        assert Q(n-1,4*n)==1-Q(3*n+1,4*n)<Q(1,4)"
+V6,pruefe_numerische_integritaet.py,31,"                 defect=1-(3*n+1)/(4*n),under=x==0)"
+V1,pruefe_plus_eins.py,86,"    print(""Unter 0.00418:"", [n for _, n, _ in removed], ""Minimum:"", min(removed))"
+V6,pruefe_runde32.py,42,"    near=(4*n,0)"
+V6,pruefe_runde32.py,50,"            near=min(near,(abs(x-4*n),t))"
+V6,research/round32/external-audit.txt,12,"'MersenneOrder.reach_4n1_from_4n3' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+V6,research/round32/external-audit.txt,15,"'MersenneOrder.reach_4n1_from_4n3' depends on axioms: [propext, Classical.choice, Quot.sound]"
+M3,research/round45/axioms.txt,477,"'Collatz.R40.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]"
+V3,research/round45/package/article/DE.tex,35,"Ein Abstieg unter den Startwert liefert einen Induktionsschritt. Mehr Freiheit erhält man, wenn irgendeine bereits behandelte Bahn dasselbe Bild erreicht. Weg"
+V6,research/round45/package/article/DE.tex,107,"\texttt{lake env lean Audit.lean} die Axiome. Für die 14 neuen Kernsätze erscheinen nur \texttt{propext}, \texttt{Classical.choice} und \texttt{Quot.soun"
+V6,research/round45/package/article/EN.tex,107,"ttt{lake env lean Audit.lean} reports the axioms. The 14 new core theorems use only \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}."
+V4,research/round45/package/lean/CollatzFormal/Definitions.lean,86,"    ∃ i < k, ∃ j < k, ∀ n < k, x i ≤ x n ∧ x n ≤ x j := by"
+V4,research/round45/package/lean/CollatzFormal/Prefix45.lean,93,"    ∃ a : ℕ, ∀ t : ℕ,"
+M3,research/round46/axioms.txt,483,"'Collatz.R40.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]"
+M3,research/round47/axioms.txt,499,"'Collatz.R40.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]"
+M3,research/round48/axioms.txt,525,"'Collatz.R40.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]"
+M3,research/round49/axioms.txt,533,"'Collatz.R40.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]"
+M3,research/round50/axioms.txt,562,"'Collatz.R40.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]"
+M3,research/round51/axioms.txt,576,"'Collatz.R40.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]"
+V6,research/visualizations/round26/study.py,54,            target = 4*n
+V6,research/visualizations/round26/study.py,99,            d = 4*n-(3*x+1)
+V6,research/visualizations/round26/study.py,111,"          'T = 4N. Die Spalten D, d und L gelten für Y. L ist log₂ des angegebenen Bruchs. '"
+V6,research/visualizations/round26/study.py,115,        t = 4*n
+V6,research/visualizations/round26/study.py,139,"        ax.set_title(f'N = {n}    ·    4N = {t}', loc='left', weight='bold')"
+V6,research/visualizations/round26/study.py,140,        ax.set_ylabel('D = 4N − Y')
+V6,research/visualizations/round26/study.py,146,        sec.set_ylabel('Y / (4N) in %')
+V6,research/visualizations/round26/study.py,162,"        ax.set_title(f'N = {n}    ·    100 % = {4*n}', loc='left', weight='bold')"
+V6,research/visualizations/round26/study.py,163,"        ax.plot([100*z/(4*n) for z in values], 'o-', color='#007665')"
+V6,research/visualizations/round26/study.py,165,"            ax.annotate(f'{z}   (D = {4*n-z:+d})', (j,100*z/(4*n)), xytext=(0,10),"
+V6,research/visualizations/round26/study.py,167,".set(ylim=(0,215), xlim=(-.35,2.35), ylabel='Anteil an 4N in %')"
+V6,research/visualizations/round26/tables.md,3,"T = 4N. Die Spalten D, d und L gelten für Y. L ist log₂ des angegebenen Bruchs. H ist die erste Hälft"
+V4,tools45/Bridge.lean,5,"    (∀ j L : ℕ, ∃ n, L<n ∧ uval n=2 ∧ rval n=0 ∧ R43.K j n) ∧"
+V4,tools45/Bridge.lean,6,"    ((∀ L : ℕ, ∃ j, ∀ n, R43.K j n → L<n) ↔ R42.full) :="

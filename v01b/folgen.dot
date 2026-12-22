@@ -1,0 +1,16 @@
+digraph Folgen {
+ "Empirie 2025" -> "V01-06 Induktionslücke" -> "Vollbeweis 2025" [color=red];
+ "V01-07 gemeinsame Zeit" -> "Vollbeweis 2025" [color=red];
+ "V01-08 Mindestabstand" -> "Vollbeweis 2025" [color=red];
+ "Vollbeweis 2025" -> "Rücknahme README";
+ "Potenzvergleich 53/84" -> "R46 Block";
+ "Potenzvergleich 53/84" -> "R48 Phase";
+ "Potenzvergleich 53/84" -> "R49 Sektor";
+ "V01-01" -> "Zielparität";
+ "V01-02" -> "Massenbedingung R51";
+ "V01-03" -> "Nichtkonstanz R51";
+ "V01-04" -> "externer Typ, kein Import";
+ "V01-05" -> "Aufwandskorrektur";
+ "V01B-01" -> "G10 Präzisierung";
+ "V01B-02" -> "G03 Rotation";
+}

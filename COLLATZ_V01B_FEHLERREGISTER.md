@@ -1,0 +1,5 @@
+# Korrekturprüfung
+
+Die [zehn Datensätze](v01b/befunde.csv) führen die acht Befunde aus V01 mit ihren ursprünglichen Schweregraden fort. Die letzten beiden Einträge sind Hinweise für künftige Zitate. Der [Graph](v01b/folgen.dot) unterscheidet historische Beweisansprüche von der separaten Potenzrechnung. Die Kanten bezeichnen fachliche Folgen oder Korrekturziele, keine automatisch ermittelten Zitatketten.
+
+Die Fehler 06 und 07 treffen die Beweisstrategie selbst. Eine zusätzliche Dezimalstelle heilt weder einen fehlenden Induktionsschritt noch eine vertauschte Abhängigkeit. Bei 08 scheitert bereits die konkrete Schranke an Daten. Die Punkte 01–03 lassen sich lokal durch Angabe der Domäne oder einer Voraussetzung beheben. Bei 05 ist der Unterschied zwischen Aufrufen und nach dem Test erreichten Knoten exakt messbar. 04 betrifft ausschließlich einen externen historischen Satztyp. Für die spätere Verwendung ist besonders die Trennung von formaler Abhängigkeit und einer möglicherweise weitergegebenen Interpretation wichtig. Die Suche nach indirekten Übernahmen in allen Fassungen ist offen.

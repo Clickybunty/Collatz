@@ -1,0 +1,101 @@
+00 15 6 Rekursion durch Anhängen eines Exponenten, Gesamtgewicht des letzten Summanden eins vor dem Zweierfaktor.
+01 16 6 Ein ungerader Quotient entfernt genau die gesamte Zweierpotenz, ein gerader nicht.
+02 14 6 Multiplikation der j-ten Formel mit drei und Addition von 2^S liefert den Nachfolger.
+03 16 5 Kongruenz bedeutet ganzzahlig ungerades Ende. Rückwärts hat jeder Nenner nur Dreier, vorwärts nur Zweier. Daher sind alle Schritte exakt.
+04 4 1 Verschiedenheit bezieht sich auf die halboffene Periode. Die zyklische Verschiebung hat eine eindeutige Umkehrung.
+A01 6 1 Bei Tiefe ab zwei wäre der Nachfolger kleiner. Einfachheit entspricht Rest drei modulo vier.
+A02 6 1 Streiche Rest drei modulo zwölf aus A01 durch C01.
+A03 6 1 Ab zweiter Tiefe drei folgt (9N+5)/16<N. Rest drei modulo 16 hätte genau diese verbotene Mindesttiefe.
+A04 6 1 Letzte Tiefe eins gäbe kleineren Vorgänger, deshalb liegen 4N und 2N auf der vollen Kette.
+A05 6 5 Umstellen von 02 mit Start N. Nur für innere Indizes strikt.
+A06 6 1 In 02 endet das Stück bei N, beginnt mindestens dort und hat positiven Offset.
+A07 6 1 Bei Tiefe eins verliert x+1 einen Zweierfaktor. Bei Tiefe zwei gilt 4(y−1)=3(x−1), daher die Teilbarkeit nach s Schritten.
+B01 7 1 Eingang muss steigen und Ausgang fallen. 2M=3p+1 liefert M≡2 modulo drei.
+B02 7 1 B01 lässt 5,17,29 modulo 36. Rest fünf ergibt 3 als Teiler des Vorgängers.
+B03 7 1 Vergleiche 2^a mal Ziel mit 3M+1 und benutze Ziel≥N.
+B04 7 1 Positiver Offset beim Start M. Beim Ende M ist der Faktor Start/M kleiner als eins für einen echten Teilabschnitt.
+B05 7 1 Der letzte Anstieg nach Tiefe ab drei gäbe höchstens (9M+3)/16+1/2<M.
+B06 7 1 Gerade Zwischenwerte fallen, der größte erste gerade Wert kommt aus der größten ungeraden Quelle.
+B07 7 1 Anstiege multiplizieren x+1 mit 3/2. Rotierter Offset bei M hat Präfixe S_j≤jA/k+W. Jeder der k Summanden ist kleiner als 2^W·2^A/3 wegen j<k.
+C01 9 1 Reduktion der echten Kante modulo drei ergibt das Vorzeichen der Zweierpotenz. Jeder Zustand ist Bild.
+C02 9 1 Gemeinsamer Teiler benachbarter Werte teilt 2^a y−3x=1.
+C03 9 1 Die erlaubten Restklassen haben abwechselnde Lücken zwei und vier. Der kleinste Abstand über zwei Ränge ist sechs.
+C04 16 6 Für positive Tiefe stellt die Kongruenz Ganzzahligkeit sicher. Ungerades Ziel macht die Bewertung exakt.
+C05 9 1 U(4u+1)=U(u), die Permutation lässt keine verschiedenen Urbilder auf derselben Periode zu.
+C06 9 1 Positive Nenner erlauben Kreuzmultiplikation. Gleiche Tiefe ergibt streng wachsende affine Abbildung.
+C07 4 1 Ein k-Zyklus zerfällt in k−1 Transpositionen. Inversionszahl hat dieselbe Parität.
+C08 14 6 Division der Kante durch die positive Quelle, anschließend Teleskopprodukt.
+D01 14 6 Vergleich 3x+1 mit 2x und 4x für x>1. Fixpunkt eins separat.
+D02 4 1 Summe aus r Einsen, 2d und Mehrtiefen E. A<2k durch Produkt der Faktoren unter vier.
+D03 14 6 Jede Eins senkt v₂(x+1) um eins. Bei Restbewertung eins ist die nächste Tiefe mindestens zwei.
+D04 14 6 2^a(y−1)=3(x−1)+4−2^a. Obergrenze durch Multiplikation, Verlust strikt ab Tiefe drei.
+D05 4 1 Zyklische Folge mit beiden Vorzeichen hat gleich viele Wechsel jeder Richtung.
+D06 4 1 Jede Anstiegsphase ist durch das Verhältnis der Extremwerte plus eins begrenzt, jede Abstiegsphase entsprechend minus eins. Summiere über s Blöcke.
+D07 4 1 Der gesamte Überschuss A−k verteilt sich auf d Stellen mit je höchstens b−1.
+E01 4 1 Nach Bezahlen einer Einheit pro Stelle bleiben A−k. Jede Tiefe mindestens b verbraucht b−1 weitere.
+E02 4 1 v verschiedene positive Tiefen verbrauchen mindestens 0+…+(v−1) Zusatzstufen.
+E03 4 1 Ein Block mit positiver Steigung kann unter Wiederholung nur seinen eigenen Fixpunkt zurückbringen. Kürzere Wortperiode verletzt Injektivität.
+E04 15 6 Jede Position wird genau l-mal gezählt. Der Schritt ersetzt die erste durch die nächste Außenposition.
+E05 15 6 AM-GM gibt Summe der Fenstergewichte mindestens k·2^(−lA/k). Verschiedene Wörter haben Gesamtgewicht höchstens eins. Bei l=floor(log₄ k) und A<2k ist die Schranke strikt über eins.
+E06 15 6 Zyklische Phasendifferenzen geben die Fensterabweichung. Vom Maximum sind alle nichtpositiv, abrunden ist erlaubt.
+E07 4 1 Gleiche Zukunft gibt Zweierteiler über ungerade Ziele, gleiche Vergangenheit Dreierteiler. Teilerfremdheit erlaubt Produkt.
+E08 4 1 Bei ausgeglichenen Fenstern und ggT>1 wäre Länge k/ggT periodisch. Sonst liefert inverse Länge modulo k einen einzigen erhöhten Offsetterm. D>1 teilerfremd zu sechs kann dessen Differenz nicht teilen.
+F01 14 6 Einheitszuschlag geteilt durch x oder 3x+1. Fallend als Funktion von x, nicht in der Zeit.
+F02 2 5 (2^a−3)x=1 verlangt x=1 und a=2.
+F03 15 6 Erste Teilfolge wird mit Dreierpotenz fortgeschrieben. Die zweite beginnt bei bereits akkumuliertem Exponenten.
+F04 14 6 Produkt der Gegenanteile teleskopiert zu 3^j x₀/(2^S x_j). Jeder Gegenanteil liegt strikt zwischen null und eins.
+F05 14 5 Bei j≥1 und x₀=N den Restfaktor aus F04 herausdividieren. Null ist nur eine andere Rückkehrform.
+F06 14 6 Im Anstieg mit Ziel z ist f_i=1/(2z). Einsetzen des maximalen Folgeziels liefert 10z/(9z+5) als Verhältnisuntergrenze. Bei z=5 ist das echte Folgeziel eins.
+F07 15 6 Genau die Summanden mit u<j≤v verdoppeln sich. Die Umordnung garantiert keine Realisierung beim selben Start.
+F08 14 6 Direkte Substitution von z=x+1. Die zusätzliche Halbierung betrifft x, folglich wird z zu (z+1)/2.
+G01 4 1 Produkt aus C08 schließt. Verschiedene Werte sichern beide strikten Grenzen um die Extremalfaktoren.
+G02 16 5 Ende gleich N in 02 einsetzen. Bei formalem Wort zusätzlich Ganzzahligkeit des Starts verlangen.
+G03 15 5 D positiv und Teilbarkeit geben positiven ganzen Start. 03 sichert Realisierung, Primitivität schließt Wiederholung aus. Minimum erst durch Rotation.
+G04 4 1 Kante potenzieren und binomisch summieren, P₀=k.
+G05 8 1 Gerade Kette hat Summe 2(3x+1)−2y. Dazu x summiert ergibt 5P₁+2k. Produkt der 2^j y für j=0 bis a zählt jeden Zustand einmal.
+G06 4 1 Positive und negative Weglängen stimmen überein. Jeder Aufstieg hat Betrag (x+1)/2.
+G07 4 1 Quadrate paarweise ausmultiplizieren. Zyklische Zeitverschiebung reindiziert die Summe.
+G08 4 1 Im Produkt der x+1-Faktoren kosten A−k Zusatzhalbierungen mindestens den Boden 2N, davon E mindestens 4N. Verwende Monotonie von 1+1/(w+1).
+G09 4 1 Rang i ab null hat 3x≥3N+i. Die abgeschätzten Faktoren teleskopieren bis (3N+k)/(3N).
+G10 9 5 Nur für ungerade X mit U(X)=X und einer einzigen Bahn. Vorwärtsabschluss allein lässt {3,5,1} zu. Volle klassische Zustände sind nicht die U-Domäne.
+H01 4 1 Logarithmieren von G01 und ln(1+t)<t liefern die quantitative Lücke. Grenzfall nur entlang einer Familie.
+H02 4 2 Paarweise verschiedene Perioden haben verschiedene Minima und nur endlich viele Wörter bei festem k. N-Schranke aus G09 mit D≥1, M-Schranke aus S_j≤j+A−k und geometrischer Summe.
+H03 4 2 Bei beschränktem Verhältnis folgen beschränkte Einzeltiefen und Phasenlängen aus B03 und D06. Daher s mindestens linear und r,d≥s.
+H04 4 2 G09 klemmt R bei k/N→0 gegen eins. Logarithmus liefert den zweiten Grenzwert.
+H05 4 2 B03 erzwingt großen Quotienten bei großer Tiefe. Umkehr scheitert nur im rationalen Modell O02.
+H06 4 1 Integration von 1−t≤1/(1+t)≤1 gibt den Fehler einschließlich Vorzeichen.
+I01 4 1 c gleiche Blöcke geben Startabstände mindestens 2^(H+1) und Zielabstände mindestens 2·3^l. Die Spannweiten separat maximieren.
+I02 15 4 Gemeinsamer Teiler des Präfixoffsets und D kann bei fehlender Teilbarkeit des Restoffsets B nicht teilen, da D ungerade ist.
+I03 4 1 r Anstiege kosten mindestens r(N+1)/2, jede Phase höchstens M−N. Der Weg zum Maximum verlangt mindestens M−N positiven Weg.
+I04 4 1 Phasenmaximum liefert obere Bodenfolge. Gleichheit würde die gesamte Folge festlegen und damit E08 widersprechen.
+I05 4 2 Nur verschiedene Stellen. Unter der Faktorbedingung liegen additiver Beitrag und subtrahierter Verlust beide zwischen null und 2^W k/3, daher auch die absolute Differenz darunter.
+I06 15 5 B=9B(u)+2^A(u)(3+2^a). Modulo ungeradem Teiler von D darf man die Zweierpotenz invertieren.
+J01 9 5 Nachfolger sind deterministisch. Eine einzige Permutationsbahn mit echten Werten über eins ist hinreichend.
+J02 4 1 Ein nichtleeres echtes Rangpräfix hat gleich viele Ein- und Austritte. Ohne Übergang gäbe es zwei getrennte Träger.
+J03 4 1 Das Produkt der h Eingangsquellen 3x+1 ist mindestens das der h kleinsten. Die zugehörigen logarithmischen Korrekturen haben strikt größeres Mittel als global.
+J04 4 1 Partielle Summation über die positiven echten Präfixsummen von β−A/k multipliziert mit negativen Differenzen von f.
+J05 4 1 Kante mit Ziel multiplizieren und 2xy=x²+y²−(x−y)² einsetzen.
+J06 4 1 Bei M≤2N nur Tiefen eins und zwei. Zieltrennung durch (3M+1)/4 < (3N+1)/2. Läge eine fallende Quelle tiefer als eine steigende, wäre deren Bildverhältnis größer als zwei, Widerspruch J07. Restklassen ergeben mindestens +3.
+J07 4 3 Beide Trennungen ergäben Rotation um d Plätze mit Tiefen eins plus Übertrag. Summen gleicher Länge unterscheiden sich höchstens um eins, entgegen E08.
+J08 4 1 Vandermonde dividiert durch das Fakultätsprodukt ist eine ganzzahlige Binomialdeterminante. Mit den Zweier- und Dreierbewertungen das kgV bilden, nicht doppelt multiplizieren.
+J09 4 1 Beim Hinzufügen eines Ranges ändert sich die Schnittzahl um höchstens eins. Eine Aufwärtskante wird je übersprungener Grenze einmal gezählt.
+O01 15 9 k−1 Einsen und eine Tiefe k geben A=2k−1 und für k≥3 auch 2^A>3^k. Keine absolute Tiefengrenze allein aus diesem Budget.
+O02 17 11 m Einsen und 2m Zweien erzeugen kontraktive rationale Schleife über eins mit M+1=(3/2)^m(N+1). Keine ganzzahlige Familie.
+O03 4 10 Keine universelle Widerlegung aller primitiven positiven Zusatzwörter.
+O04 4 10 Unbeschränkte Breite einer realen Familie würde bereits Zusatzzyklen voraussetzen.
+K01 6 1 Rest 11 mod 64 liefert Tiefen 1,2,≥3 und x₃≤(27N+23)/64<N.
+K02 4 1 Für Rest elf modulo zwölf erzwingt letzte Tiefe ≥3 mit Rest δ≡7 mindestens 19. Bei Rest sieben ist δ=3 wegen des dreierteilbaren Vorgängers des Maximums ausgeschlossen.
+K03 4 1 Hinweg über y+1 mit 3(y+1)/(2^a y+2) und y≥N. Rückweg multipliziert x/y<2^a/3.
+K04 4 1 Gipfelklassen 17,29 modulo 36 und Talklassen 7,11 modulo zwölf liefern alternierende Mindestlücken. Jeder Gipfel folgt auf Anstieg, jedes Tal startet einen.
+K05 4 1 Erst alle Phasen multiplizieren, dann Gipfel absteigend und Täler aufsteigend abschätzen. Keine Annahme gleichzeitiger Rangpaarung.
+K06 4 1 Ersetze in K05 die Quotienten durch L bzw. 7L/6 und summiere. P(s)≥18s−24 liefert die zweite Schranke.
+L01 4 1 Schnittänderung ist Differenz der Anstiegsindikatoren. Nichtnull genau an den 2s Extrema.
+L02 4 1 Bei c_h Übergängen sind mindestens die nächsten c_h Ränge auszutauschen. Ableitung von ln(3y+1) mindestens 3/(3M+1). Der strikte Mittelüberschuss bleibt erhalten.
+L03 4 1 Aufstiegslänge ist Summe der Gipfel minus Summe der Täler. Packung liefert die erste Grenze. Für die rekursive Rundung ist die jeweilige exakte Zweierbewertung aus V2 erforderlich.
+L04 4 1 Summiere L02 partiell mit Ranglücken und verwende T_h≥c_h w_h. Für die zweite Grenze jede quadrierte Kante durch Summe der quadrierten Teillücken nach unten abschätzen und J05 anwenden.
+L05 4 1 Untere Zone erlaubt weder eingehenden Aufstieg noch ausgehenden Abstieg. Obere Zone schließt eingehenden Abstieg und ausgehenden Aufstieg aus.
+M01 16 5 Rückweg fixiert eine Klasse modulo 3^m. Verbot eines durch drei teilbaren ältesten Wertes lässt zwei Hebungen. Die Zukunftsmaske ist teilerfremd dazu.
+M02 4 1 Zwei von drei Gitterplätzen erlauben abwechselnde Mindestlücken eins und zwei in Einheiten 2^(G+1)3^m.
+M03 4 1 Frühe Zusatzhalbierungen minimieren den rückwärtigen Verlust bei festem Gesamtbudget. Die logarithmische Verlustfunktion ist konvex auf dem positiven Nennerbereich, also Jensen über die s Phasen.
+M04 4 1 Im engen Fall sind nur 1,2 möglich. Erste verschiedene Eingänge liefern verschiedene Dreierreste und j=v₃(δ). Abstand des dyadisch-ternären Faktors zu 3/2 mindestens 1/(2·3^j), Fallgrenzen aus R9 M04.
+M05 4 3 Kein doppelter Anstieg unter der angegebenen Schranke und keine Tiefe ≥3. Jeder Gipfel hat eingehend eins und sein Vorgänger eingehend zwei, also eine gemeinsame Klasse modulo 36. s/k→2−log₂3 liefert die Grenzschranke.
