@@ -1,4 +1,4 @@
-﻿# Literatur und Übertragungsgrenzen
+# Literatur und Übertragungsgrenzen
 
 [Quellenmatrix](v01/quellen.csv) und [BibTeX](v01/literatur.bib) führen die vier historischen Bibliografien mit getrennten Schlüsseln, Codepins und den Reed-Nachweis zusammen. Mehrfache Titel sind für die Provenienz belassen. Übernommene Einträge sind kein neuer Primärquellennachweis.
 
@@ -12,7 +12,7 @@
 |Richard Carr und Cormac O’Sullivan, [On the Linear Independence of Roots](https://arxiv.org/abs/math/0703522), 2007, Satz 1.1|Paarweise lineare Unabhängigkeit reeller Wurzeln mit rationaler positiver Ganzzahlpotenz genügt über ℚ.|Keine algebraische Unabhängigkeit und keine Nichtgleichheit zweier Collatz-Histogramme ohne weiteren Befund.|
 |Lech Mazur, [Positive Lower Density of Collatz Predecessors](https://www.proofatlas.ai/formalizations/positive-lower-density-collatz-predecessors/), Manuskript 1.0, 6.9.2026|Positive untere Dichte für Vorgänger eines festen dreierfreien Zieles als externe Prämisse.|Kein einheitliches c über Ziele, kein eigener Neuaufbau des Supplements.|
 
-Die 665-Abschätzung ist in EXTERNE_FORSCHUNG abgegrenzt. Für erste Einmündungen in kleinere Bahnen ist der Zeitpunkt eines Schnittes von dem ersten direkten Abstieg verschieden. Bei 7 trifft die Bahn bereits bei 11 die Bahn der größeren 29, was den notwendigen Kleinheitsvergleich veranschaulicht. Der historische Literaturbestand zu kleineren Partnern, die Korrekturfassungen aller zitierten Arbeiten und sämtliche Originalbeweise sind noch nicht vollständig abgeglichen.
+Die 665-Abschätzung ist in EXTERNE_FORSCHUNG abgegrenzt. Für erste Einmündungen in kleinere Bahnen ist der Zeitpunkt eines Schnittes von dem ersten direkten Abstieg verschieden. Bei 29 trifft die Bahn nach einem U-Schritt bei 11 die Bahn der kleineren 7. Die Umkehrung dieser Zeugenwahl wäre für 7 unzulässig. Der historische Literaturbestand zu kleineren Partnern, die Korrekturfassungen aller zitierten Arbeiten und sämtliche Originalbeweise sind noch nicht vollständig abgeglichen.
 
 
 ## Zwei Uhren bei der Einmündung
