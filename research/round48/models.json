@@ -1,0 +1,386 @@
+[
+  {
+    "Nfloor": 1044289613,
+    "u": 0,
+    "r": 0,
+    "v": 3342,
+    "table": [
+      {
+        "b": 1,
+        "groups": 2,
+        "pairs": 0,
+        "disjoint": 0
+      },
+      {
+        "b": 2,
+        "groups": 3,
+        "pairs": 0,
+        "disjoint": 0
+      },
+      {
+        "b": 3,
+        "groups": 4,
+        "pairs": 0,
+        "disjoint": 0
+      },
+      {
+        "b": 4,
+        "groups": 5,
+        "pairs": 0,
+        "disjoint": 0
+      },
+      {
+        "b": 5,
+        "groups": 6,
+        "pairs": 0,
+        "disjoint": 0
+      },
+      {
+        "b": 6,
+        "groups": 7,
+        "pairs": 0,
+        "disjoint": 0
+      },
+      {
+        "b": 7,
+        "groups": 8,
+        "pairs": 0,
+        "disjoint": 0
+      },
+      {
+        "b": 8,
+        "groups": 9,
+        "pairs": 0,
+        "disjoint": 0
+      },
+      {
+        "b": 9,
+        "groups": 10,
+        "pairs": 64928,
+        "disjoint": 23730
+      },
+      {
+        "b": 10,
+        "groups": 11,
+        "pairs": 241839,
+        "disjoint": 23729
+      },
+      {
+        "b": 11,
+        "groups": 12,
+        "pairs": 769890,
+        "disjoint": 23728
+      },
+      {
+        "b": 12,
+        "groups": 13,
+        "pairs": 2345045,
+        "disjoint": 23728
+      },
+      {
+        "b": 13,
+        "groups": 14,
+        "pairs": 6965103,
+        "disjoint": 23728
+      },
+      {
+        "b": 14,
+        "groups": 15,
+        "pairs": 19765166,
+        "disjoint": 23728
+      },
+      {
+        "b": 15,
+        "groups": 16,
+        "pairs": 49375380,
+        "disjoint": 23728
+      },
+      {
+        "b": 16,
+        "groups": 17,
+        "pairs": 78124757,
+        "disjoint": 23728
+      },
+      {
+        "b": 17,
+        "groups": 18,
+        "pairs": 76104944,
+        "disjoint": 23728
+      },
+      {
+        "b": 18,
+        "groups": 19,
+        "pairs": 73654096,
+        "disjoint": 23728
+      },
+      {
+        "b": 19,
+        "groups": 20,
+        "pairs": 71203248,
+        "disjoint": 23728
+      },
+      {
+        "b": 20,
+        "groups": 21,
+        "pairs": 68752400,
+        "disjoint": 23728
+      }
+    ]
+  },
+  {
+    "Nfloor": 1044278632,
+    "u": 1,
+    "r": 0,
+    "v": 3342,
+    "table": [
+      {
+        "b": 1,
+        "groups": 3,
+        "pairs": 0,
+        "disjoint": 0
+      },
+      {
+        "b": 2,
+        "groups": 6,
+        "pairs": 0,
+        "disjoint": 0
+      },
+      {
+        "b": 3,
+        "groups": 8,
+        "pairs": 0,
+        "disjoint": 0
+      },
+      {
+        "b": 4,
+        "groups": 10,
+        "pairs": 0,
+        "disjoint": 0
+      },
+      {
+        "b": 5,
+        "groups": 12,
+        "pairs": 0,
+        "disjoint": 0
+      },
+      {
+        "b": 6,
+        "groups": 14,
+        "pairs": 0,
+        "disjoint": 0
+      },
+      {
+        "b": 7,
+        "groups": 16,
+        "pairs": 0,
+        "disjoint": 0
+      },
+      {
+        "b": 8,
+        "groups": 18,
+        "pairs": 0,
+        "disjoint": 0
+      },
+      {
+        "b": 9,
+        "groups": 20,
+        "pairs": 64903,
+        "disjoint": 23728
+      },
+      {
+        "b": 10,
+        "groups": 22,
+        "pairs": 241732,
+        "disjoint": 23728
+      },
+      {
+        "b": 11,
+        "groups": 24,
+        "pairs": 769520,
+        "disjoint": 23728
+      },
+      {
+        "b": 12,
+        "groups": 26,
+        "pairs": 2343797,
+        "disjoint": 23727
+      },
+      {
+        "b": 13,
+        "groups": 28,
+        "pairs": 6960937,
+        "disjoint": 23726
+      },
+      {
+        "b": 14,
+        "groups": 30,
+        "pairs": 19751820,
+        "disjoint": 23725
+      },
+      {
+        "b": 15,
+        "groups": 32,
+        "pairs": 49337466,
+        "disjoint": 23724
+      },
+      {
+        "b": 16,
+        "groups": 34,
+        "pairs": 78064157,
+        "disjoint": 23723
+      },
+      {
+        "b": 17,
+        "groups": 36,
+        "pairs": 76041654,
+        "disjoint": 23722
+      },
+      {
+        "b": 18,
+        "groups": 38,
+        "pairs": 73590807,
+        "disjoint": 23721
+      },
+      {
+        "b": 19,
+        "groups": 40,
+        "pairs": 71139960,
+        "disjoint": 23720
+      },
+      {
+        "b": 20,
+        "groups": 42,
+        "pairs": 68689113,
+        "disjoint": 23719
+      }
+    ]
+  },
+  {
+    "Nfloor": 808216230,
+    "u": 19462,
+    "r": 0,
+    "v": 3342,
+    "table": [
+      {
+        "b": 1,
+        "groups": 3,
+        "pairs": 0,
+        "disjoint": 0
+      },
+      {
+        "b": 2,
+        "groups": 6,
+        "pairs": 0,
+        "disjoint": 0
+      },
+      {
+        "b": 3,
+        "groups": 10,
+        "pairs": 0,
+        "disjoint": 0
+      },
+      {
+        "b": 4,
+        "groups": 14,
+        "pairs": 0,
+        "disjoint": 0
+      },
+      {
+        "b": 5,
+        "groups": 18,
+        "pairs": 0,
+        "disjoint": 0
+      },
+      {
+        "b": 6,
+        "groups": 21,
+        "pairs": 0,
+        "disjoint": 0
+      },
+      {
+        "b": 7,
+        "groups": 24,
+        "pairs": 0,
+        "disjoint": 0
+      },
+      {
+        "b": 8,
+        "groups": 27,
+        "pairs": 6166,
+        "disjoint": 3083
+      },
+      {
+        "b": 9,
+        "groups": 30,
+        "pairs": 69137,
+        "disjoint": 23721
+      },
+      {
+        "b": 10,
+        "groups": 33,
+        "pairs": 241101,
+        "disjoint": 23719
+      },
+      {
+        "b": 11,
+        "groups": 36,
+        "pairs": 766211,
+        "disjoint": 23716
+      },
+      {
+        "b": 12,
+        "groups": 39,
+        "pairs": 2305263,
+        "disjoint": 23716
+      },
+      {
+        "b": 13,
+        "groups": 42,
+        "pairs": 6579944,
+        "disjoint": 23715
+      },
+      {
+        "b": 14,
+        "groups": 45,
+        "pairs": 16718725,
+        "disjoint": 23714
+      },
+      {
+        "b": 15,
+        "groups": 48,
+        "pairs": 29456268,
+        "disjoint": 23713
+      },
+      {
+        "b": 16,
+        "groups": 51,
+        "pairs": 30764816,
+        "disjoint": 23712
+      },
+      {
+        "b": 17,
+        "groups": 54,
+        "pairs": 28371089,
+        "disjoint": 23711
+      },
+      {
+        "b": 18,
+        "groups": 57,
+        "pairs": 26838546,
+        "disjoint": 23710
+      },
+      {
+        "b": 19,
+        "groups": 60,
+        "pairs": 25306003,
+        "disjoint": 23709
+      },
+      {
+        "b": 20,
+        "groups": 63,
+        "pairs": 23773460,
+        "disjoint": 23708
+      }
+    ]
+  }
+]

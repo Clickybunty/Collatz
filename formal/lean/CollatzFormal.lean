@@ -1,3 +1,7 @@
+import CollatzFormal.Band48
+import CollatzFormal.Occupy48
+import CollatzFormal.Edge48
+import CollatzFormal.Load48
 import CollatzFormal.Interval47
 import CollatzFormal.Jump47
 import CollatzFormal.Rank47
