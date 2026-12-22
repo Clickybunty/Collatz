@@ -1,5 +1,15 @@
 # Collatz – Bedingungskatalog für zusätzliche positive Zyklen
 
+## Nachtrag 47
+
+Für primitive positive Zusatzperioden am Minimum gemäß [Definitionen](COLLATZ_RUNDE47_ZERLEGUNG.md) gelten folgende notwendige Bedingungen.
+
+* R47.1 · E=c+r und 46k≤665v≤47k. Die Phasenschwelle N≥4000000 folgt aus ThirtyFive47.
+* R47.2 · k≤(b+1)(u+1)+⌊(N−1)/(2·3^b)⌋ für jedes natürliche b. [Endrang](COLLATZ_RUNDE47_FENSTERZAEHLUNG.md)
+* R47.3 · J≥c−⌊r/3⌋ aus der Anschlussrechnung. Bei r=0 gilt J=E=c.
+* R47.4 · max(u/4+19r/84,5u/16,U_b/3−1/12)<480k/665−3NK für b≥1. [Beweis](COLLATZ_RUNDE47_KOMPENSATIONSKAPAZITAET.md)
+* R47.5 · 4625740E>20863k und E≥35 in Lean. Mit externer Kleinbereichsprüfung und Ausschluss des Einzelpaars k≥79335 und E≥358. [Abhängigkeiten](COLLATZ_ABHAENGIGKEITSGRAPH_RUNDE_47.md)
+
 ## Nachtrag 46
 
 Für K3, bei K4 relativ zum tatsächlichen Minimum N. Alle Zählungen betreffen die ungerade Periode. [Nachweise](COLLATZ_ABHAENGIGKEITSGRAPH_RUNDE_46.md)

@@ -1,6 +1,6 @@
 from base import *
 tmp=Path(sys.argv[1])
-modules='Height Layer Split Phase Jump Quota Rank Small ThirtyFive'.split()
+modules='Height Layer Split Phase Jump Quota Interval Rank Small ThirtyFive'.split()
 for mod in modules:
     path=src/'CollatzFormal'/(mod+'47.lean')
     f='CollatzFormal/'+path.name

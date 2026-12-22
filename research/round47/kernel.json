@@ -8,6 +8,7 @@
     "Collatz.R47.packed",
     "Collatz.R47.periodic",
     "Collatz.R47.heightBound",
+    "Collatz.R47.intervalQuota",
     "Collatz.R47.jumpCount",
     "Collatz.R47.gaps",
     "Collatz.R47.Strip.leg",
@@ -38,7 +39,7 @@
     "Collatz.R47.decomposition"
   ],
   "config": {
-    "export_file_path": "proof.ndjson",
+    "export_file_path": "core.ndjson",
     "num_threads": 2,
     "permitted_axioms": [
       "propext",
@@ -50,7 +51,7 @@
     "string_extension": true
   },
   "nanoda": "a76bed8bc1091842ea7f85996464687ca3945edc6f8194237bf6963503d2d31b",
-  "exportBytes": 37925939,
+  "exportBytes": 38449975,
   "positive": [
     0,
     ""

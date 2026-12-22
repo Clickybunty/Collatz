@@ -1,3 +1,4 @@
+import CollatzFormal.Interval47
 import CollatzFormal.Jump47
 import CollatzFormal.Rank47
 import CollatzFormal.ThirtyFive47

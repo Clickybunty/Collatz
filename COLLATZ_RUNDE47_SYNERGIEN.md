@@ -1,0 +1,6 @@
+# Gemeinsame Schlüsse und Grenzen
+
+* Der 29er-Abstand benötigt geometrisch eine Lücke, aber keinen echten Stufenwechsel. Die höhere Stufe kann ihrerseits die Anzahl gezählter echter Unterbrechungen verkleinern. Die Kosten 3(c−J) gelten nur bei einem positiven Fehlbetrag.
+* Der Fenstervergleich trennt die ersten beiden rationalen Modelle. Erst die gemeinsame Rechnung von Endgitter und konkreten Wörtern trennt auch das dritte auf dieser Ebene. Das Entfernen der Gitterbedingung lässt trotz positiver Einzelabweichungen eine rationale Kompensation zu.
+* Der Höhenbedarf allein gibt keine obere Schranke für k. Erst die unabhängig fixierte Lücke K stellt ein Gegenbudget. Bei kleinen Lücken ist der obere Spielraum groß. Eine lokale Einmündung in einen kleineren externen Start ist für ein Zyklusminimum zulässig. Die Sperre der Runde 45 schließt ohnehin pauschale endliche Fenster nach den beiden lokalen Bewertungen aus.
+* Die Abschätzung mit 480 ist bewusst rational und konservativ. Der Vergleich mit dem Phasenmittel liefert einen abziehbaren Preis Q, die Belegung der Zustände eine Untergrenze desselben Preises. Beide sind über dasselbe N zu koppeln. Die Rangzahl E und der normierte Abstieg sind keine weiteren unabhängigen Energiebeiträge.

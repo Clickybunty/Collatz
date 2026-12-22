@@ -1,0 +1,9 @@
+# P9 · Verbrauch und Wiederverwendung
+
+Die früheren Grenzen m≤22J≤22E bleiben gültig. Jetzt kommen J≥c−⌊r/3⌋, r≤min(u,v−1), 10r/21<Cmax und 5u/16<Cmax hinzu. Beispielsweise verlangt ein vorgegebenes J<c mindestens 3(c−J) erhöhte Treffer. Falls 30(c−J)/21≥Cmax, ist diese ganze Klasse ausgeschlossen. Das ist eine gerichtete Folgerung mit unabhängigem oberen Budget. Sie verlangt keinen neuen Treffer für jede beliebige Störung.
+
+## Geteilte Plätze
+
+Für eine endliche Kandidatenliste und festes N verbinde jeden Index mit den nach Wortmaske, Höhe und Rückwärtsklasse zulässigen ganzen Zahlen. Bei unbeschränkter Höhe genügen pro Index die ersten k Möglichkeiten für einen reinen Verschiedenheitstest, da höchstens k−1 andere Plätze belegt sein können. Ein Hall-Defizit einer Teilmenge widerlegt eine injektive Realisierung. Für feste k,A,N sind die Wörter ohnehin endlich und die Höhen durch Vorwärtstransport beschränkt. Ein Matching gewährleistet noch keine gemeinsamen Nachfolger. Für die günstigste Belegung darf man das Minimum der Summe der Einzelkosten über injektive Zuordnungen verwenden, sofern kein realer Wert ohne Begründung aus der Optimierung entfernt wird. Die Kürzung auf k Plätze gilt für Kosten nur bei Auswahl der k billigsten verfügbaren Plätze.
+
+Ein strenger Rang auf einem endlichen Übergangsgraphen existiert bei Kreisfreiheit durch topologische Ordnung. Kreisfreiheit für alle echten Kandidaten als Voraussetzung wäre zirkulär. Ein hoher Punkt darf mehrere Fenster treffen, und eine 29er-Lücke kann zwei Aufgaben zugleich erledigen. Die disjunkte Paarung und Hochlaufzählung behandeln diese Wiederverwendung explizit. Für beliebige endliche nichtleere Mengen ungerader Zahlen >1 bleibt eine zwingende Erweiterung äquivalent zum Zyklusausschluss, da jede abgeschlossene endliche Menge eine periodische Bahn enthält.

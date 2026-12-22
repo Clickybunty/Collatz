@@ -1,5 +1,9 @@
 # Forschungsstatus · Collatz
 
+## Runde 47 · Höhenkosten und Wortgitter
+
+[Entscheidungsmatrix](COLLATZ_RUNDE47_ABSCHLUSS.md). E=c+r und E≥35 sind in Lean bewiesen. Die kombinierte Rechnung liefert E≥358 unter Einbezug eines separaten endlichen Nachweises und der analytischen Kapazitätsgrenze. Die unbedingte Formalisierung von E≥141 bleibt offen. [Graphnachtrag](COLLATZ_ABHAENGIGKEITSGRAPH_RUNDE_47.md)
+
 ## Runde 46 · Strikte Besuchsgrenze
 
 Für primitive Zusatzzyklen gilt 5A+m<8k im Band [N,21N/20]. Der Hauptsatz und der Ausschluss von 22 elementaren Abständen unter den Segmentbedingungen sind in Lean geprüft. E≥141 verwendet zusätzlich die endliche Prüfung der Runde 41 und die Papierabschätzungen aus [NIEDRIGBAND](COLLATZ_RUNDE46_NIEDRIGBAND.md). Der [allgemeine Übergang](COLLATZ_RUNDE46_FEHLENDES_LEMMA.md) bleibt offen. [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_46.md).

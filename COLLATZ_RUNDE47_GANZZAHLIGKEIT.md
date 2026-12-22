@@ -1,0 +1,7 @@
+# P8 · Wo die Höhe bezahlt wird
+
+Ein normierter Abschnitt hat positive effektive Tiefen sᵢ und tatsächliche Tiefen aᵢ=sᵢ+hᵢ−hᵢ₊₁≥1. Anstieg um eine Stufe erfordert sᵢ=2 und aᵢ=1. Rückkehr zur Grundstufe nach Höhe h kostet auf der letzten Kante h+sᵢ. Ein virtueller 29er kann dagegen vollständig auf Stufe null liegen. Die Paarparameter allein bestimmen die Stufen nicht.
+
+Für eine vorgegebene Folge berechne Präfixe S,B wie in P3. Eine niedrige Belegung des virtuellen Treffers i verlangt 20(3^i X+Bᵢ)≤21N·2^Sᵢ. Hinzu kommen die ungerade Wortmaske für X und die Bedingung, dass 3^i X+Bᵢ nach Division durch 2^Sᵢ nicht durch drei teilbar ist. Für einen eingehenden Abschnitt der Länge d zum Ziel Y fordert die Rückwärtsrechnung 2^S Y≡B mod 3^d und der Quotient (2^S Y−B)/3^d darf nicht durch drei teilbar sein. Bei d=1 ist das genau 2^aY mod 9 in {4,7}. Für mehrere Treffer müssen sämtliche Tests am selben X gelten. Eine leere niedrige Schnittmenge zwingt bei vorausgesetztem virtuellem Besuch die Erhöhung oder verwirft den Pfad.
+
+Eine explizite lokale Rechnung ergibt sich bei gleichen Tiefenwörtern beliebiger Herkunft. Die Endpunkte liegen mindestens 2·3^b auseinander. In jedem Zielintervall von ganzzahliger Breite W passen höchstens 1+⌊(W−1)/(2·3^b)⌋ verschiedene Endpunkte. Bei einem Defizit müssen die übrigen Treffer ausweichen. Verschiedene Endindizes werden nur einmal belastet. Verschiedene Fenstertiefen am selben Index liefern alternative Tests. Das führt zur gemeinsamen Rangrechnung von P3.

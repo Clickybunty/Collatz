@@ -1,5 +1,11 @@
 # The Paradox of One | Das Paradoxon der Eins
 
+## Runde 47 · Ganzzahlige Höhenbelegung
+
+[Ergebnisse und Grenzen](COLLATZ_RUNDE47_ABSCHLUSS.md) · [Lean und Nanoda](COLLATZ_RUNDE47_LEAN_PRUEFUNG.md) · [Übergabe](UEBERGABE_AN_CHATGPT_RUNDE_47.md)
+
+Die geordnete Fensterzählung liefert eine Mindestzahl hoher Quellen. Zusammen mit der Kehrwertbilanz entsteht ein parametrisierter Ausschlusstest. Das allgemeine Zyklusproblem bleibt offen.
+
 ## Runde 46 · Besuchsgrenzen für hypothetische Zusatzzyklen
 
 [Ergebnisse und Grenzen](COLLATZ_RUNDE46_ABSCHLUSS.md) · [Lean-Prüfung](COLLATZ_RUNDE46_LEAN_PRUEFUNG.md) · [Daten](research/round46) · [Graphnachtrag](COLLATZ_ABHAENGIGKEITSGRAPH_RUNDE_46.md)

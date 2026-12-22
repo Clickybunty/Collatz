@@ -4,7 +4,7 @@ assert __debug__
 tmp=Path(sys.argv[1])
 j=out/'build.json'
 b=json.loads(j.read_text())
-for mod in 'Height Layer Split Phase Jump Quota Rank Small ThirtyFive'.split():
+for mod in 'Height Layer Split Phase Jump Quota Interval Rank Small ThirtyFive'.split():
     f='CollatzFormal/'+mod+'47.lean'
     assert (tmp/f).with_suffix('.olean').is_file()
     if f not in b['modules']: b['modules'].append(f)
