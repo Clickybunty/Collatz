@@ -1,0 +1,7 @@
+# Stand vom 22. Dezember 2026
+
+Ausgangsrevision d598349431a42a7cba71c09b10b75856fcd3bd91 auf main. Der vorgefundene Arbeitsbaum enthielt 18 Löschungen und fremde unversionierte Pfade. Das ursprüngliche Auftragsdokument wurde unter a6fe88952054ca133b6b7b5661adaf9211cd7649 vor der Untersuchung gesichert. Beratung und M01 wurden nicht geändert. Zwischenstand 130fd64d4c83a6e95f72e2bc3488cbb335efab7d enthält die Rechenprogramme und das Lean-Modul.
+
+Die Prüfungen zu P1–P8 und zur Euler-Funktion sind in den Fachberichten dokumentiert. Der vollständige isolierte Projektneubau, die transitive Axiomkontrolle und der Nanoda-Lauf einschließlich Negativtest sind erfolgt. Beide Manuskripte wurden als vierseitige PDF-Dateien gesetzt und seitenweise gerendert. Die Archive entstehen aus dem nachfolgenden Inhaltscommit. Ihr Manifest identifiziert diesen Stand, der Paketcommit folgt danach. Die endgültige Referenzprüfung erfolgt nach dem Push, da ein Git-Commit seinen eigenen Hash nicht im Inhalt tragen kann.
+
+**Offen zur Fortsetzung.** Keine allgemeine Zyklus- oder Fluchtentscheidung. Keine neue absolute Periodenschranke. Die Suche mit zweitem Moment im eingeschränkten Solver endete im Zeitlimit. Die endliche Erschöpfung bis neun ist vollständig. Die drei historischen Formalisierungsbrücken sind nicht entladen. Siehe [Abschluss](COLLATZ_RUNDE51_ABSCHLUSS.md) und [fehlendes Lemma](COLLATZ_RUNDE51_FEHLENDES_LEMMA.md).

@@ -39,6 +39,9 @@ for u in range(16000,60000):
     tau2=F(n-1,6*n-2)**2
     new=k*logbounds(1+M/3)[1]-L-factor*pen
     if old>tau2*pen and new<0:
+        assert (n,u)==(792225515,53030)
+        assert hi<F(480,665) and 0<m<=M<1/F(n)
+        assert old>F(705,10**19) and old-tau2*pen>F(68,10**20) and new<-F(131,10**20)
         print(n,u,dec(old),dec(new),dec(old-tau2*pen))
         Path('research/round51/budget.json').write_text(json.dumps(dict(k=k,A=A,N=n,u=u,z=z,D0=[str(lo),str(hi)],oldLower=str(dec(old)),newUpper=str(dec(new)),adviceLower=str(dec(old-tau2*pen))),indent=1))
         break

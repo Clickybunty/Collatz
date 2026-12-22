@@ -1,0 +1,9 @@
+# Eine individuelle notwendige Wachstumsrate
+
+Unbeschränktheit erzwingt Injektivität, da jede Wiederholung einen periodischen Schwanz erzeugt. Unter jeder festen Höhe gibt es nur endlich viele Besuche, also n_i→∞. Sei M_j=max_{i≤j} n_i. Für p(L)≤CL auf allen großen L gilt
+$$j+1≤C(1+\lfloor\log_2 M_j\rfloor).$$
+Damit limsup log₂ n_j/j≥1/C durch die Folge der Rekordzeiten. Für beliebiges festes C würde p(L)≤CL entlang einer unendlichen Teilfolge bei subexponentieller Flucht scheitern, da bereits die ersten ⌊(C+1)L⌋ Zustände dann unter 2^L liegen. Also p(L)/L→∞. Die Aussage gilt auf jedem Schwanz. Insbesondere kann ein automatisches Wort nur bei oberer Rate mindestens 1/(bd²) fliehen. Auch nichtautomatische Wörter linearer Komplexität fallen unter denselben Test.
+
+Mit a_j ungeraden T-Quellen vor j gilt log₂ n_j=log₂ n₀+a_j log₂3−j+Σ_{i<j,ungerade} f(n_i)/ln2. Die letzte Summe ist O(log(j+1)) durch Injektivität und f(x)≤1/(3x). Unter der stärkeren R50-Summierbarkeit ist sie beschränkt. Daher liminf a_j/j≥1/log₂3 und für lineare Komplexität limsup a_j/j≥(1+1/C)/log₂3. Der Potentialtest im Begleittext schließt unter beschränkter Korrektur Flucht aus, mit harmonischer Schranke allein zunächst nur exponentielle Flucht. Ein strikt negativer mittlerer Gewinn genügt in beiden Fällen.
+
+De-Bruijn-Übergänge testen Überlappungen, kein Wachstum des kleinsten Vertreters. Fourier-Koeffizienten auf allen Resten beschreiben die Verteilung aller Starts. Invariante Maße und ergodische Mittel übertragen diese nicht auf einen einzelnen gegebenen Start. Auch ein rekursiver Generator kann durch Aneinanderreihen aller Binärwörter volle Komplexität besitzen. Unbeschränkte Bahnen mit positiver oberer Rate oder hinreichend komplexer subexponentieller Folge bleiben offen. Für die vollständige Vermutung sind sowohl diese Lücke als auch die Zyklusfrage zu schließen.

@@ -1,0 +1,7 @@
+# Schwellen mit kontrollierten Rändern
+
+Für jedes Paar ist 1_{x≤t}−1_{y≤t}=1_{x≤t<y}−1_{y≤t<x}. Summation gibt D=A−B. Bei Minimum N gilt für N≤x<(4N−1)/3 zwingend a=1, denn 4U(x)≤3x+1 würde U(x)<N erzwingen. Gleichheit am rechten Rand erlaubt die Rückkehr mit Tiefe zwei. Für jede Schwelle in diesem Band ist A=C_X(t), weil (3N+1)/2 oberhalb des Bandes liegt. Jede Rückkante muss aus x>t mit 2^a N≤3x+1≤2^a t kommen, a≥2 und v₂ exakt a. Die Bedingung für a=1 entfällt auch jenseits des Bandes, weil sie immer ansteigt. Bei N≥2 liegt 21N/20 im Band. Bei 2N,3N,4N,y,z müssen beide Richtungen direkt gezählt werden.
+
+**Gegenprobe mit Rückweg.** Für N=31 steht die offene Auswahl in joint.json in positionsweiser Reihenfolge. Die Quellen 223,521 fehlen in Y, die Bilder 233,503 kommen hinzu. D=1 auf [223,233), D=−1 auf [503,521), sonst null. Somit W=28. Alle acht genannten Schwellen einschließlich y=661,z=881, der Hinweg bis 121 und die fünf Rückkehrstellen sind ausgeglichen. Die Schwellen 223 oder 503 trennen diesen Zeugen, nicht automatisch dessen ganzen Zweig. Das Wort erfüllt S₁₇=27 und Restkongruenz, aber B_Rest=5600333. Die Produktgleichheit war hier nicht gefordert.
+
+Eine adaptive Schwelle findet man durch Sortieren der vereinigt vorkommenden Werte und Auswahl des ersten nicht ausgeglichenen Sprungs. Ihre Existenz für alle X wäre genau die noch offene Aussage. Bei Restklassen kann dieselbe Zählung auf {x≤t, x≡a mod m} erfolgen. Schnittsummen für überlappende Mengen sind nur mit einem gemeinsamen Preis oder disjunkter Zerlegung additiv als Kosten verwendbar.

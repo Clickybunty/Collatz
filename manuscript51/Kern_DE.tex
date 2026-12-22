@@ -1,0 +1,102 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,graphicx,xcolor}
+\usepackage[margin=25mm]{geometry}
+\definecolor{ink}{RGB}{19,67,86}
+\definecolor{jade}{RGB}{16,109,91}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}
+\newcommand{\topic}[1]{{\color{ink}\LARGE\bfseries #1\par}\vspace{4pt}}
+\newcommand{\lead}[1]{\textbf{\color{jade}#1}\quad}
+\newcommand{\fig}[1]{\begin{center}\includegraphics[width=.79\linewidth]{../research/round51/#1.png}\end{center}}
+\raggedbottom\sloppy
+\pagestyle{myheadings}\markright{\color{ink}\small COLLATZ  /  51 \qquad Stevan Menicanin \qquad 2026}\begin{document}
+\topic{Streuung und Reproduktion auf ungeraden Collatz-Bahnen}
+Projektleitung Stevan Menicanin. Zusammenarbeit mit ChatGPT und AG Codex. Forschungsbericht, 22. Dezember 2026.
+
+Wir beweisen eine relative Varianzschranke für periodische Kehrwerte und klassifizieren kleine offene Mengen mit Produkt- und Summengleichheit. Eine einzelne algebraische Testfunktion erkennt jede fehlende Multiplizität. Der allgemeine Zyklusausschluss bleibt offen.
+
+
+\lead{Notation} Für positive ungerade $x$ sei $a=v_2(3x+1)$ und $U(x)=(3x+1)/2^a$. Betrachte einen Umlauf der Länge $k$ mit Minimum $N>1$, $u_i=1/x_i$, Mittel $\mu$ und $V=\sum_i(u_i-\mu)^2$. Indizes sind zyklisch.
+
+
+\lead{Satz 1} Ohne obere Höhenschranke gilt
+\[
+\boxed{V\ \geq\ \frac{N-1}{5(7N+1)}\,k\mu^2.}
+\]
+Für $u=u_i,v=u_{i+1}$ liegt $v/u$ bei Tiefe eins unter $2/3$, sonst mindestens bei $4N/(3N+1)$. Daher gilt
+\[
+ P_i=(3v-2u)((3N+1)v-4Nu)\geq0.
+\]
+Ausmultiplizieren und $\sum v^2=\sum u^2$ geben
+\[
+ \sum_i[2P_i+(18N+2)(u_i+u_{i+1}-2\mu)^2]
+ =10(7N+1)V-2(N-1)k\mu^2 .
+\]
+Das beweist die Behauptung. Der Koeffizient übertrifft $((N-1)/(6N-2))^2$, da $(6N-2)^2-5(7N+1)(N-1)=(N+3)^2$.
+
+
+\lead{Logarithmische Folge} Setze $K=(\sum a_i)\ln2-k\ln3$, $c=1/[2(3+1/N)^2]$. Das Kantenprodukt und die strikte Konkavität von $\ln(1+u/3)+cu^2$ auf $[0,1/N]$ liefern bei verschiedenen Werten
+\[
+ K=\sum_i\ln(1+u_i/3)<k\ln(1+\mu/3)-cV .
+\]
+Die zweite Ableitung ist im Inneren negativ. Die Summe der linearen Tangententerme verschwindet. Diese Anwendung starker Konvexität folgt dem Prinzip von Rajba und W\k{a}sowicz [1].
+\newpage
+\topic{Gleitende Mittel und Rückkehrlücken}
+
+
+\lead{Satz 2} Für $N\geq N_0=4000000$ gilt $V>0.0397 k\mu^2$. Für $1\leq j<b=665$ setze
+\[
+ z_j=2^{\lfloor j\log_2 3\rfloor},\quad r_j=z_j/3^j,\quad
+ R_j=2z_j/(3+1/N_0)^j,\quad c_j=(1+r_jR_j)/(r_j+R_j).
+\]
+Die ganzzahligen Tests in \texttt{joint.py} bestätigen $r_j<1<R_j$. Der Quotient $u_{i+j}/u_i$ hat im Zähler eine Zweierpotenz und im Nenner das Produkt der $j$ Faktoren $3+u$. Er liegt außerhalb von $(r_j,R_j)$. Summation der nichtnegativen Produkte $(u_{i+j}-r_ju_i)(u_{i+j}-R_ju_i)$ gibt $\sum_i u_iu_{i+j}\leq c_j\sum_i u_i^2$.
+Die gleitenden Mittel haben Mittelwert $\mu$. Cauchy und Ausmultiplizieren ergeben
+\[
+ k\mu^2\leq\sum_i\left(\frac1b\sum_{h=0}^{b-1}u_{i+h}\right)^2
+ \leq\frac{b+2\sum_{j=1}^{b-1}(b-j)c_j}{b^2}(V+k\mu^2).
+\]
+Aufrunden der $c_j$ auf Vielfache von $10^{-10}$ liefert $V/(k\mu^2)\geq1111388741901/27982361258099$.
+
+
+\lead{Endliche Probe} Für einen Rest mit $t$ Schritten und Gesamttiefe $s$ ab $x$ muss $B_t=2^sN-3^tx$ gelten. Bei Teiltiefen $m_i$ gilt $B_0=0$ und $B_{i+1}=3B_i+2^{m_i}$. Je Endpaar, Tiefe, Rest modulo 216 und Summe früherer Teiltiefen genügen die beiden Extrema, weil die Rekursion steigt. Die Grafik zeigt die Lücke bei $(N,x,t,s)=(167,433,13,22)$. Auch zwei direkte Schritte genügen hier zum Ausschluss.
+\fig{split}
+\newpage
+\topic{Kleine Gegenmodelle}
+
+
+\lead{Satz 3} Unter allen Mengen $X$ von ein bis neun verschiedenen positiven ungeraden Zahlen über eins gibt es genau zwei, für die die Bildmultimenge $Y=U(X)$ dasselbe Produkt und dieselbe Summe hat.
+\[
+ \{7,65,1801,2123,2401\},\qquad \{7,73,737,1027,1265\}.
+\]
+Die Differenzen der zweiten Potenzsummen (Quelle minus Bild) betragen $-1695744$ und $-380736$. Beide Mengen sind offen.
+
+
+\lead{Rechenbeweis} Kein Ziel ist durch drei teilbar. Also sind alle Quellen dreierfrei. Für die Gesamttiefe $A$ gilt $3^k<2^A<4^k$. Starte für jede Möglichkeit mit $p/q=2^A/3^k$. Sind noch $r$ Stellen zu füllen, teste aufsteigend nur ungerade dreierfreie $x$ größer als der letzte Wert mit
+\[
+ p>q,\qquad q(3x+1)^r\geq p(3x)^r .
+\]
+Der Faktor fällt streng gegen eins. So ist die Liste endlich und vollständig. Ersetze $(p,q)$ durch $(3xp,(3x+1)q)$. Bei $r=1$ ist nur $q/[3(p-q)]$ möglich. Prüfe die Summe der echten Bilder. Die Zweierbewertung stellt $A$ sicher. \texttt{small.py} und \texttt{small.json} enthalten die Erschöpfung. Für $k\geq6$ begrenzt zusätzlich das Produkt der nächsten $r$ zulässigen Werte der Faktorfolge den Rest von oben.
+\fig{X5b}
+Oben stehen die kumulierten Anzahlen. Die vorzeichenbehaftete Fläche verschwindet, ihr absoluter Betrag integriert sich zu 560.
+\newpage
+\topic{Ein vollständiges algebraisches Moment}
+
+
+\lead{Satz 4} Auf gleich großen endlichen Multimengen positiver ungerader Zahlen bestimmt die Summe von $D_e(n)=1-n^{-1/n}$ sämtliche Vielfachheiten.
+Sei $L$ das kleinste gemeinsame Vielfache aller vorkommenden Zahlen. Dann ist $\alpha_n=n^{-1/n}$ eine positive reelle $L$-te Wurzel einer rationalen Zahl. Wäre $\alpha_n/\alpha_m$ rational, ergäbe die Bewertung der $L$-ten Potenz für jede Primzahl $p$
+\[
+ v_p(m)/m-v_p(n)/n\in\mathbb Z .
+\]
+Beide Brüche liegen in $[0,1)$, sind also gleich. Damit ist $\alpha_n=\alpha_m$. Auf den ungeraden Zahlen ab drei ist $\alpha$ streng wachsend, und $\alpha_1=1$ wird später nie erreicht. Verschiedene Werte sind somit paarweise linear unabhängig über $\mathbb Q$. Der Satz von Carr und O'Sullivan [2] gibt gemeinsame lineare Unabhängigkeit. Nach Kürzung der gleichen Massen ist jede Koeffizientendifferenz null.
+
+
+\lead{Offene Stelle} Für $D(t)=\#\{x\leq t\}-\#\{y\leq t\}$ gilt nach Sortierung [3] $W=\int\lvert D\rvert=\sum \lvert x_{(i)}-y_{(i)}\rvert$. An jeder Schwelle kreuzen sortierte Paare nur in einer Richtung. Deshalb ist $W$ gerade und genau bei Multimengengleichheit null. Für $Y=U(X)$ bedeutet dies eine Permutation, also eine Vereinigung von Zyklen. Die Vollständigkeit des Tests erzwingt keine Abweichung.
+
+
+\lead{Prüfstatus} Satz 1, die strikte Log-Ungleichung und die diskrete Flächenidentität sind in Lean 4 geprüft. Satz 2 und 3 verwenden exakte Python-Zertifikate, Satz 4 ist ein Papierbeweis. Die Frage unbeschränkter Bahnen ist getrennt offen.
+\par\small
+[1] T. Rajba and S. W\k{a}sowicz, Opuscula Mathematica 31 (2011), no. 1.\\
+{}[2] R. Carr and C. O'Sullivan, On the Linear Independence of Roots, arXiv:math/0703522.\\
+{}[3] S. S. Vallender, Calculation of the Wasserstein Distance Between Probability Distributions on the Line, doi:10.1137/1118101.
+\end{document}

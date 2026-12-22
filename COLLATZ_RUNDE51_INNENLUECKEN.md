@@ -1,0 +1,11 @@
+# Ein zusätzlicher ganzzahliger Index
+
+Im Restwort sei mᵢ die Summe der ersten i Tiefen. Wähle eine Menge J und H=Σ_{i∈J}mᵢ. Speichere nach i Schritten je (mᵢ,Bᵢ mod M,Hᵢ) nur Minimum, Maximum und Zahl. Bei m→d>m werden beide Enden durch B↦3B+2^m transformiert und H um d erhöht, falls i+1∈J. Ungültige Decken und bekannte falsche Anfangstiefen entfallen. Bei gleichem Schlüssel verschmelzen die Intervalle durch äußere Hülle. Induktion über i beweist exakte Extrema, weil die Folgezulässigkeit hier nur den Schlüssel und die neue Tiefe braucht und die affine Abbildung wächst. Dann den festen Rückweg einsetzen. Für feste Suffixlänge ist der Aufwand polynomial in t,s,M, da H≤ts, bei binärer Eingabe also nur pseudopolynomial. Keine vollständige Wortrekonstruktion im Zertifikatslauf. Die separate Enumeration ist eine Gegenprüfung.
+
+**N=31.** Bei fünf Endtiefen und dem bekannten ersten Schritt überleben ohne H zwei sogar nach dem mittleren Rest B mod 216 getrennte Intervalle. Jede einzelne Wahl J={i}, 1≤i≤8, lässt mindestens eines. J={4,5} genügt. Die 70 Zellen fassen 148 Wörter zusammen. Die zwei kritischen Gruppen haben benachbarte Werte 3343349 und 3553301 bzw. 3358901 und 3452213 um R. Der Minimalitätsnachweis betrifft die Anzahl ausgewählter Summanden in dieser Testklasse. Der Schlüssel mit Zwischenrest ist stärker als alleinige Endkongruenz, daher enthält die Kontrolle genau denselben Schlüssel. Siehe [Prüfung](tools51/joint.py).
+
+**N=167.** j=16,S=24,x=433,k=29,A=46. Die 1269 Wörter nach Endfilter liegen in drei Endpaaren. (2,3) mit y=445,z=593 fordert 1021045 in der Mitte. Fünf Rückwärtsschritte lassen das Intervall [6251957,10865069] zu. Schon zwei Endtiefen und H über alle elf Mittelpositionen ergeben 239 Zellen mit bis zu 21 Wörtern. Die offene Lücke (9931949,10201517) enthält 10106909. Ein zweiter Vorwärtsschritt erreicht allerdings 61<167. Kein Vorteil gegenüber diesem direkten Test.
+
+![Rückkehrzweige und getrennte Zellen](research/round51/split.png)
+
+Die Spalte holes in branches.json verzeichnet auch lokale Gitterweiten als ggT der Differenzen und einen optionalen zusätzlichen Modulusfaktor. Das ist Diagnose. Die Trennung oben benutzt keine Erhöhung von M. Für Kostenvergleiche ist das Zusammenfassen nach vielen Schlüsseln nicht automatisch billiger als direkte Simulation.

@@ -37,7 +37,13 @@ def audit(X,label):
     ax[1].step(T,list(map(abs,D)),where='post',color='#19253b',label='|D|')
     ax[1].legend();ax[1].set(xlabel='Schwelle t',ylabel='Differenz D')
     for z in ax:z.grid(alpha=.18)
-    fig.savefig(out/(label+'.png'),dpi=155);plt.close(fig)
+    fig.savefig(out/(label+'.png'),dpi=155)
+    if label=='X5b':
+        ax[0].set_ylabel('Count')
+        ax[0].legend(['Sources','Images'],loc='lower right')
+        ax[1].set(xlabel='Threshold t',ylabel='Difference D')
+        fig.savefig(out/'X5b_EN.png',dpi=155)
+    plt.close(fig)
 for label,X in zip(['X17','X10','X5a','X5b'],[X17,X10,*json.loads((out/'small.json').read_text())['(5, 8)']['found']]):audit(X,label)
 assert (models['X17']['A'],models['X17']['W'],models['X17']['E'],models['X17']['delta'][0])==(27,1092,2204,652)
 assert models['X10']['delta'][:2]==[0,150912] and models['X10']['W']==420 and models['X10']['A']==16 and sum(X10)==1666 and prod(X10)==8989960472935166725
@@ -65,3 +71,7 @@ for w,h,l,u,n in rows:ax[1].plot([l,u],[h,h],'.-',lw=1,ms=3,color='#167763' if u
 for z in ax:z.axvline(r,color='#ad2742',ls='--',label='Bedarf');z.grid(alpha=.18)
 ax[1].set(ylabel='Summe der Teiltiefen',xlabel='Offset');ax[0].legend()
 fig.savefig(out/'split.png',dpi=155)
+ax[0].set_title('N = 167   |   Intervals by terminal pair',loc='left')
+ax[0].legend([ax[0].lines[-1]],['Target'])
+ax[1].set_ylabel('Sum of partial depths')
+fig.savefig(out/'split_EN.png',dpi=155)

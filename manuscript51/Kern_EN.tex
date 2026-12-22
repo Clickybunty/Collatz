@@ -1,0 +1,102 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,graphicx,xcolor}
+\usepackage[margin=25mm]{geometry}
+\definecolor{ink}{RGB}{19,67,86}
+\definecolor{jade}{RGB}{16,109,91}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}
+\newcommand{\topic}[1]{{\color{ink}\LARGE\bfseries #1\par}\vspace{4pt}}
+\newcommand{\lead}[1]{\textbf{\color{jade}#1}\quad}
+\newcommand{\fig}[1]{\begin{center}\includegraphics[width=.79\linewidth]{../research/round51/#1.png}\end{center}}
+\raggedbottom\sloppy
+\pagestyle{myheadings}\markright{\color{ink}\small COLLATZ  /  51 \qquad Stevan Menicanin \qquad 2026}\begin{document}
+\topic{Dispersion and reproduction on odd Collatz orbits}
+Project lead Stevan Menicanin. Joint work with ChatGPT and AG Codex. Research report, 22 December 2026.
+
+We give a relative variance bound for periodic reciprocals and classify small open sets preserving sum and product. One algebraic test function detects every multiplicity mismatch. Exclusion of all nontrivial cycles remains open.
+
+
+\lead{Notation} For positive odd $x$ let $a=v_2(3x+1)$ and $U(x)=(3x+1)/2^a$. Consider a loop of length $k$ with minimum $N>1$, $u_i=1/x_i$, mean $\mu$ and $V=\sum_i(u_i-\mu)^2$. Indices are cyclic.
+
+
+\lead{Theorem 1} Without an upper bound on the height,
+\[
+\boxed{V\ \geq\ \frac{N-1}{5(7N+1)}\,k\mu^2.}
+\]
+For $u=u_i,v=u_{i+1}$ the ratio $v/u$ lies below $2/3$ at depth one and is at least $4N/(3N+1)$ otherwise. Hence
+\[
+ P_i=(3v-2u)((3N+1)v-4Nu)\geq0.
+\]
+Expanding and using $\sum v^2=\sum u^2$ gives
+\[
+ \sum_i[2P_i+(18N+2)(u_i+u_{i+1}-2\mu)^2]
+ =10(7N+1)V-2(N-1)k\mu^2 .
+\]
+This proves the claim. The coefficient improves on $((N-1)/(6N-2))^2$ because $(6N-2)^2-5(7N+1)(N-1)=(N+3)^2$.
+
+
+\lead{Logarithmic consequence} Put $K=(\sum a_i)\ln2-k\ln3$, $c=1/[2(3+1/N)^2]$. The edge product and strict concavity of $\ln(1+u/3)+cu^2$ on $[0,1/N]$ give for nonconstant data
+\[
+ K=\sum_i\ln(1+u_i/3)<k\ln(1+\mu/3)-cV .
+\]
+The second derivative is negative in the interior. Linear tangent terms sum to zero. This uses the strong convexity principle of Rajba and W\k{a}sowicz [1].
+\newpage
+\topic{Moving averages and return gaps}
+
+
+\lead{Theorem 2} If $N\geq N_0=4000000$ then $V>0.0397 k\mu^2$. For $1\leq j<b=665$ put
+\[
+ z_j=2^{\lfloor j\log_2 3\rfloor},\quad r_j=z_j/3^j,\quad
+ R_j=2z_j/(3+1/N_0)^j,\quad c_j=(1+r_jR_j)/(r_j+R_j).
+\]
+Integer checks in \texttt{joint.py} verify $r_j<1<R_j$. The ratio $u_{i+j}/u_i$ has a power of two in its numerator and the product of $j$ factors $3+u$ in its denominator. It lies outside $(r_j,R_j)$. Summing the nonnegative products $(u_{i+j}-r_ju_i)(u_{i+j}-R_ju_i)$ gives $\sum_i u_iu_{i+j}\leq c_j\sum_i u_i^2$.
+Moving averages have mean $\mu$. Cauchy's inequality and expansion yield
+\[
+ k\mu^2\leq\sum_i\left(\frac1b\sum_{h=0}^{b-1}u_{i+h}\right)^2
+ \leq\frac{b+2\sum_{j=1}^{b-1}(b-j)c_j}{b^2}(V+k\mu^2).
+\]
+Rounding each $c_j$ upward to a multiple of $10^{-10}$ yields $V/(k\mu^2)\geq1111388741901/27982361258099$.
+
+
+\lead{Finite test} A tail of $t$ steps and total depth $s$ starting at $x$ requires $B_t=2^sN-3^tx$. With partial depths $m_i$ we have $B_0=0$ and $B_{i+1}=3B_i+2^{m_i}$. For a fixed terminal pair, depth, residue modulo 216 and sum of partial depths, the increasing recurrence propagates both extrema. The plot shows a gap at $(N,x,t,s)=(167,433,13,22)$. Two direct steps also exclude this case.
+\fig{split_EN}
+\newpage
+\topic{Small countermodels}
+
+
+\lead{Theorem 3} Among sets $X$ of one to nine distinct positive odd integers greater than one, precisely two have the same product and sum as their image multiset $Y=U(X)$.
+\[
+ \{7,65,1801,2123,2401\},\qquad \{7,73,737,1027,1265\}.
+\]
+The second power sum differences (source minus image) are $-1695744$ and $-380736$. Both sets are open.
+
+
+\lead{Computational proof} No image is divisible by three, so neither is any source. Total depth $A$ satisfies $3^k<2^A<4^k$. For each option start with $p/q=2^A/3^k$. With $r$ positions left, test only increasing odd $x$ coprime to three, larger than the previous value, subject to
+\[
+ p>q,\qquad q(3x+1)^r\geq p(3x)^r .
+\]
+The factor decreases strictly to one. The list is finite and complete. Replace $(p,q)$ by $(3xp,(3x+1)q)$. For $r=1$ only $q/[3(p-q)]$ is possible. Check the sum of actual images. The valuation at two ensures $A$. See \texttt{small.py} and \texttt{small.json} for the exhaustive computation. For $k\geq6$ the product of the next $r$ admissible factors further bounds the residual product from above.
+\fig{X5b_EN}
+The upper panel shows cumulative counts. The signed area vanishes, while the integral of the absolute difference is 560.
+\newpage
+\topic{A complete algebraic moment}
+
+
+\lead{Theorem 4} On finite multisets of positive odd integers of equal size, the sum of $D_e(n)=1-n^{-1/n}$ determines every multiplicity.
+Let $L$ be the least common multiple of the union of the supports. Then $\alpha_n=n^{-1/n}$ is a positive real $L$th root of a rational number. If $\alpha_n/\alpha_m$ were rational, valuations of its $L$th power would give for every prime $p$
+\[
+ v_p(m)/m-v_p(n)/n\in\mathbb Z .
+\]
+Both fractions lie in $[0,1)$, hence are equal. Thus $\alpha_n=\alpha_m$. On odd integers from three onwards $\alpha$ is strictly increasing, and $\alpha_1=1$ never recurs. Distinct indices therefore give pairwise linear independence over $\mathbb Q$. The theorem of Carr and O'Sullivan [2] gives joint linear independence. Cancelling equal masses forces all coefficient differences to vanish.
+
+
+\lead{Open step} For $D(t)=\#\{x\leq t\}-\#\{y\leq t\}$, sorting [3] gives $W=\int\lvert D\rvert=\sum \lvert x_{(i)}-y_{(i)}\rvert$. Sorted pairs cross each threshold in just one direction. Thus $W$ is even and vanishes precisely for equal multisets. For $Y=U(X)$ this means a permutation, hence a union of cycles. Completeness of the test does not force a discrepancy.
+
+
+\lead{Verification} Theorem 1, the strict log inequality and the discrete area identity were checked in Lean 4. Theorems 2 and 3 use exact Python certificates. Theorem 4 is a paper proof. Unbounded orbits remain a separate open issue.
+\par\small
+[1] T. Rajba and S. W\k{a}sowicz, Opuscula Mathematica 31 (2011), no. 1.\\
+{}[2] R. Carr and C. O'Sullivan, On the Linear Independence of Roots, arXiv:math/0703522.\\
+{}[3] S. S. Vallender, Calculation of the Wasserstein Distance Between Probability Distributions on the Line, doi:10.1137/1118101.
+\end{document}

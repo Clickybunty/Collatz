@@ -18,8 +18,6 @@ X=[x for x in range(5,1500,2) if x%3 and U(x)>1 and all(prod(p**val(z,p) for p i
 Y=list(map(U,X))
 rows=[[val(y,p)-val(x,p) for x,y in zip(X,Y)] for p in P]
 rows+=[[y**i-x**i for x,y in zip(X,Y)] for i in (1,2)]
-for y in sorted(set(Y)):
-    if Y.count(y)>1: pass
 for n in [2,1]:
     A=rows[:len(P)+n]
     B=[[int(z==y) for z in Y] for y in sorted(set(Y)) if Y.count(y)>1]

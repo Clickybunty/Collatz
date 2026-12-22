@@ -1,0 +1,7 @@
+# Eine scharfe bedingte Gitterlücke
+
+Sei X eine nichtleere endliche Menge positiver ungerader Zahlen >1 und Y die Bildmultimenge unter U. Jede Paardifferenz ist gerade. Ist X≠Y, folgt W≥2, scharf bei X={3}, U(3)=5. Bereits ein fehlender Wert, eine Kollision oder ein Vielfaches von drei in X genügt. Genauer gilt W≥2(k−Σ_z min(c_X(z),c_Y(z))), weil mindestens so viele Einheiten einen anderen Ort brauchen. Eine erzwungene Abweichung d auf [a,b) kostet mindestens |d|(b−a).
+
+**Summe und Produkt.** Bei gleicher Summe sind die beiden Transportflächen gleich und gerade. Also 4 teilt W. Bei W=4 verschiebt die sortierte Paarung genau zwei Werte a,b um +2,−2. Produktgleichheit erzwingt (a+2)(b−2)=ab, also b=a+2. Der Tausch ändert keine Multimenge. Daher gilt bei beiden Erhaltungen W=0 oder W≥8. Bei Produktgleichheit allein ist W=2 ebenfalls ausgeschlossen. Diese Lücken sind bedingt.
+
+**Warum die Positivität offen bleibt.** W=0 ist genau die Gleichheit aller Multiplizitäten. U permutiert dann X und zerlegt es in primitive Zyklen. Umgekehrt liefert jeder Zusatzzyklus ein solches X. Aus einem beliebigen defekten Präfix kann kein globales Defizit gefolgert werden. An den tatsächlichen Kanten 7→11→17 kürzt sich der innere Wert weg. Bei einer offenen zusammenhängenden Liste bleibt nur der Abstand der Endpunkte. Das gilt auch bei mehrfachen Richtungswechseln. Beim U-Fixpunkt 1 ist W=0. Eine positive allgemeine Kantenlänge oder ein einziges zulässiges Endpaar ändert an der Nullfrage nichts.
