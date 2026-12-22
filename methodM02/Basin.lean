@@ -76,6 +76,48 @@ theorem unique (b : ℕ) (hb : 1 < b) (xs ys : List ℕ)
       have t := Nat.eq_of_mul_eq_mul_left (by omega : 0 < b) (Nat.add_left_cancel eq)
       rw [ih ys l hx.2 hy.2 t]
 
+theorem oneSided (b : ℕ) (hb : 1 < b) (xs ys : List ℕ)
+    (l : xs.length = ys.length) (hx : ∀ x ∈ xs, x < b)
+    (mass : ys.sum ≤ xs.sum) (eq : code b xs = code b ys) : xs = ys := by
+  induction xs generalizing ys with
+  | nil => cases ys <;> simp_all
+  | cons x xs ih =>
+    cases ys with
+    | nil => simp at l
+    | cons y ys =>
+      simp only [List.length_cons, Nat.succ.injEq] at l
+      simp only [List.forall_mem_cons] at hx
+      simp only [List.sum_cons] at mass
+      simp only [code] at eq
+      have e := congrArg (fun z => z % b) eq
+      simp only [Nat.add_mul_mod_self_left, Nat.mod_eq_of_lt hx.1] at e
+      have hq : y = x + b * (y / b) := by rw [e, Nat.mod_add_div]
+      have tail : code b xs = y / b + code b ys := by
+        apply Nat.eq_of_mul_eq_mul_left (by omega : 0 < b)
+        rw [Nat.mul_add]
+        omega
+      by_cases h : y / b = 0
+      · rw [h, Nat.mul_zero, Nat.add_zero] at hq
+        rw [h, Nat.zero_add] at tail
+        subst y
+        rw [ih ys l hx.2 (by omega) tail]
+      · have grow : y / b < b * (y / b) := by
+          simpa using Nat.mul_lt_mul_of_pos_right hb (Nat.pos_of_ne_zero h)
+        cases ys with
+        | nil =>
+          cases xs with
+          | nil => simp [code] at tail; omega
+          | cons => simp at l
+        | cons z zs =>
+          have he : code b xs = code b ((y/b+z)::zs) := by
+            simp only [code] at tail ⊢
+            omega
+          simp only [List.sum_cons] at mass
+          have same := ih ((y/b+z)::zs) l hx.2 (by simp only [List.sum_cons]; omega) he
+          have sm := congrArg List.sum same
+          simp only [List.sum_cons] at sm
+          omega
+
 end Basin
 #print axioms Basin.lift
 #print axioms Basin.family
@@ -85,3 +127,4 @@ end Basin
 #print axioms Basin.twoBack
 #print axioms Basin.minimal
 #print axioms Basin.unique
+#print axioms Basin.oneSided

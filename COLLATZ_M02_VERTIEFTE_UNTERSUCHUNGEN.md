@@ -42,7 +42,7 @@ ALGEBRAISCHE_UNABHAENGIGKEIT ersetzt das Produkt von Einzelgraden durch die exak
 
 ## V7 · Scharfe Basis und einseitige Übertragsfreiheit
 
-EXPONENTIELLE_KODIERUNG beweist Notwendigkeit und Hinlänglichkeit für alle k sowie den unbeschränkten Mengenfall mit einseitiger Ziffernschranke. Die vierstelligen Gegenpaare werden enumeriert. Lean unique behandelt die beidseitige Schranke. Offen für den dynamischen Einsatz bleibt ein erzwungener höchster Unterschied. Niedrige Priorität als Beweisweg, hoher Wert als Prüfroutine.
+EXPONENTIELLE_KODIERUNG beweist Notwendigkeit und Hinlänglichkeit für alle k sowie den unbeschränkten Mengenfall mit einseitiger Ziffernschranke. Die vierstelligen Gegenpaare werden enumeriert. Lean unique und oneSided behandeln beide Schranken auf gleich lang aufgefüllten Ziffernlisten. Offen für den dynamischen Einsatz bleibt ein erzwungener höchster Unterschied. Niedrige Priorität als Beweisweg, hoher Wert als Prüfroutine.
 
 ## V8 · Quadratische Kollisionskosten
 

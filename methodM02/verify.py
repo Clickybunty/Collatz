@@ -15,8 +15,8 @@ r=sp.run([lean,'-o','Basin.olean','Basin.lean'],env=env,cwd=d,stdout=sp.PIPE,std
 s=r.stdout.decode('utf8').replace('\r','')
 print(s)
 assert "sorryAx" not in s
-assert not r.returncode and s.count('depends on axioms')+s.count('does not depend on any axioms')==8
-names=['Basin.'+n for n in 'lift family compatible pulled separate twoBack minimal unique'.split()]
+assert not r.returncode and s.count('depends on axioms')+s.count('does not depend on any axioms')==9
+names=['Basin.'+n for n in 'lift family compatible pulled separate twoBack minimal unique oneSided'.split()]
 with (d/'export.ndjson').open('wb') as f:
  sp.run([lean.with_name('leanexport'),'Basin','--',*names],env=env,cwd=d,stdout=f,check=True)
 exe=lean.with_name('nanoda_bin.exe' if os.name=='nt' else 'nanoda_bin')

@@ -8,9 +8,10 @@
     "Basin.separate",
     "Basin.twoBack",
     "Basin.minimal",
-    "Basin.unique"
+    "Basin.unique",
+    "Basin.oneSided"
   ],
-  "axioms": "'Basin.lift' depends on axioms: [propext]\n'Basin.family' depends on axioms: [propext, Quot.sound]\n'Basin.compatible' does not depend on any axioms\n'Basin.pulled' depends on axioms: [propext, Quot.sound]\n'Basin.separate' depends on axioms: [propext, Quot.sound]\n'Basin.twoBack' depends on axioms: [propext, Quot.sound]\n'Basin.minimal' depends on axioms: [propext, Quot.sound]\n'Basin.unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "axioms": "'Basin.lift' depends on axioms: [propext]\n'Basin.family' depends on axioms: [propext, Quot.sound]\n'Basin.compatible' does not depend on any axioms\n'Basin.pulled' depends on axioms: [propext, Quot.sound]\n'Basin.separate' depends on axioms: [propext, Quot.sound]\n'Basin.twoBack' depends on axioms: [propext, Quot.sound]\n'Basin.minimal' depends on axioms: [propext, Quot.sound]\n'Basin.unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Basin.oneSided' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
   "nanoda": "a76bed8bc1091842ea7f85996464687ca3945edc6f8194237bf6963503d2d31b",
   "positive": [
     0,
