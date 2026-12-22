@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img">
+<rect width="960" height="300" fill="#f3f7fa"/>
+<g font-family="Arial,sans-serif" fill="#122f4a" text-anchor="middle" font-size="17">
+<text x="480" y="40" font-weight="bold" font-size="23">Potentialgewinn in Bit ab 13007</text>
+<text x="53" y="234">0</text>
+<path d="M84 228 H902" stroke="#bfced4"/>
+<text x="53" y="196">1</text>
+<path d="M84 190 H902" stroke="#bfced4"/>
+<text x="53" y="158">2</text>
+<path d="M84 152 H902" stroke="#bfced4"/>
+<text x="53" y="120">3</text>
+<path d="M84 114 H902" stroke="#bfced4"/>
+<polyline fill="none" stroke="#123b55" stroke-width="3" points="96,228.0 161,205.771 226,183.543 291,161.314 356,139.086 421,177.085 486,215.083 551,192.855 616,170.626 681,148.397 746,126.169 811,164.168 876,202.167"/>
+<circle cx="96" cy="228.0" r="8" fill="#ee865a" stroke="#193956" stroke-width="2"/>
+<text x="96" y="257">0</text>
+<text x="96" y="211.0">13007</text>
+<circle cx="161" cy="205.771" r="8" fill="#00867e" stroke="#193956" stroke-width="2"/>
+<text x="161" y="257">1</text>
+<circle cx="226" cy="183.543" r="8" fill="#00867e" stroke="#193956" stroke-width="2"/>
+<text x="226" y="257">2</text>
+<circle cx="291" cy="161.314" r="8" fill="#00867e" stroke="#193956" stroke-width="2"/>
+<text x="291" y="257">3</text>
+<circle cx="356" cy="139.086" r="8" fill="#00867e" stroke="#193956" stroke-width="2"/>
+<text x="356" y="257">4</text>
+<circle cx="421" cy="177.085" r="8" fill="#00867e" stroke="#193956" stroke-width="2"/>
+<text x="421" y="257">5</text>
+<circle cx="486" cy="215.083" r="8" fill="#ee865a" stroke="#193956" stroke-width="2"/>
+<text x="486" y="257">6</text>
+<text x="486" y="198.083">16463</text>
+<circle cx="551" cy="192.855" r="8" fill="#00867e" stroke="#193956" stroke-width="2"/>
+<text x="551" y="257">7</text>
+<circle cx="616" cy="170.626" r="8" fill="#00867e" stroke="#193956" stroke-width="2"/>
+<text x="616" y="257">8</text>
+<circle cx="681" cy="148.397" r="8" fill="#00867e" stroke="#193956" stroke-width="2"/>
+<text x="681" y="257">9</text>
+<circle cx="746" cy="126.169" r="8" fill="#00867e" stroke="#193956" stroke-width="2"/>
+<text x="746" y="257">10</text>
+<circle cx="811" cy="164.168" r="8" fill="#00867e" stroke="#193956" stroke-width="2"/>
+<text x="811" y="257">11</text>
+<circle cx="876" cy="202.167" r="8" fill="#ee865a" stroke="#193956" stroke-width="2"/>
+<text x="876" y="257">12</text>
+<text x="876" y="185.167">20837</text>
+<text x="480" y="287">T-Schritte ab Start   /   Orange markiert die Besuche von 20 modulo 27</text>
+</g></svg>

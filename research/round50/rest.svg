@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img">
+<rect width="960" height="300" fill="#f3f7fa"/>
+<g font-family="Arial,sans-serif" fill="#122f4a" text-anchor="middle" font-size="17">
+<text x="480" y="40" font-weight="bold" font-size="23">Gemeinsame Restklasse 61 modulo 72</text>
+<path d="M62 145 H898" stroke="#90a6b1" stroke-width="2"/>
+<text x="62" y="182">421</text>
+<circle cx="62" cy="145" r="8" fill="#00867e" stroke="#193956" stroke-width="2"/>
+<text x="138" y="182">493</text>
+<circle cx="138" cy="145" r="8" fill="#00867e" stroke="#193956" stroke-width="2"/>
+<text x="214" y="182">565</text>
+<circle cx="214" cy="145" r="8" fill="#00867e" stroke="#193956" stroke-width="2"/>
+<text x="290" y="182">637</text>
+<circle cx="290" cy="145" r="8" fill="#ee865a" stroke="#193956" stroke-width="2"/>
+<text x="290" y="116">Lücke</text>
+<text x="366" y="182">709</text>
+<circle cx="366" cy="145" r="8" fill="#00867e" stroke="#193956" stroke-width="2"/>
+<text x="442" y="182">781</text>
+<circle cx="442" cy="145" r="8" fill="#00867e" stroke="#193956" stroke-width="2"/>
+<text x="518" y="182">853</text>
+<circle cx="518" cy="145" r="8" fill="#ee865a" stroke="#193956" stroke-width="2"/>
+<text x="518" y="116">Lücke</text>
+<text x="594" y="182">925</text>
+<circle cx="594" cy="145" r="8" fill="#00867e" stroke="#193956" stroke-width="2"/>
+<text x="670" y="182">997</text>
+<circle cx="670" cy="145" r="8" fill="white" stroke="#193956" stroke-width="2"/>
+<text x="746" y="182">1069</text>
+<circle cx="746" cy="145" r="8" fill="white" stroke="#193956" stroke-width="2"/>
+<text x="822" y="182">1141</text>
+<circle cx="822" cy="145" r="8" fill="white" stroke="#193956" stroke-width="2"/>
+<text x="898" y="182">1213</text>
+<circle cx="898" cy="145" r="8" fill="#ee865a" stroke="#193956" stroke-width="2"/>
+<text x="898" y="116">R</text>
+<text x="480" y="235">Grün markiert die sechs erreichbaren Offsets der gemeinsamen Klasse.</text>
+<text x="480" y="263">Orange markiert zwei Innenlücken und das äußere Ziel. Abstand von 925 bis 1213 = 288.</text>
+</g></svg>

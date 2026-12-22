@@ -1,0 +1,95 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,xcolor}
+\definecolor{sea}{RGB}{0,101,103}
+\definecolor{ink}{RGB}{21,46,74}
+\setlength{\textwidth}{157mm}\setlength{\oddsidemargin}{1mm}
+\setlength{\textheight}{238mm}\setlength{\topmargin}{-12mm}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}
+\newcommand{\head}[2]{\noindent{\color{sea}\sffamily\bfseries COLLATZ \quad / \quad 50 \hfill #1}\par
+{\color{sea}\hrule}\vspace{5mm}{\color{ink}\sffamily\bfseries\LARGE #2\par}\vspace{3mm}}
+\newcommand{\sub}[1]{\par{\color{sea}\sffamily\large\bfseries #1}\par\nobreak}
+\begin{document}
+\raggedright
+
+\head{Research report / 1}{When can a Collatz word close?}
+\textbf{Project lead Stevan Menicanin}\\
+AI-assisted scientific collaboration with ChatGPT and AG Codex
+
+\sub{Question}
+Only at one does the constant increment turn tripling into quadrupling. At larger x the shortfall is $x-1$. We study the gap between this local deficit and a global obstruction. We obtain necessary conditions and limitations of two tests. The conjecture remains open.
+
+\sub{Three clocks}
+The classical map C halves even integers and sends odd x to $3x+1$. The map T incorporates the first halving. The map U skips all intermediate even values. The unique positive fixed point of U follows from $(2^a-3)x=1$. Longer periods may use varying depths $a_i=v_2(3x_i+1)$.
+
+Take positive odd $x_0=N$, $x_{i+1}=U(x_i)$, $S_i=\sum_{l<i}a_l$ and $A=S_k$. The time taken by k steps of U is A steps of T or $A+k$ steps of C. Write $B_0=0$ and $B_{i+1}=3B_i+2^{S_i}$. Induction along edges and splitting at j give, with $R=2^{A-S_j}N-3^{k-j}x_j$,
+\[
+ B_k-(2^A-3^k)N=2^{S_j}(B_{\rm tail}-R)=2^A(x_k-N).
+\]
+The tail starts its own partial sum at zero. Unequal odd endpoints give a nonzero multiple of $2^{A+1}$. Divisibility itself allows zero.
+
+\sub{Why local loss is inconclusive}
+The product of all $(3x_i+1)/(4x_i)$ equals $2^{A-2k}x_k/N$. A return above one is compatible with $A<2k$ in this equation. The rational orbit $(19,31,49)/5$ closes at depths $(1,1,3)$ with product $1/2$. Integrality is missing.
+
+\sub{A forced halving}
+For $N=47+2916j$, $x=791+49152j$, integer $j\ge0$, t=5 and s=12 we have R=299. The unchanged prefix ceilings 5,7,8,10 give exactly 227,731,875,1451 modulo 72 in the target class. Only 227 lies below R. Its word $(1,1,1,2,7)$ requires one additional halving between $u=(3x+1)/2$ and $y=(128N-1)/3$. By substitution the required factor $16(y+1)/(27(u+1))$ exceeds the available $(2y+2)/(2y+1)$. Binding the chain to its target raises the interval minimum to at least 731 or empties the list. The discrete test already excludes 299.
+\newpage
+\head{Tails / 2}{Gaps between attainable values}
+For t positive depths with partial sums $0=d_0<\cdots<d_t=s$ write
+\[
+ B=\sum_{i<t}3^{t-1-i}2^{d_i}.
+\]
+From x to N with lower bound N we must have $2^{d_i}N\le (3+1/N)^i x$ and $3^{t-i}<2^{s-d_i}$ for $0<i<t$. The first inequality limits growth and the second eliminates short suffixes.
+
+\sub{A strict separation}
+For $(N,x,t,s)=(7,113,5,12)$ we need $R=1213$. Among 180 words, separate tests modulo 8 and 9 retain 50 and 20. Both intervals contain R. The joint test retains only $421,493,565,709,781,925$. The distance is 288. Full enumeration agrees with the recurrence for extrema. The gain is relative to the separate intervals on identical data.
+
+\sub{Theorem on fixed precision}
+For any $t\ge2$ and $b,p\ge0$, a gap can occur within a residue class modulo $2^b3^p$. Set $n=t-2$, $d=\max(1,b)$ and $c=1+2\cdot3^{p+t}$. Choose a positive multiple L of $2\cdot3^p$ with $2^L>c$. Set $s=2n+d+L+2$ and
+\[
+ g_0(u)=3+2^du,\qquad g_{i+1}(u)=3^{i+2}+4g_i(u).
+\]
+A string of n twos followed by $(d,L+2)$ or $(d+L,2)$ gives $g_n(1)$ and $g_n(2^L)$. Between them lies $g_n(c)$ of the same residue by Euler's theorem. After subtraction of the leading power of three the binary valuation forces the first depth, since every nonempty tail has odd offset. After n removals $2^dc$ would have to be a pure power of two, an impossibility.
+
+Choose $2^sN\equiv g_n(c)\pmod {3^t}$ and $N\equiv3\pmod4$. For $x=(2^sN-g_n(c))/3^t$ both words satisfy both bounds at large N by the strict suffix bound and $x/N\to2^s/3^t$. This construction does not force a path from N to x.
+
+\newpage
+\head{Return visits / 3}{A limitation of local ranks}
+Consider the class $20\bmod27$ of Monks et al., Theorem 6.4. Features are the residue modulo M and valuations of finitely many nonzero integer polynomials at a fixed finite list of primes. Zero values receive a special label.
+
+\sub{Theorem}
+Suppose rank is nondecreasing in size within each feature class above its own threshold. Suppose the allowed number of successive first returns is a finite positive function of the features. Then arbitrarily large starts in the class fail to decrease rank below its initial value at any such visit.
+
+\sub{Proof}
+For $r\ge4$, r odd T steps followed by two even steps correspond to
+\[
+ F_r(x)=\frac{3^rx+B_r}{2^{r+2}},\quad
+ B_r=3^r-2^r,\quad D_r=3^r-2^{r+2},\quad P_r(x)=D_rx+B_r.
+\]
+If $2^{r+2}\mid P_r(x)$, then $3^r(x+1)=2^r(4F_r(x)+1)$. The word is exact. From the first odd step through the peak, values are $-1\bmod9$. The peak is $-1\bmod27$, followed by 13 and 20 modulo 27. This is the first return. We have $F_r(x)>x$ and
+\[
+ 2^{r+2}P_r(F_r(x))=3^rP_r(x).
+\]
+Add 2, 3 and the prime factors of M to the list. Choose r divisible by every $p-1$ for listed $p>3$. Then $D_r$ is a unit at every listed prime. The rational fixed points $-B_r/D_r$ are distinct. Avoid the finitely many polynomial roots. Take a multiple m of $54M$ supported on the list, with exponents exceeding all corresponding valuations at the fixed point.
+
+Now $m\mid P_r(x)$ fixes all features and the return class. Let J be the resulting horizon. The stronger congruence $m2^{J(r+2)}\mid P_r(x)$ has arbitrarily large solutions. The identity preserves the features for J successive visits. This proves the theorem. The start depends on J.
+
+\newpage
+\head{Synthesis / 4}{Cost, escape and proof status}
+\sub{A combined cost}
+For a primitive additional period put $K=A\ln2-k\ln3$, $y_i=x_i/2^{\lfloor\log_2(x_i/N)\rfloor}$ and $Q=\sum N(1/y_i-1/x_i)$. Given independently established $Q\ge L$ and $\sum N/y_i\le kD_0$, we obtain
+\[
+ 3Nk(\exp(K/k)-1)+L<kD_0.
+\]
+The geometric mean of the distinct $1+1/(3x_i)$ is strictly smaller than their arithmetic mean. This improves the left side $3NK+L$ by more than $3NK^2/(2k)$. No universal violation follows.
+
+\sub{Unbounded trajectories}
+$V(x)=\log_2(x+1)$ gains $\log_2(3/2)$ on each odd T edge and loses $\log_2(2(y+1)/(y+2))$ at even y. Above two a loss exceeds a gain. Frequencies are decisive. Every unbounded trajectory is injective and leaves every finite set. Thus the mean correction tends to zero. With $k_m$ odd sources in m steps, $\liminf k_m/m\ge1/\log_2 3$. Equality still permits subexponential escape at the level of frequencies.
+
+\sub{Scope}
+The rebuild covers 107 project files. Nanoda checked 29 new Lean theorems including the algebraic core of the gap result and the return construction for prescribed m. The prime precision choice, cost argument and endpoint families are paper arguments. Coupling an actual forward prefix to the tail obstructions remains open. Nonperiodic escape is also unresolved.
+
+\sub{References and materials}
+\small Monks et al., \emph{Strongly sufficient sets and the distribution of arithmetic sequences in the 3x+1 graph}, arXiv:1204.3904, Theorem 6.4. Laarhoven and de Weger, arXiv:1209.3495, Theorems 2.1 and 3.1. Project Clickybunty/Collatz, round 50, modules Dust50, Gate50, Energy50 and data in research/round50.
+\end{document}

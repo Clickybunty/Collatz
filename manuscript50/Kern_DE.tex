@@ -1,0 +1,96 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,xcolor}
+\definecolor{sea}{RGB}{0,101,103}
+\definecolor{ink}{RGB}{21,46,74}
+\setlength{\textwidth}{157mm}\setlength{\oddsidemargin}{1mm}
+\setlength{\textheight}{238mm}\setlength{\topmargin}{-12mm}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}
+\newcommand{\head}[2]{\noindent{\color{sea}\sffamily\bfseries COLLATZ \quad / \quad 50 \hfill #1}\par
+{\color{sea}\hrule}\vspace{5mm}{\color{ink}\sffamily\bfseries\LARGE #2\par}\vspace{3mm}}
+\newcommand{\sub}[1]{\par{\color{sea}\sffamily\large\bfseries #1}\par\nobreak}
+\begin{document}
+\raggedright
+
+\head{Forschungsbericht / 1}{Wann kann ein Collatz-Wort schließen?}
+\textbf{Projektleitung Stevan Menicanin}\\
+KI-gestützte wissenschaftliche Zusammenarbeit mit ChatGPT und AG Codex
+
+\sub{Fragestellung}
+Bei der Eins ergänzt der konstante Summand die Verdreifachung genau zur Vervierfachung. Bei größerem x fehlt $x-1$. Wir untersuchen die Grenze zwischen diesem lokalen Defizit und einer globalen Unmöglichkeit. Unsere Ergebnisse betreffen notwendige Bedingungen und Grenzen zweier Prüfverfahren. Die Vermutung bleibt offen.
+
+\sub{Drei Uhren}
+Die klassische Abbildung C halbiert gerade Zahlen und bildet ungerade auf $3x+1$ ab. T integriert die erste Halbierung. U überspringt alle geraden Zwischenwerte. Die einzige positive Lösung von $U(x)=x$ folgt aus $(2^a-3)x=1$. Für Perioden größerer Länge dürfen die Tiefen $a_i=v_2(3x_i+1)$ wechseln.
+
+Sei $x_0=N$ positiv ungerade, $x_{i+1}=U(x_i)$, $S_i=\sum_{l<i}a_l$ und $A=S_k$. Für k Schritte von U braucht T genau A und C genau $A+k$ Schritte. Setze $B_0=0$ und $B_{i+1}=3B_i+2^{S_i}$. Induktion über die Kanten und Aufteilung am Index j ergeben mit $R=2^{A-S_j}N-3^{k-j}x_j$
+\[
+ B_k-(2^A-3^k)N=2^{S_j}(B_{\rm Rest}-R)=2^A(x_k-N).
+\]
+Der Restoffset beginnt mit Präfixsumme null. Ein Fehler ist bei ungleichen Enden ein Vielfaches von $2^{A+1}$. Die Teilbarkeit schließt null ein.
+
+\sub{Warum das lokale Defizit nicht entscheidet}
+Das Produkt aller $(3x_i+1)/(4x_i)$ ist $2^{A-2k}x_k/N$. Bei einer Rückkehr oberhalb eins ist $A<2k$ zulässig. Die rationale Folge $(19,31,49)/5$ schließt mit den Tiefen $(1,1,3)$ und Produkt $1/2$. Für die ursprüngliche Frage fehlt ihr die Ganzzahligkeit.
+
+\sub{Eine erzwungene Halbierung}
+Für $N=47+2916j$, $x=791+49152j$, ganzes $j\ge0$, t=5 und s=12 ist R=299. Die unveränderten Präfixdecken 5,7,8,10 lassen modulo 72 genau 227,731,875,1451 zu. Nur 227 liegt unter R. Dessen Wort $(1,1,1,2,7)$ verlangt zwischen $u=(3x+1)/2$ und $y=(128N-1)/3$ genau eine zusätzliche Halbierung. Der erforderliche Faktor $16(y+1)/(27(u+1))$ übersteigt durch Einsetzen den verfügbaren $(2y+2)/(2y+1)$. Die Bindung an das Ziel hebt das Intervallminimum auf mindestens 731 oder leert die Liste. Die diskrete Prüfung hätte 299 bereits ausgeschlossen.
+\newpage
+\head{Restwege / 2}{Lücken zwischen erreichbaren Werten}
+Für t positive Tiefen mit Summen $0=d_0<\cdots<d_t=s$ gilt
+\[
+ B=\sum_{i<t}3^{t-1-i}2^{d_i}.
+\]
+Ab x mit Mindesthöhe N und Ziel N muss für $0<i<t$ gelten
+$2^{d_i}N\le (3+1/N)^i x$ und $3^{t-i}<2^{s-d_i}$. Die erste Schranke begrenzt das Wachstum, die zweite verwirft zu kurze Enden.
+
+\sub{Eine strikte Trennung}
+Für $(N,x,t,s)=(7,113,5,12)$ ist $R=1213$. Von 180 Wörtern bleiben modulo 8 und 9 getrennt 50 und 20. Beide Intervalle enthalten R. Gemeinsame Prüfung lässt nur $421,493,565,709,781,925$ übrig. Damit ist der Abstand 288. Vollständige Enumeration und Extremwertrekursion stimmen überein. Das ist ein Gewinn gegenüber den getrennten Intervallen bei denselben Daten.
+
+\sub{Satz über feste Prüfpräzision}
+Für beliebige $t\ge2$ und $b,p\ge0$ kann eine Lücke innerhalb einer Klasse modulo $2^b3^p$ auftreten. Setze $n=t-2$, $d=\max(1,b)$, $c=1+2\cdot3^{p+t}$. Wähle L als positives Vielfaches von $2\cdot3^p$ mit $2^L>c$. Setze $s=2n+d+L+2$ und
+\[
+ g_0(u)=3+2^du,\qquad g_{i+1}(u)=3^{i+2}+4g_i(u).
+\]
+$n$ Zweien mit Endpaar $(d,L+2)$ oder $(d+L,2)$ liefern $g_n(1)$ und $g_n(2^L)$. Dazwischen liegt $g_n(c)$ mit demselben Rest nach Euler. Nach Abzug der führenden Dreierpotenz erzwingt die Zweierbewertung die erste Tiefe, denn jeder nichtleere Restoffset ist ungerade. Nach n Abtragungen müsste $2^dc$ reine Zweierpotenz sein. Das ist unmöglich.
+
+Wähle $2^sN\equiv g_n(c)\pmod {3^t}$ und $N\equiv3\pmod4$. Für $x=(2^sN-g_n(c))/3^t$ gelten bei großem N beide Decken für beide Wörter durch die strikte zweite Schranke und $x/N\to2^s/3^t$. Diese Konstruktion erzwingt keinen Hinweg von N nach x.
+
+\newpage
+\head{Wiederbesuche / 3}{Eine Grenze für lokale Ränge}
+Betrachte die Klasse $20\bmod27$ aus Monks et al., Satz 6.4. Merkmale seien der Rest modulo M und die Bewertungen endlich vieler von null verschiedener ganzzahliger Polynome bei einer festen endlichen Primliste. Bei einem Nullwert werde eine Sondermarke gesetzt.
+
+\sub{Satz}
+Sei der Rang in jeder Merkmalsklasse ab einer eigenen Schwelle nicht fallend mit der Größe. Die Anzahl erlaubter Erstwiederbesuche sei eine positive endliche Funktion der Merkmale. Dann gibt es beliebig große Starts der Klasse, deren Rang bei keinem dieser Besuche unter den Anfangsrang fällt.
+
+\sub{Beweis}
+Für $r\ge4$ stehen r ungerade T-Schritte und zwei gerade für
+\[
+ F_r(x)=\frac{3^rx+B_r}{2^{r+2}},\quad
+ B_r=3^r-2^r,\quad D_r=3^r-2^{r+2},\quad P_r(x)=D_rx+B_r.
+\]
+Bei $2^{r+2}\mid P_r(x)$ gilt $3^r(x+1)=2^r(4F_r(x)+1)$. Das Wort ist exakt. Schon nach dem ersten Schritt ist der Wert $-1\bmod9$. Der Gipfel ist $-1\bmod27$, dann folgen 13 und 20 modulo 27. Dies ist der erste Wiederbesuch. Es gilt $F_r(x)>x$ und
+\[
+ 2^{r+2}P_r(F_r(x))=3^rP_r(x).
+\]
+Ergänze die Primliste um 2, 3 und die Teiler von M. Wähle r als Vielfaches aller $p-1$ für $p>3$ der Liste. Dann ist $D_r$ überall Einheit. Die rationalen Fixpunkte $-B_r/D_r$ sind paarweise verschieden. Vermeide die endlich vielen Polynomnullstellen. Wähle ein Vielfaches m von $54M$ aus den gelisteten Primzahlen mit Exponenten oberhalb aller zugehörigen Bewertungen am Fixpunkt.
+
+$m\mid P_r(x)$ fixiert nun die Merkmale und die Besuchsklasse. Sei J die daraus bestimmte Frist. Die stärkere Kongruenz $m2^{J(r+2)}\mid P_r(x)$ hat beliebig große Lösungen. Die Identität erhält die Merkmale über J Wiederbesuche. Das beweist den Satz. Der Start hängt von J ab.
+
+\newpage
+\head{Synthese / 4}{Kosten, Flucht und Beweisstatus}
+\sub{Ein gemeinsamer Preis}
+Für eine primitive Zusatzperiode setze $K=A\ln2-k\ln3$, $y_i=x_i/2^{\lfloor\log_2(x_i/N)\rfloor}$ und $Q=\sum N(1/y_i-1/x_i)$. Liegen unabhängig $Q\ge L$ und $\sum N/y_i\le kD_0$ vor, dann
+\[
+ 3Nk(\exp(K/k)-1)+L<kD_0.
+\]
+Das geometrische Mittel der verschiedenen $1+1/(3x_i)$ ist strikt kleiner als das arithmetische. Gegenüber $3NK+L$ gewinnt die linke Seite mehr als $3NK^2/(2k)$. Eine universelle Verletzung folgt nicht.
+
+\sub{Unbeschränkte Bahnen}
+$V(x)=\log_2(x+1)$ gewinnt auf jeder ungeraden T-Kante $\log_2(3/2)$ und verliert auf geraden y genau $\log_2(2(y+1)/(y+2))$. Oberhalb zwei ist der Verlust größer als ein Gewinn. Die Häufigkeiten bleiben entscheidend. Jede unbeschränkte Bahn ist injektiv und verlässt jede endliche Menge. Der mittlere Korrekturterm geht daher gegen null. Mit $k_m$ ungeraden Quellen in m Schritten folgt $\liminf k_m/m\ge1/\log_2 3$. Gleichheit erlaubt subexponentielle Flucht in der Frequenzrechnung.
+
+\sub{Reichweite}
+Der Neuaufbau umfasst 107 Projektdateien. Nanoda prüfte 29 neue Lean-Sätze einschließlich des algebraischen Lückenkerns und der Wiederbesuche für vorgegebenes m. Die Auswahl der Primpräzision, die Kostenrechnung und die Übertragung auf alle Endpunktfamilien sind Papierargumente. Offen bleibt die Kopplung eines echten Hinwegs an sämtliche Resthindernisse. Auch nichtperiodische Flucht ist nicht ausgeschlossen.
+
+\sub{Quellen und Material}
+\small Monks et al., \emph{Strongly sufficient sets and the distribution of arithmetic sequences in the 3x+1 graph}, arXiv:1204.3904, Satz 6.4. Laarhoven und de Weger, arXiv:1209.3495, Sätze 2.1 und 3.1. Projekt Clickybunty/Collatz, Runde 50, Module Dust50, Gate50, Energy50 und Prüfdaten unter research/round50.
+\end{document}

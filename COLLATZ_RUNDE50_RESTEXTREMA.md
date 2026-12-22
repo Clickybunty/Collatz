@@ -34,3 +34,5 @@ Ersetze $(N,x)$ durch $(N+2916j,x+49152j)$ für $j\ge0$. Damit bleiben R und die
 |43|721|925|Rand|0|
 
 Die letzten drei Ziele haben denselben Rest modulo 72 wie 1213. Beide Innenlücken überstehen sogar die geprüften F-Intervalle. Dagegen ist $721,541,203,305,229,43$ ein wirklicher offener Weg mit positiven Tiefen 2,3,1,2,4. Die Verschiebung erhält dessen exaktes Wort und die Mindesthöhe, da die Koeffizienten jedes inneren Zustands relativ zur Verschiebung von N strikt über eins liegen. Gleiche Endextrema entscheiden die Nullfrage nicht. Die [allgemeine Konstruktion](COLLATZ_RUNDE50_METHODENGRENZEN.md) lässt auch t und die Prüfpräzision variieren.
+
+**Nachprüfung L5.** Für N=47+2916j und x=791+49152j trifft der Bedarf 299 das alte Intervall. Durch die feste Zuweisung der einzigen mittleren Halbierung steigt die untere Grenze von 227 auf mindestens 731 oder die Liste wird leer. [Beweis und Reichweite](COLLATZ_RUNDE50_KOMPENSATION.md).
