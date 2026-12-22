@@ -1,0 +1,50 @@
+{
+  "roots": [
+    "Collatz.R50.deviation",
+    "Collatz.R50.budgetStep",
+    "Collatz.R50.joint",
+    "Collatz.R50.nested",
+    "Collatz.R50.mesh",
+    "Collatz.R50.bracket",
+    "Collatz.R50.thin",
+    "Collatz.R50.cycleBracket",
+    "Collatz.R50.translated",
+    "Collatz.R50.energyStep",
+    "Collatz.R50.balance",
+    "Collatz.R50.moreLoss",
+    "Collatz.R50.symmetry",
+    "Collatz.R50.exponential",
+    "Collatz.R50.attrition",
+    "Collatz.R50.halvingChains",
+    "Collatz.R50.sufficient",
+    "Collatz.R50.expanding",
+    "Collatz.R50.rising",
+    "Collatz.R50.jump",
+    "Collatz.R50.seed",
+    "Collatz.R50.many",
+    "Collatz.R50.obstruction",
+    "Collatz.R50.switchLaw"
+  ],
+  "config": {
+    "export_file_path": "core.ndjson",
+    "num_threads": 2,
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "unpermitted_axiom_hard_error": true,
+    "nat_extension": true,
+    "string_extension": true
+  },
+  "nanoda": "a76bed8bc1091842ea7f85996464687ca3945edc6f8194237bf6963503d2d31b",
+  "exportBytes": 82401579,
+  "positive": [
+    0,
+    ""
+  ],
+  "negative": [
+    1,
+    "Error: export file declares unpermitted axiom \"propext\"\n\nrun with `-h` or `--help` for help\n"
+  ]
+}

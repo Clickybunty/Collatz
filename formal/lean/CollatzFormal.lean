@@ -1,3 +1,6 @@
+import CollatzFormal.Dust50
+import CollatzFormal.Gate50
+import CollatzFormal.Energy50
 import CollatzFormal.One49
 import CollatzFormal.Layers49
 import CollatzFormal.Anchor49
