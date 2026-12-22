@@ -1,0 +1,227 @@
+[
+ {
+  "Modell": "X17",
+  "X": [
+   47,
+   55,
+   71,
+   73,
+   83,
+   107,
+   125,
+   169,
+   343,
+   499,
+   535,
+   665,
+   667,
+   889,
+   1133,
+   1241,
+   1265
+  ],
+  "Y": [
+   71,
+   83,
+   107,
+   55,
+   125,
+   161,
+   47,
+   127,
+   515,
+   749,
+   803,
+   499,
+   1001,
+   667,
+   425,
+   931,
+   949
+  ],
+  "Produkt": true,
+  "Summe": false,
+  "Quadrat": false,
+  "Mod5": false,
+  "Permutation": false,
+  "Frei": true,
+  "Injektiv": true,
+  "Zusatz": true
+ },
+ {
+  "Modell": "X10",
+  "X": [
+   7,
+   11,
+   37,
+   49,
+   95,
+   107,
+   143,
+   215,
+   289,
+   713
+  ],
+  "Y": [
+   11,
+   17,
+   7,
+   37,
+   143,
+   161,
+   215,
+   323,
+   217,
+   535
+  ],
+  "Produkt": true,
+  "Summe": true,
+  "Quadrat": false,
+  "Mod5": false,
+  "Permutation": false,
+  "Frei": true,
+  "Injektiv": true,
+  "Zusatz": true
+ },
+ {
+  "Modell": "X5a",
+  "X": [
+   7,
+   65,
+   1801,
+   2123,
+   2401
+  ],
+  "Y": [
+   11,
+   49,
+   1351,
+   3185,
+   1801
+  ],
+  "Produkt": true,
+  "Summe": true,
+  "Quadrat": false,
+  "Mod5": false,
+  "Permutation": false,
+  "Frei": true,
+  "Injektiv": true,
+  "Zusatz": true
+ },
+ {
+  "Modell": "X5b",
+  "X": [
+   7,
+   73,
+   737,
+   1027,
+   1265
+  ],
+  "Y": [
+   11,
+   55,
+   553,
+   1541,
+   949
+  ],
+  "Produkt": true,
+  "Summe": true,
+  "Quadrat": false,
+  "Mod5": false,
+  "Permutation": false,
+  "Frei": true,
+  "Injektiv": true,
+  "Zusatz": true
+ },
+ {
+  "Modell": "fix",
+  "X": [
+   1
+  ],
+  "Y": [
+   1
+  ],
+  "Produkt": true,
+  "Summe": true,
+  "Quadrat": true,
+  "Mod5": true,
+  "Permutation": true,
+  "Frei": true,
+  "Injektiv": true,
+  "Zusatz": false
+ },
+ {
+  "Modell": "swap",
+  "X": [
+   5,
+   7
+  ],
+  "Y": [
+   7,
+   5
+  ],
+  "Produkt": true,
+  "Summe": true,
+  "Quadrat": true,
+  "Mod5": true,
+  "Permutation": true,
+  "Frei": true,
+  "Injektiv": true,
+  "Zusatz": true
+ },
+ {
+  "Modell": "sum",
+  "X": [
+   5,
+   11
+  ],
+  "Y": [
+   7,
+   9
+  ],
+  "Produkt": false,
+  "Summe": true,
+  "Quadrat": false,
+  "Mod5": false,
+  "Permutation": false,
+  "Frei": true,
+  "Injektiv": true,
+  "Zusatz": true
+ },
+ {
+  "Modell": "dup",
+  "X": [
+   5,
+   5
+  ],
+  "Y": [
+   5,
+   5
+  ],
+  "Produkt": true,
+  "Summe": true,
+  "Quadrat": true,
+  "Mod5": true,
+  "Permutation": true,
+  "Frei": true,
+  "Injektiv": false,
+  "Zusatz": true
+ },
+ {
+  "Modell": "gap",
+  "X": [
+   3
+  ],
+  "Y": [
+   5
+  ],
+  "Produkt": false,
+  "Summe": false,
+  "Quadrat": false,
+  "Mod5": false,
+  "Permutation": false,
+  "Frei": false,
+  "Injektiv": true,
+  "Zusatz": true
+ }
+]

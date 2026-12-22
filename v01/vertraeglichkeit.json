@@ -1,0 +1,90 @@
+[
+ {
+  "Test": "Produkt",
+  "Produkt": "X17,X10,X5a,X5b,fix,swap,dup",
+  "Summe": "X10,X5a,X5b,fix,swap,dup",
+  "Quadrat": "fix,swap,dup",
+  "Mod5": "fix,swap,dup",
+  "Permutation": "fix,swap,dup",
+  "Frei": "X17,X10,X5a,X5b,fix,swap,dup",
+  "Injektiv": "X17,X10,X5a,X5b,fix,swap",
+  "Zusatz": "X17,X10,X5a,X5b,swap,dup"
+ },
+ {
+  "Test": "Summe",
+  "Produkt": "X10,X5a,X5b,fix,swap,dup",
+  "Summe": "X10,X5a,X5b,fix,swap,sum,dup",
+  "Quadrat": "fix,swap,dup",
+  "Mod5": "fix,swap,dup",
+  "Permutation": "fix,swap,dup",
+  "Frei": "X10,X5a,X5b,fix,swap,sum,dup",
+  "Injektiv": "X10,X5a,X5b,fix,swap,sum",
+  "Zusatz": "X10,X5a,X5b,swap,sum,dup"
+ },
+ {
+  "Test": "Quadrat",
+  "Produkt": "fix,swap,dup",
+  "Summe": "fix,swap,dup",
+  "Quadrat": "fix,swap,dup",
+  "Mod5": "fix,swap,dup",
+  "Permutation": "fix,swap,dup",
+  "Frei": "fix,swap,dup",
+  "Injektiv": "fix,swap",
+  "Zusatz": "swap,dup"
+ },
+ {
+  "Test": "Mod5",
+  "Produkt": "fix,swap,dup",
+  "Summe": "fix,swap,dup",
+  "Quadrat": "fix,swap,dup",
+  "Mod5": "fix,swap,dup",
+  "Permutation": "fix,swap,dup",
+  "Frei": "fix,swap,dup",
+  "Injektiv": "fix,swap",
+  "Zusatz": "swap,dup"
+ },
+ {
+  "Test": "Permutation",
+  "Produkt": "fix,swap,dup",
+  "Summe": "fix,swap,dup",
+  "Quadrat": "fix,swap,dup",
+  "Mod5": "fix,swap,dup",
+  "Permutation": "fix,swap,dup",
+  "Frei": "fix,swap,dup",
+  "Injektiv": "fix,swap",
+  "Zusatz": "swap,dup"
+ },
+ {
+  "Test": "Frei",
+  "Produkt": "X17,X10,X5a,X5b,fix,swap,dup",
+  "Summe": "X10,X5a,X5b,fix,swap,sum,dup",
+  "Quadrat": "fix,swap,dup",
+  "Mod5": "fix,swap,dup",
+  "Permutation": "fix,swap,dup",
+  "Frei": "X17,X10,X5a,X5b,fix,swap,sum,dup",
+  "Injektiv": "X17,X10,X5a,X5b,fix,swap,sum",
+  "Zusatz": "X17,X10,X5a,X5b,swap,sum,dup"
+ },
+ {
+  "Test": "Injektiv",
+  "Produkt": "X17,X10,X5a,X5b,fix,swap",
+  "Summe": "X10,X5a,X5b,fix,swap,sum",
+  "Quadrat": "fix,swap",
+  "Mod5": "fix,swap",
+  "Permutation": "fix,swap",
+  "Frei": "X17,X10,X5a,X5b,fix,swap,sum",
+  "Injektiv": "X17,X10,X5a,X5b,fix,swap,sum,gap",
+  "Zusatz": "X17,X10,X5a,X5b,swap,sum,gap"
+ },
+ {
+  "Test": "Zusatz",
+  "Produkt": "X17,X10,X5a,X5b,swap,dup",
+  "Summe": "X10,X5a,X5b,swap,sum,dup",
+  "Quadrat": "swap,dup",
+  "Mod5": "swap,dup",
+  "Permutation": "swap,dup",
+  "Frei": "X17,X10,X5a,X5b,swap,sum,dup",
+  "Injektiv": "X17,X10,X5a,X5b,swap,sum,gap",
+  "Zusatz": "X17,X10,X5a,X5b,swap,sum,dup,gap"
+ }
+]

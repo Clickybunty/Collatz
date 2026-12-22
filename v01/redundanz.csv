@@ -1,0 +1,9 @@
+Test,Produkt,Summe,Quadrat,Mod5,Permutation,Frei,Injektiv,Zusatz
+Produkt,ja,X17,X17,X17,X17,?,dup,fix
+Summe,sum,ja,X10,X10,X10,?,dup,fix
+Quadrat,?,?,ja,?,?,?,dup,fix
+Mod5,?,?,?,ja,?,?,dup,fix
+Permutation,ja,ja,ja,ja,ja,?,dup,fix
+Frei,sum,X17,X17,X17,X17,ja,dup,fix
+Injektiv,sum,X17,X17,X17,X17,gap,ja,fix
+Zusatz,sum,X17,X17,X17,X17,gap,dup,ja

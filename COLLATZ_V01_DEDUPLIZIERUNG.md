@@ -1,0 +1,7 @@
+# Ebenen der Zählung
+
+R44 ist ein Bezugspunkt mit 784 benannten Sätzen und 68 redaktionellen Gruppen. Das heutige Inventar umfasst 4042 Umgebungsdeklarationen, 1311 benannte Einträge, 1000 Theoreme und Lemmata einschließlich 20 privater. Für diese 1000 erscheinen 997 verschiedene gedruckte Typtexte. Identische Paare sind R36.modCycle / R48.modPoint, R43.ruleC / R42.smaller1 und R43.ruleD / R42.smaller2. Druckgleichheit bleibt ein Suchkriterium. Alphaumbenennung, implizite Parameter und definitorische Gleichheit erfordern weitere Kontrolle.
+
+718 historische Indexeinträge enthalten 395 Altverweise, 82 Kernzeilen und ergänzende Katalogfundstellen. Die 27 V-Einträge bilden eine ausgewählte Rekonstruktion. Die Zahlen sind nicht zu addieren. V10 Produkt und V12 sind auf positiven echten Kanten äquivalent, die Summenaussage von V10 bleibt separat. V24 und V25 kodieren bei gleicher Masse und einer Quelle ohne Doppelungen dieselbe Permutation. V20 folgt im angegebenen Bereich aus V19. V5 bündelt zwei Folgen einer letzten Kante. V9 ist eine Teilbarkeitsfolge von V7 mit Parität.
+
+Für die zehn Zählfragen in §8 sind damit Typenzahl und lokale Redundanzen messbar. Gesamtzahlen historischer Aussagen, Bedeutungsgruppen, unabhängiger, notwendiger oder bedingter Kriterien, Widerlegungen, offener Hypothesen und formal vollständig gedeckter Hauptaussagen bleiben unbestimmt. Das Zielmodell könnte leer sein. Dann impliziert dort jede Aussage jede andere. Aussagekraft messen wir daher an ausdrücklich benannten Lockerungen.

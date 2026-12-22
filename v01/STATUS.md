@@ -4,3 +4,4 @@ Basis 5305b9055f345f2b9fb880378f03127bccf4a887. HEAD, origin/main und git ls-rem
 
 1. Originalauftrag aus der Nutzernachricht gesichert. Nächste Schritte sind versionsbezogenes Inventar, Definitionsregister, Neuaufbau und Sonderprüfungen. Offene Prüfpunkte bleiben explizit.
 2. Inventar und Definitionsregister erstellt. Sonderberichte 5 und 6, Neuaufbau und Abstieg bis exklusiv 1500000000 vorgelegt. Nanoda-Gesamtlauf, Synthese, Register und Archiv noch zu kontrollieren. Git main nach Weisung erneut mit f3ed28a auf origin abgeglichen.
+3. d5a4434ab153a029e7ecdbbfc68b7d8250d10b2f lokal, origin/main und direkt identisch. 27 Kerneinträge, 718 historische Verweise, Matrizen, unabhängige Kontrollrechnungen, Treiber und Schwellen geprüft. Ausstehend sind Synthese, Quellenregister, Auslieferung und semantische Restprüfung.

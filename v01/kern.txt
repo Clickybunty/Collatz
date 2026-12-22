@@ -1,0 +1,27 @@
+H|3∤x|positiv T-periodisch|Teilbarkeit erzwingt reine Rückverdopplungen bis x=2^jx|COLLATZ_V01_DREIERFREIHEIT.md:5|-|0|Revision.noThree|streicht ein Drittel des Grundraums
+I|3∤U(x)|ungerade x>0|2^aU(x)≡1 mod 3|COLLATZ_V01_DREIERFREIHEIT.md:3|-|Eingabe 3|Revision.oddImage|streicht verbotene Ziele
+J|unendlich viele x>N mit 3∣x und U(x)=N|ungerades dreierfreies N im Gebiet|sechs Einheiten mod 9 und Rekursion 64x+21|COLLATZ_V01_DREIERFREIHEIT.md:9|2|N=2|newPredecessor nur Schritt|trennt Gebiet und Umlauf
+F|N≡3 mod 4|D|N gerade fällt, Tiefe ≥2 unterschreitet N|COLLATZ_M02_MINIMA.md:5|-|1|Papier|reduziert Abstiegsprüfung
+H|a≥2 und 4N,2N besucht|D, letzter Vorgänger y|3y+1>3N und Halbierungen|COLLATZ_V01_RUECKKEHR_4N.md:3|4|S überspringt bei a=2|Revision.four Kern|erzwingt Höhe
+D|2^a N≡1 mod 3 aber ≢1 mod 9|letzte Tiefe in D|3y+1 mit dreierfreiem y|COLLATZ_V01_RUECKKEHR_4N.md:9|1,5|Gebiet erlaubt mod 9 gleich 1|Papier|zwei Klassen mod sechs bleiben
+N|2^A x_k=3^kN+B|U-Präfix|Induktion B'=3B+2^S|COLLATZ_RUNDE51_BEDINGUNGSKATALOG.md:5|-|offener Rest möglich|Words Kern|bestimmt Endpunkt
+O|Rückkehr genau bei DN=B mit D=2^A−3^k|N positiv ganz, k≥1, Tiefen positiv|Nenner vorwärts dyadisch, rückwärts triadisch, Ziel ungerade rückwärts induktiv|COLLATZ_V01_HYPOTHETISCHE_ZYKLEN.md:3|7|Wiederholung möglich|Papier|ein Kandidat je Wort
+N|2^(A+1) teilt Δ|U-Präfix|ungerade Endpunkte differieren gerade|COLLATZ_BEDINGUNGSKATALOG_RUNDE_50.md:5|7|Null zulässig|Papier|Mindestbetrag bei Defekt
+I|Produkt und Summe bleiben erhalten|U-Permutation|Reindizierung|COLLATZ_RUNDE51_GEGENMODELLE.md:10|-|X5a|Papier|verwirft X17 per Summe
+D|3^k<2^A≤(3+1/N)^k|D|Produkt der Kantenquotienten|COLLATZ_RUNDE47_ZERLEGUNG.md:5|10|rationale Umläufe|Quota47.sector Anwendung|schränkt A ein
+D|K=A ln2−k ln3=Σln(1+1/(3x))|D|Logarithmus der Produktgleichung|COLLATZ_RUNDE51_JENSEN.md:3|10|keine Trennung|Papier|anderes Maß desselben Budgets
+I|jede U-Faser höchstens einmal|D|Injektivität zyklischer Verschiebung|COLLATZ_M02_FORSCHUNGSARCHITEKTUR.md:10|-|7 und 29 kollidieren|Papier|streicht Doppelbelegung
+K|M≢2 mod 3 und ≢13 mod 18|Zusatzgebiet|kleinerer Vorfahr (2M−1)/3 bzw. (8M−5)/9|COLLATZ_M02_MINIMA.md:5|-|nicht auf N vererbt|Basin Teil|schränkt Gebietsboden ein
+J|jede Progression unendlich oft|nichtleer vollständig invariant, positiver Schritt, MM 4.1|Verdopplungen und endlicher Worttransfer|COLLATZ_M02_EINZUGSGEBIETE.md:7|-|keine gemeinsame Zahl|Papier|kein zweites Gebiet bei voller Progression
+D|E=8k−5A−m=c+r|D ab 20000, Ersttreffer 12/19,17/27,29/46|Abschnittspreise 1,1,2 summieren|COLLATZ_RUNDE47_ZERLEGUNG.md:9|-|29 echt muss nicht virtuell 29 sein|Split47|verhindert Doppelzählung
+D|46k≤665v≤47k|D ab vier Millionen, Phasenfenster|zyklisch jedes Fenster zählen, jede Stelle 665 mal|COLLATZ_BEDINGUNGSKATALOG.md:23|16|Fensterkosten überlappen|R47 Phasen|beschränkt virtuelle Plätze
+D|4625740E>20863k|D ab vier Millionen|R47 relative kombiniert Sektor und Phasen|formal/lean/CollatzFormal/Quota47.lean:52|16,17|relative Quote|relative|positive lineare Pflicht
+D|k≥79335 und E≥358|D ab 1500000000|Determinante eins und Quote|v01/Revision.lean:71|11,18|Boden extern|Revision.threshold|entfernt kurze Perioden
+D|E≥141|gleiche Schwelle wie V19|358≥141|v01/Revision.lean:71|19|schwächere Folgerung|Revision.threshold|kein Zusatz
+D|V≥kμ²(N−1)/(5(7N+1))|D, Kehrwertmittel μ, unnormierte Quadratsumme V|nichtnegative Kantenpolynome und Quadrate summieren|formal/lean/CollatzFormal/Balance51.lean:90|-|offene Kante reicht nicht|cycleSpread|erzwingt Streuung
+D|K<k ln(1+μ/3)−V/(2(3+1/N)²)|D|strikte Tangente an korrigierten Logarithmus, Mittelterm fällt weg|COLLATZ_RUNDE51_JENSEN.md:3|12,21|konstante Liste|jensen Kern|verkleinert K-Budget
+S|W=0 oder W≥8|positive ungerade Listen gleicher Länge, Summe und Produkt|4 teilt W, bei vier nur Tausch möglich|COLLATZ_RUNDE51_MINDESTTRANSPORT.md:5|-|W=0 bei identischen Listen|Papier|streicht kleine positive Kosten
+I|ΣD(x)=ΣD(U(x))|U-Permutation|Reindizierung, Umkehrung über CO bei gleicher Masse|COLLATZ_RUNDE51_BEDINGUNGSKATALOG.md:13|-|D(1)=0|Papier|genau Geschlossenheit
+I|Σ2^x=Σ2^U(x)|U-Permutation einer Menge|Binärübertrag senkt Ziffernsumme, Quelle bereits reduziert|COLLATZ_M02_FORSCHUNGSARCHITEKTUR.md:15|-|zwei Multimengen erlauben Überträge|Basin Kern|wie V24
+D|665r≥Σe_s|k≥665 und zeitlich verschiedene Zielindizes in jedem Fenster|Hall-Defizit pro Fenster, jede Lücke höchstens 665 mal|COLLATZ_RUNDE51_BEDINGUNGSKATALOG.md:9|13,16|gleicher Index kostet nur einmal|Papier|erkennt zeitversetzte Kollision
+D|R=9R_M+2^d(2^a+3)|echte Rückkehr, Restlänge ≥2, R_M Offset des Mittelteils|zweimal Offsetrekursion|COLLATZ_RUNDE51_BEDINGUNGSKATALOG.md:5|7,8|reine Kongruenz reicht nicht|split Kern|bindet Endpaar an Rest

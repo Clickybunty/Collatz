@@ -1,0 +1,90 @@
+[
+ {
+  "Test": "Produkt",
+  "Produkt": "ja",
+  "Summe": "X17",
+  "Quadrat": "X17",
+  "Mod5": "X17",
+  "Permutation": "X17",
+  "Frei": "?",
+  "Injektiv": "dup",
+  "Zusatz": "fix"
+ },
+ {
+  "Test": "Summe",
+  "Produkt": "sum",
+  "Summe": "ja",
+  "Quadrat": "X10",
+  "Mod5": "X10",
+  "Permutation": "X10",
+  "Frei": "?",
+  "Injektiv": "dup",
+  "Zusatz": "fix"
+ },
+ {
+  "Test": "Quadrat",
+  "Produkt": "?",
+  "Summe": "?",
+  "Quadrat": "ja",
+  "Mod5": "?",
+  "Permutation": "?",
+  "Frei": "?",
+  "Injektiv": "dup",
+  "Zusatz": "fix"
+ },
+ {
+  "Test": "Mod5",
+  "Produkt": "?",
+  "Summe": "?",
+  "Quadrat": "?",
+  "Mod5": "ja",
+  "Permutation": "?",
+  "Frei": "?",
+  "Injektiv": "dup",
+  "Zusatz": "fix"
+ },
+ {
+  "Test": "Permutation",
+  "Produkt": "ja",
+  "Summe": "ja",
+  "Quadrat": "ja",
+  "Mod5": "ja",
+  "Permutation": "ja",
+  "Frei": "?",
+  "Injektiv": "dup",
+  "Zusatz": "fix"
+ },
+ {
+  "Test": "Frei",
+  "Produkt": "sum",
+  "Summe": "X17",
+  "Quadrat": "X17",
+  "Mod5": "X17",
+  "Permutation": "X17",
+  "Frei": "ja",
+  "Injektiv": "dup",
+  "Zusatz": "fix"
+ },
+ {
+  "Test": "Injektiv",
+  "Produkt": "sum",
+  "Summe": "X17",
+  "Quadrat": "X17",
+  "Mod5": "X17",
+  "Permutation": "X17",
+  "Frei": "gap",
+  "Injektiv": "ja",
+  "Zusatz": "fix"
+ },
+ {
+  "Test": "Zusatz",
+  "Produkt": "sum",
+  "Summe": "X17",
+  "Quadrat": "X17",
+  "Mod5": "X17",
+  "Permutation": "X17",
+  "Frei": "gap",
+  "Injektiv": "dup",
+  "Zusatz": "ja"
+ }
+]

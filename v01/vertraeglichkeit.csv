@@ -1,0 +1,9 @@
+Test,Produkt,Summe,Quadrat,Mod5,Permutation,Frei,Injektiv,Zusatz
+Produkt,"X17,X10,X5a,X5b,fix,swap,dup","X10,X5a,X5b,fix,swap,dup","fix,swap,dup","fix,swap,dup","fix,swap,dup","X17,X10,X5a,X5b,fix,swap,dup","X17,X10,X5a,X5b,fix,swap","X17,X10,X5a,X5b,swap,dup"
+Summe,"X10,X5a,X5b,fix,swap,dup","X10,X5a,X5b,fix,swap,sum,dup","fix,swap,dup","fix,swap,dup","fix,swap,dup","X10,X5a,X5b,fix,swap,sum,dup","X10,X5a,X5b,fix,swap,sum","X10,X5a,X5b,swap,sum,dup"
+Quadrat,"fix,swap,dup","fix,swap,dup","fix,swap,dup","fix,swap,dup","fix,swap,dup","fix,swap,dup","fix,swap","swap,dup"
+Mod5,"fix,swap,dup","fix,swap,dup","fix,swap,dup","fix,swap,dup","fix,swap,dup","fix,swap,dup","fix,swap","swap,dup"
+Permutation,"fix,swap,dup","fix,swap,dup","fix,swap,dup","fix,swap,dup","fix,swap,dup","fix,swap,dup","fix,swap","swap,dup"
+Frei,"X17,X10,X5a,X5b,fix,swap,dup","X10,X5a,X5b,fix,swap,sum,dup","fix,swap,dup","fix,swap,dup","fix,swap,dup","X17,X10,X5a,X5b,fix,swap,sum,dup","X17,X10,X5a,X5b,fix,swap,sum","X17,X10,X5a,X5b,swap,sum,dup"
+Injektiv,"X17,X10,X5a,X5b,fix,swap","X10,X5a,X5b,fix,swap,sum","fix,swap","fix,swap","fix,swap","X17,X10,X5a,X5b,fix,swap,sum","X17,X10,X5a,X5b,fix,swap,sum,gap","X17,X10,X5a,X5b,swap,sum,gap"
+Zusatz,"X17,X10,X5a,X5b,swap,dup","X10,X5a,X5b,swap,sum,dup","swap,dup","swap,dup","swap,dup","X17,X10,X5a,X5b,swap,sum,dup","X17,X10,X5a,X5b,swap,sum,gap","X17,X10,X5a,X5b,swap,sum,dup,gap"
