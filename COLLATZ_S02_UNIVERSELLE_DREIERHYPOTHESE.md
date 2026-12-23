@@ -1,0 +1,7 @@
+# S02 · Zwei Gegenmodelle bei 306
+
+Beide Fassungen sind falsch. [combined306.json](s02/combined306.json) enthält das gesamte Wort w, D als d, die geordneten Zähler b, das Paarminimum p und t=[Kern,i,j,h]. Die Parameter 306,485 sind teilerfremd. Alle Zähler sind verschieden. Das Minimum übersteigt 1219D, das Maximum liegt über 8·10¹⁹D. g=1. Das kleinste positive bereinigte Dreierergebnis liegt zwischen 1,508D und 1,509D, erreicht bei (4,5,6). Das Paarminimum ist genauso groß.
+
+Die Suche in more.py verwendet einen zufällig gestörten Anstieg, ein Mittelstück und einen Abstieg mit höheren Tiefen. Das ist keine Erschöpfung über Wörter. verify.py rekonstruiert aus jedem Wort sämtliche Zähler ohne Rotationsrekursion und prüft je 46665 Paare und 14186160 Dreier mit separater Division. Im zweiten Beispiel valley306.json beträgt das Dreierminimum rund 2,745D, das Paarminimum rund 0,479D. 306 ist die kleinste hier bestätigte Gegenbeispiellänge, keine bewiesene Minimalgrenze.
+
+Für jedes 0<j<306 braucht ein kontrahierender j-Block Tiefensumme mindestens bit_length(3^j). Die kleinste Summe zweier komplementärer Grenzen ist 486. Jede feinere kontrahierende Zerlegung könnte zu zweien zusammengefasst werden. Damit widerlegt combined306 auch die hinreichende Disjunktion am Ende von S01 und ihre Erweiterung um K. Das Wort zeigt, dass selbst nach allen glatten Kürzungen die Abstände der Paarmittel von den übrigen Punkten zu groß bleiben können. Vier Stellen ermöglichen zwei unabhängig bewegliche Paarsummen. Der Kern von B₂+B₄−B₁₆−B₁₉ liegt unter 0,002D.

@@ -22,7 +22,7 @@ public class Scan {
  }
  public static void Run(){
   using(o=new StreamWriter("s02/classes.csv")){
-   o.WriteLine("word,mask,p,i,j,t,u,v,h,raw,order");
+   o.WriteLine("word,mask,p,i,j,t,u,v,h,raw,order,quad");
    rec(0,10);
   }
  }
@@ -67,11 +67,12 @@ public class Scan {
    }
   }
   f[11]=order>0;
+  string quad="";
   for(int i=0;i<17&&!f[12];i++)for(int j=i+1;j<17&&!f[12];j++)
-   for(int h=i+1;h<17&&!f[12];h++)if(h!=j)for(int l=h+1;l<17;l++)if(l!=j&&C(b[i]+b[j]-b[h]-b[l])<D){f[12]=true;break;}
+   for(int h=i+1;h<17&&!f[12];h++)if(h!=j)for(int l=h+1;l<17;l++)if(l!=j&&C(b[i]+b[j]-b[h]-b[l])<D){f[12]=true;quad=string.Join("-",i,j,h,l);break;}
   string word="",mask="";
   foreach(int a in w)word+=a.ToString("X");
   foreach(bool a in f)mask+=a?"1":"0";
-  o.WriteLine(string.Join(",",word,mask,p,I,J,t,U,V,H,raw,order));
+  o.WriteLine(string.Join(",",word,mask,p,I,J,t,U,V,H,raw,order,quad));
  }
 }

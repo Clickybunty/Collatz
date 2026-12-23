@@ -1,0 +1,12 @@
+digraph S02 {
+  rankdir=LR;
+  Bridge39 -> Grain -> Diff;
+  Diff -> Example -> Batch;
+  Diff -> More -> Prefix;
+  Scan -> classes -> verify;
+  verify -> matrix -> extra;
+  verify -> cert -> Batch [style=dashed,label="external selection"];
+  more -> combined306 -> verify;
+  valley -> valley306 -> verify;
+  Prefix -> Universal [style=dotted,label="open"];
+}

@@ -17,16 +17,27 @@ for path in Path('s02').glob('*[0-9].json'):
  r=json.loads(path.read_text())
  w=r['w'];k=len(w);d=2**sum(w)-3**k
  b=[direct(v) for v in rotations(w)]
+ assert math.gcd(d,b[0])==r['g'] and r['t'][0]>=d
  assert b==r['b'] and min(b)>d>0 and len(set(b))==k and d==r['d']
  assert min(strip(x-y) for x,y in combinations(b,2))==r['p']
  assert list(min((strip(x+y-2*z),i,j,h) for (i,x),(j,y) in combinations(enumerate(b),2) for h,z in enumerate(b) if i!=h!=j and x+y!=2*z))==r['t']
  print(path,r['p']/d,r['t'][0]/d,flush=True)
+r=json.load(open('s02/combined306.json'))
+b=r['b'];d=r['d']
+assert 0<strip(b[2]+b[4]-b[16]-b[19])<d
+for _ in range(305):
+ b=[y-x for x,y in zip(b,b[1:]+b[:1])]
+ assert all(strip(x)>=d or x==0 for x in b)
+for k in [17,306]:
+ assert min((3**j).bit_length()+(3**(k-j)).bit_length() for j in range(1,k))>(3**k).bit_length()
 rows=Counter();seen=set();small=[];positions=Counter()
 for row in csv.DictReader(open('s02/classes.csv')):
  w=row['word'];m=row['mask']
  assert len(w)==17 and w==min(rotations(w)) and w not in seen
  seen.add(w);a=[int(x,16) for x in w];assert min(a)>0 and sum(a)==27
  d,b=states(a);assert d==5077565 and b[0]==direct(a)
+ ii,jj,hh,ll=map(int,row['quad'].split('-'))
+ assert len({ii,jj,hh,ll})==4 and 0<strip(b[ii]+b[jj]-b[hh]-b[ll])<d
  p,i,j,t,u,v,h=map(int,[row[x] for x in 'pijtuvh'])
  assert i<j and u<v and u!=h!=v and C(b[i]-b[j])==p and C(b[u]+b[v]-2*b[h])==t<d
  assert (p<d)==(m[8]=='1') and (int(row['raw'])<2*d)==(m[9]=='1')

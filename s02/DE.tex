@@ -1,0 +1,51 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,xcolor}
+\usepackage[margin=26mm]{geometry}
+\definecolor{ink}{RGB}{20,59,80}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{7pt}
+\begin{document}
+{\color{ink}\small S02 \quad Stevan Menicanin \quad AG Codex \hfill 23.12.2026}\par
+{\color{ink}\LARGE\bfseries Kleine Differenzen rationaler\\ Collatz-Zyklen}\par
+\textbf{Ergebnis.} Für 17 ungerade Schritte und 27 Halbierungen reicht ein bereinigter Dreiertest für jede Rotationsklasse. Ein explizites Wort mit 306 Schritten widerlegt seine universelle Gültigkeit. Ein allgemeiner Zyklusausschluss bleibt offen.
+
+\section*{1 \quad Teilbarkeit und Größe}
+Für positive Tiefen $a_i$ sei $S_i=\sum_{j<i}a_j$, $A=S_k$, $D=2^A-3^k>0$. Mit zyklischen Indizes setze
+\[
+ B_i=\sum_{j=0}^{k-1}3^{k-1-j}2^{\sum_{u<j}a_{i+u}},
+ \qquad 3B_i+D=2^{a_i}B_{i+1}.
+\]
+Die Identität folgt durch Verschieben der Summe. Da $D$ zu sechs teilerfremd ist, haben alle $B_i$ denselben größten gemeinsamen Teiler $g$ mit $D$. Eine ganzzahlige Rückkehr erzwingt $D x_i=B_i$ durch Verkettung. Schreibe $q=D/g$ und entferne bei positiven Zahlen mit $C$ alle Zweier- und Dreierfaktoren. Setze $C(0)=0$.
+
+\textbf{Satz.} Für $L=B_i+B_j-2B_h\ne0$ gilt
+\[
+ 2g\mid L,\qquad g\mid C(|L|),\qquad D\le q C(|L|).
+\]
+\textit{Beweis.} Die $B_i/g$ sind ungerade. Ihre Linearkombination ist gerade. Kürzen um Zweier und Dreier erhält die Teilbarkeit durch $g$. Der positive Kern beträgt mindestens $g$. Multiplikation mit $q$ gibt die Behauptung. Damit schließt $C(|L|)<D$ die Ganzzahligkeit aus. Dasselbe Argument gilt für vier Summanden mit Vorzeichen $++--$.
+
+\section*{2 \quad Endliche Überdeckung}
+Die Wahl von 16 Schnittstellen unter 26 ergibt 5311735 Wörter. Wegen $\gcd(17,27)=1$ hat jede Klasse 17 Elemente. Unter den 312455 Klassen entgehen 428 dem bereinigten Paartest. Von ihnen erfüllen 415 bereits $0<|L|<2D$. Alle 13 übrigen besitzen positive Kerne unter $D$. Auch ohne Paartest deckt der Dreiertest alles ab. Hier werden stets drei verschiedene Stellen verlangt.
+\newpage
+\section*{3 \quad Ein Gegenmodell zur Verallgemeinerung}
+Das Wort in \texttt{combined306.json} hat $(k,A)=(306,485)$. Jede Zählersumme wurde direkt rekonstruiert. Die folgende Tabelle gibt strikte rationale Grenzen an. Die Zeilen für Differenzen beziehen sich auf positive Kerne geteilt durch $D$.
+\[
+\begin{array}{lr}
+\min B_i/D & >1219\\
+\text{Paarminimum} &(1.508,1.509)\\
+\text{Dreierminimum bei }(4,5,6)&(1.508,1.509)\\
+B_2+B_4-B_{16}-B_{19}&<0.002
+\end{array}
+\]
+Bei 14186160 Dreiern gibt es folglich keinen kleinen Kern. Auch sämtliche aufeinanderfolgenden Differenzen der Ordnungen eins bis 305 scheitern. Ein Schnitt in zwei kontrahierende Stücke braucht mindestens 486 Halbierungen, wie die Minimierung von $\lfloor j\log_2 3\rfloor+\lfloor(306-j)\log_2 3\rfloor+2$ über $1\le j<306$ durch ganzzahlige Bitlängen zeigt. Der ggT ist eins. Das Gegenmodell betrifft die Filter.
+
+\section*{4 \quad Eine hinreichende Bedingung}
+Seien $N\ge2$ verschiedene Paarsummen kongruent modulo $U=2^a3^b$. Bei Spannweite kleiner als $(N-1)UD$ haben zwei benachbarte Werte einen positiven Abstand unter $UD$. Nach Division durch $U$ bleibt weniger als $D$. Bei gemeinsamem Index ist dies ein Paarzeuge, sonst ein Viererzeuge. Die nötige Dichte ist allgemein unbewiesen.
+
+\section*{5 \quad Nachweisstatus}
+Lean und Nanoda bestätigen die allgemeinen Tests, den Einzelfall mit Kern 94777 und 428 einzelne Dreierzeugnisse. Die erschöpfende Klassenzählung und die Prüfungen bei 306 beruhen auf externen Ganzzahlprogrammen. Eine internationale Priorität wird nicht beansprucht.
+
+\small J. C. Lagarias, \textit{The set of rational cycles for the $3x+1$ problem}, Acta Arithmetica 56 (1990), 33--53.\\
+C. Hercher, \textit{There are no Collatz $m$-cycles with $m\le91$}, JIS 26 (2023), Satz 23. Dieser unabhängige Ausschluss erklärt keine Filterüberdeckung.
+\end{document}

@@ -1,0 +1,7 @@
+# S02 · Ein einzelner Übertrag
+
+Bei A>k≥2 und ggT(A,k)=1 liefert der erweiterte Euklid h zwischen 1 und k−1 mit hA=1+tk. Die Differenzen der Böden sind positiv und k-periodisch. S'ᵢ=⌊(i+h)A/k⌋−⌊hA/k⌋=⌊(iA+1)/k⌋. Die Multiplikation mit A permutiert die Restklassen. Nur j=k−h hat Rest k−1. Genau dort steigt der Boden um eins, B'−B=3^(k−1−j)2^Sⱼ. Also g=1 auch für |D| bei negativem D. Für D>0 greift das Argument modulo acht aus dem Tauschbericht.
+
+Vollständig zyklisch balanciert bedeute, dass beliebige gleich lange Fenster in ihrer Summe um höchstens eins abweichen. Rotiere an ein Maximum von Sᵢ−iA/k. Jede neue Präfixsumme liegt höchstens beim Mittel iA/k aller Fenster, wegen Balance ist sie genau dessen Boden. Umgekehrt ergeben Bodendifferenzen nur Boden oder Decke des Mittels. Das zeigt die Klassifikation direkt. Subtraktion von ⌊A/k⌋ liefert die binäre mechanische Kodierung, im primitiven Fall einen Christoffel-Vertreter. Die Diskrepanz liegt nach dieser Markierung in (−1,0]. Bei ggT=t>1 wird die Folge zum t-fachen Wort mit Parametern k/t,A/t. Grain.repeatScale erhält q. Bei Grundlänge eins ergibt Tiefe zwei die Eins, größere Tiefen liefern B<D.
+
+verify.py kontrolliert die 3043 teilerfremden Paare bis 100 im offenen Band und zusätzlich (306,485),(47468,75235). Der große Fall ist eine einzelne gezielte Probe mit bewiesenem Paarzeugen. Für k≥3 liefert auch eine Dreierkombination bei drei aufeinanderfolgenden Phasen 0,1,2 die Differenz zweier Überträge. Deren kleine Größe ist damit allein noch nicht gezeigt.

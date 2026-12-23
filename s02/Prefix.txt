@@ -1,0 +1,3 @@
+'Collatz.S02.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.S02.singleG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.S02.four' depends on axioms: [propext, Classical.choice, Quot.sound]

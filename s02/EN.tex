@@ -1,0 +1,51 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,xcolor}
+\usepackage[margin=26mm]{geometry}
+\definecolor{ink}{RGB}{20,59,80}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{7pt}
+\begin{document}
+{\color{ink}\small S02 \quad Stevan Menicanin \quad AG Codex \hfill 23 December 2026}\par
+{\color{ink}\LARGE\bfseries Small differences in rational\\ Collatz cycles}\par
+\textbf{Result.} For 17 odd steps and 27 halvings, a test based on three distinct positions covers every rotation class. An explicit word of length 306 refutes universal coverage. The general exclusion of additional positive cycles remains open.
+
+\section*{1 \quad Divisibility and size}
+Given positive exponents $a_i$, put $S_i=\sum_{j<i}a_j$, $A=S_k$, $D=2^A-3^k>0$. With cyclic indexing we have
+\[
+ B_i=\sum_{j=0}^{k-1}3^{k-1-j}2^{\sum_{u<j}a_{i+u}},
+ \qquad 3B_i+D=2^{a_i}B_{i+1}.
+\]
+Shifting the sum proves the identity. Since $D$ is coprime to six, all $B_i$ have the same greatest common divisor $g$ with $D$. Composition of the steps gives $D x_i=B_i$ for an integral return. Write $q=D/g$. For positive integers let $C$ remove all factors of two and three, and set $C(0)=0$.
+
+\textbf{Theorem.} If $L=B_i+B_j-2B_h\ne0$, then
+\[
+ 2g\mid L,\qquad g\mid C(|L|),\qquad D\le q C(|L|).
+\]
+\textit{Proof.} All $B_i/g$ are odd. Their indicated combination is even. Removing factors of two and three preserves divisibility by $g$. Thus the positive core is at least $g$. Multiply by $q$ to conclude. In particular $C(|L|)<D$ excludes integrality. The argument also applies to four terms with signs $++--$.
+
+\section*{2 \quad Finite coverage}
+Choosing 16 cuts among 26 gives 5311735 words. Since $\gcd(17,27)=1$, each class contains 17 words. Of 312455 classes, 428 escape the pair test. Among these, 415 already satisfy $0<|L|<2D$ for some triple. All remaining 13 have a positive core below $D$. The triple test alone covers every class. Throughout the enumeration the three indices must be distinct.
+\newpage
+\section*{3 \quad A counterexample to universal coverage}
+The word in \texttt{combined306.json} has $(k,A)=(306,485)$. We reconstructed each numerator directly. The table gives strict rational bounds. Difference rows refer to positive cores divided by $D$.
+\[
+\begin{array}{lr}
+\min B_i/D & >1219\\
+\text{Pair minimum} &(1.508,1.509)\\
+\text{Triple minimum at }(4,5,6)&(1.508,1.509)\\
+B_2+B_4-B_{16}-B_{19}&<0.002
+\end{array}
+\]
+None of the 14186160 triples has a small core. All consecutive differences of orders one through 305 also fail. Splitting into two contracting pieces requires at least 486 halvings. This follows by minimizing $\lfloor j\log_2 3\rfloor+\lfloor(306-j)\log_2 3\rfloor+2$ over $1\le j<306$ using integer bit lengths. The common divisor is one. The example refutes a proposed covering property.
+
+\section*{4 \quad A sufficient condition}
+Suppose $N\ge2$ distinct pair sums are congruent modulo $U=2^a3^b$. If their span is smaller than $(N-1)UD$, two successive values differ by a positive amount below $UD$. Division by $U$ leaves less than $D$. A shared index gives a pair witness, otherwise we obtain a four-term witness. Proving sufficient density in general remains open.
+
+\section*{5 \quad Verification status}
+Lean and Nanoda confirm the general tests, the example with core 94777 and 428 individual triple certificates. Exhaustive class enumeration and the computations at length 306 rely on external integer programs. We make no priority claim.
+
+\small J. C. Lagarias, \textit{The set of rational cycles for the $3x+1$ problem}, Acta Arithmetica 56 (1990), 33--53.\\
+C. Hercher, \textit{There are no Collatz $m$-cycles with $m\le91$}, JIS 26 (2023), Theorem 23. This independent exclusion does not establish filter coverage.
+\end{document}
