@@ -1,0 +1,54 @@
+{
+ "roots": [
+  "Collatz.Grain.zero",
+  "Collatz.Grain.periodic",
+  "Collatz.Grain.cat",
+  "Collatz.Grain.rotateS",
+  "Collatz.Grain.shift",
+  "Collatz.Grain.odd",
+  "Collatz.Grain.castD",
+  "Collatz.Grain.step",
+  "Collatz.Grain.units",
+  "Collatz.Grain.gcdAll",
+  "Collatz.Grain.residue",
+  "Collatz.Grain.reduced",
+  "Collatz.Grain.one",
+  "Collatz.Grain.minimumQ",
+  "Collatz.Grain.realize",
+  "Collatz.Grain.twos",
+  "Collatz.Grain.T1",
+  "Collatz.Grain.T2",
+  "Collatz.Grain.grow",
+  "Collatz.Grain.repeatData",
+  "Collatz.Grain.repeatScale",
+  "Collatz.Grain.targetOne",
+  "Collatz.Grain.denominatorTest",
+  "Collatz.Grain.determinant",
+  "Collatz.Grain.certificate",
+  "Collatz.Grain.minimumResidue",
+  "Collatz.Grain.pairGap"
+ ],
+ "config": {
+  "export_file_path": "GrainAudit.ndjson",
+  "num_threads": 2,
+  "permitted_axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true
+ },
+ "nanoda": "a76bed8bc1091842ea7f85996464687ca3945edc6f8194237bf6963503d2d31b",
+ "bytes": 31551383,
+ "exportDiagnostics": "",
+ "positive": [
+  0,
+  ""
+ ],
+ "negative": [
+  1,
+  "Error: export file declares unpermitted axiom \"propext\"\n\nrun with `-h` or `--help` for help\n"
+ ]
+}

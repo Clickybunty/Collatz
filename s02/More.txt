@@ -1,0 +1,8 @@
+'Collatz.S02.coreUnits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.S02.coreMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.S02.idem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.S02.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.S02.swap' depends on axioms: [propext, Quot.sound]
+'Collatz.S02.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.S02.parityTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.S02.blockBound' depends on axioms: [propext, Classical.choice, Quot.sound]
