@@ -1,0 +1,9 @@
+# S03 · Grenze der erweiterten Tests
+
+Hypothese pro Test P,T,Q, P∨Q oder P∨T∨Q gemäß [Definition](COLLATZ_S03_MODELL_306.md) mit Schranke 5 und verschiedenen Indizes. Für jedes primitive positive Wort mit k≥4, D>0 und min Bᵢ>D werde ein Treffer verlangt.
+
+**P, T und sogar P∨T sind falsch.** Das vollständige Wort in s03/candidate.json (Feld w, Startindex 0) entstand in hunt.py mit Startwert 310, Versuch 371 ab null. Für k=306,A=485 ist ggT(k,A)=1, also das Wort primitiv. min Bᵢ>1375D, g=1. Das kleinste positive P liegt zwischen 12D und 13D an (10,11), das kleinste T zwischen 9D und 10D an (1,7,4). Alle Rotationen permutieren diese Tests. Sogar die Erweiterung bis 7D scheitert. Der Vierertest erfasst das Wort bereits unter D. Ein Gegenbeispiel zur Collatz-Vermutung ergibt sich daraus nicht.
+
+Alle 140 zyklischen Vertauschungen ungleicher Nachbarn liefern wieder einen Q5-Zeugen unter den 55 niedrigsten Stellen (mutations.json). Wiederholung skaliert D und alle Zähler gemeinsam, kann aber Zweier- und Dreierbewertungen des Skalierungsfaktors sowie neue Indexgleichheiten einführen. Hier ist der Wiederholungsfaktor teilerfremd zu 6, da er D(neu)/D ist. Für T mit zwei gleichen positiven Zuständen entsteht höchstens das Doppelte einer Paardifferenz, sonst eine Paardifferenz oder null. Damit erbt jede Wiederholung die P,T-Lücke bei entfallender Primitivität. Eine unendliche primitive Familie folgt daraus bisher nicht.
+
+Q, P∨Q und P∨T∨Q bleiben offen. Für 4≤k≤10 und 3ᵏ<2ᴬ<4ᵏ wurden alle 3241 primitiven Klassen mit min Bᵢ>D erfasst. Jedes Verfahren trifft einzeln. Die obere Schranke folgt durch Multiplikation der Faktoren 3+1/xᵢ<4 für rationale Höhen xᵢ>1. Positive Kompositionen entsprechen Schnittmengen in A−1 Lücken, der strikte lexikographische Rotationstest entfernt Wiederholungen. Damit k≥11 und A≥18 für weitere Gegenmodelle in dieser Domäne. Keine globale Minimalität behauptet.

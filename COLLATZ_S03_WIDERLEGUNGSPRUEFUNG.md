@@ -1,0 +1,7 @@
+# S03 · Logische Kontrollen
+
+- Jede Schlusskette beginnt mit der bedingten gemeinsamen Teilbarkeit. Ein fehlender Treffer ist keine Existenz. min Bᵢ>D ist unter der Zusatzzyklushypothese notwendig und für rationale Wörter eine eigene Filterbedingung. D ist eine Differenz, x=B/g ein Zähler und x/q eine Höhe.
+- Nur auf der primitiven Periode wird Injektivität benutzt. Derselbe rationale Zustand erzwingt wegen ungeradem q die nächste Tiefe eindeutig und dann identische Fortsetzungen. Einzugsgebiete können verschmelzen. Bei Wiederholung kürzt sich der geometrische Faktor. Das Einserwort der Tiefe 2 hat D=B=1.
+- Differenzen leben in ℤ. Null liefert keine endliche Bewertung. Die Endpunkte D,5D,7D,11D bleiben zulässig. Tests aller offenen Lücken sind bei positivem Kern exakt der Nichtteilbarkeitstest für diesen Kern. Die Umkehr zu B scheitert an ausgelöschten Zeilen, etwa H=91 beim Fünferwort.
+- Das Rangargument ersetzt keine logische Weglassprobe. Verschiedene Zeilen haben eigene Multiplikatoren. Kollisionen werden vor Kapazitätsargumenten berücksichtigt. Überlappungen zählen mit ihrer tatsächlichen Inzidenz. Für Perioden unter 665 muss zwischen Positionen und Vorkommen unterschieden werden.
+- Alle Vergleiche sind endlich und ganzzahlig. Keine Grenzwertaussage, Zufallsverteilung oder Unabhängigkeitsannahme überträgt die drei Modellprüfungen auf ein weiteres Wort. Numerische Suche, formaler Zertifikatsprüfer und formale Erschöpfung haben unterschiedliche Reichweite.

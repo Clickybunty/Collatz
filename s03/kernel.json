@@ -1,0 +1,140 @@
+{
+ "roots": [
+  "Collatz.S03.segment",
+  "Collatz.S03.cutFamily",
+  "Collatz.S03.modelSudoku",
+  "Collatz.S03.matrixObstruction",
+  "Collatz.S03.tinyData",
+  "Collatz.S03.tinyAll",
+  "Collatz.S03.tinyExclusion",
+  "Collatz.S03.columns",
+  "Collatz.S03.bit28",
+  "Collatz.S03.rebound",
+  "Collatz.S03.fastSpec",
+  "Collatz.S03.fastTop",
+  "Collatz.S03.depth",
+  "Collatz.S03.bigData",
+  "Collatz.S03.bigExclusion",
+  "Collatz.S03.bigCycle",
+  "Collatz.S03.checkPair",
+  "Collatz.S03.coverage",
+  "Collatz.S03.asynchronous",
+  "Collatz.S03.primeExcess",
+  "Collatz.S03.exactThree",
+  "Collatz.S03.noThree",
+  "Collatz.S03.stable",
+  "Collatz.S03.extraFactors",
+  "Collatz.S03.gap35",
+  "Collatz.S03.cyclicLower",
+  "Collatz.S03.hull",
+  "Collatz.S03.blockPrice",
+  "Collatz.S03.inheritD",
+  "Collatz.S03.inheritCore",
+  "Collatz.S03.multiplier",
+  "Collatz.S03.interval",
+  "Collatz.S03.gaps",
+  "Collatz.S03.five",
+  "Collatz.S03.finish",
+  "Collatz.S03.moreClean",
+  "Collatz.S03.defect",
+  "Collatz.S03.primeProduct",
+  "Collatz.S03.primeCapacity",
+  "Collatz.S03.lattice",
+  "Collatz.S03.denominator",
+  "Collatz.S03.localBound",
+  "Collatz.S03.enclosure",
+  "Collatz.S03.familyBound",
+  "Collatz.S03.sumCapacity",
+  "Collatz.S03.pairCapacity",
+  "Collatz.S03.edgeDeficit",
+  "Collatz.S03.transfer",
+  "Collatz.S03.energy",
+  "Collatz.S03.runBound",
+  "Collatz.S03.equalRun",
+  "Collatz.S03.weightedStep",
+  "Collatz.S03.initial",
+  "Collatz.S03.multi",
+  "Collatz.S03.balanced",
+  "Collatz.S03.columnTransfer",
+  "Collatz.S03.boundaryEq",
+  "Collatz.S03.oddBoundary",
+  "Collatz.S03.backwardResidue"
+ ],
+ "modules": [
+  "Bridge",
+  "Cases",
+  "Certificate",
+  "Extensions",
+  "Hull",
+  "Intervals",
+  "Lattice",
+  "Packing",
+  "RunBound",
+  "Transport"
+ ],
+ "sha256": "02c0c96929cc918a209e0a4727775da5baacf546ffab238babc21401fedd34a1",
+ "nanoda": "a76bed8bc1091842ea7f85996464687ca3945edc6f8194237bf6963503d2d31b",
+ "runs": [
+  [
+   {
+    "export_file_path": "proofs.ndjson",
+    "num_threads": 2,
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "unpermitted_axiom_hard_error": true,
+    "nat_extension": true,
+    "string_extension": true
+   },
+   0,
+   ""
+  ],
+  [
+   {
+    "export_file_path": "proofs.ndjson",
+    "num_threads": 2,
+    "permitted_axioms": [
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "unpermitted_axiom_hard_error": true,
+    "nat_extension": true,
+    "string_extension": true
+   },
+   1,
+   "Error: export file declares unpermitted axiom \"propext\"\n\nrun with `-h` or `--help` for help\n"
+  ],
+  [
+   {
+    "export_file_path": "proofs.ndjson",
+    "num_threads": 2,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound"
+    ],
+    "unpermitted_axiom_hard_error": true,
+    "nat_extension": true,
+    "string_extension": true
+   },
+   1,
+   "Error: export file declares unpermitted axiom \"Classical.choice\"\n\nrun with `-h` or `--help` for help\n"
+  ],
+  [
+   {
+    "export_file_path": "proofs.ndjson",
+    "num_threads": 2,
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice"
+    ],
+    "unpermitted_axiom_hard_error": true,
+    "nat_extension": true,
+    "string_extension": true
+   },
+   1,
+   "Error: export file declares unpermitted axiom \"Quot.sound\"\n\nrun with `-h` or `--help` for help\n"
+  ]
+ ]
+}

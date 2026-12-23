@@ -1,0 +1,601 @@
+{
+ "Collatz.S03.segment": {
+  "module": "Bridge",
+  "signature": "(t : Tape) (hd : 0 < d t) (i n : ℕ) :\n    2^S (rot t i) n * Grain.z t (i+n) =\n    3^n * Grain.z t i+B (rot t i) n*q t",
+  "axioms": "'Collatz.S03.segment' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Lattice",
+   "Cases"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.cutFamily": {
+  "module": "Bridge",
+  "signature": "(t : Tape) (hd : 0 < d t) (i : ℕ)\n    (a : t.a i=2) (b : t.a (i+1)=1) (c : t.a (i+2)=2)\n    (cut : ℕ → ℕ) (n : ℕ) (p : 0<n) (init : cut 0=i+1) (last : cut n=i+1+t.k)\n    (seq : ∀ j<n, cut j < cut (j+1) ∧ fits (rot t (cut j)) (cut (j+1)-cut j)) :\n    11 ≤ q t ∧ ¬ d t ∣ top t 0",
+  "axioms": "'Collatz.S03.cutFamily' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Lattice",
+   "Cases"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.modelSudoku": {
+  "module": "Bridge",
+  "signature": ":\n    let t",
+  "axioms": "'Collatz.S03.modelSudoku' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Lattice",
+   "Cases"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.matrixObstruction": {
+  "module": "Bridge",
+  "signature": "(t : Tape) (hd : 0 < d t)\n    (a : lin t [(2,0),(-1,1),(-1,2)] 0 = -4*(d t:ℤ))\n    (b : lin t [(1,0),(2,1),(-3,2)] 0 = 2*(d t:ℤ)) : ¬ d t ∣ top t 0",
+  "axioms": "'Collatz.S03.matrixObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Lattice",
+   "Cases"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.tinyData": {
+  "module": "Cases",
+  "signature": ": d tiny=13 ∧ top tiny 0=211 ∧ top tiny 1=323 ∧ top tiny 2=491 ∧\n    top tiny 3=743 ∧ top tiny 4=1121 ∧ H tiny (four 0 3 1 2)=35",
+  "axioms": "'Collatz.S03.tinyData' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Transport"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.tinyAll": {
+  "module": "Cases",
+  "signature": ": ∀ i j k l : Fin 5, i<j → i<k → k<l → j≠k → j≠l →\n    35 ≤ H tiny (four i j k l)",
+  "axioms": "'Collatz.S03.tinyAll' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Transport"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.tinyExclusion": {
+  "module": "Cases",
+  "signature": ": ¬ d tiny ∣ top tiny 0",
+  "axioms": "'Collatz.S03.tinyExclusion' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Transport"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.columns": {
+  "module": "Cases",
+  "signature": ": ∀ j < 26, col big best j = 0",
+  "axioms": "'Collatz.S03.columns' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Transport"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.bit28": {
+  "module": "Cases",
+  "signature": ": lin big best 0 ≠ 0 ∧ (2:ℤ)^28 ∣ lin big best 0 ∧\n    ¬ (2:ℤ)^29 ∣ lin big best 0",
+  "axioms": "'Collatz.S03.bit28' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Transport"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.rebound": {
+  "module": "Cases",
+  "signature": ": (2:ℤ)^16*lin big best 14 = 3^14*lin big best 0",
+  "axioms": "'Collatz.S03.rebound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Transport"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.fastSpec": {
+  "module": "Cases",
+  "signature": "(a : ℕ → ℕ) (n : ℕ) : fast a n = (S a n,B a n)",
+  "axioms": "'Collatz.S03.fastSpec' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Transport"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.fastTop": {
+  "module": "Cases",
+  "signature": "(i : ℕ) : top big i = (fast (rot big i) 306).2",
+  "axioms": "'Collatz.S03.fastTop' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Transport"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.depth": {
+  "module": "Cases",
+  "signature": ": S big.a big.k = 485",
+  "axioms": "'Collatz.S03.depth' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Transport"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.bigData": {
+  "module": "Cases",
+  "signature": ": 0 < d big ∧ d big < H big tri ∧ H big tri < 5*d big",
+  "axioms": "'Collatz.S03.bigData' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Transport"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.bigExclusion": {
+  "module": "Cases",
+  "signature": ": ¬ d big ∣ top big 0",
+  "axioms": "'Collatz.S03.bigExclusion' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Transport"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.bigCycle": {
+  "module": "Cases",
+  "signature": ": ¬ Nonempty (Cycle (S02.word big (by decide)))",
+  "axioms": "'Collatz.S03.bigCycle' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Transport"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.checkPair": {
+  "module": "Certificate",
+  "signature": "(t : Tape) (i j : ℕ) (ok : witness t i j = true) :\n    ¬ d t ∣ top t 0",
+  "axioms": "'Collatz.S03.checkPair' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Extensions"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.coverage": {
+  "module": "Certificate",
+  "signature": "(rows : List (Tape × ℕ × ℕ)) (ok : certified rows = true)\n    (t : Tape) (hd : 0 < d t)\n    (mem : ∃ r ∈ rows, ∃ i, d r.1=d t ∧ top r.1 0=top t i) :\n    0 < top t 0 % d t",
+  "axioms": "'Collatz.S03.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Extensions"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.asynchronous": {
+  "module": "Certificate",
+  "signature": "(t : Tape) (w : Weights) (a : ℕ)\n    (low : ∀ z ∈ w, a ≤ t.a z.2) :\n    (2:ℤ)^a*lin t w 1 = 3*lin t w 0+D t.a t.k*(w.map Prod.fst).sum-\n      2^a*correction t w a",
+  "axioms": "'Collatz.S03.asynchronous' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Extensions"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.primeExcess": {
+  "module": "Certificate",
+  "signature": "(p a c d h m : ℕ) (eq : h = d*m)\n    (de : d = p^a*(d/p^a)) (cp : Nat.Coprime (p^c) (d/p^a))\n    (pos : 0 < p) (dv : p^(a+c) ∣ h) : p^c ∣ m",
+  "axioms": "'Collatz.S03.primeExcess' depends on axioms: [propext, Quot.sound]",
+  "imports": [
+   "Extensions"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.exactThree": {
+  "module": "Extensions",
+  "signature": "(t : Tape) (w : Weights) (p : ℕ) (len : p+1 ≤ t.k)\n    (lo : (3:ℤ)^p ∣ tail t w (p+1)) (hi : ¬ (3:ℤ)^(p+1) ∣ tail t w (p+1)) :\n    (3:ℤ)^p ∣ lin t w 0 ∧ ¬ (3:ℤ)^(p+1) ∣ lin t w 0",
+  "axioms": "'Collatz.S03.exactThree' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Cases"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.noThree": {
+  "module": "Extensions",
+  "signature": ": ¬ (3:ℤ) ∣ lin big best 0",
+  "axioms": "'Collatz.S03.noThree' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Cases"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.stable": {
+  "module": "Extensions",
+  "signature": "(x y : ℤ) (s m : ℕ) (e : (2:ℤ)^s*y = 3^m*x) :\n    S02.C y.natAbs = S02.C x.natAbs",
+  "axioms": "'Collatz.S03.stable' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Cases"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.extraFactors": {
+  "module": "Extensions",
+  "signature": "(d H s m : ℕ) (a : H=d*m) (c : Nat.Coprime s d) (dv : s ∣ H) : s ∣ m",
+  "axioms": "'Collatz.S03.extraFactors' depends on axioms: [propext, Quot.sound]",
+  "imports": [
+   "Cases"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.gap35": {
+  "module": "Extensions",
+  "signature": "(d H : ℕ) (a : 0<H) (b : H<35*d) (x : 5 ∣ H) (y : 7 ∣ H)\n    (u : ¬ 5 ∣ d) (v : ¬ 7 ∣ d) : ¬ d ∣ H",
+  "axioms": "'Collatz.S03.gap35' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Cases"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.cyclicLower": {
+  "module": "Hull",
+  "signature": "(f : ℕ → ℤ) (n : ℕ) (p : 0<n) (close : f n=f 0)\n    (step : ∀ i<n, ∃ s r : ℤ, 0≤r ∧ r<s ∧ r*f i ≤ s*f (i+1)) :\n    0 ≤ f 0",
+  "axioms": "'Collatz.S03.cyclicLower' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Bridge"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.hull": {
+  "module": "Hull",
+  "signature": "(x : ℕ → ℤ) (n : ℕ) (p : 0<n) (close : x n=x 0)\n    (q den lo hi : ℤ) (qp : 0≤q)\n    (steps : ∀ i<n, ∃ s r a : ℤ, 0≤r ∧ r<s ∧ s*x (i+1)=r*x i+q*a ∧\n       (s-r)*lo ≤ den*a ∧ den*a ≤ (s-r)*hi) :\n    q*lo ≤ den*x 0 ∧ den*x 0 ≤ q*hi",
+  "axioms": "'Collatz.S03.hull' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Bridge"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.blockPrice": {
+  "module": "Hull",
+  "signature": "(x : ℕ → ℤ) (n : ℕ) (p : 0<n) (close : x n=x 0)\n    (q den lo hi b c : ℤ) (qp : 0≤q) (dp : 0<den) (bp : 0<b)\n    (steps : ∀ i<n, ∃ s r a : ℤ, 0≤r ∧ r<s ∧ s*x (i+1)=r*x i+q*a ∧\n       (s-r)*lo ≤ den*a ∧ den*a ≤ (s-r)*hi)\n    (s r a : ℤ) (h : ℕ) (run : ∀ i<h, s*x (i+1)=r*x i+q*a)\n    (fix : (s-r)*c=b*a) (cl : b*lo ≤ den*c) (ch : den*c ≤ b*hi)\n    (cop : IsCoprime s r) (odd : IsCoprime 2 r)\n    (even : 2 ∣ b*x h-q*c) (ne : b*x 0-q*c ≠ 0) :\n    (2:ℤ)*|s|^h*den ≤ q*b*(hi-lo)",
+  "axioms": "'Collatz.S03.blockPrice' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Bridge"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.inheritD": {
+  "module": "Intervals",
+  "signature": "(a : d t ∣ top t 0) : (d t:ℤ) ∣ lin t w 0",
+  "axioms": "'Collatz.S03.inheritD' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "More"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.inheritCore": {
+  "module": "Intervals",
+  "signature": "(a : d t ∣ top t 0) : d t ∣ H t w",
+  "axioms": "'Collatz.S03.inheritCore' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "More"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.multiplier": {
+  "module": "Intervals",
+  "signature": "(a : d t ∣ top t 0) (p : 0 < H t w) :\n    ∃ m : ℕ, H t w = d t*m ∧ 0 < m ∧ Nat.Coprime 6 m ∧ (m%6=1 ∨ m%6=5)",
+  "axioms": "'Collatz.S03.multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "More"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.interval": {
+  "module": "Intervals",
+  "signature": "(p : 0 < H t w) (a b s : ℕ)\n    (lo : a*d t < s*H t w) (hi : s*H t w < b*d t)\n    (empty : ∀ m : ℕ, 0 < m → Nat.Coprime 6 m → a < s*m → s*m < b → False) :\n    ¬ d t ∣ top t 0",
+  "axioms": "'Collatz.S03.interval' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "More"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.gaps": {
+  "module": "Intervals",
+  "signature": "(p : 0 < H t w)\n    (test : (H t w < 5*d t ∧ H t w ≠ d t) ∨ (5*d t < H t w ∧ H t w < 7*d t) ∨\n      (7*d t < H t w ∧ H t w < 11*d t)) : ¬ d t ∣ top t 0",
+  "axioms": "'Collatz.S03.gaps' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "More"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.five": {
+  "module": "Intervals",
+  "signature": "(p : 0 < H t w) (a : H t w < 5*d t) (b : H t w ≠ d t) :\n    ¬ d t ∣ top t 0",
+  "axioms": "'Collatz.S03.five' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "More"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.finish": {
+  "module": "Intervals",
+  "signature": "(l : 1 < t.k) (a : ¬ d t ∣ top t 0) :\n    0 < top t 0 % d t ∧ 5 ≤ q t ∧ ¬ Nonempty (Cycle (word t l))",
+  "axioms": "'Collatz.S03.finish' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "More"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.moreClean": {
+  "module": "Intervals",
+  "signature": "(a : d t ∣ top t 0) (s z : ℕ) (u : Nat.Coprime (d t) s)\n    (eq : H t w = s*z) : d t ∣ z",
+  "axioms": "'Collatz.S03.moreClean' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "More"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.defect": {
+  "module": "Intervals",
+  "signature": "(p n : ℕ) (factor : p^n ∣ d t) (miss : ¬ p^n ∣ H t w) :\n    ¬ d t ∣ top t 0",
+  "axioms": "'Collatz.S03.defect' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "More"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.primeProduct": {
+  "module": "Intervals",
+  "signature": "(P : Finset ℕ) (c : ℕ → ℕ) (m : ℕ)\n    (pr : ∀ i ∈ P, Nat.Prime i) (dv : ∀ i ∈ P, i^c i ∣ m) :\n    (∏ i ∈ P, i^c i) ∣ m",
+  "axioms": "'Collatz.S03.primeProduct' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "More"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.primeCapacity": {
+  "module": "Intervals",
+  "signature": "(P : Finset ℕ) (c : ℕ → ℕ)\n    (pr : ∀ i ∈ P, Nat.Prime i)\n    (force : ∀ m : ℕ, H t w = d t*m → ∀ i ∈ P, i^c i ∣ m)\n    (p : 0 < H t w) (s : H t w < d t*(∏ i ∈ P, i^c i)) : ¬ d t ∣ top t 0",
+  "axioms": "'Collatz.S03.primeCapacity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "More"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.lattice": {
+  "module": "Lattice",
+  "signature": "(u x y z q : ℕ) (odd : Odd z) (oq : Odd q)\n    (a : 4*x=3*u+q) (b : 2*y=3*x+q) (c : 4*z=3*y+q) :\n    (x+5*q)%48=0",
+  "axioms": "'Collatz.S03.lattice' depends on axioms: [propext, Quot.sound]",
+  "imports": [
+   "Intervals"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.denominator": {
+  "module": "Lattice",
+  "signature": "(x q : ℕ) (pos : 0 < q) (unit : q=1 ∨ (5≤q ∧ ¬2 ∣ q ∧ ¬3 ∣ q))\n    (crt : (x+5*q)%48=0) (lo : 24*q<x) (hi : x<29*q) : 11≤q",
+  "axioms": "'Collatz.S03.denominator' depends on axioms: [propext, Quot.sound]",
+  "imports": [
+   "Intervals"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.localBound": {
+  "module": "Lattice",
+  "signature": "(t : Tape) (hd : 0 < d t) (i : ℕ)\n    (a : t.a i=2) (b : t.a (i+1)=1) (c : t.a (i+2)=2)\n    (lo : 24*q t<Grain.z t (i+1)) (hi : Grain.z t (i+1)<29*q t) : 11≤q t",
+  "axioms": "'Collatz.S03.localBound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Intervals"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.enclosure": {
+  "module": "Lattice",
+  "signature": "(x : ℕ → ℕ) (n q : ℕ) (p : 0 < n) (pos : 0 < q)\n    (close : x n=x 0)\n    (blocks : ∀ i < n, ∃ s r b : ℕ, r<s ∧ 24*(s-r)<b ∧ b<29*(s-r) ∧\n        s*x (i+1)=r*x i+b*q) :\n    24*q<x 0 ∧ x 0<29*q",
+  "axioms": "'Collatz.S03.enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Intervals"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.familyBound": {
+  "module": "Lattice",
+  "signature": "(t : Tape) (hd : 0 < d t) (i : ℕ)\n    (a : t.a i=2) (b : t.a (i+1)=1) (c : t.a (i+2)=2)\n    (x : ℕ → ℕ) (n : ℕ) (p : 0<n) (init : x 0=Grain.z t (i+1)) (close : x n=x 0)\n    (blocks : ∀ j < n, ∃ s r b : ℕ, r<s ∧ 24*(s-r)<b ∧ b<29*(s-r) ∧\n        s*x (j+1)=r*x j+b*q t) : 11 ≤ q t ∧ ¬ d t ∣ top t 0",
+  "axioms": "'Collatz.S03.familyBound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Intervals"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.sumCapacity": {
+  "module": "Packing",
+  "signature": "(x : ℕ → ℕ) (u d n : ℕ) (cp : Nat.Coprime u d)\n    (div : ∀ i ≤ n, d ∣ x i)\n    (inc : ∀ i < n, x i < x (i+1))\n    (res : ∀ i < n, u ∣ x (i+1)-x i) :\n    n*(u*d) ≤ x n-x 0",
+  "axioms": "'Collatz.S03.sumCapacity' depends on axioms: [propext, Quot.sound]",
+  "imports": [
+   "Intervals",
+   "CollatzFormal.Occupy48"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.pairCapacity": {
+  "module": "Packing",
+  "signature": "(t : Tape) (hd : 0 < d t) (h : d t ∣ top t 0)\n    (i j : ℕ → ℕ) (u n : ℕ) (cp : Nat.Coprime u (d t))\n    (inc : ∀ k < n, top t (i k)+top t (j k) < top t (i (k+1))+top t (j (k+1)))\n    (res : ∀ k < n, u ∣ top t (i (k+1))+top t (j (k+1))-(top t (i k)+top t (j k))) :\n    n*(u*d t) ≤ top t (i n)+top t (j n)-(top t (i 0)+top t (j 0))",
+  "axioms": "'Collatz.S03.pairCapacity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Intervals",
+   "CollatzFormal.Occupy48"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.edgeDeficit": {
+  "module": "Packing",
+  "signature": "(E A R : Finset ℕ) (bad : ℕ → Finset ℕ) (K b : ℕ)\n    (active : A.card ≤ K) (degree : ∀ i ∈ R, (bad i).card ≤ b)\n    (cover : E ⊆ A ∪ R.biUnion bad) : E.card ≤ K + b*R.card",
+  "axioms": "'Collatz.S03.edgeDeficit' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Intervals",
+   "CollatzFormal.Occupy48"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.transfer": {
+  "module": "Packing",
+  "signature": "{w : Word} (c : Cycle w) (b : ℕ) (δ : ℕ → ℕ)\n    (localBound : ∀ s < w.k, δ s ≤ count (missed c) s b) :\n    ∑ s ∈ range w.k, δ s ≤ b*count (missed c) 0 w.k",
+  "axioms": "'Collatz.S03.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Intervals",
+   "CollatzFormal.Occupy48"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.energy": {
+  "module": "Packing",
+  "signature": "(S : Finset ℕ) (r : ℕ → ℕ) (K : ℕ) (cap : S.card ≤ K) :\n    (∑ i ∈ S, r i)^2 ≤ K * ∑ i ∈ S, (r i)^2",
+  "axioms": "'Collatz.S03.energy' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Intervals",
+   "CollatzFormal.Occupy48"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.runBound": {
+  "module": "RunBound",
+  "signature": "(x : ℕ → ℤ) (n : ℕ) (p : 0<n) (close : x n=x 0)\n    (q den lo hi b c : ℤ) (qp : 0≤q) (dp : 0<den) (bp : 0<b)\n    (steps : ∀ i<n, ∃ s r a : ℤ, 0≤r ∧ r<s ∧ s*x (i+1)=r*x i+q*a ∧\n       (s-r)*lo ≤ den*a ∧ den*a ≤ (s-r)*hi)\n    (s r a : ℤ) (h : ℕ) (hp : 0<h) (sp : 0<s) (run : ∀ i<h, s*x (i+1)=r*x i+q*a)\n    (fix : (s-r)*c=b*a) (cl : b*lo ≤ den*c) (ch : den*c ≤ b*hi)\n    (cop : IsCoprime s r) (odd : IsCoprime 2 r)\n    (bo : Odd b) (co : Odd c) (qo : Odd q) (xo : Odd (x h)) (different : x 0 ≠ x 1) :\n    (2:ℤ)*|s|^h*den ≤ q*b*(hi-lo)",
+  "axioms": "'Collatz.S03.runBound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Hull"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.equalRun": {
+  "module": "RunBound",
+  "signature": "(x : ℕ → ℤ) (n : ℕ) (p : 0<n) (close : x n=x 0)\n    (q s r lo hi : ℤ) (qp : 0≤q) (rp : 0≤r) (rs : r<s)\n    (steps : ∀ i<n, ∃ a : ℤ, s*x (i+1)=r*x i+q*a ∧ lo ≤ a ∧ a ≤ hi)\n    (c : ℤ) (h : ℕ) (hp : 0<h) (run : ∀ i<h, s*x (i+1)=r*x i+q*c)\n    (cl : lo ≤ c) (ch : c ≤ hi)\n    (cop : IsCoprime s r) (odd : IsCoprime 2 r)\n    (bo : Odd (s-r)) (co : Odd c) (qo : Odd q) (xo : Odd (x h)) (different : x 0 ≠ x 1) :\n    (2:ℤ)*s^h ≤ q*(hi-lo)",
+  "axioms": "'Collatz.S03.equalRun' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Hull"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.weightedStep": {
+  "module": "Transport",
+  "signature": "(j : ℕ) :\n    F t w (j+1) = 3*F t w j+D t.a t.k*col t w j",
+  "axioms": "'Collatz.S03.weightedStep' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Intervals"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.initial": {
+  "module": "Transport",
+  "signature": ": F t w 0 = lin t w 0",
+  "axioms": "'Collatz.S03.initial' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Intervals"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.multi": {
+  "module": "Transport",
+  "signature": "(m : ℕ) : F t w m = 3^m*lin t w 0 + D t.a t.k *\n    ∑ j ∈ Finset.range m, (3:ℤ)^(m-1-j)*col t w j",
+  "axioms": "'Collatz.S03.multi' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Intervals"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.balanced": {
+  "module": "Transport",
+  "signature": "(m : ℕ) (h : ∀ j < m, col t w j = 0) : F t w m = 3^m*lin t w 0",
+  "axioms": "'Collatz.S03.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Intervals"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.columnTransfer": {
+  "module": "Transport",
+  "signature": "(m s : ℕ) (h : ∀ j < m, col t w j = 0)\n    (endpt : ∀ z ∈ w, S (rot t z.2) m = s) :\n    (2:ℤ)^s*lin t w m = 3^m*lin t w 0",
+  "axioms": "'Collatz.S03.columnTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Intervals"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.boundaryEq": {
+  "module": "Transport",
+  "signature": "(m e : ℕ) (low : ∀ z ∈ w, e ≤ S (rot t z.2) m) :\n    ∃ a : ℤ, F t w m = 2^e*(edge t w m e+2*a)",
+  "axioms": "'Collatz.S03.boundaryEq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Intervals"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.oddBoundary": {
+  "module": "Transport",
+  "signature": "(m e : ℕ) (h : ∀ j < m, col t w j = 0)\n    (low : ∀ z ∈ w, e ≤ S (rot t z.2) m) (odd : ¬ 2 ∣ edge t w m e) :\n    lin t w 0 ≠ 0 ∧ (2:ℤ)^e ∣ lin t w 0 ∧ ¬ (2:ℤ)^(e+1) ∣ lin t w 0",
+  "axioms": "'Collatz.S03.oddBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Intervals"
+  ],
+  "lean": true,
+  "nanoda": true
+ },
+ "Collatz.S03.backwardResidue": {
+  "module": "Transport",
+  "signature": "(n : ℕ) (h : n ≤ t.k) :\n    (3:ℤ)^n ∣ lin t w 0 - tail t w n",
+  "axioms": "'Collatz.S03.backwardResidue' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "imports": [
+   "Intervals"
+  ],
+  "lean": true,
+  "nanoda": true
+ }
+}

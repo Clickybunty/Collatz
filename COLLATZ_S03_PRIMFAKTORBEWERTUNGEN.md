@@ -1,0 +1,7 @@
+# S03 · Deterministische lokale Informationen
+
+Für jede Primzahl ℓ und H>0 gilt unter H=mD die additive Bewertungsgleichung. Ein Defizit vℓ(H)<vℓ(D) widerspricht der Teilbarkeit. Bei Gleichheit ist m eine Einheit modulo ℓ, bei Überschuss c muss ℓ^c|m gelten. Allgemeiner genügt ein Nachweis modulo ℓ^(a+c) mit vℓ(D)=a. Certificate.primeExcess verwendet dafür D=ℓ^a d' und Teilerfremdheit von ℓ^c zu d'. Den Teilbarkeitswiderspruch ohne Faktorisierung erledigt defect.
+
+Für ℓ≥5 sei u die Ordnung von 2 und v die von 3 modulo ℓ. Exakt gilt ℓ|D dann und nur dann, wenn (A mod u,k mod v) eines der Paare (a,b) mit 2^a≡3^b ist. Dieselbe Regel gilt mit Ordnungen modulo ℓ^s für die Prüfung höherer Bewertungen. [structure.json](s03/structure.json) enthält für 5,7,11,13,17,19,23,29,31,37,41,43 alle Perioden und zulässigen Paare. Bei fünf beispielsweise gilt A+k≡0 mod 4. Bei (306,485) teilt keine dieser zwölf Primzahlen D.
+
+Für den Zähler genügen pro Modul die Register (x,y)=(0,1) mit Schritt (3x+y,2^a y). Teilwörter können als affine Transformationen zusammengefasst werden. Bei ℓ|D sind die Bᵢ-Reste durch invertierbaren Transport gekoppelt. Bei ℓ∤6 liefern begrenzte Präfixe allein dagegen keine wachsende ℓ-adische Genauigkeit, da beide Potenzen Einheiten sind. Für sichere lokale Resultate muss die unbekannte Fortsetzung in allen erlaubten Zweigen denselben benötigten Rest bestimmen. Fehlende Information darf nicht mit Rest null gleichgesetzt werden.
