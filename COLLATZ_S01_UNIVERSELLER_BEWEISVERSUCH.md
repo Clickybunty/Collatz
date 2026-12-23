@@ -44,3 +44,9 @@ X=(1,1,1,3,2,1,3), Y=(3,3,1,1,1,1,2) haben l=7, A₀=12 und C=3611, E=16177. E�
 |Q|Determinanten und Differenzen-ggT sind exakt berechenbar.|Kein vom Ziel unabhängiger allgemeiner Größenvergleich.|
 
 Alle Ausschlüsse verwenden Teilbarkeit nur als Widerspruchsannahme oder beweisen direkt eine untere Schranke für q. Die unbewiesene Alternative q>1 wird nirgends als Tatsache für alle Wörter eingesetzt.
+
+## Was mehrere Schnitte zusammen messen
+
+Für w=XY sei K=D(X)B(Y)−D(Y)B(X). Aus der Kompositionsregel folgt direkt K=B(XY)−B(YX). Damit ist K=g(p₀−pⱼ) mit j=Länge von X. Für primitive Wörter und echte Schnitte ist |K|≥2g, weil die reduzierten ungeraden Zähler verschieden sind. Die Verkleinerung bei |K|<2D schließt daher q=1 aus. Sie ist genau die Abstandsprüfung zweier rationaler Zustände.
+
+Für D>0 und B>D muss wenigstens eine Tiefe eins vorkommen. Sonst wäre jede affine Kante auf x>1 strikt fallend und das Intervall (0,1] vorwärtsinvariant. Rotiere an eine Eins und schneide unmittelbar danach. Dann D(X)=−1. Also gilt ggT(D,K)=g schon für diesen einzelnen Schnitt. Der ggT von D und allen Schnittdeterminanten sämtlicher Rotationen ist ebenfalls g. Die gemeinsame Kongruenzprüfung liefert daher exakt die ursprüngliche Information. Ein Größenargument müsste zusätzlich erklären, warum ein geeignet kleiner oder anderweitig nicht durch D teilbarer Unterschied unvermeidbar ist. Für das erste Ziel scheitert eine bloße Abstandsvermutung bereits bei den großen Modellen, wie der sortierte Ganzzahlvergleich in KONTROLLRECHNUNGEN zeigt.

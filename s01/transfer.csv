@@ -1,0 +1,587 @@
+ID,Objekt,Quelle,Rolle,Index,Basis,Reichweite
+Alt-00,O15,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:27,B6,CDEKL,Altgruppe 0,"Rekursion durch Anhängen eines Exponenten, Gesamtgewicht des letzten Summanden eins vor dem Zweierfaktor."
+Alt-01,O16,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:28,B6,CDEKL,Altgruppe 0,"Ein ungerader Quotient entfernt genau die gesamte Zweierpotenz, ein gerader nicht."
+Alt-02,O14,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:29,B6,CDEKL,Altgruppe 0,Multiplikation der j-ten Formel mit drei und Addition von 2^S liefert den Nachfolger.
+Alt-03,O16,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:30,B5,CDEK,Altgruppe 0,"Kongruenz bedeutet ganzzahlig ungerades Ende. Rückwärts hat jeder Nenner nur Dreier, vorwärts nur Zweier. Daher sind alle Schritte exakt."
+Alt-04,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:31,B1,CDEK,Altgruppe 0,Verschiedenheit bezieht sich auf die halboffene Periode. Die zyklische Verschiebung hat eine eindeutige Umkehrung.
+Alt-A01,O06,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:37,B1,CE,Altgruppe A,Bei Tiefe ab zwei wäre der Nachfolger kleiner. Einfachheit entspricht Rest drei modulo vier.
+Alt-A02,O06,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:38,B1,CE,Altgruppe A,Streiche Rest drei modulo zwölf aus A01 durch C01.
+Alt-A03,O06,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:39,B1,CE,Altgruppe A,Ab zweiter Tiefe drei folgt (9N+5)/16<N. Rest drei modulo 16 hätte genau diese verbotene Mindesttiefe.
+Alt-A04,O06,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:40,B1,CE,Altgruppe A,"Letzte Tiefe eins gäbe kleineren Vorgänger, deshalb liegen 4N und 2N auf der vollen Kette."
+Alt-A05,O06,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:41,B5,CEK,Altgruppe A,Umstellen von 02 mit Start N. Nur für innere Indizes strikt.
+Alt-A06,O06,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:42,B1,CE,Altgruppe A,"In 02 endet das Stück bei N, beginnt mindestens dort und hat positiven Offset."
+Alt-A07,O06,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:43,B1,CE,Altgruppe A,"Bei Tiefe eins verliert x+1 einen Zweierfaktor. Bei Tiefe zwei gilt 4(y−1)=3(x−1), daher die Teilbarkeit nach s Schritten."
+Alt-B01,O07,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:49,B1,CE,Altgruppe B,Eingang muss steigen und Ausgang fallen. 2M=3p+1 liefert M≡2 modulo drei.
+Alt-B02,O07,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:50,B1,CE,Altgruppe B,"B01 lässt 5,17,29 modulo 36. Rest fünf ergibt 3 als Teiler des Vorgängers."
+Alt-B03,O07,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:51,B1,CE,Altgruppe B,Vergleiche 2^a mal Ziel mit 3M+1 und benutze Ziel≥N.
+Alt-B04,O07,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:52,B1,CE,Altgruppe B,Positiver Offset beim Start M. Beim Ende M ist der Faktor Start/M kleiner als eins für einen echten Teilabschnitt.
+Alt-B05,O07,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:53,B1,CE,Altgruppe B,Der letzte Anstieg nach Tiefe ab drei gäbe höchstens (9M+3)/16+1/2<M.
+Alt-B06,O07,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:54,B1,CE,Altgruppe B,"Gerade Zwischenwerte fallen, der größte erste gerade Wert kommt aus der größten ungeraden Quelle."
+Alt-B07,O07,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:55,B1,CE,Altgruppe B,Anstiege multiplizieren x+1 mit 3/2. Rotierter Offset bei M hat Präfixe S_j≤jA/k+W. Jeder der k Summanden ist kleiner als 2^W·2^A/3 wegen j<k.
+Alt-C01,O09,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:61,B1,CE,Altgruppe C,Reduktion der echten Kante modulo drei ergibt das Vorzeichen der Zweierpotenz. Jeder Zustand ist Bild.
+Alt-C02,O09,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:62,B1,CE,Altgruppe C,Gemeinsamer Teiler benachbarter Werte teilt 2^a y−3x=1.
+Alt-C03,O09,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:63,B1,CE,Altgruppe C,Die erlaubten Restklassen haben abwechselnde Lücken zwei und vier. Der kleinste Abstand über zwei Ränge ist sechs.
+Alt-C04,O16,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:64,B6,CEL,Altgruppe C,Für positive Tiefe stellt die Kongruenz Ganzzahligkeit sicher. Ungerades Ziel macht die Bewertung exakt.
+Alt-C05,O09,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:65,B1,CE,Altgruppe C,"U(4u+1)=U(u), die Permutation lässt keine verschiedenen Urbilder auf derselben Periode zu."
+Alt-C06,O09,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:66,B1,CE,Altgruppe C,Positive Nenner erlauben Kreuzmultiplikation. Gleiche Tiefe ergibt streng wachsende affine Abbildung.
+Alt-C07,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:67,B1,CE,Altgruppe C,Ein k-Zyklus zerfällt in k−1 Transpositionen. Inversionszahl hat dieselbe Parität.
+Alt-C08,O14,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:68,B6,CEL,Altgruppe C,"Division der Kante durch die positive Quelle, anschließend Teleskopprodukt."
+Alt-D01,O14,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:74,B6,BCL,Altgruppe D,Vergleich 3x+1 mit 2x und 4x für x>1. Fixpunkt eins separat.
+Alt-D02,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:75,B1,BC,Altgruppe D,"Summe aus r Einsen, 2d und Mehrtiefen E. A<2k durch Produkt der Faktoren unter vier."
+Alt-D03,O14,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:76,B6,BCL,Altgruppe D,Jede Eins senkt v₂(x+1) um eins. Bei Restbewertung eins ist die nächste Tiefe mindestens zwei.
+Alt-D04,O14,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:77,B6,BCL,Altgruppe D,"2^a(y−1)=3(x−1)+4−2^a. Obergrenze durch Multiplikation, Verlust strikt ab Tiefe drei."
+Alt-D05,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:78,B1,BC,Altgruppe D,Zyklische Folge mit beiden Vorzeichen hat gleich viele Wechsel jeder Richtung.
+Alt-D06,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:79,B1,BC,Altgruppe D,"Jede Anstiegsphase ist durch das Verhältnis der Extremwerte plus eins begrenzt, jede Abstiegsphase entsprechend minus eins. Summiere über s Blöcke."
+Alt-D07,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:80,B1,BC,Altgruppe D,Der gesamte Überschuss A−k verteilt sich auf d Stellen mit je höchstens b−1.
+Alt-E01,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:86,B1,ABCD,Altgruppe E,Nach Bezahlen einer Einheit pro Stelle bleiben A−k. Jede Tiefe mindestens b verbraucht b−1 weitere.
+Alt-E02,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:87,B1,ABCD,Altgruppe E,v verschiedene positive Tiefen verbrauchen mindestens 0+…+(v−1) Zusatzstufen.
+Alt-E03,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:88,B1,ABCD,Altgruppe E,Ein Block mit positiver Steigung kann unter Wiederholung nur seinen eigenen Fixpunkt zurückbringen. Kürzere Wortperiode verletzt Injektivität.
+Alt-E04,O15,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:89,B6,ABCDL,Altgruppe E,Jede Position wird genau l-mal gezählt. Der Schritt ersetzt die erste durch die nächste Außenposition.
+Alt-E05,O15,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:90,B6,ABCDL,Altgruppe E,AM-GM gibt Summe der Fenstergewichte mindestens k·2^(−lA/k). Verschiedene Wörter haben Gesamtgewicht höchstens eins. Bei l=floor(log₄ k) und A<2k ist die Schranke strikt über eins.
+Alt-E06,O15,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:91,B6,ABCDL,Altgruppe E,"Zyklische Phasendifferenzen geben die Fensterabweichung. Vom Maximum sind alle nichtpositiv, abrunden ist erlaubt."
+Alt-E07,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:92,B1,ABCD,Altgruppe E,"Gleiche Zukunft gibt Zweierteiler über ungerade Ziele, gleiche Vergangenheit Dreierteiler. Teilerfremdheit erlaubt Produkt."
+Alt-E08,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:93,B1,ABDEJ,Altgruppe E,Bei ausgeglichenen Fenstern und ggT>1 wäre Länge k/ggT periodisch. Sonst liefert inverse Länge modulo k einen einzigen erhöhten Offsetterm. D>1 teilerfremd zu sechs kann dessen Differenz nicht teilen.
+Alt-F01,O14,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:99,B6,DEL,Altgruppe F,"Einheitszuschlag geteilt durch x oder 3x+1. Fallend als Funktion von x, nicht in der Zeit."
+Alt-F02,O02,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:100,B5,DEK,Altgruppe F,(2^a−3)x=1 verlangt x=1 und a=2.
+Alt-F03,O15,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:101,B6,DEL,Altgruppe F,Erste Teilfolge wird mit Dreierpotenz fortgeschrieben. Die zweite beginnt bei bereits akkumuliertem Exponenten.
+Alt-F04,O14,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:102,B6,DEL,Altgruppe F,Produkt der Gegenanteile teleskopiert zu 3^j x₀/(2^S x_j). Jeder Gegenanteil liegt strikt zwischen null und eins.
+Alt-F05,O14,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:103,B5,DEK,Altgruppe F,Bei j≥1 und x₀=N den Restfaktor aus F04 herausdividieren. Null ist nur eine andere Rückkehrform.
+Alt-F06,O14,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:104,B6,DEL,Altgruppe F,Im Anstieg mit Ziel z ist f_i=1/(2z). Einsetzen des maximalen Folgeziels liefert 10z/(9z+5) als Verhältnisuntergrenze. Bei z=5 ist das echte Folgeziel eins.
+Alt-F07,O15,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:105,B6,DEL,Altgruppe F,Genau die Summanden mit u<j≤v verdoppeln sich. Die Umordnung garantiert keine Realisierung beim selben Start.
+Alt-F08,O14,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:106,B6,DEL,Altgruppe F,"Direkte Substitution von z=x+1. Die zusätzliche Halbierung betrifft x, folglich wird z zu (z+1)/2."
+Alt-G01,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:112,B1,ABEF,Altgruppe G,Produkt aus C08 schließt. Verschiedene Werte sichern beide strikten Grenzen um die Extremalfaktoren.
+Alt-G02,O16,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:113,B5,ABEFK,Altgruppe G,Ende gleich N in 02 einsetzen. Bei formalem Wort zusätzlich Ganzzahligkeit des Starts verlangen.
+Alt-G03,O15,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:114,B5,EFK,Altgruppe G,"D positiv und Teilbarkeit geben positiven ganzen Start. 03 sichert Realisierung, Primitivität schließt Wiederholung aus. Minimum erst durch Rotation."
+Alt-G04,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:115,B1,ABEF,Altgruppe G,"Kante potenzieren und binomisch summieren, P₀=k."
+Alt-G05,O08,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:116,B1,ABEF,Altgruppe G,Gerade Kette hat Summe 2(3x+1)−2y. Dazu x summiert ergibt 5P₁+2k. Produkt der 2^j y für j=0 bis a zählt jeden Zustand einmal.
+Alt-G06,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:117,B1,ABEF,Altgruppe G,Positive und negative Weglängen stimmen überein. Jeder Aufstieg hat Betrag (x+1)/2.
+Alt-G07,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:118,B1,ABEF,Altgruppe G,Quadrate paarweise ausmultiplizieren. Zyklische Zeitverschiebung reindiziert die Summe.
+Alt-G08,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:119,B1,ABEF,Altgruppe G,"Im Produkt der x+1-Faktoren kosten A−k Zusatzhalbierungen mindestens den Boden 2N, davon E mindestens 4N. Verwende Monotonie von 1+1/(w+1)."
+Alt-G09,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:120,B1,ABEF,Altgruppe G,Rang i ab null hat 3x≥3N+i. Die abgeschätzten Faktoren teleskopieren bis (3N+k)/(3N).
+Alt-G10,O09,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:121,B5,K,Altgruppe G,"Nur für ungerade X mit U(X)=X und einer einzigen Bahn. Vorwärtsabschluss allein lässt {3,5,1} zu. Volle klassische Zustände sind nicht die U-Domäne."
+Alt-H01,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:127,B1,ABF,Altgruppe H,Logarithmieren von G01 und ln(1+t)<t liefern die quantitative Lücke. Grenzfall nur entlang einer Familie.
+Alt-H02,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:128,B2,ABF,Altgruppe H,"Paarweise verschiedene Perioden haben verschiedene Minima und nur endlich viele Wörter bei festem k. N-Schranke aus G09 mit D≥1, M-Schranke aus S_j≤j+A−k und geometrischer Summe."
+Alt-H03,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:129,B2,ABF,Altgruppe H,"Bei beschränktem Verhältnis folgen beschränkte Einzeltiefen und Phasenlängen aus B03 und D06. Daher s mindestens linear und r,d≥s."
+Alt-H04,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:130,B2,ABF,Altgruppe H,G09 klemmt R bei k/N→0 gegen eins. Logarithmus liefert den zweiten Grenzwert.
+Alt-H05,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:131,B2,ABF,Altgruppe H,B03 erzwingt großen Quotienten bei großer Tiefe. Umkehr scheitert nur im rationalen Modell O02.
+Alt-H06,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:132,B1,ABF,Altgruppe H,Integration von 1−t≤1/(1+t)≤1 gibt den Fehler einschließlich Vorzeichen.
+Alt-I01,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:138,B1,CD,Altgruppe I,c gleiche Blöcke geben Startabstände mindestens 2^(H+1) und Zielabstände mindestens 2·3^l. Die Spannweiten separat maximieren.
+Alt-I02,O15,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:139,B4,CD,Altgruppe I,"Gemeinsamer Teiler des Präfixoffsets und D kann bei fehlender Teilbarkeit des Restoffsets B nicht teilen, da D ungerade ist."
+Alt-I03,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:140,B1,CD,Altgruppe I,"r Anstiege kosten mindestens r(N+1)/2, jede Phase höchstens M−N. Der Weg zum Maximum verlangt mindestens M−N positiven Weg."
+Alt-I04,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:141,B1,CD,Altgruppe I,Phasenmaximum liefert obere Bodenfolge. Gleichheit würde die gesamte Folge festlegen und damit E08 widersprechen.
+Alt-I05,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:142,B2,CD,Altgruppe I,"Nur verschiedene Stellen. Unter der Faktorbedingung liegen additiver Beitrag und subtrahierter Verlust beide zwischen null und 2^W k/3, daher auch die absolute Differenz darunter."
+Alt-I06,O15,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:143,B5,CDK,Altgruppe I,B=9B(u)+2^A(u)(3+2^a). Modulo ungeradem Teiler von D darf man die Zweierpotenz invertieren.
+Alt-J01,O09,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:149,B5,K,Altgruppe J,Nachfolger sind deterministisch. Eine einzige Permutationsbahn mit echten Werten über eins ist hinreichend.
+Alt-J02,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:150,B1,CE,Altgruppe J,Ein nichtleeres echtes Rangpräfix hat gleich viele Ein- und Austritte. Ohne Übergang gäbe es zwei getrennte Träger.
+Alt-J03,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:151,B1,CE,Altgruppe J,Das Produkt der h Eingangsquellen 3x+1 ist mindestens das der h kleinsten. Die zugehörigen logarithmischen Korrekturen haben strikt größeres Mittel als global.
+Alt-J04,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:152,B1,CE,Altgruppe J,Partielle Summation über die positiven echten Präfixsummen von β−A/k multipliziert mit negativen Differenzen von f.
+Alt-J05,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:153,B1,CE,Altgruppe J,Kante mit Ziel multiplizieren und 2xy=x²+y²−(x−y)² einsetzen.
+Alt-J06,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:154,B1,CE,Altgruppe J,"Bei M≤2N nur Tiefen eins und zwei. Zieltrennung durch (3M+1)/4 < (3N+1)/2. Läge eine fallende Quelle tiefer als eine steigende, wäre deren Bildverhältnis größer als zwei, Widerspruch J07. Restklassen ergeben mindestens +3."
+Alt-J07,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:155,B3,CE,Altgruppe J,"Beide Trennungen ergäben Rotation um d Plätze mit Tiefen eins plus Übertrag. Summen gleicher Länge unterscheiden sich höchstens um eins, entgegen E08."
+Alt-J08,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:156,B1,CE,Altgruppe J,"Vandermonde dividiert durch das Fakultätsprodukt ist eine ganzzahlige Binomialdeterminante. Mit den Zweier- und Dreierbewertungen das kgV bilden, nicht doppelt multiplizieren."
+Alt-J09,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:157,B1,CE,Altgruppe J,Beim Hinzufügen eines Ranges ändert sich die Schnittzahl um höchstens eins. Eine Aufwärtskante wird je übersprungener Grenze einmal gezählt.
+Alt-O01,O15,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:163,B9,L,Altgruppe O,k−1 Einsen und eine Tiefe k geben A=2k−1 und für k≥3 auch 2^A>3^k. Keine absolute Tiefengrenze allein aus diesem Budget.
+Alt-O02,O17,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:164,B11,L,Altgruppe O,m Einsen und 2m Zweien erzeugen kontraktive rationale Schleife über eins mit M+1=(3/2)^m(N+1). Keine ganzzahlige Familie.
+Alt-O03,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:165,B10,L,Altgruppe O,Keine universelle Widerlegung aller primitiven positiven Zusatzwörter.
+Alt-O04,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:166,B10,L,Altgruppe O,Unbeschränkte Breite einer realen Familie würde bereits Zusatzzyklen voraussetzen.
+Alt-K01,O06,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:172,B1,CE,Altgruppe K,"Rest 11 mod 64 liefert Tiefen 1,2,≥3 und x₃≤(27N+23)/64<N."
+Alt-K02,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:173,B1,CE,Altgruppe K,Für Rest elf modulo zwölf erzwingt letzte Tiefe ≥3 mit Rest δ≡7 mindestens 19. Bei Rest sieben ist δ=3 wegen des dreierteilbaren Vorgängers des Maximums ausgeschlossen.
+Alt-K03,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:174,B1,CE,Altgruppe K,Hinweg über y+1 mit 3(y+1)/(2^a y+2) und y≥N. Rückweg multipliziert x/y<2^a/3.
+Alt-K04,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:175,B1,CE,Altgruppe K,"Gipfelklassen 17,29 modulo 36 und Talklassen 7,11 modulo zwölf liefern alternierende Mindestlücken. Jeder Gipfel folgt auf Anstieg, jedes Tal startet einen."
+Alt-K05,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:176,B1,CE,Altgruppe K,"Erst alle Phasen multiplizieren, dann Gipfel absteigend und Täler aufsteigend abschätzen. Keine Annahme gleichzeitiger Rangpaarung."
+Alt-K06,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:177,B1,CE,Altgruppe K,Ersetze in K05 die Quotienten durch L bzw. 7L/6 und summiere. P(s)≥18s−24 liefert die zweite Schranke.
+Alt-L01,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:183,B1,DE,Altgruppe L,Schnittänderung ist Differenz der Anstiegsindikatoren. Nichtnull genau an den 2s Extrema.
+Alt-L02,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:184,B1,DE,Altgruppe L,Bei c_h Übergängen sind mindestens die nächsten c_h Ränge auszutauschen. Ableitung von ln(3y+1) mindestens 3/(3M+1). Der strikte Mittelüberschuss bleibt erhalten.
+Alt-L03,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:185,B1,DE,Altgruppe L,Aufstiegslänge ist Summe der Gipfel minus Summe der Täler. Packung liefert die erste Grenze. Für die rekursive Rundung ist die jeweilige exakte Zweierbewertung aus V2 erforderlich.
+Alt-L04,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:186,B1,DE,Altgruppe L,Summiere L02 partiell mit Ranglücken und verwende T_h≥c_h w_h. Für die zweite Grenze jede quadrierte Kante durch Summe der quadrierten Teillücken nach unten abschätzen und J05 anwenden.
+Alt-L05,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:187,B1,DE,Altgruppe L,Untere Zone erlaubt weder eingehenden Aufstieg noch ausgehenden Abstieg. Obere Zone schließt eingehenden Abstieg und ausgehenden Aufstieg aus.
+Alt-M01,O16,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:193,B5,CDK,Altgruppe M,Rückweg fixiert eine Klasse modulo 3^m. Verbot eines durch drei teilbaren ältesten Wertes lässt zwei Hebungen. Die Zukunftsmaske ist teilerfremd dazu.
+Alt-M02,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:194,B1,CD,Altgruppe M,Zwei von drei Gitterplätzen erlauben abwechselnde Mindestlücken eins und zwei in Einheiten 2^(G+1)3^m.
+Alt-M03,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:195,B1,CD,Altgruppe M,"Frühe Zusatzhalbierungen minimieren den rückwärtigen Verlust bei festem Gesamtbudget. Die logarithmische Verlustfunktion ist konvex auf dem positiven Nennerbereich, also Jensen über die s Phasen."
+Alt-M04,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:196,B1,CD,Altgruppe M,"Im engen Fall sind nur 1,2 möglich. Erste verschiedene Eingänge liefern verschiedene Dreierreste und j=v₃(δ). Abstand des dyadisch-ternären Faktors zu 3/2 mindestens 1/(2·3^j), Fallgrenzen aus R9 M04."
+Alt-M05,O04,COLLATZ_EINZELPRUEFUNG_ALLER_BEDINGUNGEN.md:197,B3,CD,Altgruppe M,"Kein doppelter Anstieg unter der angegebenen Schranke und keine Tiefe ≥3. Jeder Gipfel hat eingehend eins und sein Vorgänger eingehend zwei, also eine gemeinsame Klasse modulo 36. s/k→2−log₂3 liefert die Grenzschranke."
+V1,O20,COLLATZ_V01_DREIERFREIHEIT.md:5,B1,EL,Kern V01,positiv T-periodisch / Teilbarkeit erzwingt reine Rückverdopplungen bis x=2^jx / 0
+V2,O14,COLLATZ_V01_DREIERFREIHEIT.md:3,B6,EL,Kern V01,ungerade x>0 / 2^aU(x)≡1 mod 3 / Eingabe 3
+V3,O10,COLLATZ_V01_DREIERFREIHEIT.md:9,B12,L,Kern V01,ungerades dreierfreies N im Gebiet / sechs Einheiten mod 9 und Rekursion 64x+21 / N=2
+V4,O06,COLLATZ_M02_MINIMA.md:5,B1,CE,Kern V01,"D / N gerade fällt, Tiefe ≥2 unterschreitet N / 1"
+V5,O08,COLLATZ_V01_RUECKKEHR_4N.md:3,B1,CE,Kern V01,"D, letzter Vorgänger y / 3y+1>3N und Halbierungen / S überspringt bei a=2"
+V6,O04,COLLATZ_V01_RUECKKEHR_4N.md:9,B1,CE,Kern V01,letzte Tiefe in D / 3y+1 mit dreierfreiem y / Gebiet erlaubt mod 9 gleich 1
+V7,O14,COLLATZ_RUNDE51_BEDINGUNGSKATALOG.md:5,B6,DEKL,Kern V01,U-Präfix / Induktion B'=3B+2^S / offener Rest möglich
+V8,O15,COLLATZ_V01_HYPOTHETISCHE_ZYKLEN.md:3,B5,EFK,Kern V01,"N positiv ganz, k≥1, Tiefen positiv / Nenner vorwärts dyadisch, rückwärts triadisch, Ziel ungerade rückwärts induktiv / Wiederholung möglich"
+V9,O14,COLLATZ_BEDINGUNGSKATALOG_RUNDE_50.md:5,B6,DIEL,Kern V01,U-Präfix / ungerade Endpunkte differieren gerade / Null zulässig
+V10,O09,COLLATZ_RUNDE51_GEGENMODELLE.md:10,B1,K,Kern V01,U-Permutation / Reindizierung / X5a
+V11,O04,COLLATZ_RUNDE47_ZERLEGUNG.md:5,B1,ABF,Kern V01,D / Produkt der Kantenquotienten / rationale Umläufe
+V12,O04,COLLATZ_RUNDE51_JENSEN.md:3,B5,ABK,Kern V01,D / Logarithmus der Produktgleichung / keine Trennung
+V13,O09,COLLATZ_M02_FORSCHUNGSARCHITEKTUR.md:10,B1,L,Kern V01,D / Injektivität zyklischer Verschiebung / 7 und 29 kollidieren
+V14,O11,COLLATZ_M02_MINIMA.md:5,B12,L,Kern V01,Zusatzgebiet / kleinerer Vorfahr (2M−1)/3 bzw. (8M−5)/9 / nicht auf N vererbt
+V15,O10,COLLATZ_M02_EINZUGSGEBIETE.md:7,B12,L,Kern V01,"nichtleer vollständig invariant, positiver Schritt, MM 4.1 / Verdopplungen und endlicher Worttransfer / keine gemeinsame Zahl"
+V16,O04,COLLATZ_RUNDE47_ZERLEGUNG.md:9,B2,ABC,Kern V01,"D ab 20000, Ersttreffer 12/19,17/27,29/46 / Abschnittspreise 1,1,2 summieren / 29 echt muss nicht virtuell 29 sein"
+V17,O04,COLLATZ_BEDINGUNGSKATALOG.md:23,B2,ABD,Kern V01,"D ab vier Millionen, Phasenfenster / zyklisch jedes Fenster zählen, jede Stelle 665 mal / Fensterkosten überlappen"
+V18,O04,formal/lean/CollatzFormal/Quota47.lean:52,B2,AB,Kern V01,D ab vier Millionen / R47 relative kombiniert Sektor und Phasen / relative Quote
+V19,O04,v01/Revision.lean:71,B2,ABF,Kern V01,D ab 1500000000 / Determinante eins und Quote / Boden extern
+V20,O04,v01/Revision.lean:71,B5,ABFK,Kern V01,gleiche Schwelle wie V19 / 358≥141 / schwächere Folgerung
+V21,O04,formal/lean/CollatzFormal/Balance51.lean:90,B1,E,Kern V01,"D, Kehrwertmittel μ, unnormierte Quadratsumme V / nichtnegative Kantenpolynome und Quadrate summieren / offene Kante reicht nicht"
+V22,O04,COLLATZ_RUNDE51_JENSEN.md:3,B1,ABE,Kern V01,"D / strikte Tangente an korrigierten Logarithmus, Mittelterm fällt weg / konstante Liste"
+V23,O19,COLLATZ_RUNDE51_MINDESTTRANSPORT.md:5,B7,L,Kern V01,"positive ungerade Listen gleicher Länge, Summe und Produkt / 4 teilt W, bei vier nur Tausch möglich / W=0 bei identischen Listen"
+V24,O09,COLLATZ_RUNDE51_BEDINGUNGSKATALOG.md:13,B5,K,Kern V01,"U-Permutation / Reindizierung, Umkehrung über CO bei gleicher Masse / D(1)=0"
+V25,O09,COLLATZ_M02_FORSCHUNGSARCHITEKTUR.md:15,B5,K,Kern V01,"U-Permutation einer Menge / Binärübertrag senkt Ziffernsumme, Quelle bereits reduziert / zwei Multimengen erlauben Überträge"
+V26,O04,COLLATZ_RUNDE51_BEDINGUNGSKATALOG.md:9,B2,CD,Kern V01,"k≥665 und zeitlich verschiedene Zielindizes in jedem Fenster / Hall-Defizit pro Fenster, jede Lücke höchstens 665 mal / gleicher Index kostet nur einmal"
+V27,O04,COLLATZ_RUNDE51_BEDINGUNGSKATALOG.md:5,B2,CDE,Kern V01,"echte Rückkehr, Restlänge ≥2, R_M Offset des Mittelteils / zweimal Offsetrekursion / reine Kongruenz reicht nicht"
+L001,O04,formal/lean/CollatzFormal/Signs.lean:158,B1,BCDE,Typindex,Die beiden Hüllen benutzen den Boden an Index null und gelten für jedes i einschließlich null. Profil B verlangt separat Fehlerfreiheit.
+L002,O04,formal/lean/CollatzFormal/Signs.lean:152,B5,CEK,Typindex,Die exakte Cycle-Kante liefert nach Übertragung nach ℤ Fehler null unabhängig vom Minimum.
+L003,O19,formal/lean/CollatzFormal/Signs.lean:5,B6,L,Typindex,"Subtraktion mit gleichem e ergibt die erste Teilbarkeit unter Koprimheit, noch kein kgV."
+L004,O19,formal/lean/CollatzFormal/Signs.lean:319,B7,L,Typindex,h muss zusätzlich z−x teilen. Dann greifen beide Teiler an derselben Differenz.
+L005,O19,formal/lean/CollatzFormal/Signs.lean:12,B6,L,Typindex,Runden verlangt q positiv und die vorab bewiesene Gitterbindung.
+L006,O19,formal/lean/CollatzFormal/Signs.lean:17,B6,L,Typindex,"Für D≤3 ist der Koeffizient von x nichtpositiv, daher genügt der untere Rand."
+L007,O19,formal/lean/CollatzFormal/Signs.lean:25,B6,L,Typindex,Für D≥3 wird z oben eingesetzt. Gleichheit ist nicht Teil dieser Schranke.
+L008,O19,formal/lean/CollatzFormal/Signs.lean:31,B7,L,Typindex,"Konstruktion auf dem D+3-Gitter, kein Beweis aller zusätzlichen Boxbedingungen. Schärfe verlangt Wahl des Extremalrandes und eines passenden t."
+L009,O19,formal/lean/CollatzFormal/Signs.lean:38,B7,EL,Typindex,"Die zwei Randreste und die Schranken erzwingen e≤−12, kein Minimum eines wirklichen Zyklus vorausgesetzt."
+L010,O19,formal/lean/CollatzFormal/Signs.lean:205,B7,L,Typindex,"Andere Voraussetzungen als short77, insbesondere die enge mittlere Box. Schluss ist Unvereinbarkeit."
+L011,O19,formal/lean/CollatzFormal/Signs.lean:50,B6,L,Typindex,Abschwächung des Anfangsbodens erhält einen Pfad. Die Umkehr folgt daraus nicht.
+L012,O19,formal/lean/CollatzFormal/Signs.lean:58,B7,L,Typindex,Äquivalenz Greedy und Path für genau die gegebene endliche Liste.
+L013,O19,formal/lean/CollatzFormal/Signs.lean:97,B7,L,Typindex,Der einzelne Summand kostet bei positiver ganzzahliger Multiplizität mindestens seine Stufe. Nullgewicht erlaubt Kosten null.
+L014,O19,formal/lean/CollatzFormal/Signs.lean:75,B7,L,Typindex,Rationales nichtnegatives Gewicht und strikt negative Summe liefern eine negative Komponente.
+L015,O19,formal/lean/CollatzFormal/Signs.lean:81,B7,L,Typindex,Normierte nichtnegative Mischung schließt nur simultan strikt trennende nichtnegative Gewichte aus.
+L016,O19,formal/lean/CollatzFormal/Signs.lean:120,B7,DL,Typindex,"Fenster 1313 liefert in seinen konkreten Randbereichen e+g≤−24, keine Aussage außerhalb."
+L017,O19,formal/lean/CollatzFormal/Signs.lean:134,B7,L,Typindex,Parametrisierte 1221-Box hat nur die beiden Fehlerpaare unter Kopplung.
+L018,O19,formal/lean/CollatzFormal/Signs.lean:346,B7,L,Typindex,Abstrakte BoxB und symmetrischer Fehlervektor sind erforderlich.
+L019,O19,formal/lean/CollatzFormal/Signs.lean:333,B6,L,Typindex,"Zeugen verhindern Vakuosität beider Zweige, keine echten U-Listen."
+L020,O19,formal/lean/CollatzFormal/Signs.lean:202,B6,L,Typindex,Jede der beiden Alternativen hat ein negatives Glied.
+L021,O19,formal/lean/CollatzFormal/Signs.lean:147,B7,L,Typindex,Addition der zwei strikten Preisforderungen mit passender Gewichtung verhindert einen gemeinsamen Preis. Kein Widerspruch zur diskreten Trennung.
+L022,O04,formal/lean/CollatzFormal/Signs.lean:210,B3,BCDE,Typindex,"Minimum 16367, Präfixsumme bei 80 und sechs fest vorgegebene Tiefen, nicht alle Minima."
+L023,O19,formal/lean/CollatzFormal/Signs.lean:111,B6,L,Typindex,Fehler bleibt nur bei homogener Verschiebung unverändert.
+L024,O19,formal/lean/CollatzFormal/Signs.lean:114,B6,L,Typindex,"Beide Boxränder verschieben sich, die Restklasse nur bei Teilbarkeit."
+L025,O19,formal/lean/CollatzFormal/Signs.lean:177,B6,EL,Typindex,Abrundung hat zwei mögliche Ausgänge. Keine allgemeine Bodenstabilität.
+L026,O19,formal/lean/CollatzFormal/Signs.lean:195,B7,L,Typindex,"Gleiche Endböden klemmen den Zwischenboden ein, Translation ganzzahlig."
+L027,O18,formal/lean/CollatzFormal/Capacity.lean:6,B6,L,Typindex,Intervall mindestens eine Gitterweite liefert einen rational parametrisierten Gitterpunkt.
+L028,O18,formal/lean/CollatzFormal/Capacity.lean:15,B14,L,Typindex,"Die späte Wahl benötigt sämtliche T-, R- und U-Hüllen und die Schwelle mit Summand sechs."
+L029,O18,formal/lean/CollatzFormal/Capacity.lean:134,B14,L,Typindex,"Nur die eindimensionale Auswahl bis i/3 bei kleinerer Schwelle, nicht die vollständige simultane Bedingung."
+L030,O18,formal/lean/CollatzFormal/Capacity.lean:279,B14,L,Typindex,Verschiedene Steigungen erlauben höchstens eine Kollision pro Paar. Für endlich viele Paare braucht man mehr Gitterpunkte als Paare.
+L031,O04,formal/lean/CollatzFormal/Capacity.lean:31,B1,ABCDE,Typindex,Wiederverankerung bei beliebigem p und Länge d mit uniformem Boden N.
+L032,O19,formal/lean/CollatzFormal/Capacity.lean:170,B7,L,Typindex,Konkrete A-Box erzwingt Summenpreis höchstens −48.
+L033,O19,formal/lean/CollatzFormal/Capacity.lean:207,B7,L,Typindex,B-Box verbietet gleichzeitige Nichtnegativität diskret.
+L034,O19,formal/lean/CollatzFormal/Capacity.lean:220,B6,L,Typindex,"Bezieht sich nur auf zwei Preisvektoren, ihre Realisierung muss aus der Box stammen."
+L035,O19,formal/lean/CollatzFormal/Capacity.lean:250,B7,L,Typindex,Reduktion des Schnitts auf ein Intervall unter Randordnung. Kein Existenzquantor über unbeschränkt viele h.
+L036,O19,formal/lean/CollatzFormal/Capacity.lean:258,B7,L,Typindex,Erhält Gitterzugehörigkeit bei mitverschobenen Grenzen. Konstruktion der h-Familie fehlt im Typ.
+L037,O18,formal/lean/CollatzFormal/Capacity.lean:145,B14,L,Typindex,Normierungen unterscheiden sich um 4/3 bei x>1. Keine Rückkehrbehauptung.
+L038,O04,formal/lean/CollatzFormal/Capacity.lean:105,B6,BCDEL,Typindex,"Exakter Verlust eines Schritts nach Gewichtung, keine Monotonie von C.x."
+L039,O04,formal/lean/CollatzFormal/Capacity.lean:111,B1,ABCDE,Typindex,Summenform für jeden Präfix einschließlich k=0. Bei Rückkehr ändert sich der Faktor vor dem Start.
+L040,O19,formal/lean/CollatzFormal/Capacity.lean:150,B7,AL,Typindex,Periodisches rationales Potential widerspricht striktem Fallen auf jeder Kante. Keine Aussage zu nichtstriktem Fall.
+L041,O19,formal/lean/CollatzFormal/Capacity.lean:50,B7,AL,Typindex,Benötigt bereits sortierte Rangschranken N+2j. Injektivität und ungerade Werte liefern diese erst nach Sortierung.
+L042,O19,formal/lean/CollatzFormal/Capacity.lean:62,B7,L,Typindex,"Injektion und zulässige Dualpreise liefern eine obere Kostenschranke, keine Existenz einer Zuordnung."
+L043,O19,formal/lean/CollatzFormal/Capacity.lean:242,B6,L,Typindex,Endliche Spezialisierung mit x≠y. Keine universelle Dualität.
+L044,O04,formal/lean/CollatzFormal/Capacity.lean:227,B1,ACE,Typindex,Summieren der Kanten über genau w.k tilgt den Rand.
+L045,O19,formal/lean/CollatzFormal/Capacity.lean:76,B7,AL,Typindex,"Gewichtete offene Bilanz enthält den vollständigen Differenzterm, kein freies Teleskop bei variablen Gewichten."
+L046,O19,formal/lean/CollatzFormal/Capacity.lean:83,B6,AL,Typindex,Ungewichtete Fassung mit Endpunktterm. Bei verschiedenen Enden bleibt ein Rest.
+L047,O19,formal/lean/CollatzFormal/Capacity.lean:166,B6,L,Typindex,Algebra einer fehlerbehafteten Einzelkante.
+L048,O19,formal/lean/CollatzFormal/Capacity.lean:93,B7,AL,Typindex,Exaktheit benötigt einseitige Fehler und Summengleichheit. Gegensinnige Fehler könnten sich sonst aufheben.
+L049,O19,formal/lean/CollatzFormal/Capacity.lean:182,B7,DL,Typindex,Preis im ersten konkreten Fenster strikt negativ.
+L050,O19,formal/lean/CollatzFormal/Capacity.lean:195,B7,L,Typindex,"Zweite Box gibt lediglich Ungleichheit zu null, kein Vorzeichen."
+L051,O19,formal/lean/CollatzFormal/Capacity.lean:245,B6,L,Typindex,Vier gekoppelte Gleichungen reduzieren den Preis auf −2(e+g).
+L052,O19,formal/lean/CollatzFormal/Capacity.lean:128,B7,L,Typindex,Skalierung verändert zugleich c zu tc. Keine Selbstähnlichkeit für unverändertes c.
+L053,O19,formal/lean/CollatzFormal/Capacity.lean:238,B6,L,Typindex,Subtraktion allgemeiner affiner Operatoren behält den Term (c−d)P.
+L054,O19,formal/lean/CollatzFormal/Capacity.lean:163,B6,L,Typindex,Differenzgesetz für zwei Konstanten. Bei c=d entfällt nur der konstante Term.
+L055,O19,formal/lean/CollatzFormal/Capacity.lean:131,B7,L,Typindex,Positive ganze Konstante in der angegebenen Restklasse ist mindestens fünf.
+L056,O19,formal/lean/CollatzFormal/Phase.lean:6,B7,L,Typindex,"Allgemeiner gekoppelter Fehler ergibt Kongruenz modulo 48, keine Lösungsgarantie."
+L057,O19,formal/lean/CollatzFormal/Phase.lean:15,B7,L,Typindex,Spezialisierte Konstanten geben Phase modulo 24.
+L058,O19,formal/lean/CollatzFormal/Phase.lean:26,B7,L,Typindex,Nullsumme und enges Differenzintervall schließen die erforderliche Phase aus.
+L059,O15,formal/lean/CollatzFormal/Phase.lean:92,B6,BCDL,Typindex,Präfixdaten bestimmen nur enthaltene Blöcke bis 306.
+L060,O04,formal/lean/CollatzFormal/Phase.lean:109,B6,ACEL,Typindex,"Zwei erzwungene Zustände am fixierten Start, ohne Minimumsbehauptung."
+L061,O04,formal/lean/CollatzFormal/Phase.lean:228,B4,ACE,Typindex,"Konkretes 306-Wort bei 66943 am Minimum verworfen, keine Längenklassifikation."
+L062,O19,formal/lean/CollatzFormal/Phase.lean:32,B7,L,Typindex,Kongruenz einer gewichteten Zeilenkombination bleibt bei Gleichheit erhalten.
+L063,O19,formal/lean/CollatzFormal/Phase.lean:40,B7,L,Typindex,Zählargument verlangt eine endliche Kandidatenmenge und höchstens einen schlechten Punkt je Index. CRT-Konstruktion separat.
+L064,O19,formal/lean/CollatzFormal/Phase.lean:72,B7,L,Typindex,Disjunkte Mengen schließen gemeinsame Randwerte aus. Die Disjunktheit ist Eingabe.
+L065,O19,formal/lean/CollatzFormal/Cover36.lean:145,B7,L,Typindex,Nur für die angegebenen linearen Gleichungen und beidseitige Schranke an 2b−d.
+L066,O19,formal/lean/CollatzFormal/Cover36.lean:161,B6,L,Typindex,"Liefert zwei notwendige gekoppelte Reste, noch keine Unvereinbarkeit."
+L067,O19,formal/lean/CollatzFormal/Cover36.lean:176,B7,L,Typindex,Drei konkrete Indexintervalle schließen beide Reste gemeinsam aus.
+L068,O19,formal/lean/CollatzFormal/Cover36.lean:154,B7,L,Typindex,Fehlende Anschlussmöglichkeit an jeder mittleren Kante verhindert die Dreierkette.
+L069,O19,formal/lean/CollatzFormal/Phase.lean:54,B7,L,Typindex,Multiplikative Preisgrenze erfordert Injektion und geeignete Vorzeichen auch für ungenutzte Plätze.
+L070,O19,formal/lean/CollatzFormal/Phase.lean:75,B7,DL,Typindex,Invarianz einer einzelnen Fehlerzeile. Gemeinsame Parameter beider Fenster sind gesondert nachzuweisen.
+L071,O04,formal/lean/CollatzFormal/Cover36.lean:13,B6,ACEL,Typindex,Periodizität reduziert jeden Index modulo positiver Wortlänge.
+L072,O04,formal/lean/CollatzFormal/Cover36.lean:73,B1,E,Typindex,"Budget für wirklichen Cycle am Minimum, nicht hinreichend für Existenz."
+L073,O04,formal/lean/CollatzFormal/Cover36.lean:91,B4,L,Typindex,"Cover ist die hinreichende globale Zusatzannahme, nicht bewiesen."
+L074,O19,formal/lean/CollatzFormal/Memory37.lean:88,B6,L,Typindex,"Zwei Auswertungen der Zulässigkeit, je eine Seite der Gegenkonstruktion."
+L075,O19,formal/lean/CollatzFormal/Memory37.lean:89,B6,L,Typindex,"Zwei Auswertungen der Zulässigkeit, je eine Seite der Gegenkonstruktion."
+L076,O19,formal/lean/CollatzFormal/Memory37.lean:90,B6,L,Typindex,Entgegengesetzte Randlagen der zugelassenen Datensätze.
+L077,O19,formal/lean/CollatzFormal/Memory37.lean:92,B7,L,Typindex,"Widerlegt M als konkrete Endklassenbehauptung, M ist hier keine Zahl."
+L078,O19,formal/lean/CollatzFormal/Memory37.lean:98,B7,L,Typindex,"Schwelle folgt aus einem bereits maximalen Gegenpaar, die Maximierung ist Voraussetzung."
+L079,O19,formal/lean/CollatzFormal/Memory37.lean:150,B7,L,Typindex,Genau bis acht gleiche rückwärts gelesene Stellen für das benannte Paar.
+L080,O18,formal/lean/CollatzFormal/Memory37.lean:107,B14,HL,Typindex,Positive Nenner rechtfertigen beide gerichteten Multiplikationen.
+L081,O19,formal/lean/CollatzFormal/Memory37.lean:111,B6,L,Typindex,Zwei gleiche ganze Fehler mit Summe null verschwinden.
+L082,O19,formal/lean/CollatzFormal/Memory37.lean:194,B7,L,Typindex,"Nichtleere des Blocks ist wesentlich, sonst gilt jede leere Summe."
+L083,O19,formal/lean/CollatzFormal/Memory37.lean:117,B6,CL,Typindex,"Beide Beispielwörter haben die beiden Einsen, aber keine zulässige Dreierbelegung."
+L084,O19,formal/lean/CollatzFormal/Memory37.lean:133,B7,L,Typindex,Nur die zwei Datensätze mit Gitterzugehörigkeit und beiden Fehlergleichungen.
+L085,O19,formal/lean/CollatzFormal/Memory37.lean:167,B6,L,Typindex,Konkreter gültiger Einzelzeuge ohne eine der zwei Randlagen.
+L086,O19,formal/lean/CollatzFormal/Memory37.lean:170,B7,L,Typindex,Widerlegt die disjunktive Einzeldatenforderung.
+L087,O19,formal/lean/CollatzFormal/Memory37.lean:175,B6,L,Typindex,Endlicher arithmetischer Ausschluss der projizierten Gleichung.
+L088,O19,formal/lean/CollatzFormal/Memory37.lean:178,B7,CL,Typindex,"Gemischter Block nur im angegebenen Datensatz, nicht für jedes 12-Wort."
+L089,O19,formal/lean/CollatzFormal/Memory37.lean:208,B6,CL,Typindex,Fixierung und Listenwerte der konkreten Instanz.
+L090,O19,formal/lean/CollatzFormal/Memory37.lean:216,B7,L,Typindex,Verbleibende Belegung verlangt x=1055 unter beiden Fehlerbindungen.
+L091,O16,formal/lean/CollatzFormal/Memory37.lean:120,B14,CL,Typindex,Homogene Richtungsbedingung erhält die Gleichung. Exakte Bewertung braucht ungerades Ziel.
+L092,O15,formal/lean/CollatzFormal/Memory37.lean:125,B14,CL,Typindex,Unbeschränkt viele echte Sprünge unter der Zeitfolge schließen einen natürlichen Realisierer aus.
+L093,O14,formal/lean/CollatzFormal/Table37.lean:11,B6,L,Typindex,"Zerlegung der verkürzten Uhr in Addition, Halbierungsstrecke und ungeraden Block. Kein Schluss auf Rückkehr."
+L094,O14,formal/lean/CollatzFormal/Table37.lean:16,B6,L,Typindex,"Zerlegung der verkürzten Uhr in Addition, Halbierungsstrecke und ungeraden Block. Kein Schluss auf Rückkehr."
+L095,O14,formal/lean/CollatzFormal/Table37.lean:23,B6,L,Typindex,"Zerlegung der verkürzten Uhr in Addition, Halbierungsstrecke und ungeraden Block. Kein Schluss auf Rückkehr."
+L096,O04,formal/lean/CollatzFormal/Table37.lean:28,B6,BCDEL,Typindex,"Verkürzte Zeit S entspricht i ungeraden Schritten, volle Zeit wäre S+i."
+L097,O19,formal/lean/CollatzFormal/Table37.lean:38,B6,L,Typindex,Endliche Tabelle N=3 bis 386 und A=46 bis 50.
+L098,O04,formal/lean/CollatzFormal/Table37.lean:41,B6,AL,Typindex,Produktbedingungen reduzieren k=29 auf den Tabellenbereich.
+L099,O04,formal/lean/CollatzFormal/Table37.lean:60,B4,AE,Typindex,Kein Cycle der Länge 29 am Minimum. Rotation deckt alle Startlagen.
+L100,O19,formal/lean/CollatzFormal/HTable37.lean:59,B6,L,Typindex,Explizite Zeilentabelle für zwei Exponentenwerte.
+L101,O19,formal/lean/CollatzFormal/HTable37.lean:62,B7,L,Typindex,"Unter den genannten Produkt- und Restbedingungen besteht der Zeilentest, Semantik des Tests separat."
+L102,O19,formal/lean/CollatzFormal/HTable37.lean:84,B6,L,Typindex,"Positiv- und Negativkontrolle für dead, keine universelle Soundness."
+L103,O15,formal/lean/CollatzFormal/Wide37.lean:11,B6,BCDL,Typindex,Breites Wort nur bis zur Grenze 306 ausgelesen.
+L104,O04,formal/lean/CollatzFormal/Wide37.lean:28,B6,ACEL,Typindex,Erzwingt zwei konkrete Werte beim Start 25727.
+L105,O04,formal/lean/CollatzFormal/Wide37.lean:147,B4,ACE,Typindex,Ausschluss nur des gebundenen Wortes mit diesem Minimum.
+L106,O19,formal/lean/CollatzFormal/Memory37.lean:184,B7,L,Typindex,Teilbarkeit durch 48 für den angegebenen 1212-Ausdruck und dessen Gitter.
+L107,O14,formal/lean/CollatzFormal/Bridge39.lean:11,B6,ABL,Typindex,Volle Zeit enthält neben den Halbierungen k ungerade Schritte.
+L108,O14,formal/lean/CollatzFormal/Bridge39.lean:20,B6,AL,Typindex,"Kompression setzt ungerades Ende voraus, positive Zeit bleibt positiv."
+L109,O01,formal/lean/CollatzFormal/Bridge39.lean:43,B6,L,Typindex,"Vorwärtsabschluss der drei kleinen Werte, keine Aussage über weitere Perioden."
+L110,O20,formal/lean/CollatzFormal/Bridge39.lean:51,B14,L,Typindex,Vergleich aller positiven periodischen Punkte mit dem ungeraden Ziel. Keine Konvergenzaussage.
+L111,O04,formal/lean/CollatzFormal/Bridge39.lean:73,B5,CK,Typindex,Die primitive Wortform ist äquivalent zum Ausschluss ungerader Rückkehr oberhalb eins.
+L112,O20,formal/lean/CollatzFormal/Bridge39.lean:92,B14,CL,Typindex,Verknüpft klassisches und Wortziel durch die gemeinsame ungerade Fassung.
+L113,O19,formal/lean/CollatzFormal/Conflict39.lean:10,B6,L,Typindex,Untere Schranke aus Zeugen mit disjunkten Konfliktmöglichkeiten.
+L114,O19,formal/lean/CollatzFormal/Conflict39.lean:22,B7,L,Typindex,Konflikt und kleinste Kardinalität unter der Zeugenbedingung für alle kleineren Q.
+L115,O19,formal/lean/CollatzFormal/Conflict39.lean:35,B7,L,Typindex,Vier Bilanzen widersprechen den drei angegebenen Randungleichungen. Zeilenzuordnung extern.
+L116,O19,formal/lean/CollatzFormal/Conflict39.lean:39,B6,L,Typindex,"1121 trifft 3t+1=3364=4·841 und 1145 ist 5·229, also keine zulässige Zelle."
+L117,O19,formal/lean/CollatzFormal/Square39.lean:9,B6,L,Typindex,Geprüfte Liste mit 105 Zellen und beiden gerichteten Nichtteilungen. Keine allgemeine Umkehrung.
+L118,O19,formal/lean/CollatzFormal/Square39.lean:17,B7,L,Typindex,Minimale Größe zwei für conflictBad9 mit Moduln 229 und 841.
+L119,O04,formal/lean/CollatzFormal/Conflict39.lean:65,B1,AE,Typindex,"Alle ganzzahligen Testfunktionen sind erlaubt, Restindikatoren sind ein Spezialfall."
+L120,O04,formal/lean/CollatzFormal/Conflict39.lean:75,B6,AEL,Typindex,Summen von Restindikatoren zählen exakt die Häufigkeiten.
+L121,O19,formal/lean/CollatzFormal/Conflict39.lean:46,B6,L,Typindex,Einseitiges Restintervall ordnet x und y ohne obere Grenze für y.
+L122,O19,formal/lean/CollatzFormal/Conflict39.lean:53,B7,AL,Typindex,Punktweise Ordnung und umgekehrte Summengrenze erzwingen Gleichheit jeder Position.
+L123,O19,formal/lean/CollatzFormal/Flow39.lean:16,B6,L,Typindex,"Untere Schranke auf jeder belegten Zelle, Mitgliedschaft verlangt."
+L124,O19,formal/lean/CollatzFormal/Flow39.lean:26,B6,CL,Typindex,Addiert Preisuntergrenzen bei wirklicher Tiefe. Zyklische Summenaufhebung fehlt noch.
+L125,O04,formal/lean/CollatzFormal/Flow39.lean:38,B4,ACE,Typindex,Positiver Score verbietet genau passende Zyklen mit Gitterbindung und übereinstimmenden Tiefen.
+L126,O19,formal/lean/CollatzFormal/Tables39.lean:7,B6,ACL,Typindex,"Zeile 0, Score 51. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L127,O19,formal/lean/CollatzFormal/Tables39.lean:9,B6,ACL,Typindex,"Zeile 1, Score 76. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L128,O19,formal/lean/CollatzFormal/Tables39.lean:11,B6,ACL,Typindex,"Zeile 2, Score 70. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L129,O19,formal/lean/CollatzFormal/Tables39.lean:13,B6,ACL,Typindex,"Zeile 3, Score 84. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L130,O19,formal/lean/CollatzFormal/Tables39.lean:15,B6,ACL,Typindex,"Zeile 4, Score 124. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L131,O19,formal/lean/CollatzFormal/Tables39.lean:17,B6,ACL,Typindex,"Zeile 5, Score 93. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L132,O19,formal/lean/CollatzFormal/Tables39.lean:19,B6,ACL,Typindex,"Zeile 6, Score 133. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L133,O19,formal/lean/CollatzFormal/Tables39.lean:21,B6,ACL,Typindex,"Zeile 7, Score 52. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L134,O19,formal/lean/CollatzFormal/Tables39.lean:23,B6,ACL,Typindex,"Zeile 8, Score 77. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L135,O19,formal/lean/CollatzFormal/Tables39.lean:25,B6,ACL,Typindex,"Zeile 9, Score 60. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L136,O19,formal/lean/CollatzFormal/Tables39.lean:27,B6,ACL,Typindex,"Zeile 10, Score 93. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L137,O19,formal/lean/CollatzFormal/Tables39.lean:29,B6,ACL,Typindex,"Zeile 11, Score 84. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L138,O19,formal/lean/CollatzFormal/Tables39.lean:31,B6,ACL,Typindex,"Zeile 12, Score 75. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L139,O19,formal/lean/CollatzFormal/Tables39.lean:33,B6,ACL,Typindex,"Zeile 13, Score 81. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L140,O19,formal/lean/CollatzFormal/Tables39.lean:35,B6,ACL,Typindex,"Zeile 14, Score 97. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L141,O19,formal/lean/CollatzFormal/Tables39.lean:37,B6,ACL,Typindex,"Zeile 15, Score 117. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L142,O19,formal/lean/CollatzFormal/Tables39.lean:39,B6,ACL,Typindex,"Zeile 16, Score 60. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L143,O19,formal/lean/CollatzFormal/Tables39.lean:41,B6,ACL,Typindex,"Zeile 17, Score 63. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L144,O19,formal/lean/CollatzFormal/Tables39.lean:43,B6,ACL,Typindex,"Zeile 18, Score 82. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L145,O19,formal/lean/CollatzFormal/Tables39.lean:45,B6,ACL,Typindex,"Zeile 19, Score 60. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L146,O19,formal/lean/CollatzFormal/Tables39.lean:47,B6,ACL,Typindex,"Zeile 20, Score 120. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L147,O19,formal/lean/CollatzFormal/Tables39.lean:49,B6,ACL,Typindex,"Zeile 21, Score 120. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L148,O19,formal/lean/CollatzFormal/Tables39.lean:51,B6,ACL,Typindex,"Zeile 22, Score 78. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L149,O19,formal/lean/CollatzFormal/Tables39.lean:53,B6,ACL,Typindex,"Zeile 23, Score 79. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L150,O19,formal/lean/CollatzFormal/Tables39.lean:55,B6,ACL,Typindex,"Zeile 24, Score 7. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L151,O19,formal/lean/CollatzFormal/Tables39.lean:57,B6,ACL,Typindex,"Zeile 25, Score 95. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L152,O19,formal/lean/CollatzFormal/Tables39.lean:59,B6,ACL,Typindex,"Zeile 26, Score 71. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L153,O19,formal/lean/CollatzFormal/Tables39.lean:61,B6,ACL,Typindex,"Zeile 27, Score 89. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L154,O19,formal/lean/CollatzFormal/Tables39.lean:63,B6,ACL,Typindex,"Zeile 28, Score 74. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L155,O19,formal/lean/CollatzFormal/Tables39.lean:65,B6,ACL,Typindex,"Zeile 29, Score 67. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L156,O19,formal/lean/CollatzFormal/Tables39.lean:67,B6,ACL,Typindex,"Zeile 30, Score 93. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L157,O19,formal/lean/CollatzFormal/Tables39.lean:69,B6,ACL,Typindex,"Zeile 31, Score 125. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L158,O19,formal/lean/CollatzFormal/Tables39.lean:71,B6,ACL,Typindex,"Zeile 32, Score 60. Jeweils exakter Score einer benannten Zeile, Positivität durch numerischen Vergleich und Übertrag durch flowCut. Keine erschöpfende Wortliste."
+L159,O18,formal/lean/CollatzFormal/Length39.lean:7,B14,AL,Typindex,Matveev-Abschätzung für log N ist als Ungleichung Eingabe. Liefert nur k<10^16 unter kleiner Bitlänge.
+L160,O19,formal/lean/CollatzFormal/Length39.lean:29,B6,L,Typindex,Testet genau 1750 Startwerte 4i+3 mit Budget 200.
+L161,O04,formal/lean/CollatzFormal/Length39.lean:34,B1,E,Typindex,"Minimum darf an jeder Position u liegen, der Boden 7000 ist Ergebnis."
+L162,O04,formal/lean/CollatzFormal/Length39.lean:54,B1,AE,Typindex,"k übersteigt zehnmal die Bitlänge, keine obere Periodenschranke."
+L163,O04,formal/lean/CollatzFormal/Length39.lean:147,B6,AEL,Typindex,"Potenzfolge der Bitlängenschranke, Rückrichtung im Allgemeinen schwächer."
+L164,O04,formal/lean/CollatzFormal/Length39.lean:110,B6,AEL,Typindex,Abgeschwächte Höhenschranke mit abgerundetem Achtel.
+L165,O19,formal/lean/CollatzFormal/Length39.lean:115,B6,L,Typindex,Eindeutigkeit kleinster nichtnegativer Repräsentanten bei invertierbarem Koeffizienten.
+L166,O04,formal/lean/CollatzFormal/Length39.lean:125,B2,AE,Typindex,Zweiter Kandidat muss unter der Achtelhöhe liegen. Jede der beiden Randkongruenzen reicht bei den angegebenen Parametern.
+L167,O04,formal/lean/CollatzFormal/Length39.lean:153,B2,ACE,Typindex,"Gezählt werden 12-Paare ab dem Minimum, nicht alle Vorkommen des Musters."
+L168,O19,formal/lean/CollatzFormal/Pair38.lean:24,B6,L,Typindex,"Jeweils konkretes Paar von Listen als Preiszertifikat, kein Cycle."
+L169,O19,formal/lean/CollatzFormal/Pair38.lean:29,B6,L,Typindex,"Jeweils konkretes Paar von Listen als Preiszertifikat, kein Cycle."
+L170,O19,formal/lean/CollatzFormal/Pair38.lean:37,B6,L,Typindex,Übersetzt die Zertifikatsprüfung in NoPrice nur bei fixierter Stelle und Wert.
+L171,O19,formal/lean/CollatzFormal/Pair38.lean:54,B7,L,Typindex,Beide Einzelfixierungen erlauben keine Trennung der definierten Preisart.
+L172,O19,formal/lean/CollatzFormal/Pair38.lean:58,B6,CL,Typindex,"122 Listenwerte, zwei mögliche Nachbarpaare nach der Kantenprüfung."
+L173,O19,formal/lean/CollatzFormal/Pair38.lean:63,B6,L,Typindex,Ganzzahlig skalierte Untergrenze für die konkreten Extremallisten.
+L174,O19,formal/lean/CollatzFormal/Pair38.lean:67,B6,L,Typindex,Teilbarkeitstest auf der vollständigen vorgegebenen Werteliste.
+L175,O19,formal/lean/CollatzFormal/Pair38.lean:72,B6,L,Typindex,"Primelementargument für Listenprodukte, keine solche Aussage für zusammengesetzte Teiler."
+L176,O19,formal/lean/CollatzFormal/Pair38.lean:80,B6,L,Typindex,Gültige Liste verwendet nur geprüfte Zellen.
+L177,O19,formal/lean/CollatzFormal/Pair38.lean:88,B7,L,Typindex,Jede der beiden angegebenen Fixierungen sperrt Produktabschluss durch Primkonflikt.
+L178,O19,formal/lean/CollatzFormal/Pair38.lean:118,B7,L,Typindex,Alternative Fixierung an 38 verhindert Abschluss in derselben Relaxation.
+L179,O19,formal/lean/CollatzFormal/Pair38.lean:151,B6,L,Typindex,Produktvergleich unter komponentenweiser positiver Ordnung.
+L180,O19,formal/lean/CollatzFormal/Pair38.lean:162,B6,L,Typindex,Überträgt strikte Überschreitung vom größeren Vektor zurück.
+L181,O19,formal/lean/CollatzFormal/Pair38.lean:180,B6,L,Typindex,Alle zulässigen Nachbarpaare bestehen den oberen Test.
+L182,O19,formal/lean/CollatzFormal/Pair38.lean:189,B6,L,Typindex,Positive Einträge sichern positives Produkt.
+L183,O19,formal/lean/CollatzFormal/Pair38.lean:195,B7,L,Typindex,Gemeinsames Nachbarpaar erzwingt echte Produktüberschreitung in jeder gültigen Liste.
+L184,O04,formal/lean/CollatzFormal/Reserve38.lean:16,B2,AE,Typindex,Zyklus am Minimum mit X-Belegung liefert Reservierungsbedingung für beliebige Grenzen.
+L185,O19,formal/lean/CollatzFormal/Reserve38.lean:24,B6,L,Typindex,Leere gelockerte Suche bleibt leer unter Reservierung.
+L186,O19,formal/lean/CollatzFormal/Reserve38.lean:39,B7,L,Typindex,"Cover impliziert JointCover, keine Behauptung ihrer Erfüllung."
+L187,O04,formal/lean/CollatzFormal/Reserve38.lean:47,B4,L,Typindex,JointCover wäre hinreichend. Die globale Überdeckung bleibt offen.
+L188,O19,formal/lean/CollatzFormal/Semantic38.lean:36,B6,L,Typindex,"Rekonstruktion einer Zelle aus einem kongruenten Wert, positive Schrittweite nötig."
+L189,O19,formal/lean/CollatzFormal/Semantic38.lean:51,B6,FL,Typindex,Bei erhaltener innerer Belegung kann dead keinen Ausschluss melden.
+L190,O19,formal/lean/CollatzFormal/Semantic38.lean:118,B6,AL,Typindex,Bindung der Rückwärtsrekursion an einen realisierbaren Restabschnitt.
+L191,O19,formal/lean/CollatzFormal/Semantic38.lean:142,B6,L,Typindex,"Widerspruch unter Interior und Tail bei vorgegebenen Randdaten, kein allgemeiner Suchalgorithmus."
+L192,O16,formal/lean/CollatzFormal/Semantic38.lean:168,B6,CL,Typindex,"Beschränkte Bewertung ist exakt, wenn die wirkliche Tiefe unter der Schranke liegt und das Ziel ungerade ist."
+L193,O19,formal/lean/CollatzFormal/Semantic38.lean:184,B6,CL,Typindex,"Lokale Bedingungen geben eine Zweischrittkette bei gleichen Tiefen, nicht einen ganzen Pfad."
+L194,O19,formal/lean/CollatzFormal/Semantic38.lean:233,B6,L,Typindex,Die 23er-Hülle folgt aus bracket.
+L195,O19,formal/lean/CollatzFormal/Semantic38.lean:257,B7,FL,Typindex,Ausschluss der lokalen Verfeinerung unter den expliziten Daten der 29er-Prüfung.
+L196,O17,formal/lean/CollatzFormal/Phase40.lean:19,B14,CL,Typindex,"Algebra der reziproken Normierung bei positiven rationalen Werten, keine Bewertung vorausgesetzt."
+L197,O17,formal/lean/CollatzFormal/Phase40.lean:23,B14,L,Typindex,Abstand von x/(3x+1) zu 1/4 liegt strikt zwischen null und 1/12. Keine universelle 25-Prozent-Lücke.
+L198,O18,formal/lean/CollatzFormal/Phase40.lean:29,B14,FHL,Typindex,"Lokaler Verlust d und Faktor q sind über 3/4 gekoppelt, x>1 nötig."
+L199,O18,formal/lean/CollatzFormal/Phase40.lean:35,B6,L,Typindex,Positiver Einzelwinkel bei x>1.
+L200,O14,formal/lean/CollatzFormal/Phase40.lean:39,B14,AL,Typindex,"Striktheit für F, theta und Q verlangt aktuellen Wert über eins, nicht bloß Start über eins."
+L201,O14,formal/lean/CollatzFormal/Phase40.lean:54,B14,ABL,Typindex,Exakte Produktform des skalierten Endwerts für jedes k.
+L202,O14,formal/lean/CollatzFormal/Phase40.lean:70,B14,ABL,Typindex,Logarithmische Form mit Endquotient. Bei offener Bahn entfällt dieser Term nicht.
+L203,O16,formal/lean/CollatzFormal/Phase40.lean:94,B6,L,Typindex,Ein nichtnegativer ganzzahliger Zweierlogarithmus zweier ungerader Zahlen erzwingt Gleichheit.
+L204,O14,formal/lean/CollatzFormal/Phase40.lean:109,B14,AL,Typindex,"Ganzzahlabstand der Phase null genau bei Rückkehr, kein Beweis positiver Distanz."
+L205,O16,formal/lean/CollatzFormal/Phase40.lean:142,B14,L,Typindex,Ungleiche ungerade Enden vorausgesetzt. Absoluter Abstand mindestens zwei vor Division.
+L206,O14,formal/lean/CollatzFormal/Phase40.lean:154,B14,ABL,Typindex,"Die propagierte Identität verlangt nur positiven Start, nicht Periodizität oder ungeraden Start."
+L207,O19,formal/lean/CollatzFormal/Phase40.lean:185,B7,AEL,Typindex,"Endliche Rekonstruktion braucht Höhenbindung, Zweierprodukt und alle ungeraden Primzahlbedingungen. Zeugenindizes dürfen variieren."
+L208,O19,formal/lean/CollatzFormal/Phase40.lean:217,B7,AL,Typindex,"Odd, Werte über eins und die vollständige Restträgerdeckung mit Größenbindung erforderlich. Kein bloßer Abschluss beliebiger Mengen."
+L209,O14,formal/lean/CollatzFormal/Phase40.lean:241,B14,AEFL,Typindex,Boden entlang der ersten k Werte liefert die beiden additiven Untergrenzen.
+L210,O14,formal/lean/CollatzFormal/Drop40.lean:11,B6,L,Typindex,Soundness des Listenchecks einschließlich aller vorherigen Stellen.
+L211,O14,formal/lean/CollatzFormal/Drop40.lean:590,B14,EL,Typindex,"Dreierfreier konkreter Start bleibt bis vor 559 über dem Boden, Schwelle 501 überschritten. Keine beliebig lange Familie."
+L212,O20,formal/lean/CollatzFormal/Cut41.lean:12,B14,L,Typindex,Kein endlicher abgeschlossener Träger ist äquivalent zum ungeraden Zyklusziel im definierten Bereich.
+L213,O20,formal/lean/CollatzFormal/Cut41.lean:47,B14,CL,Typindex,Keine zulässige Permutation genau beim Wortziel.
+L214,O20,formal/lean/CollatzFormal/Cut41.lean:75,B14,L,Typindex,Verbindet beide endlichen Ziele mit ClassicalGoal. Flucht bleibt davon getrennt.
+L215,O16,formal/lean/CollatzFormal/Cut41.lean:84,B14,BDL,Typindex,"Gerichtete Differenz nach exakten Kanten, weder Positivität noch Nichtnull garantiert."
+L216,O04,formal/lean/CollatzFormal/Cut41.lean:91,B1,ABCDE,Typindex,Erster Schnitt besteht bei minimaler Rotation. Rückkehr am Periodenende oder echter ganzzahliger Abstand davor.
+L217,O15,formal/lean/CollatzFormal/Cut41.lean:125,B14,DL,Typindex,"Drittelgewicht für alle Präfixlängen, auch null."
+L218,O15,formal/lean/CollatzFormal/Cut41.lean:288,B14,AL,Typindex,Ergänzung zur Länge durch Defektterm. Vorzeichen der Einzeldefekte benötigt zusätzliche Schranken.
+L219,O15,formal/lean/CollatzFormal/Cut41.lean:136,B14,L,Typindex,Binäre Oberhülle vor dem ersten Koeffizientenschnitt.
+L220,O15,formal/lean/CollatzFormal/Cut41.lean:145,B6,L,Typindex,Einzelgrenze vor l durch die Schnittdefinition.
+L221,O15,formal/lean/CollatzFormal/Cut41.lean:149,B6,L,Typindex,Zwei benachbarte Werte unter der 7/4-Grenze.
+L222,O15,formal/lean/CollatzFormal/Cut41.lean:167,B6,L,Typindex,Summiert nur disjunkte Paare bis 2m≤l.
+L223,O15,formal/lean/CollatzFormal/Cut41.lean:175,B14,L,Typindex,Gerade Schnittlänge liefert den Faktor 7/24.
+L224,O15,formal/lean/CollatzFormal/Cut41.lean:180,B14,AL,Typindex,Ungerade Länge braucht zusätzlich ein Drittel.
+L225,O19,formal/lean/CollatzFormal/Cut41.lean:185,B6,L,Typindex,Zerlegung in gleich lange vollständige Blöcke.
+L226,O15,formal/lean/CollatzFormal/Cut41.lean:214,B6,BDL,Typindex,Exakter Quotient zweier Präfixfaktoren.
+L227,O15,formal/lean/CollatzFormal/Cut41.lean:225,B6,L,Typindex,Oberdach relativ zum gewählten größeren Faktor.
+L228,O15,formal/lean/CollatzFormal/Cut41.lean:252,B14,L,Typindex,Endliche nichtleere Auswahl besitzt eine gemeinsame Dachposition.
+L229,O15,formal/lean/CollatzFormal/Cut41.lean:259,B6,L,Typindex,Verschiebung beider Dachindizes lässt das Dach unverändert.
+L230,O15,formal/lean/CollatzFormal/Cut41.lean:262,B14,L,Typindex,Überträgt eine vorgegebene endliche Dachschranke auf den ganzen Block vor dem Schnitt.
+L231,O15,formal/lean/CollatzFormal/Cut41.lean:276,B14,L,Typindex,Dreierfenster bis einschließlich l begrenzt durch 23/9.
+L232,O15,formal/lean/CollatzFormal/Cut41.lean:282,B14,L,Typindex,Viererfenster bis einschließlich l begrenzt durch 119/36.
+L233,O15,formal/lean/CollatzFormal/Cut41.lean:296,B6,AL,Typindex,Sektor und lineare Restgrenze mit N≥7000 geben Bitbarriere.
+L234,O15,formal/lean/CollatzFormal/Cut41.lean:383,B14,DL,Typindex,Nichtnegativer Rest am Schnitt und n≥7000 sind erforderlich. Keine allgemeine Präfixlänge.
+L235,O04,formal/lean/CollatzFormal/Cut41.lean:396,B1,ACE,Typindex,Cycle am Minimum liefert einen Schnitt j≤k oberhalb der Bitgrenze.
+L236,O15,formal/lean/CollatzFormal/Cut41.lean:404,B6,BDL,Typindex,Der lokale Verlust von mindestens 1/4 betrifft den ungedrittelten Summanden bei verfehlter Oberzelle.
+L237,O15,formal/lean/CollatzFormal/Cut41.lean:421,B14,BDL,Typindex,Nach Drittelgewicht mindestens 1/12 je Defekt ohne Doppelzählung.
+L238,O18,formal/lean/CollatzFormal/Cut41.lean:194,B14,L,Typindex,Affiner Momententransport multipliziert die zentrierte Varianz mit r².
+L239,O18,formal/lean/CollatzFormal/Cut41.lean:199,B6,L,Typindex,Invarianz unter echter Kontraktion erzwingt Varianz null.
+L240,O19,formal/lean/CollatzFormal/Cut41.lean:437,B6,L,Typindex,Nur Stellen mit strikt positivem Gewicht werden durch die verschwindende Summe festgelegt.
+L241,O18,formal/lean/CollatzFormal/Cut41.lean:203,B6,L,Typindex,Quadratische Einzelidentität ohne Positivitätsbehauptung für beliebige Mischparameter.
+L242,O19,formal/lean/CollatzFormal/Cut41.lean:429,B7,L,Typindex,Nach vorgegebener gewichteter Gleichheit verschwindet der gemeinsame Rand. Vorzeichen erfordert eigene Parametergrenzen.
+L243,O19,formal/lean/CollatzFormal/Cut41.lean:207,B7,L,Typindex,"Kürzung genau einer gemeinsamen Multimengenstelle, mit Vielfachheiten."
+L244,O14,formal/lean/CollatzFormal/Potential41.lean:10,B6,L,Typindex,Der Anstieg bleibt über M. Das Potential wächst entlang der segmentierten Einsenfolge nicht.
+L245,O15,formal/lean/CollatzFormal/Potential41.lean:28,B6,L,Typindex,"Potenz von zwei mit Rest eins für jeden ungeraden Modul, keine Rückkehraussage."
+L246,O14,formal/lean/CollatzFormal/Potential41.lean:40,B14,EL,Typindex,Für jedes positive m und jeden Boden liefert Falls ein absteigendes Paar in der Klasse −1.
+L247,O14,formal/lean/CollatzFormal/Potential41.lean:80,B14,L,Typindex,"In genau der Klasse −1 modulo m weder monoton noch antiton. Verbot betrifft klassenweise monotone Familien, nicht jede Klasse einzeln."
+L248,O19,formal/lean/CollatzFormal/Support41.lean:8,B6,AEL,Typindex,Höhe aus Boxen plus bereits vorausgesetzter Bitlängenbarriere. Kein Beweis der Barriere.
+L249,O19,formal/lean/CollatzFormal/Support41.lean:63,B7,AEL,Typindex,"Aus Boxen, Höhe, Länge und gemeinsamer Restdeckung folgt ein Gegenbeispiel zum Zyklusziel."
+L250,O20,formal/lean/CollatzFormal/Support41.lean:106,B14,L,Typindex,Äquivalenz zum Ausschluss dieser speziellen Restträger. Keine universelle Ablehnung bewiesen.
+L251,O21,formal/lean/CollatzFormal/Inverse42.lean:18,B12,L,Typindex,"Stufe j bedeutet Besuch der Eins bis einschließlich j, auch j=0."
+L252,O21,formal/lean/CollatzFormal/Inverse42.lean:47,B12,L,Typindex,Vereinigung der Stufen ist genau Erreichbarkeit.
+L253,O21,formal/lean/CollatzFormal/Inverse42.lean:55,B12,L,Typindex,Abdeckung aller positiven Starts ist äquivalent zur vollen Vermutung.
+L254,O21,formal/lean/CollatzFormal/Inverse42.lean:67,B12,L,Typindex,"Volle Kante in beiden Richtungen, einschließlich der Rückkehr aus 1."
+L255,O12,formal/lean/CollatzFormal/Inverse42.lean:78,B14,L,Typindex,"Ausnahmemenge F ist entlang C invariant, keine Existenz einer Ausnahme."
+L256,O21,formal/lean/CollatzFormal/Inverse42.lean:84,B12,L,Typindex,Beliebige volle Schrittzahl erhält Erreichbarkeit.
+L257,O21,formal/lean/CollatzFormal/Inverse42.lean:89,B12,L,Typindex,Entsprechung für U verlangt ungeraden Start.
+L258,O12,formal/lean/CollatzFormal/Inverse42.lean:94,B14,L,Typindex,Kleinere Partner für jeden ungeraden Start über eins sind äquivalent zur Vermutung.
+L259,O12,formal/lean/CollatzFormal/Inverse42.lean:115,B14,L,Typindex,Ein kleinstes Element der Ausnahmemenge kann keinen kleineren Partner besitzen. Keine Gleichsetzung mit einem Zyklusminimum.
+L260,O14,formal/lean/CollatzFormal/Inverse42.lean:122,B14,L,Typindex,Rest zwei modulo drei liefert eine kleinere Einmündung.
+L261,O14,formal/lean/CollatzFormal/Inverse42.lean:127,B14,L,Typindex,Zweistufige Einmündung bei ungeradem Rest vier modulo neun.
+L262,O16,formal/lean/CollatzFormal/Synthesis42.lean:12,B14,CL,Typindex,"Ungerades Ziel und a positiv sind explizit, also keine Lücke gemäß V01-01."
+L263,O16,formal/lean/CollatzFormal/Inverse42.lean:137,B14,CL,Typindex,Nachfolgergleichheit und Tiefenzuwachs gelten in der technischen U-Definition sogar ohne Odd x.
+L264,O16,formal/lean/CollatzFormal/Inverse42.lean:143,B14,BCDEL,Typindex,"Ganzzahlige Wortgleichung zu einem ungeraden Ziel erzwingt alle exakten Bewertungen, auch für leere Liste."
+L265,O15,formal/lean/CollatzFormal/Inverse42.lean:149,B6,L,Typindex,Elimination eines Zwischenwerts mittels positivem A. Keine kleineren Partner allein daraus.
+L266,O14,formal/lean/CollatzFormal/Synthesis42.lean:24,B14,BDEL,Typindex,"Strikte Intervallgrenzen sichern positive kleinere Lösung, Teilbarkeit sichert Ganzzahligkeit."
+L267,O14,formal/lean/CollatzFormal/Barrier42.lean:7,B6,CL,Typindex,Rücktransport einer halboffenen Schale braucht einfache Tiefe an x und ungerades y.
+L268,O14,formal/lean/CollatzFormal/Barrier42.lean:21,B6,L,Typindex,Teilbarkeit von K durch 3^r und beide strikten Grenzen sind erforderlich.
+L269,O14,formal/lean/CollatzFormal/Barrier42.lean:50,B14,CL,Typindex,Sperre unter Einserpräfix und 3^(b−i) mit abgeschnittener natürlicher Differenz.
+L270,O14,formal/lean/CollatzFormal/Barrier42.lean:94,B14,CL,Typindex,Kein kleinerer Partner zu genau den gebundenen Zeiten i und b.
+L271,O14,formal/lean/CollatzFormal/Barrier42.lean:99,B6,CL,Typindex,Anfangseinsen aus 2^(i+1) als Teiler von n+1.
+L272,O14,formal/lean/CollatzFormal/Barrier42.lean:117,B14,DL,Typindex,"Für jedes feste I,R,L existiert ein passender Start, keine einheitliche Ausnahme für alle Fenster."
+L273,O14,formal/lean/CollatzFormal/Shell42.lean:19,B14,L,Typindex,Verkürzte Zeit m und ungerade Teilzahl count sind verschiedene Exponenten.
+L274,O14,formal/lean/CollatzFormal/Shell42.lean:37,B6,L,Typindex,Additiver Teil im Bereich von null bis 3^m−2^m.
+L275,O14,formal/lean/CollatzFormal/Shell42.lean:44,B6,L,Typindex,Gleicher Code liefert gleiche Summanden und Exponenten. Keine Startgleichheit ohne Blockinformation.
+L276,O14,formal/lean/CollatzFormal/Shell42.lean:55,B14,L,Typindex,"Gleicher ganzzahliger Quotient durch 2^m zusätzlich nötig, etwa 1 und 3 haben denselben ersten Code."
+L277,O14,formal/lean/CollatzFormal/Shell42.lean:73,B6,L,Typindex,Codegewicht wird zu (3/2)^count.
+L278,O19,formal/lean/CollatzFormal/Shell42.lean:81,B7,L,Typindex,"Endliche Menge im Band von 2^m bis exklusiv 32·2^m, keine Beschränkung auf eine einzelne Periode."
+L279,O19,formal/lean/CollatzFormal/Shell42.lean:108,B7,L,Typindex,"Bildinjektivität genau nach 5t verkürzten Schritten erforderlich, nicht Injektivität der Startliste allein."
+L280,O18,formal/lean/CollatzFormal/Shell42.lean:173,B6,L,Typindex,Zerlegung der geometrischen Majorante in Anfang und Rest.
+L281,O19,formal/lean/CollatzFormal/Shell42.lean:178,B6,L,Typindex,Aggregation verlangt die Schalenabschätzung für alle passenden Teilmengen und einen nichtnegativen Rest.
+L282,O18,formal/lean/CollatzFormal/Shell42.lean:385,B14,L,Typindex,"tail konvergiert gegen null, keine Aussage zum zeitlichen Verlauf einer konkreten Bahn."
+L283,O19,formal/lean/CollatzFormal/Shell42.lean:214,B7,EL,Typindex,Einheitliche Kehrwertschranke für endliche Mengen über dem Boden unter allen geforderten Bildinjektionen.
+L284,O19,formal/lean/CollatzFormal/Shell42.lean:220,B7,L,Typindex,Produkt aus denselben Faktoren nach exponentieller Majorisierung. Keine zweite unabhängige Ressource.
+L285,O16,formal/lean/CollatzFormal/Shell42.lean:232,B6,L,Typindex,Umrechnung einer U-Kante in a verkürzte Schritte.
+L286,O04,formal/lean/CollatzFormal/Shell42.lean:247,B2,ABCDE,Typindex,"Die Periode besitzt die erforderliche Injektivität, 32^J ist der zusätzliche Boden."
+L287,O14,formal/lean/CollatzFormal/Shell42.lean:288,B6,BL,Typindex,Kurzzeit budgetAt entspricht dem Index der ungeraden Bahn.
+L288,O14,formal/lean/CollatzFormal/Shell42.lean:296,B6,ABDL,Typindex,Jede ungerade Zwischenstelle vor dem Budget gehört zur Präfixliste.
+L289,O14,formal/lean/CollatzFormal/Shell42.lean:329,B6,L,Typindex,Bildkollision erzwingt Wiederholung spätestens am vorgegebenen späteren Index.
+L290,O14,formal/lean/CollatzFormal/Shell42.lean:394,B14,AL,Typindex,Für injektives endliches Stück Reduktion nur mit edgeCost. Kein unendlicher Orbit vorausgesetzt.
+L291,O14,formal/lean/CollatzFormal/Synthesis42.lean:114,B14,AL,Typindex,"Randkosten im Exponentialfaktor bleiben bestehen, der Offset ist auf 3^k n bezogen."
+L292,O13,formal/lean/CollatzFormal/Shell42.lean:351,B13,L,Typindex,Injektive U-Bahn impliziert beschränkte kumulierte Korrektur. Keine Schranke ihrer Zustände.
+L293,O13,formal/lean/CollatzFormal/Shell42.lean:382,B13,L,Typindex,"Äquivalenz von Fluchtfreiheit und Sprungbedingung auf leichten Plänen, nicht deren Erfüllung."
+L294,O13,formal/lean/CollatzFormal/Synthesis42.lean:66,B13,L,Typindex,Volle Vermutung erfordert Zyklusziel und Sprungbedingung gemeinsam.
+L295,O21,formal/lean/CollatzFormal/Synthesis42.lean:110,B12,CL,Typindex,Dasselbe für inverse Abdeckung und Wortziel. Wiederum zwei Konjunkte.
+L296,O15,formal/lean/CollatzFormal/Window42.lean:13,B6,BDL,Typindex,Vor dem Schnitt bedeutet Nichtunterschreitung die obere dyadische Zelle.
+L297,O15,formal/lean/CollatzFormal/Window42.lean:24,B14,L,Typindex,Ordnung der Anfangsquotienten bindet alle Teilspannweiten auf eine Einheit.
+L298,O15,formal/lean/CollatzFormal/Window42.lean:48,B14,L,Typindex,Scores zweier maximaler Läufe differieren höchstens um b.
+L299,O15,formal/lean/CollatzFormal/Window42.lean:57,B14,L,Typindex,Gleicher Score unter beiden Laufbedingungen erzwingt gleiche Teilspannen.
+L300,O15,formal/lean/CollatzFormal/Window42.lean:75,B6,CL,Typindex,Folgedifferenz liest die nächste Tiefe aus.
+L301,O16,formal/lean/CollatzFormal/Window42.lean:82,B14,EL,Typindex,Höhengrenze für die Startstellen und Injektivität werden vorausgesetzt. Nur dann höchstens b+1 Plätze.
+L302,O16,formal/lean/CollatzFormal/Window42.lean:114,B14,BDEL,Typindex,Höhenprämisse an allen vollen Zellen und Injektivität über den Präfix nötig.
+L303,O16,formal/lean/CollatzFormal/Window42.lean:148,B14,EL,Typindex,"Explizite Höhenwahl und Injektivität nötig, kein allgemeiner positiver Mindestpreis."
+L304,O14,formal/lean/CollatzFormal/Synthesis42.lean:148,B14,ABL,Typindex,Eindeutige nächste Zweierpotenz verlangt echten Faktorüberschuss und Kehrwertsumme höchstens zwei.
+L305,O21,formal/lean/CollatzFormal/Elimination43.lean:10,B6,L,Typindex,Induktion um einen Schritt unter bereits gesicherter Erreichbarkeit des nächsten Starts.
+L306,O14,formal/lean/CollatzFormal/Elimination43.lean:16,B14,L,Typindex,Kleinerer Partner und bestätigter kleinerer Bereich reichen per Determinismus.
+L307,O14,formal/lean/CollatzFormal/Elimination43.lean:22,B14,AL,Typindex,Gerade Zahl fällt nach genau einem vollen Schritt.
+L308,O14,formal/lean/CollatzFormal/Elimination43.lean:26,B14,AL,Typindex,Bei 4k+1 und k positiv ist der dritte volle Wert 3k+1 kleiner.
+L309,O14,formal/lean/CollatzFormal/Elimination43.lean:32,B14,L,Typindex,"Wiederverwendung des Einmündungstests Rest zwei, identischer Typ zu 260."
+L310,O14,formal/lean/CollatzFormal/Elimination43.lean:33,B14,L,Typindex,"Wiederverwendung des Tests Rest vier modulo neun, identischer Typ zu 261."
+L311,O14,formal/lean/CollatzFormal/Elimination43.lean:35,B14,AL,Typindex,"Für 16k+3 nach sechs vollen Schritten bei 9k+2, auch für k=0."
+L312,O12,formal/lean/CollatzFormal/Elimination43.lean:63,B14,L,Typindex,Rückkehr außerhalb left5 unter Induktionshypothese für alle kleineren Starts. Kein universeller Schluss aus fünf Regeln.
+L313,O19,formal/lean/CollatzFormal/Elimination43.lean:50,B7,L,Typindex,Fünf Klassen modulo 36 für left4 vor der fünften Regel.
+L314,O19,formal/lean/CollatzFormal/Elimination43.lean:58,B7,L,Typindex,"Zählung modulo 144, keine Aussage über reale Gegenbeispiele."
+L315,O14,formal/lean/CollatzFormal/Elimination43.lean:84,B14,L,Typindex,Dreierfreiheit bleibt unter einem vollen Schritt erhalten.
+L316,O14,formal/lean/CollatzFormal/Elimination43.lean:88,B14,L,Typindex,Rest zwei wechselt auf eins sowohl gerade als auch ungerade.
+L317,O14,formal/lean/CollatzFormal/Elimination43.lean:92,B14,AL,Typindex,Dreierteilbares Ende erzwingt reine Halbierungskette. Kein Ausschluss dreierteilbarer Vorfahren eines dreierfreien Endes.
+L318,O20,formal/lean/CollatzFormal/Elimination43.lean:102,B14,AL,Typindex,Alle zeitlichen Stellen jeder positiven echten Rückkehr sind dreierfrei.
+L319,O15,formal/lean/CollatzFormal/Elimination43.lean:111,B14,L,Typindex,Affine Ungleichung äquivalent zum Größenvergleich bei schon erfüllter Gleichung und positivem a.
+L320,O12,formal/lean/CollatzFormal/Elimination43.lean:118,B6,ADL,Typindex,Größere Fenster haben weniger Kandidaten. Keine endliche Leerheit gezeigt.
+L321,O12,formal/lean/CollatzFormal/Elimination43.lean:123,B14,L,Typindex,Leerer Durchschnitt aller Kandidatenmengen genau bei voller Rückkehr.
+L322,O12,formal/lean/CollatzFormal/Elimination43.lean:137,B14,L,Typindex,Gezeigte Richtung von der Flucht des Kandidatenminimums zur Vermutung. Umkehr auf Papier durch Maximum endlich vieler Zeugentiefen.
+T0007,O19,formal/lean/CollatzFormal/Anchor49.lean:3,B7,DL,Typindex,"L1 Zwei gemeinsame Offsets und ungerade Enden erzwingen 3^p und 2^(s+1) als Teiler der Ankerdifferenz. u≠v macht diese ungleich null. In [L,2L) folgt die strikte Schranke. Keine Existenz einer Maske."
+T0008,O19,formal/lean/CollatzFormal/Anchor49.lean:14,B6,L,Typindex,"L1 Kürzen von 2^s ist zulässig. e>s liefert Faktor mindestens zwei. Die obere Schranke ist inklusive, n=0 erzwingt x=0."
+T0009,O15,formal/lean/CollatzFormal/Balance51.lean:10,B6,CL,Typindex,L2 Multiplikation der zweiten Kante mit 2^a und Einsetzen der ersten genügt auch bei formalen Tiefen null. Keine Exaktheit der Bewertungen im Typ.
+T0010,O15,formal/lean/CollatzFormal/Balance51.lean:15,B6,DL,Typindex,"L2 Ganzzahlige Differenz mit neunfachem Präfix und positivem Zusatz 2^d(2^a+3). q,d,x frei. Die Realisierung der vorherigen Kanten wird nicht gebraucht."
+T0011,O19,formal/lean/CollatzFormal/Balance51.lean:22,B6,AL,Typindex,"L8 Nur Endgleichheit, beliebige additive kommutative Gruppe. Auch k=0. Kein Periodizitätsschluss."
+T0012,O04,formal/lean/CollatzFormal/Balance51.lean:26,B5,AEK,Typindex,L1 Für Cycle liefert Teleskopieren Null bei jedem ganzzahligen Preis. Ein einzelner beliebiger Preis liefert keine Umkehrung.
+T0013,O19,formal/lean/CollatzFormal/Balance51.lean:33,B6,AL,Typindex,"L1 Summe gerader Beträge ist gerade, d darf null sein. Endliche ungerade Listen müssen außerhalb des Bereichs ungerade fortgesetzt werden. Positivität separat."
+T0014,O14,formal/lean/CollatzFormal/Balance51.lean:48,B6,CL,Typindex,L1 Bei Tiefe eins ist 3/y−2/x negativ und der zweite Faktor negativ. Ab zwei sind beide nichtnegativ dank x≥N>1. Keine untere Schranke für y vorausgesetzt.
+T0015,O18,formal/lean/CollatzFormal/Balance51.lean:75,B6,AL,Typindex,"L1 Rationales Summenlemma mit Endgleichheit. Kantenprämisse für alle Indizes, durch periodische Fortsetzung für positive Länge erreichbar. k=0 gibt keine Streuung."
+T0016,O04,formal/lean/CollatzFormal/Balance51.lean:90,B1,AE,Typindex,L1 Die Streuung ist eine Summe von Quadraten um das angegebene Mittel. Für die Varianz pro Zustand durch k teilen. N ist eine untere Schranke.
+T0017,O19,formal/lean/CollatzFormal/Balance51.lean:101,B6,L,Typindex,"L8 Der Schnitt ab x bis H exklusiv hat H−x Zellen, auch bei x=H. Ohne obere Schranke keine solche ganzzahlige Differenz."
+T0018,O19,formal/lean/CollatzFormal/Balance51.lean:111,B6,L,Typindex,L8 Die Disjunktion für alle geordneten Paare verbietet gemischte strikte Vorzeichen. Gilt auch auf leerer Menge.
+T0019,O19,formal/lean/CollatzFormal/Balance51.lean:123,B7,AL,Typindex,"L1 Globale Monotonie beider Folgen, endliche Listen konstant fortsetzen. Flächengleichheit für sortierte Paarung ohne Division durch k. Kein eigenständiger Optimierungssatz."
+T0020,O19,formal/lean/CollatzFormal/Balance51.lean:148,B7,L,Typindex,L1 Injektivität auf der gesamten Auswahl und Bildinklusion nötig. Kein Beweis der hinreichenden Richtung von Hall.
+T0021,O18,formal/lean/CollatzFormal/Balance51.lean:152,B6,L,Typindex,L1 Positives x und m bis B und x≠m liefern echte Verbesserung. Bei Gleichheit verschwindet der gesamte Rest.
+T0022,O18,formal/lean/CollatzFormal/Balance51.lean:190,B6,AL,Typindex,L1 Existenz einer abweichenden Stelle erzwingt k>0. Mittelgleichung beseitigt lineare Summe. Striktheit fällt bei konstanter Liste weg.
+T0023,O15,formal/lean/CollatzFormal/Balances.lean:6,B6,ABDL,Typindex,"L8 Periodische Folge natürlicher Zahlen. Umsummieren liefert l-faches Budget, Differenz der Nachbarfenster hebt innere Summanden auf. Auch l=0. Mittelbildung erfordert k>0."
+T0024,O04,formal/lean/CollatzFormal/Balances.lean:31,B5,ABCDK,Typindex,"L1 Produkte der echten Kanten kürzen sich bei Endgleichheit, Positivität erlaubt Division. Gilt als notwendige Bedingung, Produkt allein entscheidet keine Rückkehr einer ungeordneten Liste."
+T0025,O04,formal/lean/CollatzFormal/Balances.lean:54,B1,ABCDE,Typindex,L1 Die beiden Indizes müssen im ersten Umlauf liegen und Extremwerte realisieren. Injektivität und Länge größer eins machen die Produktschranken strikt. Beim Fixpunkt bricht die Striktheit weg.
+T0026,O14,formal/lean/CollatzFormal/BalanceTest.lean:10,B6,ABCL,Typindex,"L8 Rekursion der Bewertungssumme. Für alle natürlichen n definiert, kein eigenständiger Nachweis echter positiver Bahnen."
+T0027,O21,formal/lean/CollatzFormal/BalanceTest.lean:16,B12,L,Typindex,L8 Zeiten addieren bei C. Der Vorgänger muss kein periodischer Punkt sein.
+T0028,O21,formal/lean/CollatzFormal/BalanceTest.lean:21,B12,L,Typindex,L1 r Halbierungen liefern n. Die Potenzfamilie belegt keine positive Dichte.
+T0029,O21,formal/lean/CollatzFormal/BalanceTest.lean:24,B12,L,Typindex,L1 Die Kante 3x+1=n geht unter C zu n. Für U fehlte hier das Entfernen der Zweier.
+T0030,O14,formal/lean/CollatzFormal/BalanceTest.lean:29,B6,L,Typindex,L8 Iteration erhält ungerade Werte auch bei Index null.
+T0031,O21,formal/lean/CollatzFormal/BalanceTest.lean:34,B12,AL,Typindex,L1 Zusammenfassen vollständiger Halbierungsblöcke bis zum ungeraden Ende. Keine Gleichsetzung der Zeiten. n=1 hat Zeuge null.
+T0032,O14,formal/lean/CollatzFormal/BalanceTest.lean:62,B2,AB,Typindex,"L1 Kein Treffer vor k impliziert x≥3 an allen Quellen, daher 3(3x+1)≤10x. Der letzte Zustand darf eins sein."
+T0033,O14,formal/lean/CollatzFormal/BalanceTest.lean:82,B4,AB,Typindex,"L1 Striktes Überschreiten liefert per Kontraposition einen früheren Treffer, keinen Zyklusausschluss. Endwert positiv durch Ungeradheit."
+T0034,O21,formal/lean/CollatzFormal/BalanceTest.lean:89,B5,ABK,Typindex,L1 Die Umkehr nutzt nach Treffer den festen Schwanz an eins. Pro Schritt wächst die Testquote um 12/10. Kein einheitliches k für alle Starts.
+T0035,O19,formal/lean/CollatzFormal/Band46.lean:13,B6,L,Typindex,L2 Leg verlangt nur zwei Produktungleichungen und d≤s. Multiplikation verkettet sie ohne Annahme eines wirklichen Weges.
+T0036,O04,formal/lean/CollatzFormal/Band46.lean:36,B2,BCE,Typindex,"L1 Wirklicher Weg erfordert in diesem Satz durchgehend mindestens 20000. Auch leeres Segment, beliebig viele Umläufe."
+T0037,O19,formal/lean/CollatzFormal/Band46.lean:52,B7,L,Typindex,L1 N>0 und beide Enden im geschlossenen Band liefern nach Kürzen die beiden Potenztests. Kein Bandzwang für jeden Zwischenwert.
+T0038,O19,formal/lean/CollatzFormal/Band46.lean:61,B7,ACL,Typindex,L1 Positive Länge und beide Potenztests liefern inklusive rationale Steigungsgrenzen. Kein Existenzschluss auf ein Wort.
+T0039,O19,formal/lean/CollatzFormal/Band46.lean:100,B6,AL,Typindex,L1 Beide nichtnegativen Koeffizienten entstehen aus Determinante 12·27−17·19=1. Positive Länge gibt mindestens eine Einheit Kosten.
+T0040,O19,formal/lean/CollatzFormal/Band46.lean:105,B7,L,Typindex,L1 Die Schranke benutzt neben den Kegelgrenzen das Einzelbudget und a+d≤s+1. Kein universelles E vorausgesetzt.
+T0041,O21,formal/lean/CollatzFormal/Band48.lean:5,B6,CL,Typindex,L2 Die formal totalisierte Funktion erlaubt auch gerade Eingaben. Gleiches Bild erzwingt positive gerade Differenz der Bewertungen durch Reduktion modulo drei.
+T0042,O21,formal/lean/CollatzFormal/Band48.lean:22,B6,L,Typindex,L1 Bei H≤4L verletzt das größere von zwei verschiedenen Urbildern die obere Grenze. Der Gleichheitsrand ist eingeschlossen.
+T0043,O19,formal/lean/CollatzFormal/Band48.lean:29,B7,L,Typindex,"L1 Injektiv auf einem endlichen Band, keine Aussage über Bildgleichheit mit der Quelle."
+T0044,O14,formal/lean/CollatzFormal/Band48.lean:37,B2,L,Typindex,L1 Bei gemeinsamem Endwert wird schrittweise rückwärts Eindeutigkeit verwendet. Nähe bis ausschließlich d ist für jede Zwischenlage gefordert. Bei d=0 schon die Prämisse.
+T0045,O14,formal/lean/CollatzFormal/Barrier42.lean:7,B6,CL,Typindex,L8 Die Tiefe eins ist nur für x gefordert. Das positive neue d darf vom ursprünglichen m abweichen. Keine Gleichsetzung der Faktoren.
+T0046,O14,formal/lean/CollatzFormal/Barrier42.lean:21,B6,L,Typindex,L8 3^r muss K teilen. Beide Grenzen strikt. Bei r=0 gilt K<z. Die Schätzung liefert n<z und keine Zyklusbedingung.
+T0047,O14,formal/lean/CollatzFormal/Barrier42.lean:50,B2,CD,Typindex,L1 Tiefe eins im ganzen offenen Präfix und Teilbarkeit von n. Für b<i ist b−i in ℕ null. Ergebnis n≤z erlaubt Gleichheit.
+T0048,O14,formal/lean/CollatzFormal/Barrier42.lean:94,B2,C,Typindex,"L1 Spezialfall mit m=1, gemeinsamer Endwert. Verbot nur für kleinere ungerade z unter den angegebenen Tiefen."
+T0049,O14,formal/lean/CollatzFormal/Barrier42.lean:99,B6,CL,Typindex,L1 2^(i+1) teilt n+1 und erzwingt die ersten i Tiefen. Bei i=0 ist der Schluss leer.
+T0050,O14,formal/lean/CollatzFormal/Barrier42.lean:117,B11,L,Typindex,"L1 Je I,R,L ein Start oberhalb L, über 3^R∣n und 2^(I+1)∣n+1 gemeinsam realisierbar. Der Name meint keine unbeschränkte Bahn."
+T0257,O14,formal/lean/CollatzFormal/FourMark.lean:11,B6,L,Typindex,L1 Ganzzahlige Differenz bei Index null. Strikt positiv erst für n>1.
+T0258,O14,formal/lean/CollatzFormal/FourMark.lean:15,B6,L,Typindex,L1 Realer Quotient durch 4n. Lean totalisiert Division bei null. Relative Interpretation nur n>0.
+T0259,O14,formal/lean/CollatzFormal/FourMark.lean:21,B6,ABEL,Typindex,L1 Budget bis k bleibt unverändert. Der Zähler vor der nächsten Halbierung trägt bereits k+1 Dreierfaktoren.
+T0260,O14,formal/lean/CollatzFormal/FourMark.lean:27,B6,ABL,Typindex,L1 Ziel minus Ausbruch mit beliebigem Exponenten. Vorzeichen gegenüber Endwert minus Start vertauscht.
+T0261,O14,formal/lean/CollatzFormal/FourMark.lean:36,B5,ABK,Typindex,L1 Spezialisierung a=2 nach Division durch positives 2^Budget. Keine Nullbehauptung.
+T0262,O14,formal/lean/CollatzFormal/FourMark.lean:45,B5,ACK,Typindex,L1 Bei ungeradem n sind genaue Tiefe a und Rückkehr gemeinsam äquivalent zu miss=0. Rückkehr allein erzwingt a=2 nicht.
+T0263,O14,formal/lean/CollatzFormal/FourMark.lean:60,B6,ACL,Typindex,L1 r volle Halbierungen lassen s Zweier übrig. Bei s=2 ergibt sich 4N erst nach zusätzlichem Einsatz der Rückkehr.
+T0264,O14,formal/lean/CollatzFormal/FourMark.lean:64,B5,ABK,Typindex,"L1 Positiver ungerader Start. Korrektursumme über k+1 Quellen, Halbierungsbudget bis k zuzüglich zwei Zielhalbierungen."
+T0265,O14,formal/lean/CollatzFormal/FourMark.lean:83,B2,C,Typindex,L1 Zwei aufeinanderfolgende Tiefen eins ergeben n≡7 modulo acht. Bei n=7 ist vierfacher Defekt nach zwei Schritten −96. Ein Vorzeichenwechsel ist kein Nulltreffer.
+T0266,O14,formal/lean/CollatzFormal/FourMark.lean:93,B2,C,Typindex,"L1 r Tiefen eins ergeben 2^r(burst+2)=3^(r+1)(n+1), bei r=0 Identität."
+T0267,O14,formal/lean/CollatzFormal/FourMark.lean:100,B6,AL,Typindex,L1 Ungerade Quelle erzwingt Ausbruch vier modulo sechs. Das Vorzeichen des Defekts bleibt unbestimmt.
+T0268,O14,formal/lean/CollatzFormal/FourMark.lean:106,B6,AL,Typindex,L2 Erst ab Index eins ist die Quelle dreierfrei und ungerade. Start drei hätte Ausbruch zehn.
+T0269,O14,formal/lean/CollatzFormal/FourMark.lean:120,B2,A,Typindex,L1 Nichtnull ist explizite Voraussetzung. Bei n≡1 modulo drei ist die Differenz ein Vielfaches von sechs. Keine uniforme relative Schranke.
+T0270,O19,formal/lean/CollatzFormal/FourMark.lean:126,B6,EL,Typindex,"L8 Unter den drei Rückkantenalternativen, Höhen und 128n=81t+119 folgt Teilbarkeit durch 81 im offenen Nahbereich. h darf negativ sein."
+T0271,O19,formal/lean/CollatzFormal/FourMark.lean:140,B6,L,Typindex,L8 Drei Vorwärtsalternativen mit n≡1819 modulo 2592 und zwei Paritäten liefern vorzeichenabhängige Klassen modulo 16 bzw. 64.
+T0272,O19,formal/lean/CollatzFormal/FourMark.lean:159,B6,L,Typindex,L8 Für D=81h genügt −53≤h≤9. Vollständige Restprüfung lässt null als einzige Lösung übrig.
+T0273,O04,formal/lean/CollatzFormal/FourMark.lean:173,B2,E,Typindex,"L1 Minimum und Maximum sind markiert, 4M<9N+5 erforderlich. Die Grenzen −4374 und 810 sind erlaubt und die mittlere Alternative bleibt Gleichheit."
+T0274,O14,formal/lean/CollatzFormal/FourMark.lean:202,B6,ABL,Typindex,L1 Bei ungeradem Start wächst das Budget mindestens um eins. Beide Offsetschranken erlauben Gleichheit bei k=0.
+T0275,O14,formal/lean/CollatzFormal/FourMark.lean:229,B2,A,Typindex,L1 Bereichsteilung bei S₀. Alle zulässigen Budgets ab k müssen gedeckt sein. Für h=0 keine Lücke.
+T0276,O14,formal/lean/CollatzFormal/FourMark.lean:245,B2,A,Typindex,L1 Zwei Endtests bei j und j+1 reichen dank Monotonie. Keine Existenz eines passenden j behauptet.
+T0368,O04,formal/lean/CollatzFormal/Interval47.lean:6,B2,ABCE,Typindex,"L1 Minimum an null und Höhe 1008755705. E≥214 auch im Ausnahmefall, E≥358 nur im zweiten Zweig."
+T0644,O04,formal/lean/CollatzFormal/Quota47.lean:9,B6,ABCEFL,Typindex,L8 Positiver Boden und d>0. Der ausgewählte strikte Potenzvergleich entscheidet die Richtung. Der jeweils andere Konditionalsatz darf leer sein.
+T0645,O04,formal/lean/CollatzFormal/Quota47.lean:52,B2,ABE,Typindex,L1 Unter Mindesthöhe vier Millionen strikte Quote und E≥35. T0941 entfernt die externe Höhenprämisse.
+T0646,O04,formal/lean/CollatzFormal/Quota47.lean:69,B2,ABE,Typindex,L1 Zusätzlich zu N≥206178386 wird k>20000 verlangt. E≥141 ist kein alleiniger Schluss aus der Höhe im Typ.
+T0812,O19,formal/lean/CollatzFormal/Small47.lean:13,B6,L,Typindex,L8 Block 0 deckt 0≤r<16384 ab. Test 4r+3 vor Schritt 330.
+T0813,O19,formal/lean/CollatzFormal/Small47.lean:14,B6,L,Typindex,L8 Block 1 deckt 16384≤r<32768 ab. Test 4r+3 vor Schritt 330.
+T0814,O19,formal/lean/CollatzFormal/Small47.lean:15,B6,L,Typindex,L8 Block 2 deckt 32768≤r<49152 ab. Test 4r+3 vor Schritt 330.
+T0815,O19,formal/lean/CollatzFormal/Small47.lean:16,B6,L,Typindex,L8 Block 3 deckt 49152≤r<65536 ab. Test 4r+3 vor Schritt 330.
+T0816,O19,formal/lean/CollatzFormal/Small47.lean:17,B6,L,Typindex,L8 Block 4 deckt 65536≤r<81920 ab. Test 4r+3 vor Schritt 330.
+T0817,O19,formal/lean/CollatzFormal/Small47.lean:18,B6,L,Typindex,L8 Block 5 deckt 81920≤r<98304 ab. Test 4r+3 vor Schritt 330.
+T0818,O19,formal/lean/CollatzFormal/Small47.lean:19,B6,L,Typindex,L8 Block 6 deckt 98304≤r<114688 ab. Test 4r+3 vor Schritt 330.
+T0819,O19,formal/lean/CollatzFormal/Small47.lean:20,B6,L,Typindex,L8 Block 7 deckt 114688≤r<131072 ab. Test 4r+3 vor Schritt 330.
+T0820,O19,formal/lean/CollatzFormal/Small47.lean:21,B6,L,Typindex,L8 Block 8 deckt 131072≤r<147456 ab. Test 4r+3 vor Schritt 330.
+T0821,O19,formal/lean/CollatzFormal/Small47.lean:22,B6,L,Typindex,L8 Block 9 deckt 147456≤r<163840 ab. Test 4r+3 vor Schritt 330.
+T0822,O19,formal/lean/CollatzFormal/Small47.lean:23,B6,L,Typindex,L8 Block 10 deckt 163840≤r<180224 ab. Test 4r+3 vor Schritt 330.
+T0823,O19,formal/lean/CollatzFormal/Small47.lean:24,B6,L,Typindex,L8 Block 11 deckt 180224≤r<196608 ab. Test 4r+3 vor Schritt 330.
+T0824,O19,formal/lean/CollatzFormal/Small47.lean:25,B6,L,Typindex,L8 Block 12 deckt 196608≤r<212992 ab. Test 4r+3 vor Schritt 330.
+T0825,O19,formal/lean/CollatzFormal/Small47.lean:26,B6,L,Typindex,L8 Block 13 deckt 212992≤r<229376 ab. Test 4r+3 vor Schritt 330.
+T0826,O19,formal/lean/CollatzFormal/Small47.lean:27,B6,L,Typindex,L8 Block 14 deckt 229376≤r<245760 ab. Test 4r+3 vor Schritt 330.
+T0827,O19,formal/lean/CollatzFormal/Small47.lean:28,B6,L,Typindex,L8 Block 15 deckt 245760≤r<262144 ab. Test 4r+3 vor Schritt 330.
+T0828,O19,formal/lean/CollatzFormal/Small47.lean:29,B6,L,Typindex,L8 Block 16 deckt 262144≤r<278528 ab. Test 4r+3 vor Schritt 330.
+T0829,O19,formal/lean/CollatzFormal/Small47.lean:30,B6,L,Typindex,L8 Block 17 deckt 278528≤r<294912 ab. Test 4r+3 vor Schritt 330.
+T0830,O19,formal/lean/CollatzFormal/Small47.lean:31,B6,L,Typindex,L8 Block 18 deckt 294912≤r<311296 ab. Test 4r+3 vor Schritt 330.
+T0831,O19,formal/lean/CollatzFormal/Small47.lean:32,B6,L,Typindex,L8 Block 19 deckt 311296≤r<327680 ab. Test 4r+3 vor Schritt 330.
+T0832,O19,formal/lean/CollatzFormal/Small47.lean:33,B6,L,Typindex,L8 Block 20 deckt 327680≤r<344064 ab. Test 4r+3 vor Schritt 330.
+T0833,O19,formal/lean/CollatzFormal/Small47.lean:34,B6,L,Typindex,L8 Block 21 deckt 344064≤r<360448 ab. Test 4r+3 vor Schritt 330.
+T0834,O19,formal/lean/CollatzFormal/Small47.lean:35,B6,L,Typindex,L8 Block 22 deckt 360448≤r<376832 ab. Test 4r+3 vor Schritt 330.
+T0835,O19,formal/lean/CollatzFormal/Small47.lean:36,B6,L,Typindex,L8 Block 23 deckt 376832≤r<393216 ab. Test 4r+3 vor Schritt 330.
+T0836,O19,formal/lean/CollatzFormal/Small47.lean:37,B6,L,Typindex,L8 Block 24 deckt 393216≤r<409600 ab. Test 4r+3 vor Schritt 330.
+T0837,O19,formal/lean/CollatzFormal/Small47.lean:38,B6,L,Typindex,L8 Block 25 deckt 409600≤r<425984 ab. Test 4r+3 vor Schritt 330.
+T0838,O19,formal/lean/CollatzFormal/Small47.lean:39,B6,L,Typindex,L8 Block 26 deckt 425984≤r<442368 ab. Test 4r+3 vor Schritt 330.
+T0839,O19,formal/lean/CollatzFormal/Small47.lean:40,B6,L,Typindex,L8 Block 27 deckt 442368≤r<458752 ab. Test 4r+3 vor Schritt 330.
+T0840,O19,formal/lean/CollatzFormal/Small47.lean:41,B6,L,Typindex,L8 Block 28 deckt 458752≤r<475136 ab. Test 4r+3 vor Schritt 330.
+T0841,O19,formal/lean/CollatzFormal/Small47.lean:42,B6,L,Typindex,L8 Block 29 deckt 475136≤r<491520 ab. Test 4r+3 vor Schritt 330.
+T0842,O19,formal/lean/CollatzFormal/Small47.lean:43,B6,L,Typindex,L8 Block 30 deckt 491520≤r<507904 ab. Test 4r+3 vor Schritt 330.
+T0843,O19,formal/lean/CollatzFormal/Small47.lean:44,B6,L,Typindex,L8 Block 31 deckt 507904≤r<524288 ab. Test 4r+3 vor Schritt 330.
+T0844,O19,formal/lean/CollatzFormal/Small47.lean:45,B6,L,Typindex,L8 Block 32 deckt 524288≤r<540672 ab. Test 4r+3 vor Schritt 330.
+T0845,O19,formal/lean/CollatzFormal/Small47.lean:46,B6,L,Typindex,L8 Block 33 deckt 540672≤r<557056 ab. Test 4r+3 vor Schritt 330.
+T0846,O19,formal/lean/CollatzFormal/Small47.lean:47,B6,L,Typindex,L8 Block 34 deckt 557056≤r<573440 ab. Test 4r+3 vor Schritt 330.
+T0847,O19,formal/lean/CollatzFormal/Small47.lean:48,B6,L,Typindex,L8 Block 35 deckt 573440≤r<589824 ab. Test 4r+3 vor Schritt 330.
+T0848,O19,formal/lean/CollatzFormal/Small47.lean:49,B6,L,Typindex,L8 Block 36 deckt 589824≤r<606208 ab. Test 4r+3 vor Schritt 330.
+T0849,O19,formal/lean/CollatzFormal/Small47.lean:50,B6,L,Typindex,L8 Block 37 deckt 606208≤r<622592 ab. Test 4r+3 vor Schritt 330.
+T0850,O19,formal/lean/CollatzFormal/Small47.lean:51,B6,L,Typindex,L8 Block 38 deckt 622592≤r<638976 ab. Test 4r+3 vor Schritt 330.
+T0851,O19,formal/lean/CollatzFormal/Small47.lean:52,B6,L,Typindex,L8 Block 39 deckt 638976≤r<655360 ab. Test 4r+3 vor Schritt 330.
+T0852,O19,formal/lean/CollatzFormal/Small47.lean:53,B6,L,Typindex,L8 Block 40 deckt 655360≤r<671744 ab. Test 4r+3 vor Schritt 330.
+T0853,O19,formal/lean/CollatzFormal/Small47.lean:54,B6,L,Typindex,L8 Block 41 deckt 671744≤r<688128 ab. Test 4r+3 vor Schritt 330.
+T0854,O19,formal/lean/CollatzFormal/Small47.lean:55,B6,L,Typindex,L8 Block 42 deckt 688128≤r<704512 ab. Test 4r+3 vor Schritt 330.
+T0855,O19,formal/lean/CollatzFormal/Small47.lean:56,B6,L,Typindex,L8 Block 43 deckt 704512≤r<720896 ab. Test 4r+3 vor Schritt 330.
+T0856,O19,formal/lean/CollatzFormal/Small47.lean:57,B6,L,Typindex,L8 Block 44 deckt 720896≤r<737280 ab. Test 4r+3 vor Schritt 330.
+T0857,O19,formal/lean/CollatzFormal/Small47.lean:58,B6,L,Typindex,L8 Block 45 deckt 737280≤r<753664 ab. Test 4r+3 vor Schritt 330.
+T0858,O19,formal/lean/CollatzFormal/Small47.lean:59,B6,L,Typindex,L8 Block 46 deckt 753664≤r<770048 ab. Test 4r+3 vor Schritt 330.
+T0859,O19,formal/lean/CollatzFormal/Small47.lean:60,B6,L,Typindex,L8 Block 47 deckt 770048≤r<786432 ab. Test 4r+3 vor Schritt 330.
+T0860,O19,formal/lean/CollatzFormal/Small47.lean:61,B6,L,Typindex,L8 Block 48 deckt 786432≤r<802816 ab. Test 4r+3 vor Schritt 330.
+T0861,O19,formal/lean/CollatzFormal/Small47.lean:62,B6,L,Typindex,L8 Block 49 deckt 802816≤r<819200 ab. Test 4r+3 vor Schritt 330.
+T0862,O19,formal/lean/CollatzFormal/Small47.lean:63,B6,L,Typindex,L8 Block 50 deckt 819200≤r<835584 ab. Test 4r+3 vor Schritt 330.
+T0863,O19,formal/lean/CollatzFormal/Small47.lean:64,B6,L,Typindex,L8 Block 51 deckt 835584≤r<851968 ab. Test 4r+3 vor Schritt 330.
+T0864,O19,formal/lean/CollatzFormal/Small47.lean:65,B6,L,Typindex,L8 Block 52 deckt 851968≤r<868352 ab. Test 4r+3 vor Schritt 330.
+T0865,O19,formal/lean/CollatzFormal/Small47.lean:66,B6,L,Typindex,L8 Block 53 deckt 868352≤r<884736 ab. Test 4r+3 vor Schritt 330.
+T0866,O19,formal/lean/CollatzFormal/Small47.lean:67,B6,L,Typindex,L8 Block 54 deckt 884736≤r<901120 ab. Test 4r+3 vor Schritt 330.
+T0867,O19,formal/lean/CollatzFormal/Small47.lean:68,B6,L,Typindex,L8 Block 55 deckt 901120≤r<917504 ab. Test 4r+3 vor Schritt 330.
+T0868,O19,formal/lean/CollatzFormal/Small47.lean:69,B6,L,Typindex,L8 Block 56 deckt 917504≤r<933888 ab. Test 4r+3 vor Schritt 330.
+T0869,O19,formal/lean/CollatzFormal/Small47.lean:70,B6,L,Typindex,L8 Block 57 deckt 933888≤r<950272 ab. Test 4r+3 vor Schritt 330.
+T0870,O19,formal/lean/CollatzFormal/Small47.lean:71,B6,L,Typindex,L8 Block 58 deckt 950272≤r<966656 ab. Test 4r+3 vor Schritt 330.
+T0871,O19,formal/lean/CollatzFormal/Small47.lean:72,B6,L,Typindex,L8 Block 59 deckt 966656≤r<983040 ab. Test 4r+3 vor Schritt 330.
+T0872,O19,formal/lean/CollatzFormal/Small47.lean:73,B6,L,Typindex,L8 Block 60 deckt 983040≤r<999424 ab. Test 4r+3 vor Schritt 330.
+T0873,O19,formal/lean/CollatzFormal/Small47.lean:74,B6,L,Typindex,L8 Block 61 deckt 999424≤r<1015808 ab. Test 4r+3 vor Schritt 330.
+T0874,O19,formal/lean/CollatzFormal/Small47.lean:75,B6,L,Typindex,L8 Block 62 deckt 1015808≤r<1032192 ab. Test 4r+3 vor Schritt 330.
+T0875,O19,formal/lean/CollatzFormal/Small47.lean:76,B6,L,Typindex,L8 Block 63 deckt 1032192≤r<1048576 ab. Test 4r+3 vor Schritt 330.
+T0938,O19,formal/lean/CollatzFormal/ThirtyFive47.lean:7,B6,L,Typindex,"L8 Linke Grenze inklusive, rechte exklusiv. Der Boolesche Test betrifft nur den Start 4r+3."
+T0939,O19,formal/lean/CollatzFormal/ThirtyFive47.lean:23,B6,L,Typindex,L8 Indizes 0 bis 63 ergeben lückenlos 2^20 Blätter. Ein positives Bit ist kein Beweis allgemeiner Konvergenz.
+T0940,O04,formal/lean/CollatzFormal/ThirtyFive47.lean:90,B1,E,Typindex,L1 Minimum an null liefert Rest drei modulo vier. Die Sicherheitsinduktion verbietet Abstieg eines Zykluszustands unter den Boden. Die 64 Blöcke reichen aus.
+T0941,O04,formal/lean/CollatzFormal/ThirtyFive47.lean:134,B1,ABE,Typindex,L1 T0940 entlädt die Höhenschranke von T0645. Die minimale Rotation bleibt erforderlich.

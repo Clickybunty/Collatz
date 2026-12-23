@@ -94,14 +94,18 @@ def long():
         return t-int((m==1 and i==35) or (m==2 and 13*k<=100*r<=54*k))
     w=bytes(s(i+1)-s(i) for i in range(k))
     b,d=val(w);assert d==D
-    g=gcd(b,D);z=b;lo=hi=z; digest=hashlib.sha256()
+    g=gcd(b,D);z=b;lo=hi=z; floors=[]; digest=hashlib.sha256()
     for a in w:
+        floors.append(z//D)
         digest.update(z.to_bytes((A+64)//8,'big'))
         z,r=divmod(3*z+D,1<<a)
         assert not r and z%2
         lo=min(lo,z);hi=max(hi,z)
     assert z==b==lo and g<D
-    res.append(dict(index=m,k=k,A=A,B=b,D=D,g=g,q=D//g,sigma=b%D,minimum=lo//D,maximum=hi//D,sha=digest.hexdigest()))
+    floors.sort()
+    gap=min(b-a for a,b in zip(floors,floors[1:]))
+    print('floor gap',gap)
+    res.append(dict(min_floor_gap=gap,index=m,k=k,A=A,B=b,D=D,g=g,q=D//g,sigma=b%D,minimum=lo//D,maximum=hi//D,sha=digest.hexdigest()))
     print(m,g.bit_length(),lo//D,hi//D,flush=True)
  write('large.json',res)
 if __name__=='__main__':main();long()

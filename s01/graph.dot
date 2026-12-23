@@ -1,0 +1,12 @@
+digraph S01 {
+ rankdir=LR
+ L1 -> L2 -> L3 -> T1 -> T2
+ L2 -> L4 -> L5 -> L6 -> T2
+ L3 -> L7 -> T2
+ L1 -> L8 -> Determinante
+ L6 -> Blockgrenzen -> pairGap -> "S01-B"
+ L6 -> Differenzen
+ "S01-B" -> "T3 offen" [style=dashed,label="nur Teilklasse"]
+ Determinante -> "T3 offen" [style=dashed,label="fehlende Abdeckung"]
+ T2 -> "T3 offen" [style=dashed,label="Äquivalenz"]
+}

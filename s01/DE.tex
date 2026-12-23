@@ -1,0 +1,88 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,xcolor}
+\usepackage[margin=26mm]{geometry}
+\definecolor{ink}{RGB}{20,59,80}
+\definecolor{accent}{RGB}{0,110,110}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\newcommand{\parttitle}[1]{\par\medskip{\large\bfseries\color{accent}#1}\par}
+\newcommand{\head}[1]{{\sffamily\color{accent} S01\quad / \quad COLLATZ\hfill #1}\par{\color{ink}\hrule}\medskip}
+\raggedright
+\begin{document}
+\head{01 \quad Modell}
+{\LARGE\bfseries\color{ink}Ein Teilbarkeitstest für Collatz-Zyklen\par}
+{\small Stevan Menicanin \quad / \quad ChatGPT \quad / \quad AG Codex \hfill 23.12.2026}
+
+Wir charakterisieren positive Zyklen und beschränken den gekürzten Nenner für eine Wortfamilie. Der allgemeine Ausschluss bleibt offen.
+
+\parttitle{1 \quad Das arithmetische Kriterium}
+Sei das Wort positiver Tiefen nicht leer. Die Indizes beginnen bei null. Setze
+\[
+ S_i=\sum_{j<i}a_j,\quad A=S_k,\quad
+ B=\sum_{i=0}^{k-1}3^{k-1-i}2^{S_i},\quad D=2^A-3^k.
+\]
+Genau dann gibt es einen positiven Zusatzzyklus, wenn für ein Wort gilt
+\[
+ \boxed{\quad D>0,\qquad D\mid B,\qquad B>D.\quad}
+\]
+Die Multiplikation der Kanten mit den vorangehenden Zweierpotenzen ergibt
+$2^A x_k=3^k x_0+B$.
+Rückkehr oberhalb eins liefert die drei Bedingungen. Umgekehrt sei
+$B_i$
+der Zähler nach Linksrotation um
+$i$.
+Abtrennen der ersten Tiefe liefert
+\[
+ 3B_i+D=2^{a_i}B_{i+1}.
+\]
+Da $D$ zu sechs teilerfremd ist, bleibt $g=\gcd(B_i,D)$ konstant. Jeder Zähler ist wegen seines ersten Summanden ungerade. Also sind $p_i=B_i/g$ und $q=D/g$ teilerfremd und ungerade mit
+\[
+ 3p_i+q=2^{a_i}p_{i+1}.
+\]
+Teilbarkeit ergibt $q=1$. Die ungeraden Ziele erzwingen exakte Tiefen. Der erste Wert übersteigt eins und kehrt zurück. Der Fixpunkt eins kommt daher nie vor. Ausmultiplizieren jeder Kante liefert den klassischen Zyklus. Die kürzeste Rückkehr entfernt Wiederholungen.
+
+\parttitle{2 \quad Was bleibt invariant?}
+Bei $B=D$ erzwingt die Ungeradheit in der Rotationsformel $a_0=2$ und $B_1=D$. Induktion liefert nur Zweien. Umgekehrt ergeben lauter Zweien $B=4^k-3^k$. Bei $m$ Wiederholungen wachsen $B$ und $D$ um denselben Faktor
+$\sum_{j=0}^{m-1}2^{A(m-1-j)}3^{kj}$.
+Somit bleibt $q$ unverändert. Für $(1,1,3)$ ist $q=5$, die Reste sind $4,1,4$.
+\newpage
+\head{02 \quad Ein Teilausschluss}
+{\LARGE\bfseries\color{ink}Benachbarte gleiche Blöcke\par}
+\parttitle{3 \quad Eine Nennerschranke}
+Sei $D>0$. Eine zyklische Zerlegung in Blöcke gleicher Länge $l$ und Tiefensumme $a$ enthalte mindestens zwei Typen und ein identisches Nachbarpaar. Seien $L,H$ die extremen Blockzähler und $s=2^a$, $r=3^l$. Dann gilt
+\[
+ \boxed{q(H-L)\ge 2s^2,\qquad q>2^{l+2}s/r.}
+\]
+Beweis. Es ist $s>r$. Die Rekursion $s y_{j+1}=r y_j+q C_j$ an den Blockgrenzen mit Blockzähler $C_j$ ergibt
+\[
+ qL\le (s-r)y_j\le qH
+\]
+durch Betrachtung des kleinsten und größten Ziels. Über dem gleichen Paar seien $x,y,z$ die drei Grenzzähler. Bei $x=y$ erzwingen Determinismus und exakte Bewertungen lauter gleiche Blöcke. Andernfalls gilt
+$s(z-y)=r(y-x)$.
+Beide Differenzen sind gerade. Teilerfremdheit liefert $2s\mid y-x$. Daher
+\[
+ 2s^2\le s|y-x|=|qC_j-(s-r)x|\le q(H-L).
+\]
+Jede lokale Präfixsumme an Position $i$ ist höchstens $a-l+i$. Daher
+$H\le s((3/2)^l-1)<sr/2^l$.
+Damit folgt die Behauptung.
+
+\parttitle{4 \quad Grenzen und Kontrollen}
+Für $X=(1,1,3)$ und $Y=(1,2,2)$ sind die Wörter $X^mY$, $m\ge2$, wegen des einzigen Zweierpaars primitiv. Der Satz schließt sie alle aus. Teilerfremde $k,A$ lassen keine solche Zerlegung zu.
+
+Eine Eins gefolgt von $n\ge5$ Zweien liefert dagegen $B>D$ und
+\[
+ (B\bmod D)/D=2/(2(4/3)^n-3)\longrightarrow0.
+\]
+Damit entfällt eine gleichmäßige relative Lücke. Lean deckt die Äquivalenz und die schwächere lokale Ungleichung mit $s^2$ ab. Das gesamte Blockargument ist ein Papierbeweis.
+
+Runde 28, P1 schloss für $q=1$ schon Wiederholungen in primitiven Wörtern mit kontrahierenden Blöcken gleicher Tiefensumme aus. Hier wird $q$ über die Spannweite der Blockzähler abgeschätzt.
+
+{\footnotesize\color{ink}
+Quellen\quad Böhm--Sontacchi (1978), Prop. 4--5. Lagarias (1990), Thm. 2.1.
+Belaga--Mignotte (2006), Thm. 4--5. Hong (2026), v1, p. 2.
+baton\_relay (2026), v1, Lemma 7.2. Vollständige Nachweise in s01/sources.bib.}
+\end{document}

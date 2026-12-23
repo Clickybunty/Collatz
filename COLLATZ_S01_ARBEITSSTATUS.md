@@ -10,3 +10,9 @@ Für den Neuaufbau läuft s01/build.py in einem frischen temporären Verzeichnis
 ## Arbeitsstand II
 
 7d96eba sichert den ersten Entwicklungsstand. Alle 108 Projektmodule wurden neu gebaut. Grain.lean mit pairGap hat 27 geprüfte Wurzeln, einschließlich der positiven und negativen Nanoda-Kontrolle. S01-B und die zweite Elimination sind als Papierbeweise ausgearbeitet. Die Kontrollen bestätigen 181048 Blockfolgen und 187728 Zweilauffälle. Nächste Schritte sind Manuskripte, Transfer, Literatur und Archiv.
+
+## Arbeitsstand III · fachlicher Abschluss
+
+Die Manuskripte, 40 Antworten, Transfermatrix und Gegenprüfungen liegen vor. Der isolierte Wiederholungslauf replay.py bestätigte alle neun Ergebnisse einschließlich 55781 Schnitten. Die Kontrollen wurden nach der Korrektur des relativen Restes wiederholt. Keine Rechnung läuft weiter. Offene Mathematik ist T3, insbesondere bei fehlender kontrahierender Zerlegung. Die universelle Restschranke wurde nicht bewiesen.
+
+Technischer Fortsetzungspunkt ist die Archivierung mit s01/archive.py build aus dem geprüften Quellencommit und danach check. Das separate Auslieferungsprotokoll dokumentiert den Vollzug. V01-B T0051 und sämtliche nachgeordneten Vorhaben bleiben zurückgestellt.

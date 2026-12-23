@@ -26,3 +26,9 @@ X=(1,1,3), Y=(1,2,2). Für jedes m≥2 ist X^mY primitiv. Das einzige benachbart
 Ohne Variation der Blöcke sind x=y und die Wiederholungen von (2) Gegenbeispiele. Ohne gemeinsame Summe fehlt die einheitliche Hülle. Ohne identisches Nachbarpaar bleibt ein zusätzlicher Offset in der Differenz. Für rein alternierende zwei Typen genügt die Reduktion auf zwei Blöcke. Bei drei oder mehr Typen muss das nicht gelten. Insbesondere erlaubt ggT(k,A)=1 überhaupt keine solche echte Gleichzerlegung. Dieser Restfall ist wissenschaftlich entscheidend.
 
 Eine interpretative Grenze liegt in der Wahl des Fensters. Der alte Test einer festen Tiefe würde eine einheitliche Wiederholung voraussetzen. Hier wird für jedes vorliegende Wort nur eine nachgewiesene Zerlegung benutzt.
+
+## Trennung von Runde 28
+
+Für X=(1,1,3) und das jetzt einstellige Y=(2) liefert die Rechnung aus [Fehlendes Lemma](COLLATZ_S01_FEHLENDES_LEMMA.md) q≥32^m/7 für X^mY, m≥1. Genauer gilt D=4·32^m−3·27^m und 5B−19D=−14·32^m. Also teilt g die 14 und ist ungerade. Genau bei 7∣D teilt sieben auch B. Modulo sieben gilt hierfür 3^m≡−1, weil 32/27≡3 und 3/4≡−1. Die Ordnung ist sechs, folglich g=7 für m≡3 mod 6 und sonst g=1.
+
+Wähle nun n=4t+1 mit t≥1 und m=(2^n−2)/5. Dann ist m positiv, ganz und gerade, also q=D. Die Gesamtsumme A=2^n lässt bei einer zyklischen Zerlegung in mindestens drei gleichsummige Teile nur Zweierpotenzen als Teilezahl zu, also mindestens vier Teile. Sortiert man ihre Startstellen nach der Präfixsumme in [0,A), haben sie konstanten Abstand A/Teilezahl, teilerfremd zu fünf. Die ersten vier müssten vier verschiedene Reste modulo fünf besitzen. Alle möglichen Startstellen haben aber Rest 0,1 oder 2. Zwei gleiche Teile wären wegen Primitivität unmöglich. Somit liegt diese unendliche Familie außerhalb des Wiederholungsverbots von R28 P1 B, auch bei ungleichen Längen und freier Rotation. Dies trennt zwei Kriterien, ohne Vorrang gegenüber sämtlichen anderen Tests zu behaupten.

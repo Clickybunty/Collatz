@@ -1,0 +1,88 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,xcolor}
+\usepackage[margin=26mm]{geometry}
+\definecolor{ink}{RGB}{20,59,80}
+\definecolor{accent}{RGB}{0,110,110}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\newcommand{\parttitle}[1]{\par\medskip{\large\bfseries\color{accent}#1}\par}
+\newcommand{\head}[1]{{\sffamily\color{accent} S01\quad / \quad COLLATZ\hfill #1}\par{\color{ink}\hrule}\medskip}
+\raggedright
+\begin{document}
+\head{01 \quad Model}
+{\LARGE\bfseries\color{ink}One divisibility test for Collatz cycles\par}
+{\small Stevan Menicanin \quad / \quad ChatGPT \quad / \quad AG Codex \hfill 23.12.2026}
+
+We characterize positive cycles and bound the reduced denominator for a family of words. The general exclusion remains open.
+
+\parttitle{1 \quad The arithmetic criterion}
+Take a nonempty word of positive depths. Indices start at zero. Write
+\[
+ S_i=\sum_{j<i}a_j,\quad A=S_k,\quad
+ B=\sum_{i=0}^{k-1}3^{k-1-i}2^{S_i},\quad D=2^A-3^k.
+\]
+An additional positive cycle exists if and only if some word satisfies
+\[
+ \boxed{\quad D>0,\qquad D\mid B,\qquad B>D.\quad}
+\]
+Indeed, multiplying successive edges by the preceding powers of two yields
+$2^A x_k=3^k x_0+B$.
+Return above one gives the three tests. Conversely let
+$B_i$
+be the numerator after rotating left by
+$i$.
+Splitting off the first letter gives
+\[
+ 3B_i+D=2^{a_i}B_{i+1}.
+\]
+Since $D$ is coprime to six, $g=\gcd(B_i,D)$ is constant. Each numerator is odd, by its first summand. Thus $p_i=B_i/g$ and $q=D/g$ are coprime and odd, with
+\[
+ 3p_i+q=2^{a_i}p_{i+1}.
+\]
+Divisibility gives $q=1$. The odd targets force the exact depths. The first state exceeds one and returns, so the fixed point one never occurs. Expanding each edge gives the classical cycle. A shortest return removes repetitions.
+
+\parttitle{2 \quad What is invariant?}
+If $B=D$, oddness in the rotation identity forces $a_0=2$ and $B_1=D$. Induction gives only twos. Conversely all twos give $B=4^k-3^k$. Repeating a word $m$ times multiplies both $B$ and $D$ by
+$\sum_{j=0}^{m-1}2^{A(m-1-j)}3^{kj}$.
+Thus $q$ is unchanged. For $(1,1,3)$ it equals five, while the residues are $4,1,4$.
+\newpage
+\head{02 \quad A partial exclusion}
+{\LARGE\bfseries\color{ink}Repeated adjacent blocks\par}
+\parttitle{3 \quad A denominator bound}
+Suppose $D>0$ and a cyclic decomposition into blocks of common length $l$ and depth sum $a$ contains at least two types and two consecutive identical blocks. Let $L,H$ be the extreme block numerators. Put $s=2^a$, $r=3^l$. Then
+\[
+ \boxed{q(H-L)\ge 2s^2,\qquad q>2^{l+2}s/r.}
+\]
+Proof. Since $s>r$, the recurrence $s y_{j+1}=r y_j+q C_j$ at block boundaries with block numerator $C_j$ gives
+\[
+ qL\le (s-r)y_j\le qH
+\]
+by considering the smallest and largest targets. Across the equal pair let the three boundary numerators be $x,y,z$. If $x=y$, determinism and exact valuations force every block to be identical. Otherwise
+$s(z-y)=r(y-x)$.
+Both differences are even. Coprimality yields $2s\mid y-x$. Thus
+\[
+ 2s^2\le s|y-x|=|qC_j-(s-r)x|\le q(H-L).
+\]
+Every local prefix has sum at most $a-l+i$ at position $i$. Hence
+$H\le s((3/2)^l-1)<sr/2^l$.
+This proves the claim.
+
+\parttitle{4 \quad Limits and checks}
+For $X=(1,1,3)$ and $Y=(1,2,2)$ the words $X^mY$, $m\ge2$, are primitive by the unique pair of twos. The theorem excludes them all. A coprime pair $(k,A)$ admits no such decomposition.
+
+In contrast, one followed by $n\ge5$ twos gives $B>D$ and
+\[
+ (B\bmod D)/D=2/(2(4/3)^n-3)\longrightarrow0.
+\]
+This rules out a uniform relative gap. The Lean proof covers the equivalence and the weaker local inequality with $s^2$. The full block argument above is a paper proof.
+
+Project round 28, P1 already excluded repeated blocks for $q=1$ in primitive words partitioned into contracting blocks of equal depth sum. Here the bound on $q$ uses the range of block numerators.
+
+{\footnotesize\color{ink}
+Sources\quad Böhm--Sontacchi (1978), Prop. 4--5. Lagarias (1990), Thm. 2.1.
+Belaga--Mignotte (2006), Thm. 4--5. Hong (2026), v1, p. 2.
+baton\_relay (2026), v1, Lemma 7.2. Full references in s01/sources.bib.}
+\end{document}
