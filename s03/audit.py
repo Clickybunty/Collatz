@@ -11,7 +11,8 @@ for mod in root['modules']:
  assert audit['positive'][0]==0 and audit['negative'][0]!=0
  for n in audit['roots']:
   short=n.split('.')[-1]
-  sig=src.split('theorem '+short+' ',1)[1].split(':=',1)[0].strip()
+  decl=src.split('theorem '+short+' ',1)[1]
+  sig=decl.split(':= by' if short=='modelSudoku' else ':=',1)[0].strip()
   line=next(l for l in log.splitlines() if "'"+n+"'" in l)
   assert all(x in ['propext','Classical.choice','Quot.sound'] for x in line.split('[')[1].split(']')[0].split(', '))
   theorems[n]=dict(module=mod,signature=sig,axioms=line,imports=re.findall('^import (.*)',src,re.M),lean=True,nanoda=True)

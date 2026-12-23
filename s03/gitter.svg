@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360">
+<rect width="900" height="360" fill="#f3f6fa"/>
+<g font-family="Segoe UI, sans-serif" fill="#163448">
+<text x="32" y="46" font-weight="bold" font-size="24">Wann passt ein Vielfaches von 48 in das offene Intervall?</text>
+<text x="32" y="78" font-size="16">Aus 24q &lt; x &lt; 29q folgt 29q &lt; x + 5q &lt; 34q.</text>
+<g stroke="#93a6b0" stroke-dasharray="4 4">
+<path d="M130 110v173"/><path d="M269.2 110v173"/><path d="M408.4 110v173"/><path d="M547.5999999999999 110v173"/><path d="M686.8 110v173"/><path d="M826 110v173"/>
+</g><g font-size="16" text-anchor="middle">
+<text x="130" y="309">0</text><text x="269.2" y="309">48</text><text x="408.4" y="309">96</text><text x="547.5999999999999" y="309">144</text><text x="686.8" y="309">192</text><text x="826" y="309">240</text>
+<text x="66" y="143">q = 1</text><rect x="214.1" y="126" width="14.5" height="20" fill="#127d76"/><text x="221.35" y="121">(29, 34)</text><text x="66" y="203">q = 5</text><rect x="550.5" y="186" width="72.5" height="20" fill="#127d76"/><text x="586.75" y="181">(145, 170)</text><text x="66" y="263">q = 7</text><rect x="718.6999999999999" y="246" width="101.5" height="20" fill="#127d76"/><text x="769.4499999999999" y="241">(203, 238)</text>
+</g></g></svg>

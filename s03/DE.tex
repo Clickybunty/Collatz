@@ -1,0 +1,71 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,xcolor}
+\usepackage[margin=26mm]{geometry}
+\definecolor{sea}{RGB}{0,92,102}
+\pagestyle{plain}
+\setlength\parindent{0pt}\setlength\parskip{6pt}
+\newcommand{\head}[1]{\par\medskip{\large\bfseries\color{sea}#1}\par}
+\begin{document}
+{\color{sea}\bfseries S03 \quad / \quad Forschungsbericht \hfill Collatz}\par
+{\LARGE\bfseries Lokale Kongruenzen und rationale Zyklen}\par
+Projektleitung Stevan Menicanin \quad KI-Unterstützung ChatGPT, Codex
+
+Wir beweisen eine Nennergrenze für beliebig lange Verkettungen. Der allgemeine Zyklusausschluss und die Frage unbeschränkter Bahnen bleiben offen.
+
+\head{1 \quad Zähler und Differenzen}
+Für ein zyklisches Wort positiver Tiefen der Länge $k$ setzen wir
+\[
+ S_j=\sum_{i<j}a_i,\quad D=2^{S_k}-3^k>0,\quad
+ B=\sum_{j<k}3^{k-1-j}2^{S_j}.
+\]
+Linksrotation liefert $2^{a_i}B_{i+1}=3B_i+D$.
+Da $\gcd(D,6)=1$, ist $g=\gcd(B_i,D)$ konstant. Schreibe $x_i=B_i/g,\ q=D/g$.
+Bei $q=1$ ist jede ganzzahlige Linearkombination $L$ der Zähler durch $D$ teilbar. Entfernt man aus $|L|>0$ alle Faktoren 2 und 3, bleibt $H=mD$ mit $m\equiv\pm1\pmod 6$. Insbesondere schließt $0<H<5D$, $H\ne D$ die Ganzzahligkeit aus.
+
+\head{2 \quad Ein lokales Gitter}
+An einer Stelle mit Tiefenfolge $2,1,2$ gelten für vier aufeinanderfolgende reduzierte Zähler
+\[
+ 4x=3u+q,\qquad 2y=3x+q,\qquad 4z=3y+q.
+\]
+Daher $x\equiv q\pmod3$, $x+5q=8(z-x)\equiv0\pmod{16}$
+wegen der Ungeradheit. Bei $24<x/q<29$,
+muss ein Vielfaches von 48 in $(29q,34q)$ liegen. Für $q=1,5,7$ ist das unmöglich. Daher $\boldsymbol{q\ge11}$.
+
+Jeder kontrahierende Block führt die Höhe auf ein striktes gewichtetes Mittel aus ihr und seinem Fixpunkt $B/D$. Liegen alle Blockfixpunkte in $(24,29)$, gilt dies auch an jedem zyklischen Blockrand, wie Minimum und Maximum zeigen. Die folgenden Blöcke erlauben beliebige Verkettungen.
+\begin{center}\begin{tabular}{lrrrr}
+\hline
+ &12122&12212&1212122212&1222222112112\\
+$B$&319&367&161101&12133391\\
+$D$&13&13&6487&502829\\\hline
+\end{tabular}\end{center}
+Jeder Schnitt liefert das benötigte Muster. Der allgemeine Schnittsatz wurde in Lean geprüft (Collatz.S03.cutFamily).
+\newpage
+{\color{sea}\bfseries S03 \quad / \quad Grenzen der Überdeckung}
+\head{3 \quad Beliebige Tiefen in kurzen Blöcken}
+Für einen kontrahierenden Block von $n\le10$ Schritten und Summe $A$ maximiert die Aufnahme aller zusätzlichen Halbierungen im ersten Schritt sämtliche inneren Präfixsummen. Der größte Fixpunkt ist
+\[
+ \frac{3^{n-1}+2^{A-n+1}(3^{n-1}-2^{n-1})}{2^A-3^n}.
+\]
+Dieser Ausdruck fällt mit $A$. Bei jeweils kleinstem zulässigem $A$ ist das Maximum über die zehn Längen $2473571/6487$. Für $q=1,5,7$ genügen damit Randzähler bis 381, 1906 bzw. 2669. Von jedem zulässigen niedrigen Zustand muss die erste Rückkehr in diesen Bereich nach höchstens zehn Schritten erfolgen.
+
+Zwei endliche Graphrechnungen in bounded.py, mit Erstwiederkehr und mit allen Zwischenzuständen, ergeben nach Prüfung kontrahierender Zerlegungen dieselben primitiven Ausnahmen bis Rotation.
+\[
+ q=1:\ (2)\qquad q=5:\ (3),(1,1,3),(1,2,2)\qquad q=7:\ (1,3).
+\]
+Diese Klassifikation ist ein externes Rechenergebnis. Eine Zerlegung mit kurzen kontrahierenden Blöcken ist eine echte Einschränkung.
+
+\head{4 \quad Drei Wörter der Länge 306}
+Anzahl der Zeugen beim Übergang von $H<D$ zur erweiterten Grenze. Die Gewichte sind $(1,-1)$, $(1,1,-2)$, $(1,1,-1,-1)$
+an verschiedenen Stellen.
+\begin{center}\begin{tabular}{lccc}\hline
+ & P & T & Q\\\hline
+combined306 & $0\to27$ & $0\to32$ & $44\to166$\\
+valley306 & $4\to13$ & $0\to25$ & $49\to199$\\
+candidate & $0\to0$ & $0\to0$ & $15\to63$\\\hline
+\end{tabular}\end{center}
+Das letzte Wort widerlegt die gemeinsame erweiterte Paar- und Dreierhypothese. Zwei exakte Programme prüfen die Treffermengen. Die allgemeine Viererfrage bleibt offen. Lean und Nanoda bestätigen 59 Theoremwurzeln, darunter den konkreten Dreierausschluss des ersten Wortes. Die Tabelle wurde extern berechnet.
+
+{\small Grundlagen \quad M. Kaneda, Two Remarks on the Collatz Cycle Conjecture, Fibonacci Quarterly 53 (2015), Sec. 3. \quad Daten und Beweise \quad S03, models.py, independent.py, Bridge.lean, sources.bib.}
+\end{document}

@@ -1,0 +1,5 @@
+# S03 · Vorschlag zur späteren Entscheidung
+
+S04 bleibt gesperrt. Empfohlen wird eine Umstellung auf Beweise an Blockgrenzen. Erste Aufgabe wäre die Formalisierung des Maximums für feste Länge und des Graphzertifikats aus BLOCKKLASSIFIKATION. Ein Prüfer kann zu jedem niedrigen Zustand entweder eine genaue Rückkehrkante oder zehn nachweislich zu hohe Bilder verlangen. Ein streng fallender ganzzahliger Rang auf den übrigen Kanten zertifiziert Azyklizität außerhalb der erlaubten Komponenten.
+
+Danach sollten Wörter mit langen Abschnitten ohne kontrahierenden Schnitt untersucht werden. Ein minimaler positiver Gesamtdriftabschnitt hat für jeden echten Anfang 2^S≤3^j. Das gibt einseitige Wachstumsschranken. Zu zeigen wäre, ob benachbarte solche Abschnitte die CRT-Intervalle an ausgewählten Übergängen verengen. Die Langabschnitte mit kleiner positiver Potenzdifferenz sind gezielte Gegenproben. Parallel bleibt Q5 eine widerlegbare Kontrollhypothese. Eine bloße Vergrößerung der Formzahl verdient geringere Priorität.

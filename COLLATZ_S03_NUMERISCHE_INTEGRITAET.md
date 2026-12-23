@@ -1,0 +1,7 @@
+# S03 · Rechenmodell
+
+Alle entscheidenden Differenzen und Vergleiche verwenden Python-Ganzzahlen, Fraction oder Lean ℤ und ℕ. Vor dem natürlichen Übergang muss die Potenzdifferenz positiv sein. Kein Logarithmus, Gleitkommaquotient oder gerundeter Tabellenwert entscheidet einen Treffer. Zufallswerte in hunt.py steuern nur die Worterzeugung, die Suche ist mit Startwert 310 reproduzierbar. Sie verwirft sogar H=D bei der Suche nach einem Ausfall. Die definitive Prüfung erfolgt unabhängig. assert muss aktiv sein.
+
+performance.json dokumentiert Python 3.13.6 unter Windows. models.py benötigte rund 27,55 s mit beobachtetem RSS bis 32 837 632 Byte, small.py 3,26 s und 42 938 368 Byte. Die Abtastung alle 20 ms ist keine garantierte Spitzenmessung. measure.py benötigt psutil. Die exakten Vergleichslasten und Potenzdifferenz-Bitlängen stehen in structure.json. Bei k=971 und 47468 wären bereits je Wort über 10¹¹ bzw. 6·10¹⁷ disjunkte Viererformen möglich. Dort und bei k=41 wurde nur das jeweilige mechanische Wort geprüft. Alle fünf Parameter haben D>0 und ggT(A,k)=1. Die Inversrotation liefert eine einzelne Präfixänderung und Kern eins.
+
+Die S02-Zähler werden direkt und rekursiv verglichen. Die CSV-Abdeckung verwendet erneut geprüfte positive Zeugen und vollständige negative Paarprüfungen. Rückkehrgraph und direkte Boxprüfung trennen zwei endliche Reduktionen. M01s Warnung vor angezeigten Nullen ist durch exakte Vergleiche berücksichtigt. Die Archivprüfung vergleicht reproduzierte Daten unter Normalisierung der Zeilenenden.
