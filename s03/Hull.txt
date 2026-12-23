@@ -1,0 +1,3 @@
+'Collatz.S03.cyclicLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.S03.hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.S03.blockPrice' depends on axioms: [propext, Classical.choice, Quot.sound]

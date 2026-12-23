@@ -1,0 +1,5 @@
+'Collatz.S03.lattice' depends on axioms: [propext, Quot.sound]
+'Collatz.S03.denominator' depends on axioms: [propext, Quot.sound]
+'Collatz.S03.localBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.S03.enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.S03.familyBound' depends on axioms: [propext, Classical.choice, Quot.sound]

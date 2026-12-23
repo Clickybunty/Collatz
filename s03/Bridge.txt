@@ -1,0 +1,4 @@
+'Collatz.S03.segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.S03.cutFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.S03.modelSudoku' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.S03.matrixObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

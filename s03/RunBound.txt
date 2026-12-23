@@ -1,0 +1,2 @@
+'Collatz.S03.runBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.S03.equalRun' depends on axioms: [propext, Classical.choice, Quot.sound]

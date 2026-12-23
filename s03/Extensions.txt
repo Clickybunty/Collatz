@@ -1,0 +1,5 @@
+'Collatz.S03.exactThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.S03.noThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.S03.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.S03.extraFactors' depends on axioms: [propext, Quot.sound]
+'Collatz.S03.gap35' depends on axioms: [propext, Classical.choice, Quot.sound]
