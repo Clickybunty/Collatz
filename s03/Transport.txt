@@ -1,0 +1,8 @@
+'Collatz.S03.weightedStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.S03.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.S03.multi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.S03.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.S03.columnTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.S03.boundaryEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.S03.oddBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.S03.backwardResidue' depends on axioms: [propext, Classical.choice, Quot.sound]

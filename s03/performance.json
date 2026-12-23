@@ -1,0 +1,14 @@
+{
+ "python": "3.13.6",
+ "system": "Windows",
+ "runs": {
+  "models": {
+   "seconds": 27.545851300000322,
+   "sampledRSS": 32837632
+  },
+  "small": {
+   "seconds": 3.2628984000002674,
+   "sampledRSS": 42938368
+  }
+ }
+}

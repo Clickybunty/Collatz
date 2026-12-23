@@ -1,0 +1,35 @@
+{
+ "roots": [
+  "Collatz.S03.weightedStep",
+  "Collatz.S03.initial",
+  "Collatz.S03.multi",
+  "Collatz.S03.balanced",
+  "Collatz.S03.columnTransfer",
+  "Collatz.S03.boundaryEq",
+  "Collatz.S03.oddBoundary",
+  "Collatz.S03.backwardResidue"
+ ],
+ "config": {
+  "export_file_path": "TransportAudit.ndjson",
+  "num_threads": 2,
+  "permitted_axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true
+ },
+ "nanoda": "a76bed8bc1091842ea7f85996464687ca3945edc6f8194237bf6963503d2d31b",
+ "bytes": 18685933,
+ "exportDiagnostics": "",
+ "positive": [
+  0,
+  ""
+ ],
+ "negative": [
+  1,
+  "Error: export file declares unpermitted axiom \"propext\"\n\nrun with `-h` or `--help` for help\n"
+ ]
+}
