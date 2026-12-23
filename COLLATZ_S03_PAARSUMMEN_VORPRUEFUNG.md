@@ -1,0 +1,21 @@
+# Beratung S03 · G · Kapazität, Energie und Kollisionen
+
+**G1–G4.** Für n verschiedene Zahlen x₁<…<xₙ hat die eingeschränkte Paarsummenmenge mindestens 2n−3 Elemente durch die steigende Kette x₁+x₂,…,x₁+xₙ,x₂+xₙ,…,xₙ₋₁+xₙ. Arithmetische Folgen zeigen Schärfe. Verschiedenheit der B folgt bei Primitivität durch deterministische Fortsetzung mit ungeradem Ziel. Gleiche Summen verschiedener Paare müssen dann disjunkte Indizes besitzen. Sind zwei Summen verschieden, aber teilen einen Index, so bleibt ein Paartest. Ohne vorherigen Ausschluss aller Paarzeugen ist das kein echter Viererbeweis.
+
+Gleiche Summen geben L=0. Bei einem gemeinsamen Schritt bleibt das so. Bei einem einzigen abweichenden Exponenten ist null wegen der genauen Zweierbewertung unmöglich. Bei einer Abweichung auf jeder Seite mit gleichem d und verschiedenen Zielen löst sich die Gleichheit im nächsten Schritt. Eine Gleichheit verlangt bei jeder Kreuzpaarung gleiche p-Bewertungen der beiden Differenzen. Diese notwendigen Bedingungen ermöglichen eine unabhängige Obergrenze für die Vielfachheit.
+
+**G5–G9.** Schreibe r(s) für die Anzahl ungeordneter Paare verschiedener Stellen mit Summe s. Die eingeschränkte Energie E=Σ r(s)² ist mindestens die Paarzahl M. E=M bedeutet schwache Sidon-Eigenschaft. Eine echte Sidon-Aussage müsste auch 2Bᵢ berücksichtigen. Zur üblichen geordneten Energie geht man über 2r(s)+1_{s∈2·X} als Darstellungszahl über, wobei 2·X die Verdopplungen meint. Bei hoher üblicher Energie liefert Balog–Szemerédi–Gowers eine strukturierte Teilmenge. Freiman-Theorie kann Mengen mit kleiner Verdopplung in verallgemeinerten arithmetischen Progressionen unterbringen. Weder der Übergang zu zyklisch aufeinanderfolgenden Stellen noch eine Kollision mit der Collatz-Dynamik folgt daraus. Für die geometrische Familie im Gegenmodellbericht sind die Summen sogar beweisbar verschieden, trotz stark repetitivem Wort.
+
+**G10–G14.** Bei N≥2 verschiedenen Summen einer Restklasse modulo U=2^a3^b sind die N−1 positiven Nachbarabstände Vielfache von U und addieren sich zur Spannweite W. W<(N−1)UD genügt. Gleichheit reicht nicht. Für Summanden aus [l,h] gilt W≤2(h−l). Bei getrennten Intervallen addieren sich ihre Breiten. In einem tatsächlichen Zyklus sind alle Abstände sogar Vielfache von UD. Ohne Teilbarkeitshypothese genügt bereits das Ausbleiben aller Paar- und Viererzeugen für die Schranke N≤1+⌊W/(UD)⌋. Zwei Zählerbänder können über eine feste Restklasse ihrer Summen gekoppelt werden. Vorwärts- und Rückwärtsspalten liefern dafür unabhängig Kandidaten.
+
+Beide S02-Modelle bei 306 erreichen mit 46665 das Maximum. Im kombinierten Fall liegen beide erfolgreichen Zweiergruppen bei U=2^20 in Klassen mit genau zwei Werten. Bei valley306 fehlt bei diesem U jeder solche Nachbarabstand. Auch das Fünferwort ist schwach Sidon und besitzt keinen echten Viererzeugen. Somit genügt maximale Vielfalt allein nicht.
+
+## Ein testbares verschärftes Kriterium
+
+Sei eine vorab ausgewählte Familie von M>0 Indexpaaren auf dieselbe glatte Restklasse und ein Intervall der Länge W beschränkt. Setze K=1+⌊W/(UD)⌋. Konstruiere einen Graphen auf den Paaren, in dem eine Kante bedeutet, dass Gleichheit durch einen unabhängigen Test ausgeschlossen ist. Eine einfache Wahl ist der ungerade Minimalrand im Spaltenlemma, außerdem ein gemeinsamer Index bei verschiedenen Zählern. Für diesen Graphen gilt bei Fehlen beider Zeugen
+
+    chromatische Zahl ≤ N ≤ K,    M² ≤ N E ≤ K E.
+
+Die erste Aussage folgt durch Färben nach dem tatsächlichen Summenwert, die zweite durch Cauchy–Schwarz. Also genügt eine Clique der Größe K+1 oder eine unabhängige Energieschranke E<M²/K. Ist H die Zahl der noch möglichen ungeordneten Kollisionspaare verschiedener Knoten, so gilt E≤M+2H. Das ist ein ganzzahlig prüfbarer Test ohne Berechnung der tatsächlichen Summengleichheiten. Die Restklasse und die Hülle müssen vorab abgesichert sein. Mit exakt aus B berechneten Summen wäre eine direkte Abstandsprüfung einfacher.
+
+Für einen reinen Viererzeugen beschränke die Knoten auf eine Paarfamilie ohne gemeinsam benutzte Stellen oder setze das Fehlen eines Paartreffers voraus. Im ersten Fall kostet die Beschränkung viele Knoten, im zweiten kann jedes positive kurze Ergebnis nur vier verschiedene Stellen betreffen.

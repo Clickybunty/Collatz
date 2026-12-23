@@ -1,0 +1,22 @@
+# Beratung S03 · Quellen und Abgrenzung
+
+## Collatz und affine Kodierung
+
+- D. J. Bernstein und J. C. Lagarias, [The 3x+1 conjugacy map](https://websites.umich.edu/lagarias/doc/bernstein.pdf), 1996. Die Konjugation zur Verschiebung auf den 2-adischen Zahlen erklärt, warum gemeinsame endliche Paritätsstücke kongruente Startwerte liefern. Die vierfache Erhaltung bei gleicher Tiefe folgt bereits durch Subtraktion der affinen Zweige. Die Bezeichnung Synchronisation bedeutet hier gemeinsames Lesen gleicher Symbole, nicht Verschmelzen verschiedener Zustände.
+- J. López und P. Stoll, [The 3x+1 conjugacy map over a Sturmian word](https://math.colgate.edu/~integers/j13/j13.pdf), 2009, Definition 13, (7)–(8), Lemma 14. Gewichtete Präfixsumme, Verkettung und rationale Periodenformel. S02 nutzte zudem Lemma 19 für mechanische Wörter. Das Ausgleichen ganzer Präfixspalten ist eine Anwendung der Summendarstellung.
+- J. C. Lagarias, [The set of rational cycles for the 3x+1 problem](https://doi.org/10.4064/aa-56-1-33-53), 1990. Bibliografischer Bezug aus S01, hier keine erneute vollständige Prüfung des Originals. C. Hercher, [JIS 26](https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/hercher5.pdf), 2023, Satz 23, liefert einen unabhängigen Ausschluss bei höchstens 91 lokalen Minima. Ein solcher Periodenausschluss beweist keine Größenüberdeckung rationaler Wortmodelle.
+
+## Summenmengen
+
+- Y. Wang und M. Tang, [Restricted sumsets in ℤ](https://arxiv.org/abs/2402.01471), Version 3, 2024. Weitergehende Freiman–Lev-Schranken hängen von normalisiertem Durchmesser und Lage der Elemente ab. Die hier benutzte Schranke 2n−3 ist elementar. Vor Verwendung spezieller stärkerer Sätze sind Translation, Teilung durch den Differenzen-ggT und sämtliche Durchmesserbedingungen zu prüfen.
+- J. Ma und Q. Tang, [Largest Sidon subsets in weak Sidon sets](https://arxiv.org/abs/2602.23282), 2026, Begriffe im Abstract. Die Verschiedenheit eingeschränkter Paarsummen erlaubt Gleichungen mit einem verdoppelten Einzelwert. Sie verbietet daher nicht jede dreigliedrige arithmetische Progression.
+- C. Reiher und T. Schoen, [Note on the Theorem of Balog, Szemerédi, and Gowers](https://arxiv.org/abs/2308.10245), 2023. Hohe geordnete additive Energie liefert eine große Teilmenge mit kleiner Differenzmenge. Eine einzelne Restklasse ausgewählter Paare ist nicht automatisch ein solches Ausgangsset.
+- B. Green und I. Z. Ruzsa, [Freiman's Theorem in an arbitrary abelian group](https://arxiv.org/abs/math/0505198), 2005, und E. Breuillard, B. Green und T. Tao, [Small doubling in groups](https://arxiv.org/abs/1301.7718), 2013. Kleine Verdopplung in ℤ ermöglicht eine Einbettung in eine verallgemeinerte Progression. Um die Ordnung im Zyklus zu kontrollieren, braucht es eine zusätzliche Brücke von der Menge zur Nachfolgerabbildung.
+
+## Faktoren und eigene Vorgeschichte
+
+Die Ausnahme d=6 für die Basis zwei folgt aus dem klassischen Satz von Zsigmondy, siehe [Darstellung von B. Michels](https://bartmichels.github.io/files/zsigmondy_en.pdf). Die benötigte Bewertungsformel ist in der mathematischen Anlage hergeleitet. Der glatte Anteil einer Differenz wird hier nur über die Primstellen 2 und 3 definiert. Aus der Existenz primitiver Primteiler folgt kein Satz über die Dichte kleiner bereinigter Abstände.
+
+M01, Methodenkatalog 03, 19, 34, enthält diskrete Analysis, Präfixpartitionen und additive Kombinatorik über Prouhet-Ausgleich. M02, Neue Methoden 27 und 59, betrachtet Gleichlauf von Bildern und Newton-Identitäten. Die Fälle hier betreffen die Summen verschiedener Positionen und deren gleichzeitige symbolische Fenster. R32 prüfte bereits Wiedergewinn von Primfaktoren. R28 und S01 behandeln kontrahierende Wiederholungen. R39 und R41 liefern Minimums- und Randbedingungen. R46–48 motivieren Bänder, Fenster und Belegungsdefizite. R49–51 warnen vor der Verwechslung lokaler Merkmale mit globaler Erreichbarkeit. Pascal-Differenzen bis Ordnung 305 am kombinierten Modell sind durch S02 erledigt. Die dortige negative Aussage wird nicht auf freie Koeffizienten übertragen.
+
+Die Recherche war eine gezielte Vorprüfung. Ein ergänzender Webabruf der Balog-Notizen bei Georgia Tech schlug fehl. Für diese Frage wird die zugängliche Arbeit von Reiher und Schoen verwendet. Keine umfassende Prioritätsprüfung zu symbolischer Synchronisation, glatten Differenzen oder Überdeckungen. Für wechselnde Paarungen, die Fensterverschärfung und die Daten ist die internationale Priorität offen. Die historischen semantischen Vorbehalte von V01 und V01-B bleiben gültig.
