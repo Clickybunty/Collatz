@@ -1,0 +1,905 @@
+[
+ {
+  "author": "Clickybunty",
+  "commit": "cdd8c425a842adf273bb06ae5950e4956ac91315",
+  "date": "2025-01-29T11:55:10+01:00",
+  "parents": "",
+  "subject": "Collatz-Universal-Bound"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "8dd3fdff0035d4adc8f6094a21fc845910792fab",
+  "date": "2025-01-29T12:05:39+01:00",
+  "parents": "cdd8c425a842adf273bb06ae5950e4956ac91315",
+  "subject": "Readme mit Download"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "98f0445a6b1900be39031755a8a1292fb541a744",
+  "date": "2025-01-29T12:22:12+01:00",
+  "parents": "8dd3fdff0035d4adc8f6094a21fc845910792fab",
+  "subject": "Englisch Readme"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "e10cc2e2d64ce6dc9aea72577fd2bc9721264f20",
+  "date": "2025-01-29T12:31:54+01:00",
+  "parents": "98f0445a6b1900be39031755a8a1292fb541a744",
+  "subject": "README Update"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "3ce6c129368272551c29ef46cdf5952a77914599",
+  "date": "2025-01-29T12:40:39+01:00",
+  "parents": "e10cc2e2d64ce6dc9aea72577fd2bc9721264f20",
+  "subject": "copyright update"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "a2cff512ade2116d68259a4ac053ca5ddef3fd41",
+  "date": "2025-02-01T22:27:39+01:00",
+  "parents": "3ce6c129368272551c29ef46cdf5952a77914599",
+  "subject": "Update Discussions README.md"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "e77f9d577e53f6f782ece82b18d936d03ece0182",
+  "date": "2025-02-03T22:08:03+01:00",
+  "parents": "a2cff512ade2116d68259a4ac053ca5ddef3fd41",
+  "subject": "Update README for Version 1.1"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "87ee487b9ea97cceebf1ecc27aa909b333242c48",
+  "date": "2025-02-03T22:13:02+01:00",
+  "parents": "e77f9d577e53f6f782ece82b18d936d03ece0182",
+  "subject": "Korrektur: Logarithmische statt exponentielle Reduktion in der deutschen TeX-Datei"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "e9f6c32737777d5e6095cf25035dab800386c499",
+  "date": "2025-02-03T22:14:03+01:00",
+  "parents": "87ee487b9ea97cceebf1ecc27aa909b333242c48",
+  "subject": "Correction: Logarithmic instead of exponential reduction in the English TeX file"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "4c9e528c8661b75231037447efaff2ae5944f640",
+  "date": "2025-02-03T22:23:16+01:00",
+  "parents": "e9f6c32737777d5e6095cf25035dab800386c499",
+  "subject": "\"Neue PDF-Version 1.1 für die deutsche Fassung"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "8d260a2f1c18e814a9d73235b6c36e685fa76f25",
+  "date": "2025-02-03T22:23:49+01:00",
+  "parents": "4c9e528c8661b75231037447efaff2ae5944f640",
+  "subject": "\"New PDF version 1.1 for the English paper"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "55dd4824278db609300b4a7b4298e7a867a2e876",
+  "date": "2025-02-05T05:37:36+01:00",
+  "parents": "8d260a2f1c18e814a9d73235b6c36e685fa76f25",
+  "subject": "Refinement of Probabilistic Analysis and Logarithmic Bound in Collatz Proof"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "ab09225dc8529a09e8ad669812952dc0d28cef92",
+  "date": "2025-02-11T01:51:17+01:00",
+  "parents": "55dd4824278db609300b4a7b4298e7a867a2e876",
+  "subject": "Updated Collatz paper (v3.0), improved README, and added filtered_collatz_results.csv for further analysis."
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "6c470fda48f860fbd48ab7459feefb5e7aca7ad7",
+  "date": "2025-02-12T11:58:54+01:00",
+  "parents": "ab09225dc8529a09e8ad669812952dc0d28cef92",
+  "subject": "Correction of the derivation of the multiplication-to-division ratio considering the 2.00418 bound. Adjustment of the theoretical formula for 𝑚 / 𝑑 m/d to mathematically confirm the experimentally observed deviation. Review and refinement of the logarithmic derivation for a more precise representation of the structural asymmetry in the Collatz transformation."
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "a21b28a18ba1c25ebc727b246f57d8449e53e501",
+  "date": "2025-02-12T12:17:08+01:00",
+  "parents": "6c470fda48f860fbd48ab7459feefb5e7aca7ad7",
+  "subject": "Update README.md"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "2a927f86d65ef34af45621988844f0f09e5bfec9",
+  "date": "2025-02-13T09:24:08+01:00",
+  "parents": "6c470fda48f860fbd48ab7459feefb5e7aca7ad7",
+  "subject": "Re-evaluating Growth Boundary Untersuchung der Wachstumsgrenze"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "a96f27f0ac5165b8fee1bd49c841e7209aea2b46",
+  "date": "2025-02-13T09:25:35+01:00",
+  "parents": "2a927f86d65ef34af45621988844f0f09e5bfec9 a21b28a18ba1c25ebc727b246f57d8449e53e501",
+  "subject": "Merge branch 'main' of https://github.com/Clickybunty/Collatz"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "29a6af241a3598972f9163a3098bf85fe3d7f8bf",
+  "date": "2025-02-13T15:08:34+01:00",
+  "parents": "a96f27f0ac5165b8fee1bd49c841e7209aea2b46",
+  "subject": "FALSE"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "5ee6b6884f77d0a63987547cbe5da3fa9431df67",
+  "date": "2025-02-14T09:04:28+01:00",
+  "parents": "29a6af241a3598972f9163a3098bf85fe3d7f8bf",
+  "subject": "0.002"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "9813cf9a62eb6166a0e23a2b1dec8c3ed9df8f43",
+  "date": "2026-12-13T15:44:02+01:00",
+  "parents": "5ee6b6884f77d0a63987547cbe5da3fa9431df67",
+  "subject": "Prüfe die +1-Zyklusgleichung und widerlege eine feste relative Collatz-Distanzschranke"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "13e08af10156535be0ec1572f0071da0a1f2e32e",
+  "date": "2026-12-13T16:55:29+01:00",
+  "parents": "9813cf9a62eb6166a0e23a2b1dec8c3ed9df8f43",
+  "subject": "Veröffentliche Das Paradoxon der Eins v1.0 auf Deutsch und Englisch mit zweisprachiger Projektübersicht"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "34d935f30a6cfd2e26d81c3e3d9291ea4ed79800",
+  "date": "2026-12-13T20:20:06+01:00",
+  "parents": "13e08af10156535be0ec1572f0071da0a1f2e32e",
+  "subject": "Dokumentiere den algebraischen Nicht-Null-Beweisversuch und integriere Teilsätze in beide Ausgaben v1.1"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "61de7e8abed9f7b6ad372abad8d65767a68c8053",
+  "date": "2026-12-13T21:08:11+01:00",
+  "parents": "34d935f30a6cfd2e26d81c3e3d9291ea4ed79800",
+  "subject": "Runde 02: Reduziere Beschränktheit auf das Potenzkriterium und dokumentiere die offenen Schritte"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "a3a2ac08a66f2d3c3d9c3b484e4f16e6128a41f3",
+  "date": "2026-12-13T21:48:27+01:00",
+  "parents": "61de7e8abed9f7b6ad372abad8d65767a68c8053",
+  "subject": "Runde 03: Konstruiere rationale Collatz-Rückkehrwerte und beweise Ausschlüsse für Exponentenwörter"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "b3cceaf2727b5cf5c77e7ad6f9a76a748b9f8d2a",
+  "date": "2026-12-13T21:49:09+01:00",
+  "parents": "a3a2ac08a66f2d3c3d9c3b484e4f16e6128a41f3",
+  "subject": "Dokumentiere die bestätigten GitHub-Stände der Forschungsrunden 02 und 03"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "33b05fe98ab860aaad56807bc1b4ac2a70215b2c",
+  "date": "2026-12-13T22:40:21+01:00",
+  "parents": "b3cceaf2727b5cf5c77e7ad6f9a76a748b9f8d2a",
+  "subject": "Runde 04: Bestimme Rückkehrgrenzen für variable Operationsmuster und prüfe die Abstiegsfrist"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "918d8d27353491b404ad4244f844cc1776d706a3",
+  "date": "2026-12-13T22:41:00+01:00",
+  "parents": "33b05fe98ab860aaad56807bc1b4ac2a70215b2c",
+  "subject": "Dokumentiere den verifizierten GitHub-Push von Runde 04 in der Übergabe"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "2713fb34fd81398c54b64409efce77aa75ea2e2a",
+  "date": "2026-12-14T11:53:14+01:00",
+  "parents": "918d8d27353491b404ad4244f844cc1776d706a3",
+  "subject": "Leite die Bruchrekonstruktion und eine Zyklenschranke aus gemeinsamen Nachfolgern her"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "962248d73ab4a31c8a36d466269ecb8f6772ae42",
+  "date": "2026-12-14T11:53:40+01:00",
+  "parents": "2713fb34fd81398c54b64409efce77aa75ea2e2a",
+  "subject": "Dokumentiere den verifizierten Push der Bruchrekonstruktion"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "0e1ce6b7f8e4aa802d48b3f7565fc0896cd15c7e",
+  "date": "2026-12-14T12:07:35+01:00",
+  "parents": "962248d73ab4a31c8a36d466269ecb8f6772ae42",
+  "subject": "Beweise Fehlerkongruenzen und einen bedingten Nichtgleichheitssatz für den Ausgangsbruch"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "fea40ddae588ae2e326e39cc33a1ff774b09a057",
+  "date": "2026-12-14T12:07:47+01:00",
+  "parents": "0e1ce6b7f8e4aa802d48b3f7565fc0896cd15c7e",
+  "subject": "Bestätige GitHub-Stand des Nichtgleichheitssatzes in der Übergabe"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "6dd880d258c2671969b0b0ad7ff82dbe78032900",
+  "date": "2026-12-14T12:21:17+01:00",
+  "parents": "fea40ddae588ae2e326e39cc33a1ff774b09a057",
+  "subject": "Beweise Ausschlüsse über Blockpaare und die Grenze fester Primzahllisten"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "4428511b227bf866afaade5731114ef2f3ab8dfd",
+  "date": "2026-12-14T12:21:30+01:00",
+  "parents": "6dd880d258c2671969b0b0ad7ff82dbe78032900",
+  "subject": "Dokumentiere verifizierten GitHub-Stand zur strukturellen Bruchasymmetrie"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "a3b19daa639bfdd3d526a562a6b7ff0207a810e8",
+  "date": "2026-12-14T16:26:34+01:00",
+  "parents": "4428511b227bf866afaade5731114ef2f3ab8dfd",
+  "subject": "Beweise das Überspringen direkter Folgeanteile und einen Ausschluss am letzten Block"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "8a552088cf87f124bd8cfd8a9ff04d6a8119bb96",
+  "date": "2026-12-14T16:26:50+01:00",
+  "parents": "a3b19daa639bfdd3d526a562a6b7ff0207a810e8",
+  "subject": "Dokumentiere Kontrollrechnung und bestätigten GitHub-Stand zur erzwungenen Rekonstruktion"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "814da4feb3feb45b33b725e58a85af5de84eb1a0",
+  "date": "2026-12-14T16:41:19+01:00",
+  "parents": "8a552088cf87f124bd8cfd8a9ff04d6a8119bb96",
+  "subject": "Beweise Exponentenkonflikte und gemeinsame Wiederherstellung von Teilbarkeiten"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "265c042c1d4b8237a9510eefec20b0c1eca630f8",
+  "date": "2026-12-14T16:41:33+01:00",
+  "parents": "814da4feb3feb45b33b725e58a85af5de84eb1a0",
+  "subject": "Dokumentiere bestätigten GitHub-Stand zur Wiederherstellbarkeit"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "2e8d257e42da9771f506aae8f36e8fef3d04c9dc",
+  "date": "2026-12-14T17:02:49+01:00",
+  "parents": "265c042c1d4b8237a9510eefec20b0c1eca630f8",
+  "subject": "Runde 1 – Prüfe primitive kurze Wörter und die vollständige Rotationsbedingung"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "1384e933fbd86377a11f3595de9e426e38553ca5",
+  "date": "2026-12-14T17:04:07+01:00",
+  "parents": "2e8d257e42da9771f506aae8f36e8fef3d04c9dc",
+  "subject": "Runde 2 – Leite die Packungsgrenze für wiederholte Teilwörter her"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "dfb96308f98a252c05618047e7ed03363494f7d7",
+  "date": "2026-12-14T17:05:58+01:00",
+  "parents": "1384e933fbd86377a11f3595de9e426e38553ca5",
+  "subject": "Runde 3 – Konstruiere eine rationale Schleife jenseits der globalen Packungsprüfung"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "69aff76ea9f558c3132ddbbadefdfd33afcc9437",
+  "date": "2026-12-14T17:07:16+01:00",
+  "parents": "dfb96308f98a252c05618047e7ed03363494f7d7",
+  "subject": "Runde 4 – Schließe zu nahe Stellen durch lokale Abstände aus"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "8ef1ab520c0935f5fa08830f3440638399c9f238",
+  "date": "2026-12-14T17:10:20+01:00",
+  "parents": "69aff76ea9f558c3132ddbbadefdfd33afcc9437",
+  "subject": "Runde 5 – Beweise die Mindestzahl abweichender Präfixe und den Verlust am Minimum"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "e658f93676350f4ca496d3195636e7d7650bf90d",
+  "date": "2026-12-14T17:12:27+01:00",
+  "parents": "8ef1ab520c0935f5fa08830f3440638399c9f238",
+  "subject": "Runde 6 – Konstruiere unbeschränkte Kürzung und beweise Wachstum des Restnenners"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "a4254cd6fb54234d146f73d0abb1bf607e1987a4",
+  "date": "2026-12-14T17:14:06+01:00",
+  "parents": "e658f93676350f4ca496d3195636e7d7650bf90d",
+  "subject": "Führe acht Vorarbeiten kritisch zusammen und dokumentiere die sechs verifizierten Forschungsstände"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "d0e4bcf948752e31f20874ab2b7fa931f702a64c",
+  "date": "2026-12-14T17:51:29+01:00",
+  "parents": "a4254cd6fb54234d146f73d0abb1bf607e1987a4",
+  "subject": "Runde 7 – Beweise globale Abstandstests und konstruiere wiederholungsarme Wörter"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "0351c8ae8b631810c4f0d5e68e3a5e389c314cd4",
+  "date": "2026-12-14T17:51:46+01:00",
+  "parents": "d0e4bcf948752e31f20874ab2b7fa931f702a64c",
+  "subject": "Dokumentiere den verifizierten GitHub-Stand der theoretischen Runde 7"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "dc90676918355f51f836327c7fd9982dd2aa2297",
+  "date": "2026-12-14T18:19:41+01:00",
+  "parents": "0351c8ae8b631810c4f0d5e68e3a5e389c314cd4",
+  "subject": "Erfasse Zyklusbedingungen und beweise Rang- und Höhenschranken"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "38d0c1bff695b9924da1fee2cdd3753aaacfce44",
+  "date": "2026-12-14T18:20:01+01:00",
+  "parents": "dc90676918355f51f836327c7fd9982dd2aa2297",
+  "subject": "Dokumentiere den verifizierten Stand des Bedingungskatalogs"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "3b8d5409a1842be546be136a9e3e984e60d6f0f7",
+  "date": "2026-12-14T18:49:03+01:00",
+  "parents": "38d0c1bff695b9924da1fee2cdd3753aaacfce44",
+  "subject": "Runde 9 – Verbinde Extremwerte, Rückwärtstiefe, Phasen und Rangabstände"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "d488f72fb39fbc68d68d467f4d71e18ede416b4d",
+  "date": "2026-12-14T18:49:22+01:00",
+  "parents": "3b8d5409a1842be546be136a9e3e984e60d6f0f7",
+  "subject": "Dokumentiere den verifizierten Forschungsstand der Runde 9"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "d20e5a9a62174531ff5a0a3f27ca58ba69bbbebd",
+  "date": "2026-12-15T00:50:58+01:00",
+  "parents": "d488f72fb39fbc68d68d467f4d71e18ede416b4d",
+  "subject": "Runde 10 – Prüfe 101 Einträge und verknüpfe Extremwege, Rangmatrix und Phasenkosten"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "ceeb1846596d81cd1c6bf4cef3665060c549aacf",
+  "date": "2026-12-15T00:51:19+01:00",
+  "parents": "d20e5a9a62174531ff5a0a3f27ca58ba69bbbebd",
+  "subject": "Dokumentiere den verifizierten Forschungsstand der Runde 10"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "a048c00723f08df77c652f5c5c14893cf03daee9",
+  "date": "2026-12-15T01:34:46+01:00",
+  "parents": "ceeb1846596d81cd1c6bf4cef3665060c549aacf",
+  "subject": "Runde 11 – Klassifiziere das Gesamtsystem und prüfe überlappende Extremwege"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "ddaac1bebea693fa5082ebff21cd2731429ddfa6",
+  "date": "2026-12-15T01:35:04+01:00",
+  "parents": "a048c00723f08df77c652f5c5c14893cf03daee9",
+  "subject": "Dokumentiere den verifizierten Forschungsstand der Runde 11"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "2d7f7b88dd1329f9462627ba17bc659898394091",
+  "date": "2026-12-15T02:07:42+01:00",
+  "parents": "ddaac1bebea693fa5082ebff21cd2731429ddfa6",
+  "subject": "Runde 12 – Prüfe J06, T3 und die Reichweite aller 121 Katalogeinträge"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "6d52e01fc45cca70e6aaeca09ce1239c67898094",
+  "date": "2026-12-15T02:08:01+01:00",
+  "parents": "2d7f7b88dd1329f9462627ba17bc659898394091",
+  "subject": "Dokumentiere den verifizierten Revisionsstand der Runde 12"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "e57791ba16787673014e91dca603d5e1b29c92df",
+  "date": "2026-12-15T02:40:23+01:00",
+  "parents": "6d52e01fc45cca70e6aaeca09ce1239c67898094",
+  "subject": "Runde 13 – Prüfe 121 Aussagen und verbinde Paarwiederholung, Rangschwellen und Talgewichte"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "0171b00db939a0093a5a80eabca516fa65c91254",
+  "date": "2026-12-15T02:41:06+01:00",
+  "parents": "e57791ba16787673014e91dca603d5e1b29c92df",
+  "subject": "Runde 13 – Dokumentiere Commit und verifizierten Remote-Stand"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "ee05d59cb76faaa9299c5248cf9d3b8996b15c98",
+  "date": "2026-12-15T03:06:25+01:00",
+  "parents": "0171b00db939a0093a5a80eabca516fa65c91254",
+  "subject": "Runde 14 – Verbinde ganzzahlige Schließbarkeit mit Abständen, Rangschnitten und Rückwärtsfenstern"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "807920e9d3f4a70df02aee0a823eb2e9d1f744cd",
+  "date": "2026-12-15T03:08:17+01:00",
+  "parents": "ee05d59cb76faaa9299c5248cf9d3b8996b15c98",
+  "subject": "Runde 14 – Dokumentiere geprüften Forschungsstand auf origin/main"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "666260853d7c0bfdd5ab5128ee97fd92074dd1e0",
+  "date": "2026-12-15T03:43:42+01:00",
+  "parents": "807920e9d3f4a70df02aee0a823eb2e9d1f744cd",
+  "subject": "Runde 15 – Prüfe R06 bis R09 und verbinde Nennertests mit Phasen und Übergängen"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "efbc8ef24b87cf5b3d31345da66f53508e368cf0",
+  "date": "2026-12-15T03:44:46+01:00",
+  "parents": "666260853d7c0bfdd5ab5128ee97fd92074dd1e0",
+  "subject": "Runde 15 – Dokumentiere Prüfprotokoll und verifizierten Forschungscommit"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "f796ba8dcc7fdf936df7f00226f85153a1f8af28",
+  "date": "2026-12-15T04:19:30+01:00",
+  "parents": "efbc8ef24b87cf5b3d31345da66f53508e368cf0",
+  "subject": "Runde 16 – Beweise eine feste relative Extremwertlücke und prüfe gemeinsame Nennertests"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "f7138c61394d730d56d4662614cd393ad02e60af",
+  "date": "2026-12-15T04:19:56+01:00",
+  "parents": "f796ba8dcc7fdf936df7f00226f85153a1f8af28",
+  "subject": "Runde 16 – Dokumentiere Commit und Remote-Verifikation"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "e7ad8dd4f33b2effffd6ff5d63e9ce80406e3fd7",
+  "date": "2026-12-15T05:14:36+01:00",
+  "parents": "f7138c61394d730d56d4662614cd393ad02e60af",
+  "subject": "Runde 17 – Verifiziere G03, J06, R06 und T01 bis T03 mit Lean und Mathlib"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "edd6233d3384a7bde1ecb8c6ff29c3860ad26f3d",
+  "date": "2026-12-15T05:15:42+01:00",
+  "parents": "e7ad8dd4f33b2effffd6ff5d63e9ce80406e3fd7",
+  "subject": "Runde 17 – Dokumentiere Forschungscommit und Remote-Prüfung"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "2e10a187d8c972c23e7c7f0741d8364c69cdd1a3",
+  "date": "2026-12-15T10:24:04+01:00",
+  "parents": "edd6233d3384a7bde1ecb8c6ff29c3860ad26f3d",
+  "subject": "Runde 18 – Beweise die Rückkehr über 2N und die engen Restklassen in Lean"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "4c302b8f6b60e95cdbba851da74521a71e8e38f1",
+  "date": "2026-12-15T10:24:31+01:00",
+  "parents": "2e10a187d8c972c23e7c7f0741d8364c69cdd1a3",
+  "subject": "Runde 18 – Dokumentiere den verifizierten Forschungscommit"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "5dbe63ba949b14e50589e939e2519ad4b5ae35b0",
+  "date": "2026-12-15T11:05:28+01:00",
+  "parents": "4c302b8f6b60e95cdbba851da74521a71e8e38f1",
+  "subject": "Runde 19 – Verstärke die relative Lücke und beweise Restklassen und Nennertests in Lean"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "fdaed8d0e5bb754e74e21eee512bcfad7f82257f",
+  "date": "2026-12-15T11:05:48+01:00",
+  "parents": "5dbe63ba949b14e50589e939e2519ad4b5ae35b0",
+  "subject": "Runde 19 – Dokumentiere Forschungscommit und Remote-Prüfung"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "f2afbde2464957510c0b3636b887f8c6fdb50f8c",
+  "date": "2026-12-15T12:39:30+01:00",
+  "parents": "fdaed8d0e5bb754e74e21eee512bcfad7f82257f",
+  "subject": "Runde 20 – Lokalisiere den Treffer bei 2N und verschärfe Restklassen und Längentests"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "62f178d04e091a50493295ac9980107a39a42c6d",
+  "date": "2026-12-15T12:40:01+01:00",
+  "parents": "f2afbde2464957510c0b3636b887f8c6fdb50f8c",
+  "subject": "Runde 20 – Dokumentiere Forschungscommit und Remote-Prüfung"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "2b3d0c2c2e49d58ff1721b0bbf0a724b29d71f50",
+  "date": "2026-12-15T13:17:10+01:00",
+  "parents": "62f178d04e091a50493295ac9980107a39a42c6d",
+  "subject": "Runde 21 – Beweise Wortdichten und ein universelles Halbierungskriterium"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "a5a1dcf37adb348204058a3a7a324e87c5785b5c",
+  "date": "2026-12-15T13:17:36+01:00",
+  "parents": "2b3d0c2c2e49d58ff1721b0bbf0a724b29d71f50",
+  "subject": "Runde 21 – Dokumentiere Forschungscommit und Remote-Prüfung"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "1ab0ec30d922566367b6f66ebed961711adab1f7",
+  "date": "2026-12-15T14:23:28+01:00",
+  "parents": "a5a1dcf37adb348204058a3a7a324e87c5785b5c",
+  "subject": "Runde 22 – Beweise Hebungskriterien und verschärfe die Ausnahmezählung"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "b1addc03b3b2aef94bff90efe027e26cae0f1402",
+  "date": "2026-12-15T14:36:25+01:00",
+  "parents": "1ab0ec30d922566367b6f66ebed961711adab1f7",
+  "subject": "Runde 22 – Dokumentiere Forschungscommit und Remote-Prüfung"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "1ca6f7ae237da6b5e4804a356b0befc3b5082059",
+  "date": "2026-12-15T15:30:38+01:00",
+  "parents": "b1addc03b3b2aef94bff90efe027e26cae0f1402",
+  "subject": "Runde 23 – Begrenze Bahnbesuche und isoliere das kritische Wachstumsbudget"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "21f7d5202951435ae61d088b82808c8fb2dcf62c",
+  "date": "2026-12-15T15:30:56+01:00",
+  "parents": "1ca6f7ae237da6b5e4804a356b0befc3b5082059",
+  "subject": "Runde 23 – Dokumentiere Forschungscommit und Remote-Prüfung"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "ea995d425cf8072ccda60433537c68770f94ddba",
+  "date": "2026-12-15T18:49:03+01:00",
+  "parents": "21f7d5202951435ae61d088b82808c8fb2dcf62c",
+  "subject": "Runde 24 – Klassifiziere kritische Blöcke und prüfe Fibonacci- und Primzahlanschlüsse"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "781ca2de29496fa76ece8e68aae641b711458ada",
+  "date": "2026-12-15T18:49:47+01:00",
+  "parents": "ea995d425cf8072ccda60433537c68770f94ddba",
+  "subject": "Runde 24 – Dokumentiere Forschungscommit und Remote-Prüfung"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "3315acd5bbb9919f3d05e7b92126f0257a18fb46",
+  "date": "2026-12-15T19:51:02+01:00",
+  "parents": "781ca2de29496fa76ece8e68aae641b711458ada",
+  "subject": "Rekonstruiere die historischen Collatz-Beweisansätze aus 80 Commits"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "aa702aee86b8c48d962664768a1f609e8ec55a49",
+  "date": "2026-12-15T20:55:47+01:00",
+  "parents": "3315acd5bbb9919f3d05e7b92126f0257a18fb46",
+  "subject": "Runde 25 – Beweise Fenstergrenzen, Hebungsverluste und gewichtete Rückkehrbilanzen"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "cdbb4eb8e3856c27c651d0508d5423a377cbf718",
+  "date": "2026-12-15T20:57:12+01:00",
+  "parents": "aa702aee86b8c48d962664768a1f609e8ec55a49",
+  "subject": "Runde 25 – Dokumentiere Forschungscommit und Remote-Verifikation"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "ff84c5738f78b65a143ff756eb7808afd38e5957",
+  "date": "2026-12-15T22:32:51+01:00",
+  "parents": "cdbb4eb8e3856c27c651d0508d5423a377cbf718",
+  "subject": "Runde 26 – Beweise Vierfachabstände und den asymmetrischen Zyklusfilter"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "174e39ee5ff649fab8505f47d67835bdd5acb75f",
+  "date": "2026-12-15T22:33:25+01:00",
+  "parents": "ff84c5738f78b65a143ff756eb7808afd38e5957",
+  "subject": "Runde 26 – Dokumentiere den verifizierten Forschungscommit"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "b818f2caa7a0626635ef68547b3a53adc48a5b13",
+  "date": "2026-12-16T20:22:44+01:00",
+  "parents": "174e39ee5ff649fab8505f47d67835bdd5acb75f",
+  "subject": "Runde 27 – Beweise Paar- und Fensterschranken und quantifiziere die Zyklusbedingung E08"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "5fd3620e91699fa36bd8c41b54c8cf374b5059b2",
+  "date": "2026-12-16T20:24:44+01:00",
+  "parents": "b818f2caa7a0626635ef68547b3a53adc48a5b13",
+  "subject": "Runde 27 – Dokumentiere den verifizierten Forschungscommit"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "290d78d64f730c31199f7c42f57aece09e2619c8",
+  "date": "2026-12-16T20:50:57+01:00",
+  "parents": "5fd3620e91699fa36bd8c41b54c8cf374b5059b2",
+  "subject": "Forschungsberatung vor Runde 28 – Priorisiere Blockabstände und Nennergrenzen"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "9224be8462dda593ac35528829542501be715e67",
+  "date": "2026-12-16T20:51:58+01:00",
+  "parents": "290d78d64f730c31199f7c42f57aece09e2619c8",
+  "subject": "Dokumentiere verifizierten Push der Forschungsberatung"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "d8741b976fd01c6d0e6188510658ed9547ad00c2",
+  "date": "2026-12-16T21:32:04+01:00",
+  "parents": "9224be8462dda593ac35528829542501be715e67",
+  "subject": "Runde 28 – Beweise die Blocksperre und zwei notwendige Extremfenster in Lean"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "dd35b436d2857b23454191f09c148d8f300df495",
+  "date": "2026-12-16T21:32:27+01:00",
+  "parents": "d8741b976fd01c6d0e6188510658ed9547ad00c2",
+  "subject": "Runde 28 – Dokumentiere den verifizierten Forschungscommit im Abschlussbericht"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "8e6762b058bd9b5b863f3b33b57e61f351d5238f",
+  "date": "2026-12-16T21:50:21+01:00",
+  "parents": "dd35b436d2857b23454191f09c148d8f300df495",
+  "subject": "Forschungsberatung vor Runde 29 – Verknüpfe E08 mit neutralen Läufen und Abständen"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "8dd66d98cd5249650215b95961b10179800af9ca",
+  "date": "2026-12-16T21:51:16+01:00",
+  "parents": "8e6762b058bd9b5b863f3b33b57e61f351d5238f",
+  "subject": "Dokumentiere den verifizierten Push der Beratung vor Runde 29"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "20093391a189a1742d43dcadf0c04e3a6889508f",
+  "date": "2026-12-16T22:27:43+01:00",
+  "parents": "8dd66d98cd5249650215b95961b10179800af9ca",
+  "subject": "Runde 29 – Schließe zwei Extremtreffer durch neutrale Läufe und exakte Längengrenzen aus"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "bc77a68c93f787287bb4660c2eb9592a2f16e03f",
+  "date": "2026-12-16T22:28:58+01:00",
+  "parents": "20093391a189a1742d43dcadf0c04e3a6889508f",
+  "subject": "Runde 29 – Dokumentiere den verifizierten Forschungscommit"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "227f64057b0ddd9f89f4a4c2ef8434d3d0715353",
+  "date": "2026-12-16T22:54:40+01:00",
+  "parents": "bc77a68c93f787287bb4660c2eb9592a2f16e03f",
+  "subject": "Beratung vor Runde 30 – Priorisiere gemeinsame Abstände auf Verschiebungsbahnen"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "b9166cf7c48d89560621e3bd0eb0ed207c03a015",
+  "date": "2026-12-16T22:55:01+01:00",
+  "parents": "227f64057b0ddd9f89f4a4c2ef8434d3d0715353",
+  "subject": "Dokumentiere den verifizierten Beratungscommit vor Runde 30"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "61e641369443935991edbabf0a4c6f0bebf064b8",
+  "date": "2026-12-16T23:29:35+01:00",
+  "parents": "b9166cf7c48d89560621e3bd0eb0ed207c03a015",
+  "subject": "Runde 30 – Kopple ganzzahlige Bahnabstände und beweise mindestens drei Extremtreffer in Lean"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "54ec98a73ed250253faed5922ff45d31c93d39df",
+  "date": "2026-12-16T23:29:55+01:00",
+  "parents": "61e641369443935991edbabf0a4c6f0bebf064b8",
+  "subject": "Runde 30 – Dokumentiere den verifizierten Forschungscommit"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "192db05a605f1a1078a1092b907305afd07d3297",
+  "date": "2026-12-17T00:06:00+01:00",
+  "parents": "54ec98a73ed250253faed5922ff45d31c93d39df",
+  "subject": "Beratung vor Runde 31 – Prüfe externe Lean-Beweise und priorisiere die Kopplung der Verschiebungen"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "43e580f771cde806e6cd67d8a658e59758eea934",
+  "date": "2026-12-17T00:06:35+01:00",
+  "parents": "192db05a605f1a1078a1092b907305afd07d3297",
+  "subject": "Dokumentiere die verifizierte Forschungsberatung vor Runde 31"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "9bc82923a0d20122540354f94702b9ec776b72e0",
+  "date": "2026-12-17T08:49:17+01:00",
+  "parents": "43e580f771cde806e6cd67d8a658e59758eea934",
+  "subject": "Runde 31 – Beweise gemeinsame Potentialbedingungen und trenne zwei Verschiebungen"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "a6dd4d70840e37376488176885b168b48c665bda",
+  "date": "2026-12-17T08:51:26+01:00",
+  "parents": "9bc82923a0d20122540354f94702b9ec776b72e0",
+  "subject": "Runde 31 – Dokumentiere den verifizierten Forschungscommit"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "a565cf76440edbf3677f2078e30e48ede69beb92",
+  "date": "2026-12-17T10:03:13+01:00",
+  "parents": "a6dd4d70840e37376488176885b168b48c665bda",
+  "subject": "Runde 32 – Prüfe Startteilbarkeit und verkettete Primfaktorbedingungen"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "85c704889934a053ac0feffef6c763bfd30b2e38",
+  "date": "2026-12-17T10:03:37+01:00",
+  "parents": "a565cf76440edbf3677f2078e30e48ede69beb92",
+  "subject": "Runde 32 – Dokumentiere den verifizierten Forschungscommit"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "c12abdeaefbd197cbcb7fad0342f8da7de0a9f4c",
+  "date": "2026-12-17T11:01:23+01:00",
+  "parents": "85c704889934a053ac0feffef6c763bfd30b2e38",
+  "subject": "Beratung vor Runde 33 – Priorisiere gemeinsame Schnittzustände und prüfbare Synergien"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "ce0170135d214fc83e5a186d0fcef89ee5ba0853",
+  "date": "2026-12-17T11:35:07+01:00",
+  "parents": "c12abdeaefbd197cbcb7fad0342f8da7de0a9f4c",
+  "subject": "Runde 33 – Beweise innere Schnittkonflikte und prüfe positive Beiträge im gemeinsamen Gitter"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "712ffe107f956e2a0b2ba7d76d7f293a3b800bc4",
+  "date": "2026-12-17T11:35:36+01:00",
+  "parents": "ce0170135d214fc83e5a186d0fcef89ee5ba0853",
+  "subject": "Runde 33 – Dokumentiere den verifizierten Forschungscommit"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "8006ef062a54feb4e2977112ebbdd169d2846a96",
+  "date": "2026-12-17T13:47:11+01:00",
+  "parents": "712ffe107f956e2a0b2ba7d76d7f293a3b800bc4",
+  "subject": "Runde 34 – Beweise gewichtete und diskrete Vorzeichenkonflikte in gemischten Fenstern"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "8ba44370e4ccea25944af1c3355a1fc6dc61effd",
+  "date": "2026-12-17T13:47:37+01:00",
+  "parents": "8006ef062a54feb4e2977112ebbdd169d2846a96",
+  "subject": "Runde 34 – Dokumentiere den verifizierten Forschungscommit"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "f8ef9311132a58c6b5e507f93a5d9e4985afc8f4",
+  "date": "2026-12-17T14:08:21+01:00",
+  "parents": "8ba44370e4ccea25944af1c3355a1fc6dc61effd",
+  "subject": "Beratung vor Runde 35 – Begrenze späte Fenster und verknüpfe Rangkosten mit der Asymmetriebilanz"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "9c63c02a3f26321c8c5cc69cef0227eb9081cf6a",
+  "date": "2026-12-17T17:28:54+01:00",
+  "parents": "f8ef9311132a58c6b5e507f93a5d9e4985afc8f4",
+  "subject": "Runde 35 – Verankere gemischte Fenster und prüfe diskrete Kompensationslücken"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "81a4838ce37a2ffcc40dbd99fea3488637dfbedb",
+  "date": "2026-12-17T17:29:51+01:00",
+  "parents": "9c63c02a3f26321c8c5cc69cef0227eb9081cf6a",
+  "subject": "Runde 35 – Dokumentiere den verifizierten Forschungscommit auf GitHub"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "b697c0b2ec32fb73b6882f66401b8cb53375f92a",
+  "date": "2026-12-17T17:48:58+01:00",
+  "parents": "81a4838ce37a2ffcc40dbd99fea3488637dfbedb",
+  "subject": "Beratung vor Runde 36 – Erkläre diskrete Bilanzlücken und priorisiere Randprojektionen"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "c859b41a63e234fcbd46570740576c74118abb55",
+  "date": "2026-12-17T18:46:48+01:00",
+  "parents": "b697c0b2ec32fb73b6882f66401b8cb53375f92a",
+  "subject": "Runde 36 – Beweise die 66943-Phase, verkette Randprojektionen und prüfe H bis Länge 41"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "a7f72dffffe18888d81770ae018bed60459271f6",
+  "date": "2026-12-17T19:20:11+01:00",
+  "parents": "c859b41a63e234fcbd46570740576c74118abb55",
+  "subject": "Beratung vor Runde 37 – Widerlege M für wortweise Listen und trenne Produktintervalle"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "098a82cd31a7b6fad0713c057cf3f935d818b79a",
+  "date": "2026-12-17T20:29:21+01:00",
+  "parents": "a7f72dffffe18888d81770ae018bed60459271f6",
+  "subject": "Runde 37 – Widerlege beide Produktintervallhypothesen und prüfe H bis Länge 50"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "7df5caca93bb84d18531a6000acf60d2d559a7ef",
+  "date": "2026-12-17T20:50:14+01:00",
+  "parents": "098a82cd31a7b6fad0713c057cf3f935d818b79a",
+  "subject": "Beratung vor Runde 38 – Gemeinsame Reservierung und diskrete Produktlücken bei 31"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "2a424ec11af3e9d068f454f1b0c9f4c1adfea211",
+  "date": "2026-12-18T00:59:32+01:00",
+  "parents": "7df5caca93bb84d18531a6000acf60d2d559a7ef",
+  "subject": "Runde 39 – Verbinde klassische Rückkehr, ungerade Perioden und primitive Cycle-Zeugen"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "d83cf952b388049e20efef3dc571925112aa6b85",
+  "date": "2026-12-18T01:17:50+01:00",
+  "parents": "2a424ec11af3e9d068f454f1b0c9f4c1adfea211",
+  "subject": "Runde 39 – Beweise die binäre Längenschranke und prüfe 33 Restklassenpotentiale und Primkonflikte"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "5d78417897cc1c7743ec1ee6534aeed7ae287d6e",
+  "date": "2026-12-18T01:18:33+01:00",
+  "parents": "d83cf952b388049e20efef3dc571925112aa6b85",
+  "subject": "Runde 39 – Prüfe H bis 60 auf zwei Wegen und widerlege die reine Randtrennung bei 306"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "68d240385c68e40e14f46a2e35ed6debf4d64f0e",
+  "date": "2026-12-18T01:29:04+01:00",
+  "parents": "5d78417897cc1c7743ec1ee6534aeed7ae287d6e",
+  "subject": "Runde 39 – Dokumentiere Gegenfamilie, Beweisgrenzen, Katalog und transitiven Audit"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "90e743239be2d4e4134ffd9a1cfb9e7227aa9036",
+  "date": "2026-12-18T11:27:47+01:00",
+  "parents": "68d240385c68e40e14f46a2e35ed6debf4d64f0e",
+  "subject": "Runde 40 – Beweise die Nullphasen-Äquivalenz, rekonstruiere Restträger und widerlege die Aufenthaltszeitschranke"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "69ef413c0afb59eb50d60b3572d0fa56f1e783b9",
+  "date": "2026-12-18T11:28:29+01:00",
+  "parents": "90e743239be2d4e4134ffd9a1cfb9e7227aa9036",
+  "subject": "Runde 40 – Dokumentiere den verifizierten Forschungscommit auf origin/main"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "1d1d3e4d98b36a64907bf020265c5353d838a31a",
+  "date": "2026-12-18T11:52:02+01:00",
+  "parents": "69ef413c0afb59eb50d60b3572d0fa56f1e783b9",
+  "subject": "Beratung zu Runde 41 – Prüfe deterministische Zuordnungen und priorisiere den ersten Koeffizientenschnitt"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "8ccaaba81f5e7f4923c06b0b441244e96ecb67aa",
+  "date": "2026-12-18T12:58:00+01:00",
+  "parents": "1d1d3e4d98b36a64907bf020265c5353d838a31a",
+  "subject": "Runde 41 – Beweise die Bitlängenbarriere am ersten Schnitt und prüfe gemeinsame Restträger"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "e9b929fb954896f55c0995929db41726c35da10f",
+  "date": "2026-12-18T13:27:01+01:00",
+  "parents": "8ccaaba81f5e7f4923c06b0b441244e96ecb67aa",
+  "subject": "Beratung Runde 42 – Trenne Komponentenminimum, inverse Überdeckung und Zykluskompensation"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "d1b19010a0f14fca005b0f143dcdb949aa9eff6b",
+  "date": "2026-12-18T15:25:02+01:00",
+  "parents": "e9b929fb954896f55c0995929db41726c35da10f",
+  "subject": "Runde 42 – Beweise die Einmündungssperre und längenunabhängige Kompensationsgrenzen"
+ },
+ {
+  "author": "Clickybunty",
+  "commit": "44b2d4fecf9d3252e38db08b1e66d7e7acf49837",
+  "date": "2026-12-19T18:29:10+01:00",
+  "parents": "d1b19010a0f14fca005b0f143dcdb949aa9eff6b",
+  "subject": "Runde 43 – Widerlege die adaptive Längenschranke und erweitere die Einmündungsprüfung"
+ }
+]
