@@ -1,5 +1,7 @@
 # Ausschlussprüfung für positive Collatz-Zyklen
 
+**Nachtrag** · [Gemeinsame Restklassen und ein ausgeschlossener Präfixzweig](TEILER_A.md). Die neue Lean-Prüfung umfasst 28 Sätze. Die Grenzen der beiden offenen Bereiche bleiben erhalten.
+
 Forschungsstand 6a8fa62 einschließlich S03 und [abc-Prüfbericht](../../COLLATZ_ABC_PRUEFBERICHT.md). [Kriterien und Gegenproben](KRITERIEN.md) · [Formale Kette und offene Fälle](KETTE.md)
 
 **OFFEN** bleibt der allgemeine Ausschluss. **BEWIESEN mit endlicher Rechenprüfung** ist hier die folgende Einschränkung. Jede zusätzliche primitive positive Periode hätte entweder

@@ -1,0 +1,98 @@
+{
+  "roots": [
+    "Collatz.R44.escapeIff",
+    "Collatz.Supplement.transfer",
+    "Collatz.Supplement.shortCut",
+    "Collatz.Supplement.longCut",
+    "Collatz.Supplement.cap",
+    "Collatz.Supplement.numeric",
+    "Collatz.Supplement.exclude",
+    "Collatz.Supplement.noCycle",
+    "Collatz.Supplement.actual",
+    "Collatz.Supplement.spin",
+    "Collatz.Supplement.sound",
+    "Collatz.Supplement.coverOne",
+    "Collatz.Supplement.coverTwo",
+    "Collatz.Supplement.invariant",
+    "Collatz.Supplement.reach",
+    "Collatz.Supplement.join",
+    "Collatz.Supplement.simultaneous",
+    "Collatz.Supplement.checked",
+    "Collatz.Supplement.legal",
+    "Collatz.Supplement.strip",
+    "Collatz.Supplement.slope",
+    "Collatz.Supplement.path",
+    "Collatz.Supplement.balance",
+    "Collatz.Supplement.family",
+    "Collatz.Supplement.inverse",
+    "Collatz.Supplement.lowCount",
+    "Collatz.Supplement.heights",
+    "Collatz.Supplement.zeroWitness",
+    "Collatz.Supplement.rationalTest"
+  ],
+  "sha256": "824c998f5909784a04afbccf995d48f97b5a176ddd7f8a3ad08cd8703ee81564",
+  "nanoda": "a76bed8bc1091842ea7f85996464687ca3945edc6f8194237bf6963503d2d31b",
+  "runs": [
+    [
+      {
+        "export_file_path": "supplement.ndjson",
+        "num_threads": 2,
+        "unpermitted_axiom_hard_error": true,
+        "nat_extension": true,
+        "string_extension": true,
+        "permitted_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      0,
+      ""
+    ],
+    [
+      {
+        "export_file_path": "supplement.ndjson",
+        "num_threads": 2,
+        "unpermitted_axiom_hard_error": true,
+        "nat_extension": true,
+        "string_extension": true,
+        "permitted_axioms": [
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      1,
+      "Error: export file declares unpermitted axiom \"propext\"\n\nrun with `-h` or `--help` for help\n"
+    ],
+    [
+      {
+        "export_file_path": "supplement.ndjson",
+        "num_threads": 2,
+        "unpermitted_axiom_hard_error": true,
+        "nat_extension": true,
+        "string_extension": true,
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      1,
+      "Error: export file declares unpermitted axiom \"Classical.choice\"\n\nrun with `-h` or `--help` for help\n"
+    ],
+    [
+      {
+        "export_file_path": "supplement.ndjson",
+        "num_threads": 2,
+        "unpermitted_axiom_hard_error": true,
+        "nat_extension": true,
+        "string_extension": true,
+        "permitted_axioms": [
+          "propext",
+          "Classical.choice"
+        ]
+      },
+      1,
+      "Error: export file declares unpermitted axiom \"Quot.sound\"\n\nrun with `-h` or `--help` for help\n"
+    ]
+  ]
+}

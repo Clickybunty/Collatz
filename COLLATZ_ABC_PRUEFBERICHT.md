@@ -151,4 +151,4 @@ Für den vorgeschlagenen Beweisweg fehlen folgende Schritte.
 
 Die nächste Forschungsfrage ist, ob die Kongruenzen $C\equiv0\pmod{p^e}$ für $p^e\parallel D$ zusammen mit der Reihenfolge der Präfixsummen und den Phasenbedingungen ausreichend viele wiederholte Primfaktoren in $D$ erzwingen.
 
-Die Lean-Quellen und vorhandenen Prüfprotokolle wurden ausgewertet. Ein erneuter vollständiger Lean-Build und Kernel-Replay gehörten nicht zur Prüfung. Unbeschränkte nichtperiodische Bahnen bleiben eine gesonderte offene Frage.
+Für die ursprüngliche abc-Prüfung wurden Lean-Quellen und vorhandene Protokolle ausgewertet. Der [spätere Nachtrag](research/ausschluss/TEILER_A.md) enthält einen Neuaufbau und eine unabhängige Kernelprüfung des Teilertests. Beim Wort (1,1,1,4) gilt 65 mod 47 = 18. Das rationale Beispiel entscheidet keine Implikation mit vorausgesetzter Ganzzahligkeit. Die universelle Qualitätsschranke und unbeschränkte nichtperiodische Bahnen bleiben offen.

@@ -35,6 +35,8 @@ Die Prüfungen dürfen nach jeder Einengung erneut angewandt werden. Bei festem 
 
 ### Präfix- und Primteilerprüfung
 
+Für Bereich A zeigt der [gemeinsame Teilertest bis 100 Millionen](TEILER_A.md) eine Höhenfamilie, die alle Restklassen modulo dem Produkt der gefundenen Primteiler erreicht. Die Kombination aus dem Größenintervall dieser Familie und 21 Präfixkanten schließt sie vollständig aus. Schon 25 festgelegte Präfixkanten schließen unter der Präfixdecke jede Fortsetzung mit diesen Exponenten aus. Der [Lean-Beweis](PrefixA.lean) benötigt dafür keine externe Abstiegsrechnung.
+
 **BEWIESEN.** Für einen Schnitt nach $j$ Schritten mit Präfixoffset $B_j$ und Restoffset $B'$ gilt
 
 $$

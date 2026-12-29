@@ -29,14 +29,21 @@ def main():
         tempfile.tempdir = str(work)
         base.base = spec['base']
         base.out = work
-        with (work / 'build.log').open('w', encoding='utf8') as log:
-            with contextlib.redirect_stdout(log):
-                build = base.build()
-        result = json.loads((work/'build.json').read_bytes())
-        assert result == spec
+        if len(sys.argv) == 2:
+            build = Path(sys.argv[1]).resolve()
+            result = json.loads(Path('research/ausschluss/build.json').read_bytes())
+            assert result['external'] == spec['external'] and result['lean'] == spec['lean']
+            assert set(result['modules']) == set(spec['modules']) | {'CollatzFormal/Escape44.lean'}
+        else:
+            with (work / 'build.log').open('w', encoding='utf8') as log:
+                with contextlib.redirect_stdout(log):
+                    build = base.build()
+            result = json.loads((work/'build.json').read_bytes())
+            assert result == spec
         print(result['lean'], len(result['modules']), 'modules OK', flush=True)
         for module in result['modules']:
             assert (build/module).read_bytes() == (ROOT/'formal/lean'/module).read_bytes()
+            assert (build/module).with_suffix('.olean').is_file()
 
         def run(script, *args):
             print(script, ' '.join(args), flush=True)
