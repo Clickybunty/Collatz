@@ -49,6 +49,19 @@ def build():
         print(re.search(r'Output written on .*?\d+ pages?',log,re.S)[0])
         shutil.copyfile(d/(STEM+'.pdf'),HERE/(STEM+'.pdf'))
     print('BibTeX, cross-references, source links and TeX log OK')
+    for stem in ('Teiler_DE','Teiler_EN'):
+        with tempfile.TemporaryDirectory() as work:
+            d = Path(work)
+            shutil.copyfile(HERE/(stem+'.tex'), d/(stem+'.tex'))
+            for _ in range(2):
+                run(latex+[stem+'.tex'], d)
+            log = (d/(stem+'.log')).read_text('utf8', errors='replace')
+            issues = [line for line in log.splitlines() if
+                      re.search(r'Warning|Overfull|Missing character|^!',line)]
+            if issues:
+                raise ValueError(issues)
+            shutil.copyfile(d/(stem+'.pdf'), HERE/(stem+'.pdf'))
+            print(stem, 'OK')
 
 
 if __name__ == '__main__':

@@ -46,6 +46,29 @@ def check():
             assert part in text, part
         print(len(doc), 'pages,',len(visited),'distinct repository links, 33 criteria OK')
         print('Text boundaries, internal links and key statements OK')
+        assert len(doc) == 30 and '1007494094843' in text
+    revision = 'f029a4af7edf90008c966d42599c8843617b730c'
+    base = 'https://github.com/Clickybunty/Collatz/blob/'+revision+'/'
+    files = set(sp.check_output(['git','ls-tree','-r','--full-tree','--name-only',revision],
+                                cwd=HERE,encoding='utf8').splitlines())
+    math = []
+    for lang in ['DE','EN']:
+        stem = 'Teiler_'+lang
+        src = (HERE/(stem+'.tex')).read_text('utf8')
+        # German names the modulus first, English names the inverse first.
+        src = src.replace('inverse $267256387851$ modulo $2^{40}$',
+                          'modulo $2^{40}$ inverse $267256387851$')
+        math.append(re.findall(r'\d+',src))
+        with fitz.open(HERE/(stem+'.pdf')) as doc:
+            assert len(doc) == 2
+            links = {a['uri'] for p in doc for a in p.get_links()}
+            assert len(links) == 6 and all(u.startswith(base) and u[len(base):] in files for u in links)
+            for p in doc:
+                assert len(p.get_text()) > 1200 and '??' not in p.get_text()
+                for x,y,r,b,*_ in p.get_text('blocks'):
+                    assert 28 < x < r < p.rect.width-28 and 15 < y < b < p.rect.height-15
+    assert math[0] == math[1]
+    print('DE/EN numbers, page boxes and links OK')
 
 
 def render(dest):

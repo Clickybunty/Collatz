@@ -1,0 +1,82 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,microtype}
+\usepackage[margin=24mm,top=23mm,bottom=24mm]{geometry}
+\definecolor{sea}{HTML}{006C70}
+\definecolor{ink}{HTML}{172F45}
+\usepackage[colorlinks,urlcolor=sea,pdfauthor={Stevan Menicanin},pdftitle={Residues and prefixes}]{hyperref}
+\newcommand{\head}[1]{\par\medskip{\large\sffamily\bfseries\color{sea}#1}\par}
+\newcommand{\refcode}[2]{\href{https://github.com/Clickybunty/Collatz/blob/f029a4af7edf90008c966d42599c8843617b730c/research/ausschluss/#1}{#2}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}
+{\sffamily\bfseries\color{sea}PROJEKT COLLATZ\hfill SUPPLEMENT \quad 29.12.2026}\par
+{\color{sea}\hrule height 1pt}
+\vspace{5mm}
+{\sffamily\bfseries\color{ink}\LARGE Residues and prefixes in branch A}\par
+Stevan Menicanin \quad$\cdot$\quad Positive Collatz cycles
+
+\head{Result}
+We construct depth words whose numerators attain every residue modulo $M=11190050737$. Yet their common prefix excludes every integral return under the prefix ceiling. The result concerns one branch within A. Both general cases remain open.
+
+Under the project's finite descent check through $2^{33}$, an additional primitive positive cycle would have the exponent pair below (A) or at least 269872 odd steps (B). Neither this classification nor the numerical sieve enters the local exclusion proof.
+
+For positive depths $a_i$ write $S_i=\sum_{j<i}a_j$, $k=190537$, $s=S_k=301994$,
+\[
+ D=2^s-3^k>0,\quad C=\sum_{i<k}3^{k-1-i}2^{S_i},\quad
+ F_i=\lfloor is/k\rfloor,\quad j_i=is\bmod k .
+\]
+The relation $2^{a_i}x_{i+1}=3x_i+1$ gives $Dx_0=C$ at return. Rotation $2^{a_i}C_{i+1}=3C_i+D$ preserves the gcd with $D$ since $\gcd(6,D)=1$. If $D\mid C$, all $C_i/D$ are positive odd integers. Each numerator is odd because only its first term is odd. Hence the depths equal the exact two-adic valuations.
+
+\head{Exclusion for arbitrary continuations}
+It suffices to assume $S_i\le F_i$ for all proper prefixes and
+\[
+ S_i=F_i-\mathbf{1}_{0<j_i<20000}\quad(0\le i\le25).
+\]
+With $B_0=0$ and $B_{i+1}=3B_i+2^{S_i}$, step 25 yields
+\[
+ 2^{39}(2z+1)=847288609443\,x_0+4834229433647.
+\]
+The coefficient of $x_0$ has inverse $267256387851$ modulo $2^{40}$. Thus $x_0\equiv1007494094843\pmod{2^{40}}$. The ceiling also gives
+\[
+ (3^{k-i}2^{S_i})^k\le(2^s)^{k-i}2^{is}=(2^s)^k.
+\]
+Taking roots and summing gives $3C\le k2^s$. Thus $x_0\le\lfloor k2^s/(3D)\rfloor=984572842736$, a contradiction. This local test uses no external descent calculation. The previous general bound $691374249164$ in A remains unchanged.
+
+The earlier 21-step test required a separate interval for the constructed family. Four more steps remove this restriction. They exclude every completion satisfying the ceiling, even if its tail differs from the choices on the next page.
+
+\newpage
+{\sffamily\bfseries\color{sea}PROJEKT COLLATZ\hfill CONSTRUCTION AND VERIFICATION}\par
+{\color{sea}\hrule height 1pt}
+\head{The simultaneous congruence}
+Sieving up to $10^8$ finds exactly two prime divisors $P=15661$ and $Q=714517$ of $D$ in this range, both simple. The proof only needs $M=PQ\mid D$ and $\gcd(P,Q)=1$.
+
+Start with $h_i=\mathbf 1_{0<j_i<20000}$ and $S_i=F_i-h_i$. Further ones are allowed only at $189038\le i<k$ and $20000\le j_i<79080$. Each one has adjacent phases $j_i+79080$ and $j_i+111457$. Raising the level swaps depths $(2,1)$ to $(1,2)$ and reduces $C$ by
+\[
+ w_i=3^{k-1-i}2^{F_i-1}.
+\]
+The table in \refcode{CoverA.lean}{CoverA} specifies two options for each group. Distinct groups have disjoint supports. The cost of an option is the sum of its weights.
+
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+Groups & Ones per option & Modulus & Residues attained\\
+\midrule
+17 & 1 & 15661 & 15661\\
+24 & 6 & 714517 & 714517\\
+\bottomrule
+\end{tabular}
+\end{center}
+Starting at $\{0\}$, the bit calculation replaces $R$ by $(R+a)\cup(R+b)$ modulo the respective modulus for costs $a,b$. Each of the last 24 pairs has equal costs modulo $P$. First set the target loss modulo $P$ allowing for this fixed contribution, then modulo $Q$. The Chinese remainder theorem yields every class modulo $M$. Since the phases form a permutation, there are $19999+17+24\cdot6=20160$ raised levels and 189037 common initial depths.
+
+\head{Evidence and limitations}
+Lean 4.36.0 checks 28 new theorems. Including the historical R44 theorem, Nanoda accepted 29 roots. The only axioms in the export are \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The prime sieve and the exact gcd of a Python example are external computations.
+
+Gemini suggested the divisor test. Its proposed counterexample $(1,1,1,4)$ has $47\nmid65$. The $abc$ question remains open. ChatGPT and Codex assisted drafting and verification. No priority is claimed.
+
+{\small\refcode{PrefixA.lean}{PrefixA}\quad\refcode{FamilyA.lean}{FamilyA}\quad\refcode{kernel.json}{Nanoda}\quad\refcode{TEILER_A.md}{Proofs and reproduction (German)}\quad\refcode{teiler_a.py}{Python}}
+\end{document}

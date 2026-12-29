@@ -56,8 +56,8 @@
 {\sffamily\color{ink}\fontsize{17}{22}\selectfont Arithmetik, Phasen und Grenzen des Ausschlusses\par}
 \vspace{4mm}
 {\large\bfseries Stevan Menicanin}\quad Projektleitung und Autor\par
-{\small KI-gestützte Ausarbeitung und Prüfung mit ChatGPT und Codex\\
-Forschungsstand 29. Dezember 2026\quad $\cdot$\quad Quellstand \texttt{bf42b17}}\par
+{\small ChatGPT und Codex unterstützten die Ausarbeitung. Gemini regte den Teilertest an.\\
+29. Dezember 2026\quad $\cdot$\quad Basis \texttt{bf42b17}\quad $\cdot$\quad Nachtrag \texttt{f029a4a}}\par
 \vspace{4mm}
 \section*{Abstract}
 Welche Tiefenfolgen der ungeraden Collatz-Abbildung lassen sich als zusätzliche positive Zyklen realisieren? Ein vollständiges Wort bestimmt genau einen rationalen Rückkehrwert, sofern die zugehörige Potenzdifferenz positiv ist. Die Ganzzahligkeit entscheidet eine einzige Teilbarkeitsprüfung. Wir untersuchen, wie weit sich diese Entscheidung durch kürzere Fenster, Kongruenzen, die Verteilung normierter Höhen und die Streuung der Kehrwerte vorwegnehmen lässt.
@@ -72,7 +72,7 @@ Seien $k$ die Zahl ungerader Schritte, $s$ die Zahl der Halbierungen und $N$ das
 \textbf{B}&k\ge269872,\quad N>2^{33}.
 \end{array}
 \]
-Die Alternative setzt die endliche Abstiegsprüfung voraus. Beide Bereiche sind offen. Aus der Zulässigkeit von Parametern folgt keine Existenz.}
+Die Alternative setzt die endliche Abstiegsprüfung voraus. Beide Bereiche sind offen. In A schließt ein Präfix aus 25 Kanten einen Zweig aus, der jeden Rest modulo $11190050737$ erreicht.}
 
 \section{Einleitung}
 Eine positive Bahn, die die Eins verfehlt, hat entweder einen periodischen Schwanz oder bleibt ohne Wiederholung. Eine Wiederholung legt alle späteren Schritte fest. Umgekehrt verlässt eine injektive Bahn jede endliche Menge endgültig. Die beiden Fälle stellen deshalb verschiedene Beweisaufgaben. Der Schwerpunkt dieser Arbeit liegt auf dem ersten Fall.
@@ -1009,6 +1009,33 @@ Der Katalog übernimmt die Nummerierung der \src{research/ausschluss/KRITERIEN.m
 \end{tabularx}}
 \repo{\src{COLLATZ_RUNDE36_K6_GLOBALE_KAPAZITAET.md}{Produktdualität} ·
 \src{COLLATZ_S03_FEHLENDES_LEMMA.md}{Schnittprüfung} · \src{COLLATZ_S03_665_TRANSFER.md}{Überlappungen}}
+
+\newpage
+\section{Nachtrag zu A. Was zwei Primteiler übersehen}
+\form Für $k=190537$, $s=301994$ und $j_i=is\bmod k$ setze
+\[
+ p_i=\floor{is/k}-\mathbf 1_{0<j_i<20000},\qquad M=15661\cdot714517=11190050737.
+\]
+Zu jeder Klasse modulo $M$ gibt es ein Wort mit Tiefen 1 und 2, genau 20160 erhöhten Stufen und $S_i=p_i$ bis einschließlich $i=189037$, dessen Zähler in dieser Klasse liegt. Für die Nullklasse gilt $M\mid D$ und $M\mid C_i$ für jede Rotation. Dennoch hat kein solches Wort eine ganzzahlige Rückkehr \cite{teiler}.
+
+\subsection{Ein Präfix genügt}
+Für den Ausschluss genügen $S_i\le\floor{is/k}$ bei $i<k$ und $S_i=p_i$ bis $i=25$. Aus $D\mid C$ ergäbe sich ein ungerader ganzzahliger Umlauf. Die Rekursion $B_{i+1}=3B_i+2^{S_i}$ mit $B_0=0$ liefert
+\[
+ 2^{39}(2z+1)=847288609443\,x_0+4834229433647.
+\]
+Multiplikation mit $267256387851$ modulo $2^{40}$ gibt $x_0\equiv1007494094843$ modulo $2^{40}$. Wegen $kS_i\le is$ folgt aber
+\[
+ (3^{k-i}2^{S_i})^k\le(2^s)^{k-i}2^{is}=(2^s)^k,\qquad
+ 3C\le k2^s .
+\]
+Also gilt $x_0\le\floor{k2^s/(3D)}=984572842736$, ein Widerspruch. Die allgemeine Rangschranke in A ist stärker. Dieser lokale Beweis benötigt keine externe Abstiegsprüfung.
+
+\subsection{Vollständige Restmenge}
+Ausgehend von $S_i=p_i$ vermindern wir ausgewählte Präfixsummen mit $189038\le i<k$ und $20000\le j_i<79080$ um eins. Jede Änderung vertauscht benachbarte Tiefen $(2,1)$ und vermindert $C$ um $3^{k-1-i}2^{F_i-1}$. Die Positionen sind isoliert. Die Phasen permutieren alle Ränge und liefern bereits 19999 Erhöhungen.
+
+Die geprüften Tabellen geben je zwei Auswahlen pro Gruppe vor. Bei Verlusten $a,b$ wird $R$ durch $(R+a)\cup(R+b)$ ersetzt, beginnend mit $\{0\}$. Die ersten 17 Gruppen mit je einer Position decken alle Klassen modulo 15661. In den letzten 24 Gruppen mit je sechs Positionen sind beide Verluste modulo 15661 gleich. Diese Gruppen decken alle Klassen modulo 714517. Der feste Beitrag zur ersten Kongruenz wird vorab abgezogen. Die zweite Wahl lässt die erste Kongruenz bestehen. Die Träger verschiedener Gruppen sind disjunkt.
+
+\lead{Prüfgrenze.} Lean und Nanoda bestätigten 28 neue Sätze und einen historischen Satz aus R44. Das Sieb bis $10^8$ bleibt extern. Geminis rationale Gegenprobe mit $47\nmid65$ entscheidet die \abc-Frage nicht. Die gemeinsame Erfüllbarkeit der zehn Bedingungen bleibt offen.
 
 \newpage
 \renewcommand{\refname}{Literatur und Quellenverzeichnis}

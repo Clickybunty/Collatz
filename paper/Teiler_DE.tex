@@ -1,0 +1,82 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[ngerman]{babel}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,microtype}
+\usepackage[margin=24mm,top=23mm,bottom=24mm]{geometry}
+\definecolor{sea}{HTML}{006C70}
+\definecolor{ink}{HTML}{172F45}
+\usepackage[colorlinks,urlcolor=sea,pdfauthor={Stevan Menicanin},pdftitle={Restklassen und Präfixe}]{hyperref}
+\newcommand{\head}[1]{\par\medskip{\large\sffamily\bfseries\color{sea}#1}\par}
+\newcommand{\refcode}[2]{\href{https://github.com/Clickybunty/Collatz/blob/f029a4af7edf90008c966d42599c8843617b730c/research/ausschluss/#1}{#2}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}
+{\sffamily\bfseries\color{sea}PROJEKT COLLATZ\hfill ERGÄNZUNG \quad 29.12.2026}\par
+{\color{sea}\hrule height 1pt}
+\vspace{5mm}
+{\sffamily\bfseries\color{ink}\LARGE Restklassen und Präfixe in Bereich A}\par
+Stevan Menicanin \quad$\cdot$\quad Positive Collatz-Zyklen
+
+\head{Ergebnis}
+Wir konstruieren Tiefenwörter, deren Zähler jede Restklasse modulo $M=11190050737$ erreichen. Dennoch schließt ihr gemeinsames Präfix unter der Präfixdecke jede ganzzahlige Rückkehr aus. Das Ergebnis gilt für einen Zweig von A. Beide allgemeinen Bereiche bleiben offen.
+
+Unter der projektinternen Abstiegsprüfung bis $2^{33}$ hätte ein zusätzlicher primitiver positiver Zyklus das folgende Exponentenpaar (A) oder mindestens 269872 ungerade Schritte (B). Diese Einteilung und das numerische Sieb werden für den lokalen Ausschluss nicht benötigt.
+
+Für positive Tiefen $a_i$ setzen wir $S_i=\sum_{j<i}a_j$, $k=190537$, $s=S_k=301994$,
+\[
+ D=2^s-3^k>0,\quad C=\sum_{i<k}3^{k-1-i}2^{S_i},\quad
+ F_i=\lfloor is/k\rfloor,\quad j_i=is\bmod k .
+\]
+Aus $2^{a_i}x_{i+1}=3x_i+1$ folgt bei Rückkehr $Dx_0=C$. Die Rotation $2^{a_i}C_{i+1}=3C_i+D$ erhält den ggT mit $D$, da $\gcd(6,D)=1$. Gilt $D\mid C$, so sind alle $C_i/D$ positive ungerade ganze Zahlen. Jeder Zähler ist ungerade, weil nur der erste Summand ungerade ist. Die Tiefen stimmen folglich mit den exakten Zweierbewertungen überein.
+
+\head{Ein Ausschluss für beliebige Fortsetzungen}
+Es genügen $S_i\le F_i$ für alle echten Präfixe und
+\[
+ S_i=F_i-\mathbf{1}_{0<j_i<20000}\quad(0\le i\le25).
+\]
+Mit $B_0=0$ und $B_{i+1}=3B_i+2^{S_i}$ ergibt der 25. Schritt
+\[
+ 2^{39}(2z+1)=847288609443\,x_0+4834229433647.
+\]
+Der Faktor von $x_0$ hat modulo $2^{40}$ die Inverse $267256387851$. Also ist $x_0\equiv1007494094843\pmod{2^{40}}$. Die Präfixdecke liefert andererseits
+\[
+ (3^{k-i}2^{S_i})^k\le(2^s)^{k-i}2^{is}=(2^s)^k.
+\]
+Nach Wurzelziehen und Summieren folgt $3C\le k2^s$. Damit gilt $x_0\le\lfloor k2^s/(3D)\rfloor=984572842736$, ein Widerspruch. Diese lokale Prüfung kommt ohne externe Abstiegsrechnung aus. Die bisherige allgemeine Schranke $691374249164$ in A bleibt unverändert.
+
+Die frühere Prüfung mit 21 Kanten brauchte ein eigenes Intervall für die konstruierte Familie. Vier weitere Schritte heben diese Einschränkung auf. Sie schließen jede Fortsetzung unter der Präfixdecke aus, auch wenn sie von der Auswahl auf der nächsten Seite abweicht.
+
+\newpage
+{\sffamily\bfseries\color{sea}PROJEKT COLLATZ\hfill KONSTRUKTION UND PRÜFUNG}\par
+{\color{sea}\hrule height 1pt}
+\head{Die gemeinsame Kongruenz}
+Das Sieb bis $10^8$ findet genau zwei Primteiler $P=15661$ und $Q=714517$ von $D$, beide einfach. Für den Beweis genügen $M=PQ\mid D$ und $\gcd(P,Q)=1$.
+
+Beginne mit $h_i=\mathbf 1_{0<j_i<20000}$ und $S_i=F_i-h_i$. Weitere Einsen sind nur bei $189038\le i<k$ und $20000\le j_i<79080$ erlaubt. Bei jeder Eins sind die Nachbarphasen $j_i+79080$ und $j_i+111457$. Die Erhöhung vertauscht die Tiefen $(2,1)$ zu $(1,2)$ und vermindert $C$ um
+\[
+ w_i=3^{k-1-i}2^{F_i-1}.
+\]
+Die Tabelle in \refcode{CoverA.lean}{CoverA} legt für jede Gruppe zwei Alternativen fest. Verschiedene Gruppen haben disjunkte Träger. Die Summe der Gewichte einer Alternative sei ihr Preis.
+
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+Gruppen & Einsen je Wahl & Modul & Erreichte Klassen\\
+\midrule
+17 & 1 & 15661 & 15661\\
+24 & 6 & 714517 & 714517\\
+\bottomrule
+\end{tabular}
+\end{center}
+Für Preise $a,b$ ersetzt die Bitrechnung $R$ durch $(R+a)\cup(R+b)$ modulo dem jeweiligen Modul, ausgehend von $\{0\}$. In der zweiten Gruppe von 24 Paaren sind die beiden Preise jedes Paares modulo $P$ gleich. Zuerst wird deshalb der Zielverlust modulo $P$ unter Einrechnung dieses festen Beitrags eingestellt, dann modulo $Q$. Der chinesische Restsatz liefert jede Klasse modulo $M$. Weil die Phasen permutiert sind, gibt es $19999+17+24\cdot6=20160$ erhöhte Stufen und 189037 gemeinsame Anfangstiefen.
+
+\head{Nachweise und Grenzen}
+Lean 4.36.0 prüft 28 neue Sätze. Nanoda akzeptierte mit dem historischen Satz aus R44 insgesamt 29 Wurzeln. Der Export enthält nur die Axiome \texttt{propext}, \texttt{Classical.choice} und \texttt{Quot.sound}. Das Primzahlsieb und der konkrete ggT eines Python-Beispiels sind externe Rechnungen.
+
+Gemini regte den Teilertest an. Das vorgeschlagene Gegenbeispiel $(1,1,1,4)$ hat $47\nmid65$. Die $abc$-Frage bleibt offen. ChatGPT und Codex unterstützten Ausarbeitung und Prüfung. Es wird keine Priorität beansprucht.
+
+{\small\refcode{PrefixA.lean}{PrefixA}\quad\refcode{FamilyA.lean}{FamilyA}\quad\refcode{kernel.json}{Nanoda}\quad\refcode{TEILER_A.md}{Beweise und Reproduktion}\quad\refcode{teiler_a.py}{Python}}
+\end{document}

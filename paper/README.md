@@ -4,7 +4,11 @@
 
 [Manuskript als PDF](collatz_forschung.pdf) · [LaTeX](collatz_forschung.tex) · [Literatur](references.bib) · [Datenindex](daten.tsv)
 
-Das Manuskript wertet den Git-Stand `bf42b174543b59e3bc4c0b161e42626de90ab432` aus. Seine Projektlinks zeigen auf diesen Stand. Die 29 Seiten verbinden die historischen Korrekturen und die Beweise bis Runde 51 mit den Methoden-, Verifikations- und Sonderrunden, der [abc-Prüfung](../COLLATZ_ABC_PRUEFBERICHT.md) und dem [Ausschlussbericht](../research/ausschluss/README.md).
+Die 30-seitige Synthese verbindet die historische Auswertung von `bf42b174543b59e3bc4c0b161e42626de90ab432` mit einem Nachtrag zu `f029a4a` in Anhang B. Der Datenindex und die historischen Projektlinks bleiben auf ihren ursprünglichen Stand bezogen.
+
+**Nachtrag** · [Deutsch](Teiler_DE.pdf) · [English](Teiler_EN.pdf) · [LaTeX DE](Teiler_DE.tex) · [LaTeX EN](Teiler_EN.tex) · [Änderungen](NACHTRAG.md) · [Reproduktion und formale Grenzen](../research/ausschluss/TEILER_A.md)
+
+Der Ergänzungslauf umfasst 109 Projektmodule einschließlich Escape44 und drei separate Ergänzungsmodule. 28 neue Sätze und ein historischer Satz wurden gemeinsam durch Nanoda geprüft. Auf demselben frischen Build wurden die unten dokumentierten 14 R51- und 59 S03-Wurzeln erneut bestätigt. Der optionale Pfadparameter von `lean_replay.py` bezeichnet dafür das frische Build-Verzeichnis aus `verify_lean.py`. Ohne Parameter bleibt der historische 108-Modul-Lauf erhalten. Der PDF-Baubefehl erstellt alle drei aktuellen Fassungen.
 
 ## Was sich entscheiden lässt
 

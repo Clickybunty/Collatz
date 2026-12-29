@@ -1,5 +1,17 @@
 # The Paradox of One | Das Paradoxon der Eins
 
+## Nachtrag · Supplement · 29. Dezember 2026
+
+**[Restklassen und Präfixe in Bereich A (PDF)](paper/Teiler_DE.pdf)** · **[Residues and prefixes in branch A (PDF)](paper/Teiler_EN.pdf)**
+
+[LaTeX DE](paper/Teiler_DE.tex) · [LaTeX EN](paper/Teiler_EN.tex) · [Prüfbericht](research/ausschluss/TEILER_A.md) · [Lean](research/ausschluss/FamilyA.lean) · [Nanoda](research/ausschluss/kernel.json) · [Änderungsprotokoll](paper/NACHTRAG.md)
+
+Alle 11.190.050.737 Restklassen modulo dem Produkt der beiden gefundenen Primteiler treten auf. Dennoch schließt das gemeinsame Präfix mit 25 Kanten unter der Präfixdecke jede ganzzahlige Rückkehr in diesem Zweig aus. Lean und Nanoda bestätigten 28 neue Sätze. Die Bereiche A und B und die Collatz-Vermutung bleiben offen.
+
+The same family attains every residue modulo the product of the two divisors. Its 25-step prefix excludes every integral return under the prefix ceiling. The result is local. Both general cases and the Collatz conjecture remain open.
+
+[Forschungsarchiv · Research archive](COLLATZ_NACHTRAG_A.zip) · [SHA-256](COLLATZ_NACHTRAG_A.zip.sha256) · [Beweisexport · Proof export](research/ausschluss/proofs.zip)
+
 ## Forschungsmanuskript · 29. Dezember 2026
 
 **[Positive Collatz-Zyklen. Arithmetik, Phasen und Grenzen des Ausschlusses](paper/collatz_forschung.pdf)**
