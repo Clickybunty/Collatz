@@ -1,5 +1,17 @@
 # The Paradox of One | Das Paradoxon der Eins
 
+## Forschungsmanuskript · 29. Dezember 2026
+
+**[Positive Collatz-Zyklen. Arithmetik, Phasen und Grenzen des Ausschlusses](paper/collatz_forschung.pdf)**
+
+[LaTeX-Quelle](paper/collatz_forschung.tex) · [Literatur](paper/references.bib) · [Prüfbefehle und Protokolle](paper/README.md) · [Datenindex](paper/daten.tsv)
+
+Die Synthese behandelt die frühen Beweisansätze und ihre Korrekturen, die Runden bis 51, die Methoden- und Verifikationsberichte, S01 bis S03 sowie die [abc-Untersuchung](COLLATZ_ABC_PRUEFBERICHT.md) und die [33 Ausschlusskriterien](research/ausschluss/KRITERIEN.md). Unter der dokumentierten Abstiegsrechnung bleiben für zusätzliche primitive Perioden die Bereiche A und B aus [der Entscheidungskette](research/ausschluss/KETTE.md). Beide sind offen. Der lokale Phasenfaktor 1,0001 begründet keine allgemeine abc-Qualitätsschranke.
+
+**Es wird kein vollständiger Beweis der Collatz-Vermutung beansprucht.** Ältere Forschungsstände sind nachfolgend in ihrem historischen Zusammenhang zu lesen.
+
+## Runde 49 · Rangkosten und Präfixsieb
+
 [Runde 49](COLLATZ_RUNDE49_ABSCHLUSS.md) · [Graph](COLLATZ_ABHAENGIGKEITSGRAPH_RUNDE_49.md) · [Prüfung](COLLATZ_RUNDE49_LEAN_PRUEFUNG.md)  
 Neue Rangkosten und Präfixsieb. [Deutsches Kernmanuskript](manuscript49/Kern_DE.pdf) · [English research note](manuscript49/Kern_EN.pdf). Zyklusausschluss offen.
 

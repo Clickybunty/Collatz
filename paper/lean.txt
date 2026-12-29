@@ -1,0 +1,57 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release) 108 modules OK
+tools51/kernel.py <BUILD>
+0 b''
+1 b'Error: export file declares unpermitted axiom "propext"\n\nrun with `-h` or `--help` for help\n'
+R51 14 roots OK
+s03/check.py <BUILD> Grain Diff More Intervals+ Transport+ Cases+ Extensions+ Packing+ Lattice+ Bridge+ Hull+ RunBound+ Certificate+
+
+
+
+
+IntervalsAudit 11
+IntervalsAudit 0 b''
+IntervalsAudit 1 b'Error: export file declares unpermitted axiom "propext"\n\nrun with `-h` or `--help` for help\n'
+
+TransportAudit 8
+TransportAudit 0 b''
+TransportAudit 1 b'Error: export file declares unpermitted axiom "propext"\n\nrun with `-h` or `--help` for help\n'
+
+CasesAudit 12
+CasesAudit 0 b''
+CasesAudit 1 b'Error: export file declares unpermitted axiom "propext"\n\nrun with `-h` or `--help` for help\n'
+
+ExtensionsAudit 5
+ExtensionsAudit 0 b''
+ExtensionsAudit 1 b'Error: export file declares unpermitted axiom "propext"\n\nrun with `-h` or `--help` for help\n'
+
+PackingAudit 5
+PackingAudit 0 b''
+PackingAudit 1 b'Error: export file declares unpermitted axiom "propext"\n\nrun with `-h` or `--help` for help\n'
+
+LatticeAudit 5
+LatticeAudit 0 b''
+LatticeAudit 1 b'Error: export file declares unpermitted axiom "propext"\n\nrun with `-h` or `--help` for help\n'
+
+BridgeAudit 4
+BridgeAudit 0 b''
+BridgeAudit 1 b'Error: export file declares unpermitted axiom "propext"\n\nrun with `-h` or `--help` for help\n'
+
+HullAudit 3
+HullAudit 0 b''
+HullAudit 1 b'Error: export file declares unpermitted axiom "propext"\n\nrun with `-h` or `--help` for help\n'
+
+RunBoundAudit 2
+RunBoundAudit 0 b''
+RunBoundAudit 1 b'Error: export file declares unpermitted axiom "propext"\n\nrun with `-h` or `--help` for help\n'
+
+CertificateAudit 4
+CertificateAudit 0 b''
+CertificateAudit 1 b'Error: export file declares unpermitted axiom "propext"\n\nrun with `-h` or `--help` for help\n'
+s03/kernel.py export <BUILD>
+None 0 b''
+propext 1 b'Error: export file declares unpermitted axiom "propext"\n\nrun with `-h` or `--help` for help\n'
+Classical.choice 1 b'Error: export file declares unpermitted axiom "Classical.choice"\n\nrun with `-h` or `--help` for help\n'
+Quot.sound 1 b'Error: export file declares unpermitted axiom "Quot.sound"\n\nrun with `-h` or `--help` for help\n'
+S03 59 roots OK
+fresh export SHA-256 02c0c96929cc918a209e0a4727775da5baacf546ffab238babc21401fedd34a1
+stored export SHA-256 02c0c96929cc918a209e0a4727775da5baacf546ffab238babc21401fedd34a1

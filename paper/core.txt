@@ -1,0 +1,26 @@
+﻿Python 3.13.6 core
+$ python -B -X utf8 research/ausschluss/abstieg.py 22
+H=4194304 classes=93222 skipped=986447 checked=62129 OK
+$ python -B -X utf8 research/ausschluss/abstieg.py 33
+H=8589934592 classes=93222 skipped=2020204552 checked=127279096 OK
+$ python -B -X utf8 research/ausschluss/pruefen.py
+Lifts and words over 1..4 through length 7 OK
+P, W, Nmax: 8271 182266/17 691397830705
+P, W, Nmax: 8047 182490/17 691374249164
+P, W, Nmax: 8047 182490/17 691374249164
+Farey, first branch and ranks OK
+665 marks, 8 caps, variance OK
+S03, abc, R49 descent OK
+$ python -B -X utf8 paper/crosscheck.py
+Band candidates: [(12, 19), (17, 27), (24, 38), (29, 46)]
+A: virtual gaps [((12, 19), 9687), ((17, 27), 2811), ((29, 46), 914)]
+0.72179554757 < D0 < 0.72179554759
+q lower bound 17 27 1.086052882
+q lower bound 306 485 1.015387467
+q lower bound 47468 75235 1.000184741
+q lower bound 94936 150470 1.000085715
+q lower bound 190537 301994 1.000070539
+Four primitive block triples OK
+33 criteria, classical orbit of 31 OK
+R46 four gaps, R51 shifted collision, block paths and two descents OK
+core OK

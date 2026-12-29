@@ -1,0 +1,1022 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[ngerman]{babel}
+\usepackage{lmodern,amsmath,amssymb,booktabs,tabularx,xcolor,microtype}
+\usepackage[inner=24mm,outer=24mm,top=25mm,bottom=25mm,headheight=15pt,headsep=8mm]{geometry}
+\definecolor{ink}{HTML}{172F45}
+\definecolor{sea}{HTML}{006C70}
+\definecolor{paperblue}{HTML}{EBF4F4}
+\definecolor{warn}{HTML}{894317}
+\usepackage[unicode,colorlinks,linkcolor=sea,citecolor=sea,urlcolor=sea,
+ pdftitle={Positive Collatz-Zyklen. Arithmetik, Phasen und Grenzen des Ausschlusses},
+ pdfauthor={Stevan Menicanin, Projekt Collatz},bookmarksnumbered=true]{hyperref}
+\newcommand{\src}[2]{\href{https://github.com/Clickybunty/Collatz/blob/bf42b174543b59e3bc4c0b161e42626de90ab432/#1}{#2}}
+\newcommand{\repo}[1]{\par\smallskip{\footnotesize\sffamily\color{ink}Quellen\enspace #1\par}}
+\newcommand{\labeltext}[1]{{\sffamily\bfseries\color{sea}\small #1}\enspace}
+\newcommand{\bew}{\labeltext{BEWIESEN}}
+\newcommand{\form}{\labeltext{FORMAL VERIFIZIERT}}
+\newcommand{\num}{\labeltext{NUMERISCH BESTÄTIGT}}
+\newcommand{\bed}{{\small\sffamily\bfseries\color{warn}BEDINGT}\enspace}
+\newcommand{\off}{{\small\sffamily\bfseries\color{warn}OFFEN}\enspace}
+\newcommand{\verm}{{\small\sffamily\bfseries\color{warn}VERMUTET}\enspace}
+\newcommand{\lead}[1]{\par\medskip{\bfseries\color{ink}#1}\enspace}
+\newcommand{\panel}[1]{\par\medskip\begingroup\setlength{\fboxsep}{10pt}%
+\noindent\colorbox{paperblue}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\color{ink}#1}}\par\endgroup\medskip}
+\newcommand{\floor}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\ceil}[1]{\left\lceil #1\right\rceil}
+\newcommand{\abs}[1]{\left|#1\right|}
+\DeclareMathOperator{\rad}{rad}
+\newcommand{\abc}{\ensuremath{abc}}
+\newcommand{\Qabc}{q_{\mathrm{Zyklus}}}
+\newcommand{\eps}{\varepsilon}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.4pt plus 1pt minus .5pt}
+\renewcommand{\arraystretch}{1.2}
+\setlength{\emergencystretch}{2em}
+\setcounter{tocdepth}{1}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{0pt}{-2ex}{1.0ex}{\sffamily\bfseries\color{ink}\Large}}
+\renewcommand\subsection{\@startsection{subsection}{2}{0pt}{-1.6ex}{.4ex}{\sffamily\bfseries\color{sea}\large}}
+\def\ps@research{%
+\def\@oddhead{\vbox{\hbox to\textwidth{\footnotesize\sffamily\bfseries\color{sea}PROJEKT COLLATZ\hfil\color{ink}Positive Zyklen\quad / \quad Forschungsstand 2026}\vskip4pt\color{sea}\hrule}}%
+\def\@oddfoot{\hbox to\textwidth{\footnotesize\sffamily\color{ink}Stevan Menicanin\quad\textbar\quad Forschungsmanuskript\hfil\bfseries\thepage}}%
+\let\@evenhead\@oddhead\let\@evenfoot\@oddfoot}
+\makeatother
+\pagestyle{research}
+\raggedbottom
+\begin{document}
+\thispagestyle{empty}
+{\sffamily\bfseries\color{sea}DAS PARADOXON DER EINS\hfill PROJEKT COLLATZ}\par
+{\color{sea}\hrule height 1.1pt}
+\vspace{7mm}
+{\sffamily\bfseries\color{ink}\fontsize{28}{32}\selectfont Positive Collatz-Zyklen\par}
+{\sffamily\color{ink}\fontsize{17}{22}\selectfont Arithmetik, Phasen und Grenzen des Ausschlusses\par}
+\vspace{4mm}
+{\large\bfseries Stevan Menicanin}\quad Projektleitung und Autor\par
+{\small KI-gestützte Ausarbeitung und Prüfung mit ChatGPT und Codex\\
+Forschungsstand 29. Dezember 2026\quad $\cdot$\quad Quellstand \texttt{bf42b17}}\par
+\vspace{4mm}
+\section*{Abstract}
+Welche Tiefenfolgen der ungeraden Collatz-Abbildung lassen sich als zusätzliche positive Zyklen realisieren? Ein vollständiges Wort bestimmt genau einen rationalen Rückkehrwert, sofern die zugehörige Potenzdifferenz positiv ist. Die Ganzzahligkeit entscheidet eine einzige Teilbarkeitsprüfung. Wir untersuchen, wie weit sich diese Entscheidung durch kürzere Fenster, Kongruenzen, die Verteilung normierter Höhen und die Streuung der Kehrwerte vorwegnehmen lässt.
+
+Eine endliche Abstiegsrechnung bis $2^{33}$ und zwei ganzzahlige Potenzvergleiche begrenzen die erste mögliche ungerade Periodenlänge von unten. Für die erste verbleibende Exponentenkombination bestimmen wir alle virtuellen Bandbesuche und begrenzen das Minimum. Die primitive \abc-Gleichung entfernt dagegen die Reihenfolge der Schritte. Die benötigte Radikalschranke bleibt offen. Weder der Ausschluss zusätzlicher Zyklen noch die Collatz-Vermutung ist hier bewiesen.
+
+\panel{\textbf{Notwendige Bereiche nach den projektinternen Prüfungen}\par
+Seien $k$ die Zahl ungerader Schritte, $s$ die Zahl der Halbierungen und $N$ das kleinste ungerade Element einer zusätzlichen primitiven Periode.
+\[
+\begin{array}{ll}
+\textbf{A}&(k,s)=(190537,301994),\quad 2^{33}<N\le691374249164,\\[2pt]
+\textbf{B}&k\ge269872,\quad N>2^{33}.
+\end{array}
+\]
+Die Alternative setzt die endliche Abstiegsprüfung voraus. Beide Bereiche sind offen. Aus der Zulässigkeit von Parametern folgt keine Existenz.}
+
+\section{Einleitung}
+Eine positive Bahn, die die Eins verfehlt, hat entweder einen periodischen Schwanz oder bleibt ohne Wiederholung. Eine Wiederholung legt alle späteren Schritte fest. Umgekehrt verlässt eine injektive Bahn jede endliche Menge endgültig. Die beiden Fälle stellen deshalb verschiedene Beweisaufgaben. Der Schwerpunkt dieser Arbeit liegt auf dem ersten Fall.
+
+Wir ordnen die Resultate nach ihren mathematischen Abhängigkeiten. Die Literatur zur arithmetischen Darstellung von Zyklen bildet den Ausgangspunkt \cite{boehm,lagarias,belaga}. Der vorliegende Text ist eine Synthese des Projekts, ohne Anspruch auf Priorität oder eine Rekordgrenze.
+
+\newpage
+\section{Quellenkritik und Reichweite}\label{sec:status}
+\subsection{Wie die Resultate zu lesen sind}
+Die mathematische Aussage, ihre Implementierung und ihre Übertragung auf reale Bahnen sind einzeln zu prüfen. Die Kennzeichnungen gelten jeweils für den ausdrücklich genannten Umfang.
+
+\begin{tabularx}{\linewidth}{@{}P{46mm}L@{}}
+\toprule
+\textbf{Status} & \textbf{Bedeutung in diesem Manuskript}\\
+\midrule
+\bew & Herleitung im Text oder im angegebenen Projektbeweis.\\
+\form & Der angegebene Satztyp wurde in Lean geprüft. Zusätzliche Papierübergänge werden gesondert behandelt.\\
+\num & Endlicher Bereich, exakte Instanz oder reproduzierte Tabelle. Bei einer vollständigen Enumeration sind die Abdeckung und der Schluss getrennt begründet.\\
+\bed & Die Folgerung verlangt eine benannte Zusatzannahme oder ein separat ausgeführtes Zertifikat.\\
+\verm & Unbewiesene Arbeitshypothese ohne Ausschlusswirkung.\\
+\off & Es fehlt ein allgemeiner Schluss oder eine vollständige Fallentscheidung.\\
+\bottomrule
+\end{tabularx}
+
+\subsection{Entwicklung der Fragestellung}
+Die frühen Manuskripte leiteten aus Distanzbeobachtungen und mittleren Operationsverhältnissen einen allgemeinen Konvergenzanspruch ab. Die spätere Revision nahm ihn zurück \cite{audit}. Insbesondere beweist eine positiv beobachtete Distanz zum Wert $2n$ keine uniforme Lücke. Ein behauptetes Verbot beliebiger Vielfacher scheitert schon an der klassischen Bahn von 31, die nach 20 Schritten 310 erreicht. Dieser Befund allein entscheidet die spezielle Rückkehr zu $2n$ nicht.
+
+\begin{tabularx}{\linewidth}{@{}P{30mm}L@{}}
+\toprule
+\textbf{Bestand} & \textbf{Weiterverwendeter Inhalt und Korrekturen}\\
+\midrule
+Frühphase bis R15 & Bedingungen, Einzelschritte, Wortrekonstruktion und Quantoren. Die historische Zuordnung der ersten acht Runden bleibt teilweise offen.\\
+R16--R30 & Absolute und relative Abstände, binäre Hebungen, Fluchtbedingungen, Extremfenster und wiederholte Blöcke.\\
+R31--R44 & Gemeinsame Belegung, elementare Gegenbeispiele, gekoppelte Fenster, kompensierbare Fehler und formales Audit.\\
+R45--R51 & Grenzen der Einmündungssuche, Bandbesuche, Höhenkosten, Rang, Offset und Varianz.\\
+M01/M02, V01/B & Transport, Einzugsgebiete, Revisionsumfang. Vorwärtsinvarianz ist schwächer als Bildgleichheit.\\
+S01--S03 & Nenner, kurze Differenzzeugen, Schnitte und kontrahierende Zerlegungen.\\
+\abc\ und Ausschluss & Qualitätsformel sowie endliche Tests mit den Bereichen A und B \cite{abc,test}.\\
+\bottomrule
+\end{tabularx}
+\repo{\src{COLLATZ_KATALOG_AUDIT_RUNDE_12.md}{Katalogaudit R12} ·
+\src{COLLATZ_RUNDE32_ABSCHLUSS.md}{R32} ·
+\src{COLLATZ_RUNDE44_GESAMTAUDIT.md}{R44} ·
+\src{UEBERGABE_AN_CHATGPT_V01B.md}{Revisionsgrenzen V01-B}}
+
+\newpage
+\section{Abbildungen und Zyklusgleichung}\label{sec:wort}
+\subsection{Collatz-Abbildung und Syracuse-Kompression}
+Wir arbeiten auf den positiven ganzen Zahlen. Für $m>0$ sei $v_p(m)$ der Exponent der Primzahl $p$ in $m$. Die klassische und die verkürzte Abbildung sind
+\[
+ F(n)=\begin{cases}n/2&2\mid n,\\3n+1&2\nmid n,\end{cases}
+ \qquad
+ T(n)=\begin{cases}n/2&2\mid n,\\(3n+1)/2&2\nmid n.\end{cases}
+\]
+Auf den ungeraden Zahlen fasst die Syracuse-Abbildung alle anschließenden Halbierungen zusammen,
+\[
+ U(x)=\frac{3x+1}{2^{a(x)}},\qquad a(x)=v_2(3x+1)\ge1.
+\]
+Eine $U$-Periode mit $k$ ungeraden Schritten und $s$ Halbierungen expandiert zu $s+k$ Schritten von $F$ oder $s$ Schritten von $T$. Jede positive $F$-Periode enthält ungerade Punkte. Andernfalls würde fortgesetztes Halbieren einen strikten Abstieg ergeben. Die Eins entspricht $1\to4\to2\to1$.
+
+\subsection{Markierung, Tiefen und Präfixe}
+Sei $x_0,\dots,x_{k-1}$ eine primitive zusätzliche Periode, also eine erste Rückkehr mit verschiedenen ungeraden Werten größer als eins. Wir rotieren zu $x_0=N=\min x_i$ und setzen $M=\max x_i$. Indizes sind zyklisch. Für $a_i=a(x_i)$ schreiben wir
+\[
+ 2^{a_i}x_{i+1}=3x_i+1,\qquad S_j=\sum_{i<j}a_i,\qquad S_0=0,\quad S_k=s.
+\]
+Jeder Wert ist Bild und damit teilerfremd zu drei. Es gilt $N\equiv3\bmod4$, da sonst $U(N)\le(3N+1)/4<N$. Für $k=1$ würde $(2^s-3)N=1$ gelten. Somit ist $k>1$.
+
+\lead{Iterationsformel.} Setze $B_0=0$ und $B_{j+1}=3B_j+2^{S_j}$. Multiplikation der nächsten Kante mit $2^{S_j}$ beweist induktiv
+\begin{equation}
+ 2^{S_j}x_j=3^jN+B_j,\qquad B_j=\sum_{i=0}^{j-1}3^{j-1-i}2^{S_i}.
+ \label{eq:affine}
+\end{equation}
+Insbesondere ergibt sich mit $C=B_k$ die Rückkehrbedingung
+\begin{equation}
+ \boxed{2^sN=3^kN+C,\qquad D=2^s-3^k,\qquad DN=C.}\label{eq:cycle}
+\end{equation}
+Die Buchstaben $A,B$ in zahlreichen Projektquellen entsprechen $s,C$ für das vollständige Wort. Wir reservieren $A,B$ in der Blockgleichung für die dortigen Faktoren. Für einen nichtleeren Tiefenvektor ist $C$ ungerade und positiv. Damit sind $D>0$, $D\mid C$, $C>D$ und $\gcd(D,6)=1$ notwendig.
+
+\repo{\src{formal/lean/CollatzFormal/Definitions.lean}{Definitionen in Lean} ·
+\src{COLLATZ_S01_AEQUIVALENZBEWEIS.md}{Äquivalenzbeweis S01} ·
+\src{COLLATZ_S01_LITERATURVERGLEICH.md}{Abgleich mit der Literatur}}
+
+\newpage
+\section{Arithmetische Entscheidung am vollständigen Wort}
+\subsection{Warum eine einzige Division genügt}
+\bew Sei $w=(a_0,\ldots,a_{k-1})$ ein nichtleeres Wort positiver Tiefen und $C_i$ der Zähler aus \eqref{eq:affine} für die Rotation mit Anfang $i$. Es gilt $C_0=C$. Abspaltung des ersten Summanden und Anfügen des letzten ergeben
+\begin{equation}
+ 2^{a_i} C_{i+1}=3C_i+D,\qquad
+ \gcd(C_i,D)=\gcd(C_{i+1},D) \quad (D>0).
+ \label{eq:rotation}
+\end{equation}
+Die zweite Gleichung folgt aus $\gcd(6,D)=1$. Die Werte $C_i/D$ bilden einen rationalen Umlauf. Sein gekürzter Nenner
+\[
+ \nu=\frac{D}{\gcd(C,D)}
+\]
+ist eins oder mindestens fünf. Er heißt in S01--S03 häufig $q$. Die \abc-Qualität in Abschnitt~\ref{sec:abc} ist eine andere Größe.
+
+\panel{\textbf{Existenzkriterium.} Eine zusätzliche positive Periode existiert genau dann, wenn mindestens ein positives Tiefenwort $D>0$, $D\mid C$ und $C>D$ erfüllt.}
+
+Die Hinrichtung folgt aus \eqref{eq:cycle}. Umgekehrt sind durch \eqref{eq:rotation} alle $C_i/D$ ganz und ungerade. Ihre Ungeradheit erzwingt die exakten Zweierbewertungen der Kanten. Die Eins kann wegen $U(1)=1$ und $C/D>1$ nicht auftreten. Nach Kürzung auf die erste Rückkehr erhält man eine primitive Periode. Eine zunächst gegebene Liste kann dagegen eine Potenz eines kürzeren Wortes sein. Die Äquivalenz ist als \texttt{Grain.T1} formalisiert \cite{sonder}.
+
+\subsection{Grenzen einer relativen Restschranke}
+\bew Das Wort mit einer Eins und $n$ aufeinanderfolgenden Zweien hat
+\[
+ D=2\cdot4^n-3\cdot3^n,\qquad C=2\cdot4^n-3^n.
+\]
+Für $n\ge5$ ist $0<C-D=2\cdot3^n<D$. Die eindeutige Eins sichert Primitivität. Somit ist der relative Rest
+\[
+ \frac{C\bmod D}{D}=\frac{2}{2(4/3)^n-3}\longrightarrow0 .
+\]
+Eine uniforme positive relative Lücke in diesem Kandidatenraum scheitert. Ein von null verschiedener ganzzahliger Rest ist zwar mindestens eins. Gerade sein Nichtverschwinden ist die offene Aussage.
+
+\lead{Variable additive Konstante.} Bei $3x+d$ mit positivem ungeradem $d$ sind die Werte $dC_i/D$. Nach \eqref{eq:rotation} sind sie genau für $\nu\mid d$ ganzzahlig, dann auch ungerade. Der kleinste Zusatz ist damit $\nu$. Ein gemeinsamer Teiler der Werte teilt $d$ und erlaubt Kürzung. Bei $d=\nu$ ist ihr ggT also eins \src{COLLATZ_RUNDE49_ADDITIVE_KONSTANTE.md}{(R49)}.
+
+\lead{Vorwärtsinvarianz.} Die Menge $\{3,5,1\}$ enthält alle ihre Bilder, aber 3 ist kein Bild. Eine endliche injektive Selbstabbildung wäre eine Permutation. Diese zusätzliche Eigenschaft erlaubt erst den Schluss auf die Periodizität aller Elemente.
+
+\repo{\src{s01/Grain.lean}{Grain.gcdAll und T1} · \src{COLLATZ_S01_GEGENMODELLE.md}{Rationale Familien S01} ·
+\src{COLLATZ_V01B_ABSCHLUSS.md}{Invarianz V01-B}}
+
+\newpage
+\section{Exponenten und Halbierungen}\label{sec:exp}
+\subsection{Multiplikative Rückkehr}
+\bew Die Quotienten $x_i/x_{i+1}$ teleskopieren. Für die natürliche logarithmische Lücke $K$ gilt
+\begin{equation}
+ e^K=\frac{2^s}{3^k}=\prod_{i<k}\left(1+\frac1{3x_i}\right),\qquad
+ K=s\ln2-k\ln3=\sum_{i<k}\ln\left(1+\frac1{3x_i}\right).
+ \label{eq:K}
+\end{equation}
+Aus $t/(1+t)<\ln(1+t)<t$ für $t>0$ und $U(x)+1\le3(x+1)/2$ folgen
+\begin{equation}
+ \frac{k}{3M+1}<K<\frac{k}{3N},\quad
+ \log_2 3<\frac sk\le\log_2(3+1/N)<2,\quad
+ M+1\le(3/2)^{k-1}(N+1).
+ \label{eq:size}
+\end{equation}
+Die obere Schranke $N<k/(3K)$ ist für jedes feste Exponentenpaar endlich. Daraus folgt keine einheitliche obere Grenze für $k$. Ein sehr kleines positives $K$ kann mit großen Höhen vereinbar sein.
+
+\subsection{Extremwerte und gekoppelte Fenster}
+\form Die Runden 16 und 17 liefern $M>(2+c)N$ mit einer expliziten absoluten Konstante $c>0$ im dortigen Satz \texttt{firstReturnGap}. Für die Zahl der Bitstellen des Minimums ergibt R39 die strikte Grenze
+\[
+ 10\bigl(\floor{\log_2 N}+1\bigr)<k,\qquad N^{10}<2^k.
+\]
+In beiden Fällen geht es um notwendige Abstände. Ein Ausschluss beliebig großer $k$ folgt daraus nicht.
+
+Sei $S_j(i)$ die Summe der nächsten $j$ Tiefen ab $i$ und $x_l=M$. R29 und R30 ergeben mindestens drei Längen $0\le j<k$ mit $S_j(l)-S_j(0)\ge2$. Diese gemeinsame Anforderung ist stärker als ein einzelner großer Höhenunterschied. Die Runden 31--37 untersuchen, wann separat zulässige Positionen eine gemeinsame Zuordnung verhindern. Zwei Einzellisten mit einzigem Wert 7 sind beide nichtleer und dennoch für zwei verschiedene Zeitpunkte unbrauchbar.
+
+\subsection{Die Rolle der additiven Eins}
+Jeder Summand in \eqref{eq:K} ist positiv. Bei einer Rückkehr muss die Summe genau $K$ betragen. Die Positivität beider Seiten ist mit Gleichheit vereinbar. Entsprechend zeigt der erste Betrag $N-1>0$ keine spätere Abweichung vom Start. Die Runden 40 und 41 unterscheiden den Abstand zu einer fortgeschriebenen Vergleichsbahn vom Abstand zur festen Startmarke.
+
+\lead{Gewichteter Verlust.} Für $e_i=\floor{i\log_2(3+1/N)}$ ergibt die Produktformel ab dem Minimum $2^{S_i}x_i\le N(3+1/N)^i$, also $S_i\le e_i$. Die Rückkehr verlangt \cite{capacity}
+\[
+ DN+\sum_{i<k}3^{k-1-i}(2^{e_i}-2^{S_i})=\sum_{i<k}3^{k-1-i}2^{e_i}.
+\]
+Ist $x_i\ge2N$, so gilt sogar $S_i\le e_i-1$. Damit geht mindestens die Hälfte des jeweiligen Maximalterms verloren. Ein Widerspruch folgt, sobald eine unabhängig gesicherte Summe solcher Verluste die rechte Seite abzüglich $DN$ übersteigt.
+
+\repo{\src{COLLATZ_LEAN_VERIFIKATION_RUNDE_17.md}{R17} ·
+\src{COLLATZ_RUNDE29_ABSCHLUSS.md}{R29} · \src{COLLATZ_RUNDE30_ABSCHLUSS.md}{R30} ·
+\src{COLLATZ_RUNDE34_ABSCHLUSS.md}{R34} · \src{COLLATZ_RUNDE39_ABSCHLUSS.md}{R39} ·
+\src{COLLATZ_RUNDE40_ABSCHLUSS.md}{R40} · \src{COLLATZ_RUNDE41_ABSCHLUSS.md}{R41}}
+\newpage
+\section{Phasen der reduzierten Höhen}\label{sec:phase}
+\subsection{Echte und virtuelle Besuche}
+Schreibe $x_i=2^{h_i}y_i$ mit $h_i=\floor{\log_2(x_i/N)}$ und $N\le y_i<2N$. Die $y_i$ können rational sein. Für $d$ Schritte ab $i$ sei $b=S_d(i)+h_{i+d}-h_i$ die effektive Tiefe. Dann
+\[
+ 2^b\frac{y_{i+d}}{y_i}=\prod_{l=0}^{d-1}(3+1/x_{i+l}).
+\]
+Für $\lambda=21/20$ zählen wir $v$ virtuelle Treffer $y_i\le\lambda N$ und $m$ echte Treffer $x_i\le\lambda N$. Jeder echte Treffer ist virtuell. Die Differenz $r=v-m$ zählt Treffer auf höheren Stufen.
+
+\subsection{Der nächste virtuelle Treffer}
+\form Für $N\ge20000$ gilt die Klassifikation in \texttt{Layer47.lean} unter den dortigen Bandvoraussetzungen \cite{phase}. Mit $R=3+1/20000$ erfüllen zwei Bandenden $3^d<\lambda 2^b$ und $2^b\le\lambda R^d$. Bis $d=29$ bleiben exakt
+\[
+ (d,b)=(12,19),\ (17,27),\ (24,38),\ (29,46).
+\]
+Nach zwölf Schritten führt die Normierung mit 19 Halbierungen wegen $3^{12}>2^{19}$ und $\lambda R^{12}<2^{20}$ sicher nach $[N,2N)$. Verfehlt sie das Band, so liegt die Höhe über $\lambda N$. Weitere zwölf Schritte erhöhen sie wieder, ohne $2N$ zu erreichen, da $\lambda R^{24}<2^{39}$. Das schließt 24 als Ersttreffer aus. Nach einem Fehlschlag bei 12 liegt die Höhe bei 29 wieder im Band, denn $\lambda3^{17}>2^{27}$ und $R^{29}<2^{46}$. Ein früherer Treffer bei 17 ist möglich. Damit ist auch die Begrenzung der Suche auf 29 gerechtfertigt.
+
+Für die drei Anzahlen $n_{12},n_{17},c_{29}$ ergibt Summation einschließlich der letzten Lücke
+\begin{align}
+ k&=12n_{12}+17n_{17}+29c_{29},&
+ s&=19n_{12}+27n_{17}+46c_{29},\notag\\
+ 8k-5s&=v+c_{29},&
+ E&=8k-5s-m=c_{29}+r.\label{eq:E}
+\end{align}
+Die Gleichungen verwenden virtuelle Abschnitte. Eine echte Lücke kann mehrere davon umfassen. So kann eine echte Länge 29 auch aus den Längen 12 und 17 entstehen. Die Übertragung der drei Typen auf jede echte Lücke wäre ein Quantorenfehler.
+
+\lead{Anschlüsse.} Sei $J$ die Zahl echter Erstlücken mit $8d-5S_d(i)\ge2$. Für die vollständig geordneten Besuchszeiten gelten $m\le22J$, $J\le E$ und $J\ge c_{29}-\floor{r/3}$. Die erste Ungleichung benutzt den Ausschluss langer Folgen elementarer Anschlüsse. Die zweite folgt durch Addition der Überschüsse.
+
+\lead{Warum der Überschuss positiv ist.} Wäre $E=0$, so wären alle Treffer echt und die Lücken ausschließlich $(12,19)$ oder $(17,27)$. Mit $q$ Lücken des zweiten Typs ergeben vier aufeinanderfolgende Lücken $(48+5q,76+8q)$. Der Fall $q=0$ überschreitet das Band wegen $20\cdot3^{48}>21\cdot2^{76}$. Die Fälle $q\ge2$ unterschreiten es wegen $21R^{58}<20\cdot2^{92}$ und $R^5<2^8$. Also bleibt genau $(53,84)$. Wegen $3^{53}>2^{84}$ müsste selbst auf den größten Bandwert nach vier Besuchen ein größerer folgen. Der \src{COLLATZ_RUNDE46_12_17_STRUKTUREN.md}{Vierertest R46} gilt auch über die Periodennaht.
+
+\repo{\src{COLLATZ_RUNDE47_ZERLEGUNG.md}{Zerlegung} ·
+\src{COLLATZ_RUNDE47_12_17_29_STRUKTUREN.md}{Ersttreffer} ·
+\src{COLLATZ_RUNDE47_ERZWUNGENE_ERWEITERUNG.md}{Anschlussbedingungen} ·
+\src{COLLATZ_RUNDE47_LEAN_PRUEFUNG.md}{Formaler Umfang}}
+
+\newpage
+\section{Das 665er-Fenster und die Kapazität}\label{sec:665}
+\subsection{Herkunft des Faktors 1,0001}
+\bew Für $N\ge4\,000\,000$ gilt mit $w=10001/10000$ durch ganzzahligen Vergleich
+\begin{equation}
+ 2^{1054}<3^{665}<(3+1/(4\,000\,000))^{665}<w\,2^{1054}.\label{eq:w}
+\end{equation}
+In einem Fenster mit 665 Quellen bezeichne $b_i$ die effektive Präfixsumme ab dessen Anfang. Die Marken $\varphi_i=1054i-665b_i$ besitzen wegen $\gcd(1054,665)=1$ verschiedene Reste modulo 665. Relativ zur Anfangshöhe ist $y_i$ gleich $2^{\varphi_i/665}$ mal einem Faktor in $[1,w]$. Das folgt durch Anwendung von \eqref{eq:w} auf die ersten $i\le664$ Schritte.
+
+Haben $j+1$ ausgewählte Höhen ein Verhältnis von Maximum zu Minimum $\rho$, so ist $2^{j/665}\le w\rho$, denn ihre ganzzahligen Marken haben Spannweite mindestens $j$. Für das Band gilt $(w\,21/20)^{665}<2^{47}$ und für sein Komplement $(w\,40/21)^{665}<2^{619}$. Jedes Fenster enthält daher 46 oder 47 virtuelle Treffer. Summieren über alle Fenster liefert
+\begin{equation}
+ \boxed{46k\le665v\le47k.}\label{eq:phase}
+\end{equation}
+\form Dies ist der Inhalt von \texttt{Phase47.phaseBound} im Zyklusmodell. Das $w$ in \eqref{eq:w} begrenzt eine lokale Verzerrung. Es ist kein Exponent einer Radikalschranke.
+
+\subsection{Wie viel Korrektur bleibt verfügbar?}
+Definiere den Verlust durch die höheren Stufen und den oberen Mittelwert des Rasters als
+\[
+ Q=\sum_{i<k}N(1/y_i-1/x_i),\qquad
+ D_0=\frac1{665}\sum_{j=0}^{664}\min\{1,w2^{-j/665}\}.
+\]
+In aufsteigender Höhe ist $N/y_{[j]}\le\min\{1,w2^{-j/665}\}$ ab Rang null. Zyklische Summation zählt jede Position 665-mal. Aus $\ln(1+t)<t$ folgt
+\begin{equation}
+ 3NK+Q<\sum_i N/y_i\le kD_0<480k/665.\label{eq:cap}
+\end{equation}
+Für die letzte Abschätzung genügt $t=1001042869/10^9$ mit $t^{665}<2$ und $w\sum_{j<665}t^{-j}<480$. Eine rationale Einschließung der geometrischen Reihe ergibt
+\[
+ 0{,}72179554757<D_0<0{,}72179554759.
+\]
+Eine unabhängig gesicherte Last $L\le Q$ schließt die betrachtete Belegung aus, falls $3NK+L\ge kD_0$. Bleibt die Summe kleiner, liegt nur ein bestandener notwendiger Test vor.
+
+\repo{\src{COLLATZ_RUNDE47_PHASEN665.md}{Phasen} ·
+\src{COLLATZ_RUNDE47_KEHRWERTBILANZ.md}{Kehrwertbilanz} ·
+\src{COLLATZ_RUNDE49_KONTINUIERLICHE_OPTIMIERUNG.md}{Rangschranken R49}}
+
+\newpage
+\section{Fenster, Endränge und Höhenkosten}\label{sec:rang}
+\subsection{Wie viele Fenster können vollständig niedrig sein?}
+Eine Position ist hoch, wenn $x_i\ge2N$. Sei $u$ ihre Anzahl und $g$ die Zahl der Übergänge von niedrig zu hoch. Sei $G_b$ die Zahl der Fenster mit $b$ Kanten, deren $b+1$ Werte sämtlich in $[N,2N)$ liegen. Jedes andere Fenster beginnt hoch oder enthält einen Übergang nach oben. Somit
+\begin{equation}
+ k-G_b\le u+bg,\qquad
+ G_b\le P_b=b+1+\floor{\frac{N-1}{2\cdot3^b}}.\label{eq:rank}
+\end{equation}
+
+\form Der zweite Teil ist \texttt{Rank47.rankPack}. Zur Herleitung vergleiche zwei niedrige Fenster ab $X<Y$ mit Tiefensummen $S_j,T_j$. Für $P=2^{S_j}X_j$ und $R=2^{T_j}Y_j$ gilt $P<R<2P$. Dies stimmt anfangs und erzwingt $T_j-S_j\in\{0,1\}$, da die Zustandsquotienten zwischen $1/2$ und 2 liegen. Die Aktualisierungen $3P+2^{S_j}$ und $3R+2^{T_j}$ erhalten die strikten Vergleiche.
+
+Setze $Z=\sum_{j=1}^b S_j-(b+1)S_b$. Bei gleicher Endsumme steigt der Endwert mit dem Start und $Z$ fällt nicht. Ist $T_b=S_b+1$, kehrt sich die Endordnung um und der Rang fällt um 1 bis $b$. Bei gleichem Rang stimmen die Tiefenwörter überein. Dann sind die Endwerte wegen $2^{S_b}(Y_b-X_b)=3^b(Y-X)$ und ihrer Ungeradheit mindestens $2\cdot3^b$ voneinander entfernt. Also wächst
+\[
+ Z+\floor{\frac{X_b-N}{2\cdot3^b}}
+\]
+streng mit dem Endwert. Seine Spannweite ist höchstens $P_b-1$. Verschiedene Startpositionen haben verschiedene Endwerte. Das ergibt \eqref{eq:rank}.
+
+\lead{Dreierfreiheit.} Bei gleichem Wort unterscheiden sich benachbarte Gitterplätze der Endwerte um $2\cdot3^b$. Die Starts unterscheiden sich dann um $2^{S_b+1}$. Jeder dritte Platz ist gesperrt. Eine Hülle mit $d$ Gitterabständen enthält daher höchstens $(2d+4)/3$ nutzbare Plätze. Die nach $Z$ geordneten Hüllen sind disjunkt und es gibt höchstens $b+1$ von ihnen. Mit $e=\floor{(N-1)/(2\cdot3^b)}$ folgt $G_b\le\floor{(2e+4(b+1))/3}$. Dies ist eine zusätzliche Papierabschätzung aus R47.
+
+\subsection{Preise und Mehrfachzählung}
+\bew Der Beitrag einer hohen Stelle ist $(1-2^{-h_i})N/y_i>1/4$. Ein erhöhter virtueller Treffer kostet mindestens $10/21$. Jeder Hochlauf beginnt unter $3N$ und kostet am Anfang mindestens $1/3$. Für $3N<x<4N$ hat der Vorgänger bei Tiefe eins eine Höhe zwischen $2N$ und $8N/3$, sonst über $4N$. Sein Preis ist mindestens $3/8$. Die so gebildeten Paare sind disjunkt und kosten zusammen mindestens $5/8$. Alle übrigen hohen Stellen kosten mindestens $5/16$. Es folgt
+\[
+ Q\ge\max\left\{\frac{5u}{16},\frac u4+\frac{19r}{84},
+                         \frac g3+\frac{u-g}{4}\right\}.
+\]
+Bei überlappenden Zeugen ist das Maximum zulässig. Eine Addition erfordert den Nachweis, dass sie gemeinsam durch das verfügbare Gewicht gedeckt ist.
+
+\repo{\src{COLLATZ_RUNDE47_FENSTERZAEHLUNG.md}{Endrang} ·
+\src{formal/lean/CollatzFormal/Rank47.lean}{Lean} ·
+\src{COLLATZ_RUNDE47_KOMPENSATIONSKAPAZITAET.md}{Paarung} ·
+\src{COLLATZ_RUNDE48_KOMPENSATIONSVERLUST.md}{Laufdeckung}}
+
+\newpage
+\section{Streuung und verschärfte Kompensation}\label{sec:variance}
+\subsection{Von einer Kante zur Periode}
+Setze $u_i=1/x_i$, $\mu=k^{-1}\sum_i u_i$ und $V=\sum_i(u_i-\mu)^2$. Die Notation $u_i$ bezeichnet hier Kehrwerte, $u$ ohne Index zählt weiterhin hohe Stellen. Für $a=u_i,b=u_{i+1}$ liegt $b/a$ bei Tiefe eins unter $2/3$, sonst mindestens bei $4N/(3N+1)$. Also ist
+\[
+ P_i=(3b-2a)((3N+1)b-4Na)\ge0.
+\]
+Summiert man $2P_i+(18N+2)(a+b-2\mu)^2$, so ergibt Ausmultiplizieren und zyklisches Verschieben $10(7N+1)V-2(N-1)k\mu^2$. Damit
+\begin{equation}
+ \boxed{V\ge \frac{N-1}{5(7N+1)}\,k\mu^2.}\label{eq:spread}
+\end{equation}
+\form Die nichtstrikte Fassung \eqref{eq:spread} folgt in \texttt{Balance51.cycleSpread}. Sie setzt eine geschlossene Periode voraus.
+
+\subsection{Ein rationales Zertifikat für 665 Verschiebungen}
+\bew Für $1\le j<665$ setze $p=3^j$, $z_j=2^{\floor{\log_2p}}$, $\rho_j=z_j/p$ und $R_j=2z_j/(3+1/(4\,000\,000))^j$. Die endlichen Vergleiche bestätigen $\rho_j<1<R_j$. Bei $N\ge4\,000\,000$ liegt $u_{i+j}/u_i$ entweder höchstens bei $\rho_j$ oder mindestens bei $R_j$, je nach dem Zweierexponenten über das Fenster. Summation von $(u_{i+j}-\rho_j u_i)(u_{i+j}-R_j u_i)\ge0$ liefert
+\[
+ \sum_i u_i u_{i+j}\le c_j\sum_i u_i^2,\qquad
+ c_j=\frac{1+\rho_jR_j}{\rho_j+R_j}.
+\]
+Die gleitenden Mittel über $b=665$ Werte haben Mittelwert $\mu$. Cauchy und Ausmultiplizieren ihrer Quadratsumme ergeben $k\mu^2\le C_*(V+k\mu^2)$ mit $C_*=(b+2\sum_{j=1}^{b-1}(b-j)c_j)/b^2$. Aufrunden jedes $c_j$ auf ein Vielfaches von $10^{-10}$ gibt das reproduzierte Zertifikat
+\[
+ V\ge\frac{1111388741901}{27982361258099}\,k\mu^2>0{,}0397\,k\mu^2 .
+\]
+\lead{Anwendung.} Für $f(t)=\ln(1+t/3)$ gilt $f''(t)=-(3+t)^{-2}$. Die Tangente bei $\mu$ mit quadratischer Korrektur $c_N=1/[2(3+1/N)^2]$ ergibt $K\le kf(\mu)-c_NV$. Mit $Nk\mu+Q\le kD_0$ und der strikten Tangentenschranke bei verschiedenen Werten folgt
+\begin{equation}
+ 3Nk\left(\exp((K+c_NV)/k)-1\right)+L<kD_0 \qquad (L\le Q).
+ \label{eq:jensen}
+\end{equation}
+\repo{\src{COLLATZ_RUNDE51_MINDESTSTREUUNG.md}{R51, Streuung} ·
+\src{COLLATZ_RUNDE51_KOMPENSATION.md}{Kompensation} · \src{formal/lean/CollatzFormal/Balance51.lean}{Lean-Kern}}
+
+\newpage
+\section{Mindesthöhe und Periodenuntergrenze}\label{sec:height}
+\subsection{Exhaustion einer endlichen Menge möglicher Minima}
+\bew Sei $H=2^{33}$. Nur $n\equiv3\bmod4$ mit $3\nmid n$ kommen als Minima unter $H$ infrage. Für $n=r+2^b t$ und $0\le j\le b$ gilt
+\begin{equation}
+ T^j(n)=T^j(r)+2^{b-j}3^{o_j}t,\label{eq:lift}
+\end{equation}
+wobei $o_j$ die Zahl ungerader Quellen vor Schritt $j$ ab $r$ ist. Bis zum letzten Schritt stimmen die Eingabeparitäten überein. Die Behauptung folgt durch Induktion. Falls $T^j(r)<r$, gilt wegen des nichtnegativen affinen Offsets $3^{o_j}<2^j$. Alle Anhebungen fallen daher ebenfalls unter ihren Start. Ein kleineres gerades Bild führt durch Halbieren zu einem kleineren ungeraden.
+
+\num Der Lauf von \texttt{abstieg.py 33} prüft mit $b=22$ zuerst die Vertreter $3\bmod4$. Nach dem frühen Abstieg bleiben 93222 Klassen vor dem Dreiertest. Die verbleibenden Einzelwerte werden nach Schritt 22 in Blöcken von zwölf Schritten mittels \eqref{eq:lift} fortgesetzt. Die Abbruchgrenze löst bei einem ungeklärten Wert einen Fehler aus.
+
+\begin{center}
+\begin{tabular}{@{}lr@{}}
+\toprule
+\textbf{Disjunkte Abrechnung} & \textbf{Anzahl}\\
+\midrule
+Klassenabstieg oder Teilbarkeit durch drei & $2\,020\,204\,552$\\
+Weiterverfolgte einzelne Vertreter, alle mit Abstieg & $127\,279\,096$\\
+\midrule
+Gesamter Bereich $3\bmod 4$ unter $2^{33}$ & $2\,147\,483\,648$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Da $H$ gerade ist, folgt $N>H$. Die Prüfung arbeitet mit Ganzzahlen beliebiger Länge. Sie liefert für die berücksichtigten Starts einen Abstieg, keinen universellen Terminierungssatz.
+
+\subsection{Zwei benachbarte Brüche}
+\bed Unter dieser Mindesthöhe setze $(a,b)=(176251,111202)$ und $(c,d)=(125743,79335)$. Die exakten Vergleiche $2^a<3^b$, $(3H+1)^d<2^c H^d$ und $bc-ad=1$ liefern
+\[
+ \frac ab<\log_2 3<\frac sk<\log_2(3+1/H)<\frac cd.
+\]
+Somit sind $p=ck-ds$ und $l=bs-ak$ positive ganze Zahlen. Invertieren ergibt
+\begin{equation}
+ (k,s)=p(b,a)+l(d,c).\label{eq:farey}
+\end{equation}
+Bei $p=l=1$ folgt $(k,s)=(190537,301994)$. Sonst ist $k\ge190537+79335=269872$. Die Rechnung setzt keinen gekürzten Bruch $s/k$ voraus.
+
+\repo{\src{research/ausschluss/abstieg.py}{Abstieg} ·
+\src{research/ausschluss/pruefen.py}{Ganzzahlvergleiche} ·
+\src{COLLATZ_RUNDE47_PARAMETERBEREICHE.md}{Historische Intervallmethode}}
+
+\newpage
+\section{Die Ausnahmebereiche A und B}\label{sec:AB}
+\subsection{Gemeinsame Ausschlüsse}
+\bed Die Intervallrechnung gilt auch für die Richtung kurzer Teilstücke. Bei $0<t<190537$ und Tiefensumme $A_t$ steigt das Teilstück, wenn $2^{A_t}<3^t$. Andernfalls gilt $A_t/t\ge c/d$, weil kein Bruch dieses Nenners im offenen Nachbarintervall liegt. Die Produktformel über das Teilstück erzwingt dann einen strikten Abstieg. Gleichheit der Potenzen ist unmöglich.
+
+Folglich gilt ab dem Minimum $S_t\le\floor{t\log_2 3}$ für diese echten Präfixe. Ein Suffix zum Minimum hat die entgegengesetzte Potenzordnung. Eine vollständige Zerlegung in strikt kontrahierende Blöcke von jeweils weniger als 190537 Kanten ist ausgeschlossen. Weiter ergeben \eqref{eq:E}, \eqref{eq:phase} und $s/k<c/d<11025/6956$
+\[
+ E\ge c_{29}>\left(8-5\,\frac{11025}{6956}-\frac{47}{665}\right)k
+ =\frac{20863}{4625740}k,\qquad E\ge860 .
+\]
+
+\subsection{A. Die erste Exponentenkombination}
+Für $k=190537$, $s=301994$ und $z=D/2^s$ gilt
+\[
+ \frac{645075}{10^{13}}<z<10^{-7},\quad
+ z<K=-\ln(1-z)<\frac z{1-z},\quad kK<\ln2,\quad \gcd(k,s)=1.
+\]
+Setze $K_i=\sum_{t<i}\ln(1+1/(3x_t))$ und $d_i=K_i-iK/k$. Für $i\ge j$ liegen $K_i-K_j$ und $(i-j)K/k$ in $[0,K]$. Also $|d_i-d_j|\le K$. Nun gilt
+\[
+ \ln(y_i/N)=(is/k-S_i-h_i)\ln2+d_i.
+\]
+Außer bei $i=0$ haben die ungestörten Rasterpunkte mindestens $\ln2/k$ Abstand zu den Bandgrenzen 0 und $\ln2$. Wegen $d_0=0$ kann kein Punkt die Grenze überqueren. Auch die Rangfolge bleibt erhalten. Damit
+\begin{equation}
+ S_i+h_i=\floor{is/k},\qquad j_i=is\bmod k,\qquad y_i/N=2^{j_i/k}e^{d_i}.\label{eq:grid}
+\end{equation}
+Die beiden Vergleiche $2^{13411/k}<\lambda(1-10^{-7})$ und $2^{13412/k}>\lambda/(1-10^{-7})$ liefern die exakte virtuelle Treffermenge $j_i\le13411$. Nach \eqref{eq:E} folgt
+\[
+ v=13412,\qquad (n_{12},n_{17},c_{29})=(9687,2811,914).
+\]
+Die direkte Enumeration der Positionen bestätigt alle drei Zahlen. Die Höhenstufen und die Zahl echter Treffer bleiben unbekannt.
+
+\subsection{B. Die übrigen Exponenten}
+Hier gilt $p+l\ge3$ in \eqref{eq:farey}. Die Regel \eqref{eq:grid} gilt wiederum unter den beiden Zusatzvoraussetzungen $\gcd(k,s)=1$ und $kK<\ln2$. Sonst bleiben die allgemeinen Fenster- und Worttests. Ein gemeinsamer Teiler der Exponenten allein erzwingt keine Wortwiederholung, wie das primitive Wort $(1,3)$ zeigt.
+
+\newpage
+\section{Rangschranke für das Minimum in A}\label{sec:A}
+\bed Im ersten Bereich lässt sich die Obergrenze für $N$ durch einen gemeinsamen Preis der Hochlaufanfänge verschärfen. Wir geben die Rechnung vollständig an \cite{test}. Mit $\ell=693147/10^6<\ln2$ folgt aus \eqref{eq:grid} durch Integralvergleich für $2^{-t/k}$
+\[
+ \sum_i\frac N{y_i}\le e^K\sum_{j=0}^{k-1}2^{-j/k}
+ <B_*=\frac{1000000}{999999}\left(1+\frac{k}{2\ell}\right).
+\]
+Die Schranke für $\ln2$ folgt aus den ersten sechs positiven Termen von $2\operatorname{atanh}(1/3)$. Hier ist $e^K=1/(1-z)$.
+
+\subsection{Gemeinsame Verwendung der Fenster}
+Zu einer bekannten Obergrenze $X\ge N$ setze
+\[
+ P=17+\floor{\frac{X-1}{2\cdot3^{16}}},\qquad W=\frac{k-P}{17}.
+\]
+Dann ist $u+16g\ge17W$ nach \eqref{eq:rank}. Jeder Hochlaufanfang hat $2N\le x<3N$, also $y=x/2$ und Preis $N/x$. In absteigender Höhe beträgt der Preis des Anfangs mit Rang $j$ mindestens $(1-z)2^{j/k}/3$. In der Tat liegen mindestens $j$ Rasterplätze zwischen diesem und dem größten Anfang, und der Fehler ihrer logarithmischen Differenz ist höchstens $K$. Die $u-g$ übrigen hohen Stellen kosten jeweils mindestens $1/4$. Mit $e^t\ge1+t$ folgt
+\[
+ Q\ge f(g)+(u-g)/4,\qquad
+ f(v')=\frac{999999}{3000000}\left(v'+\frac{\ell v'(v'-1)}{2k}\right).
+\]
+Für $0\le v'\le k$ gilt $0<f'(v')<1$. Bei $g\ge W$ ist $Q\ge f(W)$ unmittelbar. Bei $g<W$ liefert $u-g\ge17(W-g)$ sogar mehr als den fehlenden Betrag $f(W)-f(g)$. Die Überdeckung zählt somit keine Quelle doppelt.
+
+\subsection{Drei rationale Auswertungen}
+Aus \eqref{eq:cap} folgt zunächst $X=\floor{480k/(665\cdot3z)}$. Wegen $3NK+Q<B_*$ ist jeder folgende Schritt $X\leftarrow\floor{(B_*-f(W))/(3\cdot645075/10^{13})}$ sicher.
+\begin{center}
+\begin{tabular}{@{}rrrr@{}}
+\toprule
+\textbf{Eingabe $X$}&\textbf{$P$}&\textbf{$W$}&\textbf{Obergrenze}\\
+\midrule
+710\,669\,119\,569 &8271& $182266/17$ &691\,397\,830\,705\\
+691\,397\,830\,705 &8047& $182490/17$ &691\,374\,249\,164\\
+691\,374\,249\,164 &8047& $182490/17$ &691\,374\,249\,164\\
+\bottomrule
+\end{tabular}
+\end{center}
+Damit $u\ge\ceil W=10735$, denn $g\le u$. Der stabile Wert begrenzt diese Abschätzung. Er besagt weder, dass ein solches Minimum erreicht wird, noch dass alle kleineren Werte untersucht wurden.
+\repo{\src{research/ausschluss/README.md}{Ausschlussprüfung, Abschnitt 5} ·
+\src{COLLATZ_RUNDE49_KONTINUIERLICHE_OPTIMIERUNG.md}{Periodenraster R49}}
+\newpage
+\section{Ausschlusskriterien für unvollständige Wörter}\label{sec:cut}
+\subsection{Offset, Rest und Endpaar}
+\bew Setze nach $j$ Schritten $t=k-j$, $d=s-S_j$ und bezeichne mit $B'$ den Offset des Restwortes, dessen erste Präfixsumme null ist. Für einen offenen Weg bis $x_k$ gilt nach \eqref{eq:affine}
+\begin{align}
+ C&=3^tB_j+2^{S_j}B',& R&=2^dN-3^tx_j,\notag\\
+ C-DN&=2^{S_j}(B'-R)=2^s(x_k-N).\label{eq:rest}
+\end{align}
+Das Vorzeichen aller drei Abweichungen stimmt überein. Exakte Rückkehr verlangt $B'=R$. Ein Beispiel zeigt die Grenze einer Intervallprüfung. Für zwei Tiefen mit Summe 4 sind die möglichen Offsets $3+2^a$ mit $a=1,2,3$ genau $5,7,11$. Der ungerade Innenwert 9 fehlt.
+
+Für jeden Teiler $f>1$ von $D$ muss derselbe Restwert
+\[
+ B'\equiv-3^tB_j(2^{S_j})^{-1}\pmod f
+\]
+erfüllen. Die Inverse existiert, da $D$ ungerade ist. Getrennte Treffer bei verschiedenen Restwerten reichen nicht. Bei den letzten Tiefen $a,b$ und den Quellen $z',y'$ unmittelbar vor $N$ gilt
+\[
+ 3y'=2^bN-1,\qquad 9z'=2^{a+b}N-2^a-3.
+\]
+Weil $3\nmid z'$, muss der zweite Zähler durch 9, aber nicht durch 27 teilbar sein. Diese Bedingung streicht ganze Endpaare vor der inneren Suche.
+
+\subsection{Gemeinsame Zuordnung}
+Sei $X_i$ eine sichere Obermenge der Werte an Position $i$. Für jede Positionsmenge $I$ ist $|\bigcup_{i\in I}X_i|\ge |I|$ notwendig. Bei Gleichheit sind die betreffenden Werte für $I$ reserviert. Ein vollständiges Matching entscheidet die freie Injektivität. Schon $X_0=\{7\}$ und $X_1=\{13\}$ erfüllen sie trotz $U(7)=11$. Bei versetzten Fenstern müssen Kopien desselben Zeitpunkts denselben Wert erhalten.
+
+In R48 sind die Abbildungen $U^j$ für $0\le j\le20$ auf offenen Starts im Band $[N,21N/20]$ injektiv, sofern $N\ge4\,000\,000$ gilt und der Weg bis einschließlich $j$ nie unter $N$ fällt. Die Grenze wird durch die dortigen endlichen Prüfungen gestützt. Eine Gegenfamilie aus R48 zeigt zugleich, dass getrennte Injektivität für jeden festen Versatz und eine bestandene Kostenprüfung bei fester Reichweite mit fehlender gemeinsamer Zeitzuordnung vereinbar sind. Die exakte Produktgleichung ist in dieser Lockerung nicht verlangt.
+
+\lead{Zeitversetzte Kollision.} In \src{COLLATZ_RUNDE51_BELEGUNGSDEFIZITE.md}{R51} besitzen bei $N=4\,000\,003$ die Positionen 0 und 12 die Einzellisten $\{4173263\}$ und $\{4015387\}$. Bei gleichem Versatz bis 25 bleiben die Bilder verschieden. Dagegen gilt
+\[
+ U^{20}(4173263)=U^3(4015387)=6775967.
+\]
+Weil 20 und 15 für $k\ge665$ verschiedene Zielpositionen sind, muss mindestens eine der beiden Stellen erhöht werden, falls die Listen alle niedrigen Möglichkeiten erfassen. Das Beispiel prüft die Listenregel. Die Realisierbarkeit beider Listen im vollen Phasenmodell ist nicht vorausgesetzt.
+
+\repo{\src{COLLATZ_RUNDE50_ZENTRALE_FORMEL.md}{Restgleichung} ·
+\src{COLLATZ_RUNDE51_RUECKKEHRTIEFEN.md}{Endpaar} ·
+\src{COLLATZ_RUNDE48_HALL_VERFAHREN.md}{Hall} ·
+\src{COLLATZ_RUNDE48_MEHRSTUFIGE_NACHFOLGER.md}{Offene Wege} ·
+\src{COLLATZ_RUNDE48_LOKALE_GRENZE.md}{Gegenfamilie}}
+
+\newpage
+\section{Rationale Blöcke und lokale Kongruenzen}
+\subsection{Fixpunkthülle und Läufe}
+\bew Ein Abschnitt der Länge $n$ mit Tiefensumme $A$, Offset $B$ und $2^A>3^n$ wirkt auf rationalen Höhen durch
+\[
+ x\longmapsto\alpha x+(1-\alpha)f,\qquad
+ \alpha=3^n/2^A,\qquad f=\frac{B}{2^A-3^n}.
+\]
+In einer zyklischen Zerlegung aus solchen Abschnitten liegen alle Randwerte zwischen dem kleinsten und dem größten Fixpunkt. Sonst widerspricht der letzte Übergang vor einem extremen Randwert der strikten Mittelbildung.
+
+Sei $R$ die Spannweite der Fixpunkte. In einer primitiven Periode mit mindestens zwei Blöcken trete ein Block mit gekürztem Fixpunkt $c/b$ genau $h$ Mal hintereinander auf. Für Anfang $p/\nu$ und Ende $p'/\nu$ dieses Laufs gilt
+\[
+ 2^{hA}(bp'-\nu c)=3^{hn}(bp-\nu c).
+\]
+Beide Klammern sind gerade. Die zweite ist ungleich null, da sonst der erste Block bereits an seine Anfangshöhe zurückführte. Teilerfremdheit und die Hülle liefern $\nu bR\ge2\cdot2^{hA}$. Der Übergang von einer beliebigen Zerlegung zu den genauen Eingabedaten des Lean-Lemmas ist ein Papierargument.
+
+\subsection{Ein Schnitt, der alle Verkettungen einer Klasse erfasst}
+Für die reduzierten ungeraden Zähler $x=C_i/\gcd(C,D)$ nimmt die Kante die Form $2^{a_i}x'=3x+\nu$ an. Im Kontext $(2,1,2)$ mit dem Schnitt vor der Eins gilt
+\[
+ 4x=3u'+\nu,\quad 2y=3x+\nu,\quad 4z'=3y+\nu .
+\]
+Somit $x\equiv\nu\bmod3$. Aus $8z'=9x+5\nu$ und der Ungeradheit von $x,z'$ folgt $16\mid x+5\nu$. Zusammen ist $48\mid x+5\nu$. Falls $24<x/\nu<29$, muss ein Vielfaches von 48 strikt zwischen $29\nu$ und $34\nu$ liegen. Für $\nu=1,5,7$ gibt es keines. Da $\gcd(\nu,6)=1$, folgt $\nu\ge11$.
+
+\form \texttt{S03.cutFamily} verbindet die lokalen Voraussetzungen mit der Hülle. Die Blöcke $12122$, $12212$, $1212122212$ und $1222222112112$ beginnen mit 12 und enden mit 2. Ihre Fixpunkte sind
+\[
+ \frac{319}{13},\quad \frac{367}{13},\quad
+ \frac{161101}{6487},\quad \frac{12133391}{502829}.
+\]
+Sie liegen in $(24,29)$. Jede nichtleere zyklische Verkettung hat somit Nenner mindestens 11. Die vier konkreten Fixpunkte sind externe Eingabekontrollen.
+
+\lead{Allgemeiner Schnitt.} Ein Vorwärtswort der Länge $m$ und Summe $S$ verlangt $3^m x+\nu B_+\equiv 2^S\bmod 2^{S+1}$. Das Rückwärtsstück der Länge $p$ und Summe $T$ verlangt $2^T x\equiv\nu B_-\bmod 3^p$. Hier sind $B_\pm$ die Offsets der jeweiligen Stücke in Laufrichtung. Die Moduln sind teilerfremd. Trifft die gemeinsame Klasse $R_0\bmod V$ mit $V=2^{S+1}3^p$ die skalierte Hülle $[\nu l,\nu h]$? Der \src{COLLATZ_S03_FEHLENDES_LEMMA.md}{Schnitttest} schließt aus, wenn
+\[
+ \ceil{(\nu l-R_0)/V}>\floor{(\nu h-R_0)/V}.
+\]
+
+\repo{\src{COLLATZ_S01_FEHLENDES_LEMMA.md}{S01, Laufgrenze} ·
+\src{COLLATZ_S03_UNENDLICHE_FAMILIEN.md}{S03, Schnitt} ·
+\src{s03/Bridge.lean}{Bridge.lean} · \src{s03/RunBound.lean}{RunBound.lean}}
+
+\newpage
+\section{Differenzzeugen und Gegenmodelle}\label{sec:diff}
+\subsection{Was eine kleine Linearkombination beweist}
+\bew Für eine ganzzahlige Linearkombination $L$ der Rotationszähler mit $L\ne0$ setze
+\[
+ H_L=\frac{|L|}{2^{v_2(|L|)}3^{v_3(|L|)}}.
+\]
+Bei $D\mid C$ müsste $D\mid H_L$ gelten. Der Quotient wäre teilerfremd zu 6. Schon $0<H_L<5D$ mit $H_L\ne D$ widerspricht dem. Null sowie die Grenzen $D$ und $5D$ liefern keinen solchen Widerspruch. Liegen $n$ verschiedene Paarsummen in derselben Klasse modulo $U_0$ mit $\gcd(U_0,D)=1$, muss ihre Spannweite mindestens $(n-1)U_0D$ betragen. Die Anzahl der Paare ist kein Ersatz für die Zahl verschiedener Summen.
+
+\subsection{Die Klasse $(17,27)$ und drei Wörter der Länge 306}
+\num Die positiven Kompositionen von 27 in 17 Teile ergeben $\binom{26}{16}=5\,311\,735$ Wörter. Wegen der Teilerfremdheit von 17 und 27 sind alle primitiv. Unter Rotation verbleiben $312\,455$ Klassen. Genau $312\,027$ haben einen Paarzeugen unter $D$. Die restlichen 428 erfüllen das erweiterte Paarkriterium. Dreier- und Vierertests unter $D$ decken jeweils schon alle Klassen ab. Der Gewinn betrifft damit nur den isolierten Paartest.
+
+Für jeweils verschiedene Indizes verwenden wir Gewichte $P=(1,-1)$, $T_3=(1,1,-2)$ und $Q_4=(1,1,-1,-1)$. Jeder Eintrag zählt Indexzeugen, zuerst für $H_L<D$ und dann für $H_L<5D,\ H_L\ne D$, stets mit $H_L>0$.
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\textbf{Wort} & $P$ & $T_3$ & $Q_4$\\
+\midrule
+\texttt{combined306} & $0\to27$ & $0\to32$ & $44\to166$\\
+\texttt{valley306} & $4\to13$ & $0\to25$ & $49\to199$\\
+\texttt{candidate} & $0\to0$ & $0\to0$ & $15\to63$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Das letzte Wort widerlegt die allgemeine erweiterte Paar- und Dreierüberdeckung im rationalen Kandidatenraum. Für dieses Wort sind $k=306$, $s=485$, $\gcd(C,D)=1$ und $\min C_i>1375D$. Die hohe rationale Mindesthöhe ändert die fehlende Ganzzahligkeit nicht. Die 140 Vertauschungen verschiedener zyklischer Nachbarn ergaben sämtlich wieder einen Viererzeugen im untersuchten Test. Ein universeller Vierersatz bleibt offen.
+
+\lead{Verifikation.} Zwei Programme vergleichen die Zeugen der drei Wörter. Der formale Satz \texttt{bigCycle} betrifft \texttt{combined306}. Er ist kein formaler Nachweis der Tabelle oder der Vollständigkeit des CSV-Katalogs.
+
+\repo{\src{COLLATZ_S03_PAARSUMMENKAPAZITAET.md}{Paarsummen} ·
+\src{COLLATZ_S03_UEBERDECKUNGSMATRIX.md}{Matrix} ·
+\src{COLLATZ_S03_MODELL_306.md}{306er-Modelle} · \src{s03/candidate.json}{Wortdaten} · \src{s03/Cases.lean}{Lean}}
+
+\newpage
+\section{Numerische Prüfungen und ihre Grenzen}\label{sec:numeric}
+\subsection{Kurze kontrahierende Zerlegungen}
+Bei vorgegebener Länge $n$ und Summe $A$ ist $S_i\le A-n+i$ für $i\ge1$. Alle inneren Präfixsummen sind maximal, wenn der Überschuss im ersten Schritt liegt. Der größte Fixpunkt ist daher
+\[
+ \frac{3^{n-1}+2^{A-n+1}(3^{n-1}-2^{n-1})}{2^A-3^n}.
+\]
+Der Quotient fällt im kontrahierenden Bereich mit $2^A$. Bei $n\le10$ reicht die Prüfung der jeweils kleinsten zulässigen Summe. Das Maximum ist $2473571/6487$. Für die einzigen möglichen Nenner $\nu<11$ genügen damit Randzähler bis 381, 1906 bzw. 2669.
+
+\num Ein Erstwiederkehrgraph und eine Prüfung mit Zwischenzuständen ergeben übereinstimmend die folgende Liste primitiver Wörter bis Rotation.
+\[
+ \nu=1:\ (2),\qquad \nu=5:\ (3),(1,1,3),(1,2,2),\qquad \nu=7:\ (1,3).
+\]
+Die Graphsuche lässt zunächst auch Zerlegungen einer Potenz zu. Alle fünf Überlebenden lassen sich bereits innerhalb einer Periode zerlegen. Für 687 kontrahierende Wörter über $\{1,2\}$ der Längen 1 bis 10 wurden zusätzlich $235641$ ungeordnete Paare überprüft. Bei $235596$ Paaren waren beide Übergangsschnitte für $\nu=1$ leer. Die übrigen 45 Paare bestehen aus reinen Zweierblöcken.
+
+\subsection{Produkt und Summe erzwingen keine Rückkehr}
+Für eine Menge $X$ verschiedener ungerader Quellen über eins sei $Y$ die Multimenge ihrer tatsächlichen $U$-Bilder. Die Gleichheiten von Produkt und Summe sind notwendig. Die R51-Suche ergab bis einschließlich neun Quellen genau zwei Mengen, die beide Gleichheiten erfüllen.
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+$X$ & $Y$ in der Reihenfolge von $X$\\
+\midrule
+$7,65,1801,2123,2401$ & $11,49,1351,3185,1801$\\
+$7,73,737,1027,1265$ & $11,55,553,1541,949$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Die Suchgrenze folgt aus dem Restprodukt $p/q$ der Faktoren $1+1/(3x)$. Bei $r'$ freien Stellen und nächstem Wert $x$ ist $q(3x+1)^{r'}\ge p(3x)^{r'}$ mit $p>q$ nötig. Für eine letzte Stelle bleibt nur $x=q/[3(p-q)]$. Beide Treffer scheitern am zweiten Moment. Bei Wiederholungen existiert dagegen ein Modell mit 1860 Quellen, das auch das zweite Moment erfüllt. Unterschiedliche Mengenbegriffe ändern hier den Satz.
+
+\repo{\src{COLLATZ_S03_BLOCKKLASSIFIKATION.md}{Blockklassifikation} · \src{s03/bounded.py}{Graphprüfung} ·
+\src{COLLATZ_RUNDE51_GEGENMODELLE.md}{Fünfermodelle} · \src{tools51/joint.py}{Multimengen}}
+\newpage
+\section{Die Verbindung zu \texorpdfstring{$abc$}{abc}}\label{sec:abc}
+\subsection{Primitive Tripel und das Radikal von \texorpdfstring{$D$}{D}}
+Für $n\ge1$ sei $\rad(n)=\prod_{p\mid n,\ p\text{ prim}}p$ mit $\rad(1)=1$. Ein positives Tripel $(a,b,c)$ mit $a+b=c$ heißt primitiv, wenn $\gcd(a,b)=1$. Dann ist es paarweise teilerfremd. Seine Qualität ist $q=\ln c/\ln\rad(abc)$.
+
+\bew Das Tripel $(3^kN,C,2^sN)$ hat gemeinsamen Teiler genau $N$, da $C=DN$ und $\gcd(2^s,3^k)=1$. Nach Kürzung bleibt
+\begin{equation}
+ \boxed{3^k+D=2^s,\qquad
+ \Qabc=\frac{s\ln2}{\ln\!\left(6\,\rad(D)\right)}.}\label{eq:abc}
+\end{equation}
+Diese Gleichung besteht für jedes Exponentenpaar mit $D>0$. Alle Wörter desselben Paares haben dieselbe Qualität. Die Reihenfolge der Tiefen, der Zähler $C$ und damit die entscheidende Teilbarkeit $D\mid C$ sind verloren gegangen \cite{abc}.
+
+\subsection{Was eine feste Qualität verlangen würde}
+Für $\gamma=10001/10000$ und $z=D/2^s=1-e^{-K}$ ist
+\begin{align}
+ \Qabc>\gamma
+ &\iff 2^{10000s}>(6\rad(D))^{10001}\notag\\
+ &\iff \frac D{\rad(D)}>6z\,2^{s/10001}.\label{eq:target}
+\end{align}
+Links in der letzten Ungleichung steht $\prod_{p^e\parallel D}p^{e-1}$. Die bisherigen Kapazitätsargumente schränken $z$ ein. Die Teilbarkeit von $C$ durch $D$ allein macht den Teiler nicht notwendig quadrathaltig.
+
+Aus $z<K$ und \eqref{eq:cap} folgt als hinreichende Bedingung
+\begin{equation}
+ N>2(kD_0-L)2^{s/10001},\qquad L\le Q.\label{eq:suff}
+\end{equation}
+Denn dann ist $6z\,2^{s/10001}<1\le D/\rad(D)$. Ohne Raster genügt $N>2k\,2^{s/10001}$ nach \eqref{eq:size}. Diese hinreichenden Ungleichungen sind keine notwendigen Zyklusbedingungen.
+
+\panel{\off Die Konstante $1{,}0001$ in \eqref{eq:w} beschränkt den Fehler in 665 Schritten. Die gleiche Zahl in \eqref{eq:target} steht für eine geforderte Qualitätslücke. Ihre Übertragung auf alle hypothetischen Zusatzzyklen ist offen. Daher ist auch ein Wert unter dieser Qualität kein Grund, einen Zweig zu streichen.}
+
+\repo{\src{COLLATZ_ABC_PRUEFBERICHT.md}{Qualitätskriterium} ·
+\src{research/ausschluss/KETTE.md}{Rolle im Entscheidungsverfahren}}
+
+\newpage
+\section{Gegenbeispiele und Grenzen der Qualitätsmethode}
+\subsection{Exponentenpaare}
+\num Wegen $\rad(D)\le D$ ist $q_{\min}=s\ln2/\ln(6D)$ eine garantierte Untergrenze. Die Vergleiche mit $\gamma$ verwenden ganzzahlige Potenzen oder Bitlängen. Gerundete Dezimalwerte dienen nur der Anzeige.
+\begin{center}
+\begin{tabular}{@{}rrrl@{}}
+\toprule
+$k$ & $s$ & $q_{\min}$ & \textbf{Schluss für $\Qabc>\gamma$}\\
+\midrule
+17 & 27 & $1{,}086052882$ & gesichert\\
+306 & 485 & $1{,}015387467$ & gesichert\\
+47468 & 75235 & $1{,}000184741$ & gesichert\\
+94936 & 150470 & $1{,}000085715$ & unentschieden\\
+190537 & 301994 & $1{,}000070539$ & unentschieden\\
+\bottomrule
+\end{tabular}
+\end{center}
+Beim Wort $(1,1,1,4)$ ist $D=47$ und $(C_i)=(65,121,205,331)$. Alle rationalen Werte liegen über eins, aber $81+47=128$ hat Radikal 282 und damit Qualität unter eins. Umgekehrt garantiert die Zeile $(306,485)$ hohe Qualität, obwohl für das S03-Wort \texttt{candidate} die Teilbarkeit versagt. Keine dieser Proben ist ein zusätzlicher ganzzahliger Zyklus.
+
+\subsection{Welche Blockgleichung gilt?}
+\bew Für $m,j,A,B\ge1$ mit $1+3^mA=2^jB$ ist die Qualität
+\[
+ q_{\rm Block}=\frac{\ln(2^jB)}{\ln\rad(6AB)} .
+\]
+Die Ersetzung von $\rad(6AB)$ durch $6\rad(AB)$ verlangt $\gcd(AB,6)=1$. Ein allgemeiner Block hat den Offset aus \eqref{eq:affine}. So liefert $7\to11\to17$ die Gleichung $4\cdot17=9\cdot7+5$. Ein Lauf ab $x=2^mA-1$ mit ungeradem $A$ erreicht nach $m-1$ Tiefen eins den Wert $2\cdot3^{m-1}A-1$. Danach gilt $1+2^\ell y=3^mA$ mit $\ell=v_2(3^mA-1)$ und ungeradem $y$. Erst im Spezialfall $\ell=1$ erhält man $1+3^mA=2(y+1)$ und kann $y+1$ weiter zerlegen.
+
+\begin{center}
+\begin{tabular}{@{}lrrl@{}}
+\toprule
+\textbf{Gleichung} & $c$ & $\rad(abc)$ & \textbf{Qualität}\\
+\midrule
+$1+3\cdot7=2\cdot11$ & 22 & 462 & unter eins\\
+$1+3\cdot5=2^4$ & 16 & 30 & unter eins\\
+$1+9\cdot23=2^4\cdot13$ & 208 & 1794 & unter eins\\
+$1+3\cdot3125=2^5\cdot293$ & 9376 & 8790 & über $1{,}0001$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Die dritte Zeile entspricht $91\to137\to103$. Bereits diese echte offene Strecke widerlegt eine universelle hohe Qualität für solche Blöcke.
+\repo{\src{COLLATZ_ABC_PRUEFBERICHT.md}{Blockform und Beispiele} ·
+\src{research/ausschluss/KRITERIEN.md}{Gegenproben}}
+
+\newpage
+\section{Was aus der klassischen \texorpdfstring{$abc$}{abc}-Aussage folgt}
+\subsection{Beliebig große lokale Gegenbeispiele}
+\bew Die Familie $A=96t+23,\ B=54t+13$ für $t\ge0$ erfüllt $1+9A=16B$ und gehört zu den offenen Wegen
+\[
+ 384t+91\ \longrightarrow\ 576t+137\ \longrightarrow\ 432t+103 .
+\]
+Beide Faktoren sind zu sechs und untereinander teilerfremd. Für jede Primzahl $p\ge5$ schließen $p^2\mid A$ oder $p^2\mid B$ zusammen höchstens zwei Restklassen modulo $p^2$ aus. Bei $1\le t\le X$ kommen dafür nur $p\le\sqrt{96X+23}$ infrage. Die Zahl der ausgeschlossenen Werte ist höchstens
+\[
+ 2X\sum_{p\ge5}p^{-2}+O(\sqrt X),\qquad
+ 2\sum_{n\ge5}n^{-2}<1 .
+\]
+Somit bleiben unendlich viele $t$ mit quadratfreien $A,B$. Auf dieser Teilfolge gilt $q_{\rm Block}=\ln(16B)/\ln(6AB)\to1/2$. Es gibt also keine entsprechende lokale Qualitätslücke. Eine zusätzliche Bedingung müsste den gesamten Umlauf einbeziehen. Ein Gegenbeispiel zur Qualitätsannahme für echte Zusatzzyklen wäre selbst ein solcher Zyklus. Es liegt keines vor.
+
+\subsection{Endlichkeit und Nichtexistenz}
+\bed Wir verwenden folgende Aussage als explizite Voraussetzung, ohne über ihren unabhängigen Beweisstatus zu entscheiden. Zu jedem festen $\eps>0$ gibt es nur endlich viele primitive positive Tripel mit $a+b=c$ und $c>\rad(abc)^{1+\eps}$.
+
+Diese Voraussetzung beschränkt die Ausnahmen \emph{oberhalb} einer Qualitätsgrenze. Sie erzwingt keine untere Qualitätsschranke. Wäre \eqref{eq:target} für alle Zusatzzyklen bewiesen, so blieben nur endlich viele Tripel \eqref{eq:abc}. Jedes legt $k,s$ fest. Für dieses Paar gibt es nur $\binom{s-1}{k-1}$ positive Tiefenwörter und pro Wort nur einen möglichen Start. Damit folgte Endlichkeit. Die einzelne Ausnahme wäre noch auszuschließen.
+
+\lead{Asymptotische Konsequenz.} In jeder hypothetischen unendlichen Folge verschiedener primitiver Zusatzzyklen gilt unter der genannten Voraussetzung
+\[
+ \lim \Qabc=1 .
+\]
+Denn $s\to\infty$ folgt aus der Endlichkeit bei beschränktem $s$. Wegen $D<2^s$ gilt $\Qabc>s\ln2/(s\ln2+\ln6)$. Die Endlichkeitsaussage liefert für jedes $\eps>0$ schließlich $\Qabc\le1+\eps$. Das beweist beide Grenzrichtungen.
+
+\lead{Wiederholungen.} Beim Übergang von $27+5=32$ zu $729+295=1024$ steigt das Radikal von 30 auf 1770. Die erste Qualität liegt über $\gamma$, die zweite unter eins. Das bloße Wiederholen eines Wortes sichert daher keine feste Lücke.
+
+\repo{\src{COLLATZ_ABC_PRUEFBERICHT.md}{Sieb und Grenzwert} ·
+\src{research/ausschluss/KRITERIEN.md}{Wiederholungstest}}
+
+\newpage
+\section{Jenseits des Zyklustests}\label{sec:flight}
+\subsection{Kleinere Einmündungszeugen}
+Wenn zu jedem ungeraden $n>1$ ein kleinerer positiver ungerader Wert $z$ mit $U^b(z)=U^i(n)$ für irgendwelche $i,b\ge0$ existierte, ergäbe starke Induktion die Konvergenz. Die Runden 42 bis 45 untersuchen, wie weit sich diese Suche begrenzen lässt.
+
+\form Für jedes $u_0\ge2$ und alle $I,R,L\ge0$ gibt es ein ungerades $n>\max(L,1)$ mit $v_2(n+1)=u_0$ und $v_3(n)=0$, sodass
+\[
+ \forall i\le I\ \forall b\le i+R\ \forall z<n\text{ positiv ungerade}\quad
+ U^b(z)\ne U^i(n).
+\]
+Insbesondere kann kein Paar von Suchgrenzen, das nur von den beiden Bewertungen abhängt, alle Starts behandeln. Die Reihenfolge der Quantoren ist entscheidend. Der Start hängt vom vorgegebenen Horizont ab. Der Satz behauptet keine Bahn, die alle Horizonte gleichzeitig übersteht \cite{methods}.
+
+\num Für $n\ge7000$ erfasst die \src{COLLATZ_RUNDE46_RESTKLASSEN.md}{R46-Zählung} ungerade Starts ohne kleineren Einmündungszeugen für $0\le i,b\le j$. Sie verwendet Zellen modulo $2^{1+\floor{\log_2(3^j)}}$ und $3^j$. Zwei Programme liefern dieselben Anzahlen einschließlich der durch drei teilbaren Starts.
+\begin{center}\small
+\begin{tabular}{@{}rrrr@{}}
+\toprule
+$j$ & Wörter ohne Abstieg & Offene Wörter & Offene Zellen\\
+\midrule
+7 & 85 & 46 & $188\,244$\\
+8 & 173 & 101 & $895\,110$\\
+9 & 476 & 242 & $8\,756\,541$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Weil die Moduln wachsen, bedeutet die größere Zellenzahl keine Zunahme der überlebenden Startmenge. Ein kleinerer Einmündungszeuge liegt außerdem nicht notwendig auf derselben Periode.
+
+\subsection{Flucht und Komplexität}
+\bew Für eine unbeschränkte Bahn $n_j=T^j(n_0)$ sind alle Werte verschieden. Sei $a(j)$ die Zahl ungerader Quellen vor $j$. Logarithmieren liefert
+\[
+ \log_2 n_j=\log_2 n_0+a(j)\log_2 3-j+
+ \sum_{\substack{i<j\\n_i\ {\rm ungerade}}}\log_2(1+1/(3n_i)).
+\]
+Die letzte Summe ist wegen der Verschiedenheit höchstens von Ordnung $\ln(j+1)$. Also $\liminf a(j)/j\ge1/\log_2 3$.
+
+Sei $p(t)$ die Zahl verschiedener Paritätsblöcke der Länge $t$ in dieser Bahn. Gleiche Blöcke erzwingen Kongruenz der Startwerte modulo $2^t$, denn die Differenz der Endwerte ist die Startdifferenz mal $3^{o_t}/2^t$. Werte unter $2^t$ mit gleichem Block stimmen somit überein. Für $M_j=\max_{i\le j}n_i$ und $p(t)\le Ct$ bei großen $t$ folgt
+\[
+ j+1\le C(1+\floor{\log_2 M_j}).
+\]
+An Rekordzeiten ergibt sich $\limsup \log_2 n_j/j\ge1/C$. Bei subexponentieller Flucht müsste sogar $p(t)/t\to\infty$ gelten, denn für jedes feste $C$ lägen schließlich die ersten $\floor{(C+1)t}$ Werte unter $2^t$.
+
+\off Die Zählung schließt weder positive obere Exponentialrate noch komplexe subexponentielle Bahnen aus. Auch die Dichte periodischer Punkte und die Dichte ihres Einzugsgebiets sind verschiedene Größen. Eine dünne Periode könnte viele Vorläufer besitzen.
+
+\repo{\src{COLLATZ_RUNDE45_LEAN_FORMALISIERUNG.md}{R45, Quantoren} ·
+\src{COLLATZ_RUNDE50_UNBESCHRAENKTE_BAHNEN.md}{R50, Flucht} ·
+\src{COLLATZ_RUNDE51_UNBESCHRAENKTE_BAHNEN.md}{R51, Wachstum} ·
+\src{COLLATZ_M02_ABSCHLUSS.md}{M02}}
+\newpage
+\section{Vergleich der numerischen Verfahren}
+\subsection{Wann ein stärkerer Test etwas ändert}
+\num Beim historischen Vergleichspaar $(47468,75235)$ wurde die Höhe gesucht, ab der ein Verfahren alle größeren Minima ausschließt. Die ersten Vergleiche kombinieren das Fenster der Länge 11 mit der Dreierfreiheit. Sie gelten für dieses Exponentenpaar, nicht für andere Längen.
+\begin{center}
+\begin{tabular}{@{}lr@{}}
+\toprule
+\textbf{Verfahren} & \textbf{Ausschluss ab $N$}\\
+\midrule
+R47, Kosten über Paare & $1\,008\,755\,705$\\
+R48, zusätzliche Begrenzung billiger Hochlaufanfänge & $1\,005\,841\,384$\\
+R49, Rangpreis beim bisherigen oberen Mittel & $1\,005\,280\,219$\\
+R49, beide Ränge im 665er-Fenster & $1\,005\,267\,243$\\
+R49, beide Ränge über die Periode & $1\,004\,613\,010$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Die getrennte R47-Abstiegsrechnung unter der ersten Grenze verfolgte nach ihrem Filter $26\,290\,183$ Vertreter bis zu einem Abstieg, mit maximal 395 Kurzschritten. Die niedrigeren Schwellen verschärfen dort den Preisvergleich, ohne ein zuvor offenes Paar zu schließen.
+
+Für $tN\le x<3N$ liefert \eqref{eq:w} in 665 Positionen höchstens $\min\{n\ge0:(3w/t)^{665}<2^n\}$ Treffer, denn $y=x/2$ für $2\le t<3$. Die Potenzvergleiche ergeben
+\begin{center}\small
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+$t$&2,5&2,75&2,8&2,9&2,95&2,975&2,99&2,999\\
+Obergrenze&176&84&67&33&17&9&4&1\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Ein endlicher Ausschluss erhöhungsfreier Profile}
+\bed Bei $k>665$ und $4\,000\,000\le N<2^{39}$ schließt das R49-Sieb $r=0$ aus. Ab dem Minimum legen die Potenzvergleiche für $i\le665$ die virtuellen Treffer fest. Wären sie alle echt, so müsste $S_{12}=19$ und $S_{24}=38$ gelten. Für die ersten und zweiten zwölf Schritte ergeben sich jeweils 2652 zulässige Wörter mit vorgegebenen Präfixdecken. Die Endkongruenz modulo $2^{39}$ legt für jedes Paar einen Vertreter fest. Nach Größen- und Dreierfilter bleiben $4\,689\,346$ Starts. Die Forderung $x_i>N$ und die Bandpflicht an Treffern lassen nach 36 Schritten 23676, nach 53 noch 70 und nach 65 keinen übrig. Eine zweite Konstruktion bestätigt die Zählungen ab 24.
+
+In A folgt somit $m<13412$ für $N<2^{39}$, sofern diese endliche Prüfung verwendet wird. Oberhalb dieser Schwelle folgt daraus keine Aussage über $r=0$.
+\repo{\src{COLLATZ_RUNDE47_PARAMETERBEREICHE.md}{R47} · \src{COLLATZ_RUNDE49_OBERGRENZE_N.md}{R49, Schwellen} ·
+\src{COLLATZ_RUNDE49_GEOMETRISCHE_VERFEINERUNG.md}{Ränge} · \src{COLLATZ_RUNDE49_POSITIVES_R.md}{Präfixsieb}}
+
+\newpage
+\section{Welche Information zum Schließen fehlt}
+\subsection{Offset und Kosten an einzelnen Kontrollpunkten}
+\num Das R50-Beispiel $N=47+2916j$ mit Zwischenwert $791+49152j$ hat den Restbedarf 299. Der alte Intervalltest enthält ihn. Die Festlegung der mittleren Halbierung hebt die untere Grenze von 227 auf mindestens 731 oder lässt die Liste leer. Im R51-Test bei $N=31$ bleiben nach fünf Rückwärtstiefen und einem Vorwärtsschritt 148 von 1995 Wörtern. Zwei Gruppen enthalten den Bedarf $3360845$ noch in ihrer Hülle. Erst der gemeinsame Index zweier Teiltiefen trennt ihn ab. Bei $N=167$ bleibt das ganze offene Intervall $(9931949,10201517)$ frei.
+
+Auch ein schärferer analytischer Test kann lediglich eine Projektion verbessern. Bei $N=792225515$, $(k,s)=(94936,150470)$ und vorgegebenem $u=53030$ ist der R50-Spielraum in der logarithmischen Darstellung größer als $7{,}05\cdot10^{-17}$. Mit der Kantenstreuung fällt die obere Schranke unter $-1{,}31\cdot10^{-18}$. Schon der tatsächliche Weg fällt jedoch nach drei Schritten auf $668440279$. Ebenso unterschreitet der R49-Zeuge $600000000007$ sein angenommenes Minimum im vierten Schritt bei $379687500005$. Beide Beispiele prüfen die Trennkraft bestimmter Ungleichungen.
+
+\subsection{Produkt und additive Kosten gemeinsam prüfen}
+\bew Für eine injektive Wahl $x_i\in X_i$ aus endlichen Listen setze $d_i(x)=1+(3-2^{a_{i-1}})x$, $r(x)=1+1/(3x)$ und $\rho=2^s/3^k$. Summation der Kanten ergibt $\sum_i d_i(x_i)=0$, Multiplikation ergibt $\prod_i r(x_i)=\rho$. Wähle $B>1$, ganze $p,q$ und positive Preise $A_i,V_x$ mit $V_x\ge1$. Für jede Listenoption fordere $B^{p d_i(x)}r(x)^q\le A_i V_x$. Dann gilt notwendig
+\[
+ \rho^q\le\prod_i A_i\prod_{x\in\bigcup_i X_i} V_x.
+\]
+Jeder Wert wird höchstens einmal benötigt. Dies ist der \src{COLLATZ_RUNDE36_K6_GLOBALE_KAPAZITAET.md}{Produkttest R36}. Eine strikte Unterschreitung widerlegt die Belegung, selbst wenn eine injektive Wahl möglich bleibt.
+
+\subsection{Transport und vollständige Testfunktionen}
+Für zwei gleich große Listen $X,Y$ ungerader positiver Zahlen sei
+$W=\sum_i|X_{(i)}-Y_{(i)}|$ der Abstand der sortierten Listen. $W$ ist gerade und genau bei Multimengengleichheit null. Somit folgt $W\ge2$ aus $W>0$. Für $Y=U(X)$ und verschiedene Quellen würde eine allgemeine Positivitätsaussage über endliche nichtleere $X$ oberhalb von eins bereits alle Zusatzzyklen ausschließen. Die Gitterlücke reicht dafür nicht.
+
+\bew Eine weitere exakte Erkennung aus R51 verwendet $D_e(n)=1-n^{-1/n}$. Gleiche Summen dieser Funktion sind für gleich große Listen äquivalent zu gleicher Multimenge. Zum Beweis setze $\alpha_n=n^{-1/n}$ und wähle als gemeinsamen Wurzelexponenten das kgV der Stützstellen. Wäre $\alpha_n/\alpha_m$ rational, so wären alle Differenzen $v_p(m)/m-v_p(n)/n$ ganz. Beide Terme liegen in $[0,1)$, also sind sie gleich. Es folgt $\alpha_n=\alpha_m$ und damit $n=m$, denn $\alpha_1=1$, alle übrigen Werte sind kleiner als eins und $t^{-1/t}$ wächst streng für $t\ge3$. Nach Carr und O'Sullivan \cite{carr} folgt aus paarweiser rationaler linearer Unabhängigkeit dieser reellen Wurzeln die gemeinsame. Der Koeffizientenvergleich liefert die Behauptung. Diese Erkennung beweist wiederum keine erzwungene Abweichung.
+
+\repo{\src{COLLATZ_RUNDE50_KOMPENSATION.md}{R50} · \src{COLLATZ_RUNDE51_ABSCHLUSS.md}{R51, Einzelprüfungen} ·
+\src{COLLATZ_RUNDE51_KOMPENSATION.md}{Kosten} · \src{COLLATZ_RUNDE51_EXPONENTIELLE_ABWEICHUNG.md}{Wurzeltest}}
+
+\newpage
+\section{Lean und formale Verifikation}\label{sec:lean}
+\subsection{Was der Kernel prüft}
+\form Die Lean-Entwicklung trennt den Typ \texttt{Cycle} mit periodischen Kanten, Ungeradheit, Verschiedenheit und Werten über eins von allgemeineren rationalen Umläufen. \texttt{uniqueStep} identifiziert die exakte $U$-Abbildung. Eine Aussage mit einer expliziten Eingabeliste beweist nicht automatisch, dass diese Liste jedes mögliche Wort enthält.
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}P{39mm}L@{}}
+\toprule
+\textbf{Quelle} & \textbf{Geprüfter Inhalt und Grenze}\\
+\midrule
+\src{formal/lean/CollatzFormal/Definitions.lean}{Definitionen}, \src{s01/Grain.lean}{Grain} &
+Kantenmodell, Rotations-ggT und Existenzäquivalenz. Keine universelle Nichtteilbarkeit.\\
+\src{COLLATZ_RUNDE45_LEAN_FORMALISIERUNG.md}{R45, obstruction} &
+Beliebige feste Fenster bei vorgegebenen Bewertungen. Kein Start, der alle Horizonte gleichzeitig übersteht, wird konstruiert.\\
+\src{formal/lean/CollatzFormal/ThirtyFive47.lean}{R47, fourMillion}, \src{formal/lean/CollatzFormal/Phase47.lean}{phaseBound} &
+$N\ge4\,000\,000$ und $E\ge35$ am Minimum, Raster unter Mindesthöhe. Die größere Höhe in Abschnitt~\ref{sec:height} beruht auf Python.\\
+\src{formal/lean/CollatzFormal/Rank47.lean}{R47, rankPack}, \src{formal/lean/CollatzFormal/One49.lean}{R49, offsetLoss} &
+Anzahl niedriger Fenster und exakte Verlustidentität bei vorgegebener Oberfolge. Die Optimierung in A ist separat hergeleitet.\\
+\src{formal/lean/CollatzFormal/Balance51.lean}{R51, Balance51} &
+Endpaar, zyklische Kosten, sortierter Transport, Kantenvarianz und Jensen. Die Zertifizierung aller 664 nichttrivialen Verschiebungen erfolgt außerhalb von Lean.\\
+\src{s03/Certificate.lean}{S03, Certificate}, \src{s03/Cases.lean}{Cases} &
+Implikationen eines erfolgreichen Listenprüfers und konkrete Wörter. Keine universelle Viererüberdeckung.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\subsection{Revisionsstand}
+Das Audit R44 erfasst 784 Sätze in 79 Modulen seiner Basis. Das neuere R51-Protokoll verzeichnet 108 Projektmodule einschließlich der Wurzel, 980 öffentliche und 20 private Satzabfragen. Die Zahlen betreffen sich überschneidende Bestände und dürfen nicht addiert werden. Ebenso sind die 14 neuen R51-Wurzeln und die 59 neuen S03-Wurzeln von der Zahl ihrer Abhängigkeiten zu unterscheiden.
+
+Als zugelassene Standardaxiome erscheinen \texttt{propext}, \texttt{Classical.choice} und \texttt{Quot.sound}. Der unabhängige Prüfer Nanoda akzeptiert exportierte Beweisterme. Negative Kontrollläufe entziehen dem gemeinsamen S03-Export einzeln die Erlaubnis für jeweils eines dieser Axiome. Ablehnung betrifft den Verbund. Sie besagt nicht, dass jedes einzelne Lemma alle drei benötigt.
+
+\lead{Wiederholung.} Mit Lean 4.36.0 wurden 108 Projektmodule aus Quellen neu übersetzt. Der unabhängige Prüfer akzeptierte die 14 R51-Wurzeln und die 59 S03-Wurzeln. Der frische gemeinsame S03-Export und der archivierte Export haben denselben SHA-256-Wert. Externe Paketbauten wurden nach Revisionsabgleich wiederverwendet.
+
+\bed Die älteren Projektwerte $E\ge141$, $k\ge79335$ und $E\ge358$ sind in den historischen Lean-Aussagen nicht sämtlich ohne Zusatzannahmen entladen. Der hier verwendete andere Rechenweg ändert deren Satztypen nicht.
+
+\repo{\src{COLLATZ_RUNDE47_LEAN_PRUEFUNG.md}{R47} · \src{COLLATZ_RUNDE51_LEAN_PRUEFUNG.md}{R51} ·
+\src{COLLATZ_S03_LEAN_PRUEFUNG.md}{S03} · \src{COLLATZ_S03_NANODA_PRUEFUNG.md}{Nanoda}}
+
+\newpage
+\section{Entscheidungsstruktur und offene Lemmas}\label{sec:open}
+Für eine Teilbelegung $P$ sei $\mathcal Z(P)$ die Menge ihrer tatsächlichen Vervollständigungen. Eine Streichung muss für jede davon gerechtfertigt sein. Bei einer Verzweigung muss jede zulässige Vervollständigung in mindestens einem Kind verbleiben.
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}rP{40mm}L@{}}
+\toprule
+&\textbf{Prüfung}&\textbf{Entscheidung}\\
+\midrule
+1 & Normalisierung & Erste Rückkehr wählen, zum Minimum rotieren und exakte Tiefen festlegen.\\
+2 & Höhe und Exponenten & Nach \eqref{eq:farey} in A und B aufteilen. Unzulässige Präfixrichtungen verwerfen.\\
+3 & Phasen und Kosten & Besuchszahlen, Lasten, Hall-Bedingungen und Höhen gemeinsam prüfen. Bei gesicherter Budgetverletzung schließen.\\
+4 & Schnitt und Rest & Verträgliche Klassen beibehalten. Ein leerer Schnitt oder ein kleiner positiver Differenzzeuge reicht zum Ausschluss.\\
+5 & Vollständiges Wort & $D\mid C$ direkt prüfen. Ein positives ganzzahliges Ergebnis mit $C>D$ ist zu rekonstruieren. Die \abc-Qualität dient nur der Diagnose.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\subsection{Lemma A als offene Beweispflicht}
+\off Für $(190537,301994)$ sei $F_i=\floor{is/k}$. Nach \eqref{eq:grid} verbleiben ganzzahlige Höhenfolgen
+\[
+ h_0=h_k=0,\quad 0\le h_i\le F_i-i,\quad
+ h_{i+1}\le h_i+F_{i+1}-F_i-1.
+\]
+Diese Bedingungen folgen aus $S_i=F_i-h_i$ und $a_i\ge1$. Mindestens 10735 Stufen sind positiv. Weiter gilt $2^{h_i}C\le C_i<2^{h_i+1}C$.
+Für jede verbleibende Folge mit $C>D$ wäre ein $f>1$, $f\mid D$, zu finden mit
+\[
+ \sum_{i<k}3^{k-1-i}2^{F_i-h_i}\not\equiv0\pmod f .
+\]
+Ohne Einschränkung von $f$ ist dies die ursprüngliche Teilbarkeitsfrage im endlichen Bereich A. Ein früher Nachweis am Präfix wäre stärker als eine vollständige Enumeration.
+
+\subsection{Lemma B als hinreichendes Zwischenziel}
+\verm Für jeden verbleibenden Zweig in B ließen sich vollständige Oberlisten erzeugen, die entweder ein Hall-Defizit haben oder jede injektive Wahl mit einer Last
+\[
+ L\ge kD_0-3Nk\bigl(\exp(K/k)-1\bigr)
+\]
+belegen. Wegen des strikten Jensen-Vergleichs würde dies genügen. Die uniforme Konstruktion ist offen. Eine Liste, die bereits exakte Rückkehr voraussetzt, verlagert die Beweisaufgabe nur.
+\repo{\src{research/ausschluss/KETTE.md}{Offene Fälle A und B} · \src{COLLATZ_RUNDE51_FEHLENDES_LEMMA.md}{Konflikte über gemeinsame Zeitpunkte}}
+\newpage
+\section{Diskussion und Schlussfolgerung}
+\subsection{Was die Kombination der Kriterien leistet}
+Der Exponentenvergleich trennt ganze Bereiche, bevor ein Tiefenwort gewählt wird. Für die erste verbleibende Länge sind sämtliche virtuellen Trefferpositionen bestimmt. Rang und Injektivität legen fest, wie viele tatsächliche Werte das niedrige Band verlassen müssen. Die Rückkehrgleichung fordert zusätzlich, dass die zugehörigen Potenzen von zwei in genau derselben Reihenfolge den Zähler $C$ erzeugen. Dort liegt der Unterschied zwischen der Frage nach passenden Häufigkeiten und der Frage nach einem Umlauf.
+
+Drei Beobachtungen zeigen, weshalb das Zusammensetzen korrekter Einzelergebnisse schwierig bleibt.
+
+\lead{Ein positives Defizit braucht eine gemeinsame Bezugsgröße.}
+Die Summanden in $K$ haben alle dasselbe Vorzeichen. Sie kompensieren bei einer Rückkehr gerade die Differenz der Logarithmen. Entsprechend lassen sich mehrere Kostenuntergrenzen für $Q$ nicht ohne Kontrolle ihrer Überlappungen addieren.
+
+\lead{Ein vollständiger Test braucht einen Grund für sein Scheitern.}
+Teilbarkeit, Multimengengleichheit und Endoffset sind exakte Entscheidungen an vollständigen Daten. Ein Algorithmus, der jedes einzelne Wort entscheidet, terminiert auf jeder festen Länge. Die Gesamtheit aller Längen ist in dieser Arbeit nicht endlich begrenzt.
+
+\lead{Die Qualität ist eine Eigenschaft des Exponentenpaars.}
+Bei gleichem $(k,s)$ haben auch Wörter mit ganz unterschiedlichen Präfixsummen dieselbe \abc-Qualität. Für ein Radikalargument müsste zunächst aus der zulässigen Anordnung der Tiefen eine hinreichend starke Beschränkung der möglichen Exponenten oder ihrer Primzahlbewertungen folgen. Eine solche Übertragung fehlt.
+
+\subsection{Schlussfolgerung}
+\panel{\textbf{Entschieden.} Die im Projekt geprüften Bedingungen reduzieren einen hypothetischen Zusatzzyklus auf die in Abschnitt~\ref{sec:AB} angegebenen Bereiche. Die größere Mindesthöhe hängt an einer endlichen, wiederholbaren Enumeration. Die formalen Sätze tragen die jeweils enger angegebenen Aussagen.\par\medskip
+\textbf{Offen.} Für A fehlt der Ausschluss aller zulässigen Höhenfolgen. Für B fehlt eine uniforme Begründung des Widerspruchs oder eine endliche Begrenzung mit abschließender Prüfung. Auch eine unbeschränkte, nichtperiodische Bahn bleibt gesondert zu behandeln.}
+
+\textbf{Dieses Manuskript beansprucht keinen vollständigen Beweis der Collatz-Vermutung.} Die beiden Bereiche sind projektinterne Restklassen der hier eingesetzten Methoden. Sie geben weder die kleinsten international offenen Parameter noch die Existenz eines Beispiels an.
+
+\newpage
+\section{Reproduzierbarkeit}\label{sec:repro}
+\subsection{Bezugsstand und Prüfumfang}
+Der Quellstand \texttt{bf42b174543b59e3bc4c0b161e42626de90ab432} umfasst 1966 versionierte Pfade. Das Inventar unterscheidet 895 Markdown-, 164 Lean-, 256 Python-, 18 TeX- und sieben BibTeX-Dateien. Der Datenindex \texttt{paper/daten.tsv} verzeichnet zusätzlich 454 Daten- und Protokolldateien mit Git-Objekt, Bytegröße und Strukturzahl. Die Strukturzahl beschreibt Zeilen oder Einträge auf oberster Ebene, keine Zahl bewiesener Sätze. Archivkopien, lokale unversionierte Experimente und Build-Verzeichnisse werden nicht als zusätzliche Belege gezählt.
+
+\subsection{Prüfbefehle}
+Im Projektstamm mit Python 3.13, aktiven Assertions und den in \texttt{paper/README.md} genannten Abhängigkeiten ausführen. Die Prüfläufe schreiben historische Ergebnisse in temporäre Arbeitskopien. Die Protokolle enthalten die aufgerufenen Unterprogramme und deren Ausgaben.
+\begin{flushleft}\small\ttfamily
+python -B -X utf8 paper/inventar.py\\
+python -B -X utf8 paper/tests.py core\\
+python -B -X utf8 paper/tests.py early\\
+python -B -X utf8 paper/tests.py rounds\\
+python -B -X utf8 paper/tests.py historical\\
+python -B -X utf8 paper/lean\_replay.py\\
+python -B -X utf8 paper/build.py\\
+python -B -X utf8 paper/pdf\_check.py
+\end{flushleft}
+
+\begin{tabularx}{\linewidth}{@{}P{32mm}L@{}}
+\toprule
+\textbf{Protokoll} & \textbf{Gegenstand}\\
+\midrule
+\texttt{core.txt} & Läufe bis $2^{22}$ und $2^{33}$, kleine Wörter, Präfixkongruenz, Exponenten, Phasen, Kosten, \abc-Beispiele und Kontrollrechnung der Trefferpositionen.\\
+\texttt{early.txt} & Kontrollprogramme R45 sowie die Zellen, Elternbeziehungen und endlichen Zertifikate von R46.\\
+\texttt{rounds.txt} & R47--R50, unabhängige Rekonstruktionen, Rang- und Präfixsieb, Abgleich der erzeugten JSON-Daten.\\
+\texttt{historical.txt} & S01--S03 und R51 einschließlich Vergleich der Zeugen, Matrizen, kleinen Mengen und Varianzzahlen.\\
+\texttt{lean.txt} & Neubau der Projektmodule, Exporte R51 und S03, Negativkontrollen und Vergleich der Prüfsummen.\\
+\texttt{nanoda.txt} & Wiederholung des versionierten S03-Exports einschließlich der drei Negativkontrollen.\\
+\bottomrule
+\end{tabularx}
+
+\lead{Grenzen der Wiederholung.} Die Ausgaben dokumentieren ausgewählte entscheidungstragende Prüfungen. Alte Lieferarchive, optionale heuristische Suchläufe und sämtliche historischen Manuskriptsätze werden nicht neu erzeugt. Die Trennung zwischen dem Nachrechnen einer Zahl und der Prüfung der zugehörigen Interpretation bleibt bestehen. Alle verlinkten Projektquellen im Text beziehen sich auf den oben genannten festen Stand.
+
+\newpage
+\appendix
+\section{Katalog der 33 Ausschlusskriterien}\label{sec:catalog}
+Der Katalog übernimmt die Nummerierung der \src{research/ausschluss/KRITERIEN.md}{projektinternen Tabelle}. Die Kurzzeichen bedeuten \textbf{B} für BEWIESEN, \textbf{F} für FORMAL VERIFIZIERT, \textbf{N} für NUMERISCH BESTÄTIGT, \textbf{D} für BEDINGT, \textbf{V} für VERMUTET und \textbf{O} für OFFEN. Eine Kennzeichnung F betrifft nur den im Text benannten Satztyp. Bei D ist die angegebene Voraussetzung vor Gebrauch nachzuweisen. Gegenüber der Tabelle unterscheiden wir formale Teilresultate und stellen bei Nr.~9 die Abhängigkeit von der Rechnung in Nr.~8 heraus.
+\subsection{Grunddaten, Geometrie und Streuung}
+{\small\renewcommand{\arraystretch}{1.68}
+\begin{tabularx}{\linewidth}{@{}rP{51mm}cL@{}}
+\toprule
+\textbf{Nr.}&\textbf{Voraussetzung oder Objekt}&\textbf{Art}&\textbf{Prüfung und Reichweite}\\
+\midrule
+1 & Erste Rückkehr am Minimum & B & $k>1$, alle Werte verschieden, ungerade, dreierfrei und größer eins. $N\equiv3\bmod4$.\\
+2 & Kante $2^{a_i}x_{i+1}=3x_i+1$ & F & Ungerades Ziel erzwingt die exakte Tiefe $a_i\ge1$.\\
+3 & Positives vollständiges Wort & F & $D>0$, $D\mid C$, $C>D$. Zur Markierung am Minimum $C=\min C_i$.\\
+4 & $p^e\parallel D$ & B & $p^e\mid C_i$ für jede Rotation. Eine Verletzung genügt.\\
+5 & Gekürzter Nenner $\nu$ & B & $\nu=1$ erforderlich. Sonst $\nu\ge5$.\\
+6 & Wachstum und Produktbilanz & B & Die Intervalle in \eqref{eq:size} schneiden. Nur je Länge endlich.\\
+7 & Zyklus mit Minimum am Index null & F & $N\ge4\,000\,000$, $E\ge35$ nach R47.\\
+8 & Zulässige Minima unter $2^{33}$ & N & Vollständiger Abstieg durch \eqref{eq:lift} und ganzzahlige Fortsetzung.\\
+9 & Ergebnis 8 und Nachbarbrüche & D & \eqref{eq:farey} und Richtungsregel für $t<190537$.\\
+10 & $N\ge4\,000\,000$, $w=1{,}0001$ & F & $46k\le665v\le47k$ nach \eqref{eq:phase}.\\
+11 & Virtuelle Ersttreffer, $N\ge20000$ & F & Nur die drei Paare aus Abschnitt~\ref{sec:phase}. Echte Lücken gesondert betrachten.\\
+12 & Vollständige Besuchszeiten & B & $E=c_{29}+r$, $m\le22J$, $c_{29}-\floor{r/3}\le J\le E$.\\
+13 & Gemeinsame Untergrenze $L\le Q$ & B & $3NK+L<kD_0$. Bei Gleichheit streichen.\\
+14 & Hohe Stellen und Hochläufe & B & Maximum der drei Lasten in Abschnitt~\ref{sec:rang}.\\
+15 & Niedrige Fenster von $b$ Kanten & B & $k-P_b\le u+bg$. Formaler Rangteil in \texttt{rankPack}.\\
+16 & $\gcd(k,s)=1$, $kK<\ln2$ & B & Stufenregel \eqref{eq:grid}. Bei fehlender Voraussetzung aussetzen.\\
+17 & Periodische Kehrwerte & F & Kantenvarianz \eqref{eq:spread} bei gegebener Unterhöhe.\\
+\bottomrule
+\end{tabularx}}
+
+\newpage
+\subsection{Kompensation, Kongruenzen und ungeklärte Schritte}
+{\small\renewcommand{\arraystretch}{1.68}
+\begin{tabularx}{\linewidth}{@{}rP{49mm}cL@{}}
+\toprule
+\textbf{Nr.}&\textbf{Voraussetzung oder Objekt}&\textbf{Art}&\textbf{Prüfung und Reichweite}\\
+\midrule
+18 & Fenster der Länge 665 bei $N\ge4\,000\,000$ & N & Rationale Zertifikate für $V>0{,}0397k\mu^2$ mit dem Beweis aus Abschnitt~\ref{sec:variance}.\\
+19 & Jensen und $L\le Q$ & B & \eqref{eq:jensen} mit sicheren Untergrenzen für $V$ und $Q$.\\
+20 & Präfixdecke $e_i=\floor{i\log_2(3+1/N)}$ & B & $S_i+h_i\le e_i$. Nur unabhängig erzwungene Mehrverluste schließen aus.\\
+21 & Präfix bis $j$, Resttiefe $d$ & B & $R$ aus \eqref{eq:rest} muss ein exakter Restoffset sein. Intervalltreffer genügen nicht.\\
+22 & Letzte Tiefen $a,b$ & B & Endpaarformeln in Abschnitt~\ref{sec:cut}. Als Folge muss $9\mid 2^{a+b}N-2^a-3$, aber $27\nmid 2^{a+b}N-2^a-3$ gelten.\\
+23 & Vollständige Oberlisten & B & Hall-Defizit schließt aus. Gleiche Zeitpunkte in allen Fenstern binden.\\
+24 & Produkt und additive Bilanz & B & $\sum_i[1+(3-2^{a_{i-1}})x_i]=0$ und Produkt \eqref{eq:K}. Gemeinsame Preisgrenze prüfen.\\
+25 & Sortierte Quellen und Bilder & B & $W=0$ ist nötig. Geradheit liefert $W\ge2$ erst bei bewiesener Positivität.\\
+26 & Primitiver Umlauf aus mindestens zwei kontrahierenden Blöcken & B & $bR\ge2\cdot2^{hA}$ für $\nu=1$, Lauf der Länge $h$, Fixpunktnenner $b$ und Spannweite $R$.\\
+27 & Kontrahierende Blöcke der Längen 1 bis 10 & B & Durch Nr.~9 ausgeschlossen, sobald die Höhe gesichert ist. Alternativ endliche S03-Graphprüfung.\\
+28 & $(1,1,3)^m(2)$ mit $m\ge1$ & B & Beide Blocktypen kontrahieren. Spezialfall von 27 und separat in S02 untersucht.\\
+29 & Schnittintervall $[l,h]$ und Klasse $R\bmod V$ & B & $\ceil{(l-R)/V}>\floor{(h-R)/V}$ schließt aus, wenn die ganze Lösung darin liegen müsste.\\
+30 & $n$ verschiedene Paarsummen, gleicher Rest modulo $U_0$ & B & Bei $\gcd(U_0,D)=1$ ist die Spannweite mindestens $(n-1)U_0D$.\\
+31 & Primitives \abc-Tripel & B & Identität \eqref{eq:abc}. Keine eigenständige Streichregel.\\
+32 & $\Qabc>1{,}0001$ für alle Zusatzzyklen & O & Die Äquivalenz \eqref{eq:target} beweist die Annahme nicht.\\
+33 & Universelle gemeinsame Konflikte & V & Lemma B. Ohne Überdeckungsbeweis kein globaler Ausschluss.\\
+\bottomrule
+\end{tabularx}}
+\repo{\src{COLLATZ_RUNDE36_K6_GLOBALE_KAPAZITAET.md}{Produktdualität} ·
+\src{COLLATZ_S03_FEHLENDES_LEMMA.md}{Schnittprüfung} · \src{COLLATZ_S03_665_TRANSFER.md}{Überlappungen}}
+
+\newpage
+\renewcommand{\refname}{Literatur und Quellenverzeichnis}
+\phantomsection
+\addcontentsline{toc}{section}{Literatur und Quellenverzeichnis}
+\bibliographystyle{plain}
+\bibliography{references}
+
+\subsection*{Verwendung der Quellen}
+Die externen Arbeiten dienen der Einordnung der rationalen Zyklusdarstellung und des Wurzeltests. Die Projektverweise führen auf feste Dateien. Die dortigen Datensätze, Beweisprotokolle und Kandidatenwörter sind über die jeweiligen Berichte oder die begleitenden Indizes zugänglich. Die \abc-Endlichkeitsaussage ist im Text als Voraussetzung definiert. Keine der Perioden- oder Höhenschranken hängt von ihr ab.
+\end{document}
