@@ -1,0 +1,2 @@
+*.json text eol=lf
+*.lean text eol=lf

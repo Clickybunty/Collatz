@@ -1,0 +1,4194 @@
+{
+  "batch": "001",
+  "seed": 301994190537,
+  "counts": {
+    "FORMAL BEWIESEN": 78,
+    "FORMAL WIDERLEGT": 8,
+    "NUR NUMERISCH GETESTET": 0,
+    "ZU SCHWACH": 0,
+    "NICHT FORMALISIERBAR": 0,
+    "OFFEN": 14
+  },
+  "results": [
+    {
+      "id": "A001",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 16279421764493 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 0,
+        "depths": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "offset": 16279421764493,
+        "residue": 737824103419,
+        "witness": [
+          737824103419,
+          852855862747
+        ]
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die lokale Untergrenze scheitert. Längeres Präfix oder weitere Teiler testen.",
+      "status": "OFFEN",
+      "lean_root": "Collatz.Batch001.A001_barrier",
+      "axioms": [
+        "propext"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A002",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 15902849049185 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 1,
+        "depths": [
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "offset": 15902849049185,
+        "residue": 1552277161031
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A002",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A003",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 15944690461997 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 2,
+        "depths": [
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "offset": 15944690461997,
+        "residue": 1950454211419
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A003",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A004",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 15981882828941 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 4,
+        "depths": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "offset": 15981882828941,
+        "residue": 349702029051,
+        "witness": [
+          349702029051,
+          404222936485
+        ]
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die lokale Untergrenze scheitert. Längeres Präfix oder weitere Teiler testen.",
+      "status": "OFFEN",
+      "lean_root": "Collatz.Batch001.A004_barrier",
+      "axioms": [
+        "propext"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A005",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 15882703183757 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 8,
+        "depths": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "offset": 15882703183757,
+        "residue": 1686343507963
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A005",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A006",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 15926783026061 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 16,
+        "depths": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "offset": 15926783026061,
+        "residue": 3046967966715
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A006",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A007",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 15965965108109 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 32,
+        "depths": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "offset": 15965965108109,
+        "residue": 3767740095483
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A007",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A008",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 15861479555981 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 64,
+        "depths": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "offset": 15861479555981,
+        "residue": 1845681085435
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A008",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A009",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 15907917579149 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 128,
+        "depths": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "offset": 15907917579149,
+        "residue": 1722585865211
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A009",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A010",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 15949195821965 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 256,
+        "depths": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "offset": 15949195821965,
+        "residue": 3567855229947
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A010",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A011",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 15985887593357 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 512,
+        "depths": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "offset": 15985887593357,
+        "residue": 1298719988731
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A011",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A012",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 15888042869645 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 1024,
+        "depths": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "offset": 15888042869645,
+        "residue": 1485685283835
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A012",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A013",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 15931529413517 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 2048,
+        "depths": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "offset": 15931529413517,
+        "residue": 913917762555,
+        "witness": [
+          913917762555,
+          1056403712281
+        ]
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die lokale Untergrenze scheitert. Längeres Präfix oder weitere Teiler testen.",
+      "status": "OFFEN",
+      "lean_root": "Collatz.Batch001.A013_barrier",
+      "axioms": [
+        "propext"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A014",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 15970184119181 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 4096,
+        "depths": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          2
+        ],
+        "offset": 15970184119181,
+        "residue": 1871695469563
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A014",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A015",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 15867104904077 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 8192,
+        "depths": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2
+        ],
+        "offset": 15867104904077,
+        "residue": 2249652591611
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A015",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A016",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 13990573877249 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 1227,
+        "depths": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "offset": 13990573877249,
+        "residue": 2155860086695
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A016",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A017",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 13536367455233 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 5811,
+        "depths": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          1,
+          3,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          3,
+          1,
+          2
+        ],
+        "offset": 13536367455233,
+        "residue": 2735264295847
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A017",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A018",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 14124857548385 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 6297,
+        "depths": [
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          1,
+          3,
+          1,
+          2
+        ],
+        "offset": 14124857548385,
+        "residue": 2706620704839
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A018",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A019",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 15168646333325 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 3200,
+        "depths": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "offset": 15168646333325,
+        "residue": 2646540704763
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A019",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A020",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 14139098352941 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 12402,
+        "depths": [
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        "offset": 14139098352941,
+        "residue": 2246977880923
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A020",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A021",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 13621743560705 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 10443,
+        "depths": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "offset": 13621743560705,
+        "residue": 3095921053607
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A021",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A022",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 14159803379969 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 3207,
+        "depths": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "offset": 14159803379969,
+        "residue": 4285501796007
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A022",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A023",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 14176025454893 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 8762,
+        "depths": [
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2
+        ],
+        "offset": 14176025454893,
+        "residue": 1514664822619
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A023",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A024",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 12581935679489 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 9723,
+        "depths": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2
+        ],
+        "offset": 12581935679489,
+        "residue": 3040686534567
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A024",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A025",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 12387581153537 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 10231,
+        "depths": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          3,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2
+        ],
+        "offset": 12387581153537,
+        "residue": 2264940940967
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A025",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A026",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 13844484425729 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 4763,
+        "depths": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          3,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          2
+        ],
+        "offset": 13844484425729,
+        "residue": 4304053039015
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A026",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A027",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 14086026141581 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 7496,
+        "depths": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          3,
+          1,
+          2
+        ],
+        "offset": 14086026141581,
+        "residue": 3284011311099
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A027",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A028",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 12098688175361 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 8175,
+        "depths": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          3,
+          1,
+          2
+        ],
+        "offset": 12098688175361,
+        "residue": 702453019303,
+        "witness": [
+          702453019303,
+          811970187799
+        ]
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die lokale Untergrenze scheitert. Längeres Präfix oder weitere Teiler testen.",
+      "status": "OFFEN",
+      "lean_root": "Collatz.Batch001.A028_barrier",
+      "axioms": [
+        "propext"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A029",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 13085304638765 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 12146,
+        "depths": [
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "offset": 13085304638765,
+        "residue": 1029941855067
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A029",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A030",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 13554860937473 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 2487,
+        "depths": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          3,
+          1,
+          1,
+          2,
+          1,
+          3,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "offset": 13554860937473,
+        "residue": 2910638575271
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A030",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A031",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 14151050349869 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 3474,
+        "depths": [
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "offset": 14151050349869,
+        "residue": 202252780379,
+        "witness": [
+          202252780379,
+          233785354405
+        ]
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die lokale Untergrenze scheitert. Längeres Präfix oder weitere Teiler testen.",
+      "status": "OFFEN",
+      "lean_root": "Collatz.Batch001.A031_barrier",
+      "axioms": [
+        "propext"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A032",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 14255490134273 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 12807,
+        "depths": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        "offset": 14255490134273,
+        "residue": 1185334423207
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A032",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A033",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 14523358286381 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 8774,
+        "depths": [
+          1,
+          2,
+          1,
+          1,
+          2,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2
+        ],
+        "offset": 14523358286381,
+        "residue": 344866981467,
+        "witness": [
+          344866981467,
+          398634072337
+        ]
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die lokale Untergrenze scheitert. Längeres Präfix oder weitere Teiler testen.",
+      "status": "OFFEN",
+      "lean_root": "Collatz.Batch001.A033_barrier",
+      "axioms": [
+        "propext"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A034",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 14730923053613 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 4646,
+        "depths": [
+          1,
+          2,
+          1,
+          1,
+          2,
+          1,
+          3,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          2
+        ],
+        "offset": 14730923053613,
+        "residue": 1888968869467
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A034",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A035",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 13548134658305 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 5063,
+        "depths": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          3,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          2
+        ],
+        "offset": 13548134658305,
+        "residue": 198109294247,
+        "witness": [
+          198109294247,
+          228995870809
+        ]
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die lokale Untergrenze scheitert. Längeres Präfix oder weitere Teiler testen.",
+      "status": "OFFEN",
+      "lean_root": "Collatz.Batch001.A035_barrier",
+      "axioms": [
+        "propext"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A036",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 13742462575757 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 5340,
+        "depths": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          3,
+          1,
+          2
+        ],
+        "offset": 13742462575757,
+        "residue": 3183670076155
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A036",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A037",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 14449672298381 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 12872,
+        "depths": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        "offset": 14449672298381,
+        "residue": 1602749718523
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A037",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A038",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 13887166255661 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 7750,
+        "depths": [
+          1,
+          2,
+          1,
+          1,
+          2,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          3,
+          1,
+          2
+        ],
+        "offset": 13887166255661,
+        "residue": 890864698971,
+        "witness": [
+          890864698971,
+          1029756520435
+        ]
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die lokale Untergrenze scheitert. Längeres Präfix oder weitere Teiler testen.",
+      "status": "OFFEN",
+      "lean_root": "Collatz.Batch001.A038_barrier",
+      "axioms": [
+        "propext"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A039",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 15137336632205 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 208,
+        "depths": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "offset": 15137336632205,
+        "residue": 741540199419,
+        "witness": [
+          741540199419,
+          857151323203
+        ]
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die lokale Untergrenze scheitert. Längeres Präfix oder weitere Teiler testen.",
+      "status": "OFFEN",
+      "lean_root": "Collatz.Batch001.A039_barrier",
+      "axioms": [
+        "propext"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A040",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 14578424619617 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 4513,
+        "depths": [
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          2
+        ],
+        "offset": 14578424619617,
+        "residue": 734764385351,
+        "witness": [
+          734764385351,
+          849319113973
+        ]
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die lokale Untergrenze scheitert. Längeres Präfix oder weitere Teiler testen.",
+      "status": "OFFEN",
+      "lean_root": "Collatz.Batch001.A040_barrier",
+      "axioms": [
+        "propext"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A041",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 14137524092513 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 6729,
+        "depths": [
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          1,
+          2,
+          1,
+          3,
+          1,
+          2
+        ],
+        "offset": 14137524092513,
+        "residue": 1081467947079
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A041",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A042",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 14083765611521 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 10387,
+        "depths": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "offset": 14083765611521,
+        "residue": 3348688530343
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A042",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A043",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 13052026211585 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 10607,
+        "depths": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "offset": 13052026211585,
+        "residue": 3184937824935
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A043",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A044",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 14609229803777 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 2087,
+        "depths": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          3,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "offset": 14609229803777,
+        "residue": 1184748334759
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A044",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A045",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 13444129661837 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 15312,
+        "depths": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          3,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2
+        ],
+        "offset": 13444129661837,
+        "residue": 2556214213627
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A045",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A046",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 14495002951565 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 1336,
+        "depths": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          3,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "offset": 14495002951565,
+        "residue": 1807202648059
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A046",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A047",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 14962190684717 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 166,
+        "depths": [
+          1,
+          2,
+          1,
+          1,
+          2,
+          1,
+          3,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "offset": 14962190684717,
+        "residue": 1178963379803
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A047",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A048",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 14052925868033 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 2139,
+        "depths": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "offset": 14052925868033,
+        "residue": 2908474666919
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A048",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A049",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 13553600262701 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 10038,
+        "depths": [
+          1,
+          2,
+          1,
+          1,
+          2,
+          1,
+          3,
+          1,
+          1,
+          2,
+          1,
+          3,
+          1,
+          2,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2
+        ],
+        "offset": 13553600262701,
+        "residue": 3755915650651
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A049",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A050",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 15594460922765 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 160,
+        "depths": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "offset": 15594460922765,
+        "residue": 354455346171,
+        "witness": [
+          354455346171,
+          409717327837
+        ]
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die lokale Untergrenze scheitert. Längeres Präfix oder weitere Teiler testen.",
+      "status": "OFFEN",
+      "lean_root": "Collatz.Batch001.A050_barrier",
+      "axioms": [
+        "propext"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A051",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 14588607580301 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 4212,
+        "depths": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          2
+        ],
+        "offset": 14588607580301,
+        "residue": 3532443721467
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A051",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A052",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 13355226975533 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 9714,
+        "depths": [
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2
+        ],
+        "offset": 13355226975533,
+        "residue": 1277714072411
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A052",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A053",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 14200890926945 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 12565,
+        "depths": [
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          3,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        "offset": 14200890926945,
+        "residue": 152936908615,
+        "witness": [
+          152936908615,
+          176780805265
+        ]
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die lokale Untergrenze scheitert. Längeres Präfix oder weitere Teiler testen.",
+      "status": "OFFEN",
+      "lean_root": "Collatz.Batch001.A053_barrier",
+      "axioms": [
+        "propext"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A054",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 12057875500289 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 16239,
+        "depths": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2
+        ],
+        "offset": 12057875500289,
+        "residue": 1229519745703
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die erzwungene Startklasse liegt über der Präfixdecke.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.A054",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A055",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 13344400967681 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 1755,
+        "depths": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "offset": 13344400967681,
+        "residue": 627853324199,
+        "witness": [
+          627853324199,
+          725739896551
+        ]
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die lokale Untergrenze scheitert. Längeres Präfix oder weitere Teiler testen.",
+      "status": "OFFEN",
+      "lean_root": "Collatz.Batch001.A055_barrier",
+      "axioms": [
+        "propext"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "A056",
+      "family": "A",
+      "statement": "∀ (w : Word), w.k = 190537 → S w.a w.k = 301994 → (∀ i < w.k, S w.a i ≤ grid i) → S w.a 26 = 41 → B w.a 26 = 12976905572609 → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "mask": 11479,
+        "depths": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          3,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "offset": 12976905572609,
+        "residue": 418238107303,
+        "witness": [
+          418238107303,
+          483444252073
+        ]
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Die lokale Untergrenze scheitert. Längeres Präfix oder weitere Teiler testen.",
+      "status": "OFFEN",
+      "lean_root": "Collatz.Batch001.A056_barrier",
+      "axioms": [
+        "propext"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "L057",
+      "family": "L",
+      "statement": "∀ x y : ℕ, Odd y → 2^41*y = 3^26*x+13123448849549 → 984572842736 < x",
+      "parameters": {
+        "mask": 8140,
+        "depths": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          3,
+          1,
+          2
+        ],
+        "offset": 13123448849549,
+        "residue": 43500372731,
+        "witness": [
+          43500372731,
+          50282374549
+        ]
+      },
+      "scope": "lokale Gleichung",
+      "explanation": "Die lokale Gleichung erlaubt einen kleineren Start. Rückkehr zusätzlich fordern.",
+      "status": "FORMAL WIDERLEGT",
+      "lean_root": "Collatz.Batch001.L057_refuted",
+      "axioms": [
+        "propext"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "L058",
+      "family": "L",
+      "statement": "∀ x y : ℕ, Odd y → 2^41*y = 3^26*x+14758525487405 → 984572842736 < x",
+      "parameters": {
+        "mask": 202,
+        "depths": [
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "offset": 14758525487405,
+        "residue": 593545848667,
+        "witness": [
+          593545848667,
+          686083653949
+        ]
+      },
+      "scope": "lokale Gleichung",
+      "explanation": "Die lokale Gleichung erlaubt einen kleineren Start. Rückkehr zusätzlich fordern.",
+      "status": "FORMAL WIDERLEGT",
+      "lean_root": "Collatz.Batch001.L058_refuted",
+      "axioms": [
+        "propext"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "L059",
+      "family": "L",
+      "statement": "∀ x y : ℕ, Odd y → 2^41*y = 3^26*x+14416529640449 → 984572842736 < x",
+      "parameters": {
+        "mask": 11267,
+        "depths": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "offset": 14416529640449,
+        "residue": 802644085671,
+        "witness": [
+          802644085671,
+          927781717879
+        ]
+      },
+      "scope": "lokale Gleichung",
+      "explanation": "Die lokale Gleichung erlaubt einen kleineren Start. Rückkehr zusätzlich fordern.",
+      "status": "FORMAL WIDERLEGT",
+      "lean_root": "Collatz.Batch001.L059_refuted",
+      "axioms": [
+        "propext"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "L060",
+      "family": "L",
+      "statement": "∀ x y : ℕ, Odd y → 2^41*y = 3^26*x+12890844918317 → 984572842736 < x",
+      "parameters": {
+        "mask": 8054,
+        "depths": [
+          1,
+          2,
+          1,
+          1,
+          2,
+          1,
+          3,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          3,
+          1,
+          2
+        ],
+        "offset": 12890844918317,
+        "residue": 263862658651,
+        "witness": [
+          263862658651,
+          305000628673
+        ]
+      },
+      "scope": "lokale Gleichung",
+      "explanation": "Die lokale Gleichung erlaubt einen kleineren Start. Rückkehr zusätzlich fordern.",
+      "status": "FORMAL WIDERLEGT",
+      "lean_root": "Collatz.Batch001.L060_refuted",
+      "axioms": [
+        "propext"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "L061",
+      "family": "L",
+      "statement": "∀ x y : ℕ, Odd y → 2^41*y = 3^26*x+14201924054573 → 984572842736 < x",
+      "parameters": {
+        "mask": 7182,
+        "depths": [
+          1,
+          2,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          3,
+          1,
+          2
+        ],
+        "offset": 14201924054573,
+        "residue": 170631236187,
+        "witness": [
+          170631236187,
+          197233797973
+        ]
+      },
+      "scope": "lokale Gleichung",
+      "explanation": "Die lokale Gleichung erlaubt einen kleineren Start. Rückkehr zusätzlich fordern.",
+      "status": "FORMAL WIDERLEGT",
+      "lean_root": "Collatz.Batch001.L061_refuted",
+      "axioms": [
+        "propext"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "L062",
+      "family": "L",
+      "statement": "∀ x y : ℕ, Odd y → 2^41*y = 3^26*x+13338765610241 → 984572842736 < x",
+      "parameters": {
+        "mask": 9327,
+        "depths": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2
+        ],
+        "offset": 13338765610241,
+        "residue": 926674219687,
+        "witness": [
+          926674219687,
+          1071148987207
+        ]
+      },
+      "scope": "lokale Gleichung",
+      "explanation": "Die lokale Gleichung erlaubt einen kleineren Start. Rückkehr zusätzlich fordern.",
+      "status": "FORMAL WIDERLEGT",
+      "lean_root": "Collatz.Batch001.L062_refuted",
+      "axioms": [
+        "propext"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "L063",
+      "family": "L",
+      "statement": "∀ x y : ℕ, Odd y → 2^41*y = 3^26*x+13825724500109 → 984572842736 < x",
+      "parameters": {
+        "mask": 5364,
+        "depths": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          3,
+          1,
+          2
+        ],
+        "offset": 13825724500109,
+        "residue": 867020152571,
+        "witness": [
+          867020152571,
+          1002194448259
+        ]
+      },
+      "scope": "lokale Gleichung",
+      "explanation": "Die lokale Gleichung erlaubt einen kleineren Start. Rückkehr zusätzlich fordern.",
+      "status": "FORMAL WIDERLEGT",
+      "lean_root": "Collatz.Batch001.L063_refuted",
+      "axioms": [
+        "propext"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "L064",
+      "family": "L",
+      "statement": "∀ x y : ℕ, Odd y → 2^41*y = 3^26*x+14150537511521 → 984572842736 < x",
+      "parameters": {
+        "mask": 14609,
+        "depths": [
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2
+        ],
+        "offset": 14150537511521,
+        "residue": 717152642119,
+        "witness": [
+          717152642119,
+          828961581061
+        ]
+      },
+      "scope": "lokale Gleichung",
+      "explanation": "Die lokale Gleichung erlaubt einen kleineren Start. Rückkehr zusätzlich fordern.",
+      "status": "FORMAL WIDERLEGT",
+      "lean_root": "Collatz.Batch001.L064_refuted",
+      "axioms": [
+        "propext"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B065",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → 8750 ≤ 1*rises c + 1*misses c",
+      "parameters": {
+        "b": 13,
+        "height": 17179869184,
+        "weights": [
+          1,
+          1
+        ],
+        "lower": 8750
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 13 erzwingt die gewichtete Mindestbelegung 8750.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B065",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B066",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → 35000 ≤ 4*rises c + 3*misses c",
+      "parameters": {
+        "b": 13,
+        "height": 17179869184,
+        "weights": [
+          4,
+          3
+        ],
+        "lower": 35000
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 13 erzwingt die gewichtete Mindestbelegung 35000.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B066",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B067",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → 26250 ≤ 3*rises c + 2*misses c",
+      "parameters": {
+        "b": 13,
+        "height": 17179869184,
+        "weights": [
+          3,
+          2
+        ],
+        "lower": 26250
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 13 erzwingt die gewichtete Mindestbelegung 26250.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B067",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B068",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 34359738368 → 8558 ≤ 1*rises c + 1*misses c",
+      "parameters": {
+        "b": 13,
+        "height": 34359738368,
+        "weights": [
+          1,
+          1
+        ],
+        "lower": 8558
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 13 erzwingt die gewichtete Mindestbelegung 8558.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B068",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B069",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 34359738368 → 34230 ≤ 4*rises c + 3*misses c",
+      "parameters": {
+        "b": 13,
+        "height": 34359738368,
+        "weights": [
+          4,
+          3
+        ],
+        "lower": 34230
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 13 erzwingt die gewichtete Mindestbelegung 34230.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B069",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B070",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 34359738368 → 25672 ≤ 3*rises c + 2*misses c",
+      "parameters": {
+        "b": 13,
+        "height": 34359738368,
+        "weights": [
+          3,
+          2
+        ],
+        "lower": 25672
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 13 erzwingt die gewichtete Mindestbelegung 25672.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B070",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B071",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 68719476736 → 8387 ≤ 1*rises c + 1*misses c",
+      "parameters": {
+        "b": 14,
+        "height": 68719476736,
+        "weights": [
+          1,
+          1
+        ],
+        "lower": 8387
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 14 erzwingt die gewichtete Mindestbelegung 8387.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B071",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B072",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 68719476736 → 33545 ≤ 4*rises c + 3*misses c",
+      "parameters": {
+        "b": 14,
+        "height": 68719476736,
+        "weights": [
+          4,
+          3
+        ],
+        "lower": 33545
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 14 erzwingt die gewichtete Mindestbelegung 33545.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B072",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B073",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 68719476736 → 25159 ≤ 3*rises c + 2*misses c",
+      "parameters": {
+        "b": 14,
+        "height": 68719476736,
+        "weights": [
+          3,
+          2
+        ],
+        "lower": 25159
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 14 erzwingt die gewichtete Mindestbelegung 25159.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B073",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B074",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 137438953472 → 8187 ≤ 1*rises c + 1*misses c",
+      "parameters": {
+        "b": 15,
+        "height": 137438953472,
+        "weights": [
+          1,
+          1
+        ],
+        "lower": 8187
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 15 erzwingt die gewichtete Mindestbelegung 8187.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B074",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B075",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 137438953472 → 32746 ≤ 4*rises c + 3*misses c",
+      "parameters": {
+        "b": 15,
+        "height": 137438953472,
+        "weights": [
+          4,
+          3
+        ],
+        "lower": 32746
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 15 erzwingt die gewichtete Mindestbelegung 32746.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B075",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B076",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 137438953472 → 24559 ≤ 3*rises c + 2*misses c",
+      "parameters": {
+        "b": 15,
+        "height": 137438953472,
+        "weights": [
+          3,
+          2
+        ],
+        "lower": 24559
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 15 erzwingt die gewichtete Mindestbelegung 24559.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B076",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B077",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 274877906944 → 8027 ≤ 1*rises c + 1*misses c",
+      "parameters": {
+        "b": 15,
+        "height": 274877906944,
+        "weights": [
+          1,
+          1
+        ],
+        "lower": 8027
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 15 erzwingt die gewichtete Mindestbelegung 8027.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B077",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B078",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 274877906944 → 32107 ≤ 4*rises c + 3*misses c",
+      "parameters": {
+        "b": 15,
+        "height": 274877906944,
+        "weights": [
+          4,
+          3
+        ],
+        "lower": 32107
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 15 erzwingt die gewichtete Mindestbelegung 32107.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B078",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B079",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 274877906944 → 24081 ≤ 3*rises c + 2*misses c",
+      "parameters": {
+        "b": 15,
+        "height": 274877906944,
+        "weights": [
+          3,
+          2
+        ],
+        "lower": 24081
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 15 erzwingt die gewichtete Mindestbelegung 24081.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B079",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B080",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 549755813888 → 7871 ≤ 1*rises c + 1*misses c",
+      "parameters": {
+        "b": 16,
+        "height": 549755813888,
+        "weights": [
+          1,
+          1
+        ],
+        "lower": 7871
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 16 erzwingt die gewichtete Mindestbelegung 7871.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B080",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B081",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 549755813888 → 31483 ≤ 4*rises c + 3*misses c",
+      "parameters": {
+        "b": 16,
+        "height": 549755813888,
+        "weights": [
+          4,
+          3
+        ],
+        "lower": 31483
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 16 erzwingt die gewichtete Mindestbelegung 31483.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B081",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B082",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 549755813888 → 23613 ≤ 3*rises c + 2*misses c",
+      "parameters": {
+        "b": 16,
+        "height": 549755813888,
+        "weights": [
+          3,
+          2
+        ],
+        "lower": 23613
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 16 erzwingt die gewichtete Mindestbelegung 23613.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B082",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B083",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 1099511627776 → 7692 ≤ 1*rises c + 1*misses c",
+      "parameters": {
+        "b": 17,
+        "height": 1099511627776,
+        "weights": [
+          1,
+          1
+        ],
+        "lower": 7692
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 17 erzwingt die gewichtete Mindestbelegung 7692.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B083",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B084",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 1099511627776 → 30765 ≤ 4*rises c + 3*misses c",
+      "parameters": {
+        "b": 17,
+        "height": 1099511627776,
+        "weights": [
+          4,
+          3
+        ],
+        "lower": 30765
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 17 erzwingt die gewichtete Mindestbelegung 30765.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B084",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B085",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 1099511627776 → 23074 ≤ 3*rises c + 2*misses c",
+      "parameters": {
+        "b": 17,
+        "height": 1099511627776,
+        "weights": [
+          3,
+          2
+        ],
+        "lower": 23074
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 17 erzwingt die gewichtete Mindestbelegung 23074.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B085",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B086",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 2199023255552 → 7559 ≤ 1*rises c + 1*misses c",
+      "parameters": {
+        "b": 17,
+        "height": 2199023255552,
+        "weights": [
+          1,
+          1
+        ],
+        "lower": 7559
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 17 erzwingt die gewichtete Mindestbelegung 7559.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B086",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B087",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 2199023255552 → 30233 ≤ 4*rises c + 3*misses c",
+      "parameters": {
+        "b": 17,
+        "height": 2199023255552,
+        "weights": [
+          4,
+          3
+        ],
+        "lower": 30233
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 17 erzwingt die gewichtete Mindestbelegung 30233.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B087",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B088",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 2199023255552 → 22675 ≤ 3*rises c + 2*misses c",
+      "parameters": {
+        "b": 17,
+        "height": 2199023255552,
+        "weights": [
+          3,
+          2
+        ],
+        "lower": 22675
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 17 erzwingt die gewichtete Mindestbelegung 22675.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B088",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B089",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 4398046511104 → 7416 ≤ 1*rises c + 1*misses c",
+      "parameters": {
+        "b": 18,
+        "height": 4398046511104,
+        "weights": [
+          1,
+          1
+        ],
+        "lower": 7416
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 18 erzwingt die gewichtete Mindestbelegung 7416.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B089",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B090",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 4398046511104 → 29661 ≤ 4*rises c + 3*misses c",
+      "parameters": {
+        "b": 18,
+        "height": 4398046511104,
+        "weights": [
+          4,
+          3
+        ],
+        "lower": 29661
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 18 erzwingt die gewichtete Mindestbelegung 29661.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B090",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B091",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 4398046511104 → 22246 ≤ 3*rises c + 2*misses c",
+      "parameters": {
+        "b": 18,
+        "height": 4398046511104,
+        "weights": [
+          3,
+          2
+        ],
+        "lower": 22246
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 18 erzwingt die gewichtete Mindestbelegung 22246.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B091",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B092",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 8796093022208 → 7253 ≤ 1*rises c + 1*misses c",
+      "parameters": {
+        "b": 19,
+        "height": 8796093022208,
+        "weights": [
+          1,
+          1
+        ],
+        "lower": 7253
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 19 erzwingt die gewichtete Mindestbelegung 7253.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B092",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B093",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 8796093022208 → 29011 ≤ 4*rises c + 3*misses c",
+      "parameters": {
+        "b": 19,
+        "height": 8796093022208,
+        "weights": [
+          4,
+          3
+        ],
+        "lower": 29011
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 19 erzwingt die gewichtete Mindestbelegung 29011.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B093",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B094",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 8796093022208 → 21758 ≤ 3*rises c + 2*misses c",
+      "parameters": {
+        "b": 19,
+        "height": 8796093022208,
+        "weights": [
+          3,
+          2
+        ],
+        "lower": 21758
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 19 erzwingt die gewichtete Mindestbelegung 21758.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B094",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B095",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17592186044416 → 7142 ≤ 1*rises c + 1*misses c",
+      "parameters": {
+        "b": 19,
+        "height": 17592186044416,
+        "weights": [
+          1,
+          1
+        ],
+        "lower": 7142
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 19 erzwingt die gewichtete Mindestbelegung 7142.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B095",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B096",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17592186044416 → 28566 ≤ 4*rises c + 3*misses c",
+      "parameters": {
+        "b": 19,
+        "height": 17592186044416,
+        "weights": [
+          4,
+          3
+        ],
+        "lower": 28566
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 19 erzwingt die gewichtete Mindestbelegung 28566.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B096",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B097",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17592186044416 → 21425 ≤ 3*rises c + 2*misses c",
+      "parameters": {
+        "b": 19,
+        "height": 17592186044416,
+        "weights": [
+          3,
+          2
+        ],
+        "lower": 21425
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 19 erzwingt die gewichtete Mindestbelegung 21425.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B097",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B098",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 35184372088832 → 7010 ≤ 1*rises c + 1*misses c",
+      "parameters": {
+        "b": 20,
+        "height": 35184372088832,
+        "weights": [
+          1,
+          1
+        ],
+        "lower": 7010
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 20 erzwingt die gewichtete Mindestbelegung 7010.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B098",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B099",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 35184372088832 → 28038 ≤ 4*rises c + 3*misses c",
+      "parameters": {
+        "b": 20,
+        "height": 35184372088832,
+        "weights": [
+          4,
+          3
+        ],
+        "lower": 28038
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 20 erzwingt die gewichtete Mindestbelegung 28038.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B099",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    },
+    {
+      "id": "B100",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 35184372088832 → 21029 ≤ 3*rises c + 2*misses c",
+      "parameters": {
+        "b": 20,
+        "height": 35184372088832,
+        "weights": [
+          3,
+          2
+        ],
+        "lower": 21029
+      },
+      "scope": "universell unter den angegebenen Bedingungen",
+      "explanation": "Fensterlänge 20 erzwingt die gewichtete Mindestbelegung 21029.",
+      "status": "FORMAL BEWIESEN",
+      "lean_root": "Collatz.Batch001.B100",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "well_typed": true,
+      "formal_premises": true,
+      "numeric_only": false
+    }
+  ]
+}

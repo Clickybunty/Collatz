@@ -1,0 +1,4 @@
+None 0 b''
+propext 1 b'Error: export file declares unpermitted axiom "propext"\n\nrun with `-h` or `--help` for help\n'
+Classical.choice 1 b'Error: export file declares unpermitted axiom "Classical.choice"\n\nrun with `-h` or `--help` for help\n'
+Quot.sound 1 b'Error: export file declares unpermitted axiom "Quot.sound"\n\nrun with `-h` or `--help` for help\n'
