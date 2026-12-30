@@ -1,0 +1,2166 @@
+{
+  "batch": "002",
+  "seed": 2026123002,
+  "counts": {
+    "FORMAL BEWIESEN": 62,
+    "OFFEN": 28,
+    "FORMAL WIDERLEGT": 6,
+    "ZU SCHWACH": 4
+  },
+  "results": [
+    {
+      "id": "R001",
+      "family": "R",
+      "statement": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 16279421764493 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "previous": "A001",
+        "residue": 737824103419,
+        "stop": 31,
+        "weight": 54,
+        "ceiling": 49
+      },
+      "reason": "Zu A001 erzwingt die Klasse den Start 737824103419. Schritt 31 ergibt 54 > 49.",
+      "root": "R001",
+      "checked": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 16279421764493 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "old_A001"
+    },
+    {
+      "id": "R002",
+      "family": "R",
+      "statement": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 15981882828941 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "previous": "A004",
+        "residue": 349702029051,
+        "stop": 27,
+        "weight": 45,
+        "ceiling": 42
+      },
+      "reason": "Zu A004 erzwingt die Klasse den Start 349702029051. Schritt 27 ergibt 45 > 42.",
+      "root": "R002",
+      "checked": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 15981882828941 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "old_A004"
+    },
+    {
+      "id": "R003",
+      "family": "R",
+      "statement": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 15931529413517 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "previous": "A013",
+        "residue": 913917762555,
+        "stop": 27,
+        "weight": 43,
+        "ceiling": 42
+      },
+      "reason": "Zu A013 erzwingt die Klasse den Start 913917762555. Schritt 27 ergibt 43 > 42.",
+      "root": "R003",
+      "checked": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 15931529413517 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "old_A013"
+    },
+    {
+      "id": "R004",
+      "family": "R",
+      "statement": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 12098688175361 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "previous": "A028",
+        "residue": 702453019303,
+        "stop": 29,
+        "weight": 48,
+        "ceiling": 45
+      },
+      "reason": "Zu A028 erzwingt die Klasse den Start 702453019303. Schritt 29 ergibt 48 > 45.",
+      "root": "R004",
+      "checked": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 12098688175361 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "old_A028"
+    },
+    {
+      "id": "R005",
+      "family": "R",
+      "statement": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 14151050349869 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "previous": "A031",
+        "residue": 202252780379,
+        "stop": 27,
+        "weight": 45,
+        "ceiling": 42
+      },
+      "reason": "Zu A031 erzwingt die Klasse den Start 202252780379. Schritt 27 ergibt 45 > 42.",
+      "root": "R005",
+      "checked": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 14151050349869 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "old_A031"
+    },
+    {
+      "id": "R006",
+      "family": "R",
+      "statement": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 14523358286381 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "previous": "A033",
+        "residue": 344866981467,
+        "stop": 27,
+        "weight": 43,
+        "ceiling": 42
+      },
+      "reason": "Zu A033 erzwingt die Klasse den Start 344866981467. Schritt 27 ergibt 43 > 42.",
+      "root": "R006",
+      "checked": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 14523358286381 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "old_A033"
+    },
+    {
+      "id": "R007",
+      "family": "R",
+      "statement": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 13548134658305 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "previous": "A035",
+        "residue": 198109294247,
+        "stop": 27,
+        "weight": 43,
+        "ceiling": 42
+      },
+      "reason": "Zu A035 erzwingt die Klasse den Start 198109294247. Schritt 27 ergibt 43 > 42.",
+      "root": "R007",
+      "checked": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 13548134658305 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "old_A035"
+    },
+    {
+      "id": "R008",
+      "family": "R",
+      "statement": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 13887166255661 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "previous": "A038",
+        "residue": 890864698971,
+        "stop": 28,
+        "weight": 45,
+        "ceiling": 44
+      },
+      "reason": "Zu A038 erzwingt die Klasse den Start 890864698971. Schritt 28 ergibt 45 > 44.",
+      "root": "R008",
+      "checked": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 13887166255661 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "old_A038"
+    },
+    {
+      "id": "R009",
+      "family": "R",
+      "statement": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 15137336632205 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "previous": "A039",
+        "residue": 741540199419,
+        "stop": 28,
+        "weight": 46,
+        "ceiling": 44
+      },
+      "reason": "Zu A039 erzwingt die Klasse den Start 741540199419. Schritt 28 ergibt 46 > 44.",
+      "root": "R009",
+      "checked": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 15137336632205 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "old_A039"
+    },
+    {
+      "id": "R010",
+      "family": "R",
+      "statement": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 14578424619617 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "previous": "A040",
+        "residue": 734764385351,
+        "stop": 27,
+        "weight": 46,
+        "ceiling": 42
+      },
+      "reason": "Zu A040 erzwingt die Klasse den Start 734764385351. Schritt 27 ergibt 46 > 42.",
+      "root": "R010",
+      "checked": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 14578424619617 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "old_A040"
+    },
+    {
+      "id": "R011",
+      "family": "R",
+      "statement": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 15594460922765 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "previous": "A050",
+        "residue": 354455346171,
+        "stop": 27,
+        "weight": 44,
+        "ceiling": 42
+      },
+      "reason": "Zu A050 erzwingt die Klasse den Start 354455346171. Schritt 27 ergibt 44 > 42.",
+      "root": "R011",
+      "checked": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 15594460922765 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "old_A050"
+    },
+    {
+      "id": "R012",
+      "family": "R",
+      "statement": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 14200890926945 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "previous": "A053",
+        "residue": 152936908615,
+        "stop": 27,
+        "weight": 43,
+        "ceiling": 42
+      },
+      "reason": "Zu A053 erzwingt die Klasse den Start 152936908615. Schritt 27 ergibt 43 > 42.",
+      "root": "R012",
+      "checked": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 14200890926945 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "old_A053"
+    },
+    {
+      "id": "R013",
+      "family": "R",
+      "statement": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 13344400967681 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "previous": "A055",
+        "residue": 627853324199,
+        "stop": 34,
+        "weight": 59,
+        "ceiling": 53
+      },
+      "reason": "Zu A055 erzwingt die Klasse den Start 627853324199. Schritt 34 ergibt 59 > 53.",
+      "root": "R013",
+      "checked": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 13344400967681 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "old_A055"
+    },
+    {
+      "id": "R014",
+      "family": "R",
+      "statement": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 12976905572609 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "previous": "A056",
+        "residue": 418238107303,
+        "stop": 27,
+        "weight": 43,
+        "ceiling": 42
+      },
+      "reason": "Zu A056 erzwingt die Klasse den Start 418238107303. Schritt 27 ergibt 43 > 42.",
+      "root": "R014",
+      "checked": "∀ w : Word, w.k=190537 → S w.a w.k=301994 → Ceiling w → S w.a 26=41 → B w.a 26 ≡ 12976905572609 [MOD 2^42] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "old_A056"
+    },
+    {
+      "id": "A015",
+      "family": "A",
+      "statement": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 27=42 → B w.a 27 ≡ 41380640066083 [MOD 2^43] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "n": 27,
+        "d": 42,
+        "offset": 41380640066083,
+        "residue": 4980781452103
+      },
+      "reason": "Ohne feste Periode und ohne Raster erzwingt die Restklasse mindestens 4980781452103, oberhalb des Budgets.",
+      "root": "A015",
+      "checked": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 27=42 → B w.a 27 ≡ 41380640066083 [MOD 2^43] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "A016",
+      "family": "A",
+      "statement": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 27=42 → B w.a 27 ≡ 42575048560039 [MOD 2^43] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "n": 27,
+        "d": 42,
+        "offset": 42575048560039,
+        "residue": 3925288878843
+      },
+      "reason": "Ohne feste Periode und ohne Raster erzwingt die Restklasse mindestens 3925288878843, oberhalb des Budgets.",
+      "root": "A016",
+      "checked": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 27=42 → B w.a 27 ≡ 42575048560039 [MOD 2^43] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "A017",
+      "family": "A",
+      "statement": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 28=44 → B w.a 28 ≡ 139517949671689 [MOD 2^45] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "n": 28,
+        "d": 44,
+        "offset": 139517949671689,
+        "residue": 4668200578727
+      },
+      "reason": "Ohne feste Periode und ohne Raster erzwingt die Restklasse mindestens 4668200578727, oberhalb des Budgets.",
+      "root": "A017",
+      "checked": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 28=44 → B w.a 28 ≡ 139517949671689 [MOD 2^45] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "A018",
+      "family": "A",
+      "statement": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 28=44 → B w.a 28 ≡ 133299353294185 [MOD 2^45] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "n": 28,
+        "d": 44,
+        "offset": 133299353294185,
+        "residue": 10492717425735
+      },
+      "reason": "Ohne feste Periode und ohne Raster erzwingt die Restklasse mindestens 10492717425735, oberhalb des Budgets.",
+      "root": "A018",
+      "checked": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 28=44 → B w.a 28 ≡ 133299353294185 [MOD 2^45] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "A019",
+      "family": "A",
+      "statement": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 29=45 → B w.a 29 ≡ 416406463415323 [MOD 2^46] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "n": 29,
+        "d": 45,
+        "offset": 416406463415323,
+        "residue": 60127607573415
+      },
+      "reason": "Ohne feste Periode und ohne Raster erzwingt die Restklasse mindestens 60127607573415, oberhalb des Budgets.",
+      "root": "A019",
+      "checked": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 29=45 → B w.a 29 ≡ 416406463415323 [MOD 2^46] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "A020",
+      "family": "A",
+      "statement": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 29=45 → B w.a 29 ≡ 432041179521083 [MOD 2^46] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "n": 29,
+        "d": 45,
+        "offset": 432041179521083,
+        "residue": 38158223393863
+      },
+      "reason": "Ohne feste Periode und ohne Raster erzwingt die Restklasse mindestens 38158223393863, oberhalb des Budgets.",
+      "root": "A020",
+      "checked": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 29=45 → B w.a 29 ≡ 432041179521083 [MOD 2^46] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "A021",
+      "family": "A",
+      "statement": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 30=47 → B w.a 30 ≡ 1343810389139357 [MOD 2^48] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "n": 30,
+        "d": 47,
+        "offset": 1343810389139357,
+        "residue": 44730291215355
+      },
+      "reason": "Ohne feste Periode und ohne Raster erzwingt die Restklasse mindestens 44730291215355, oberhalb des Budgets.",
+      "root": "A021",
+      "checked": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 30=47 → B w.a 30 ≡ 1343810389139357 [MOD 2^48] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "A022",
+      "family": "A",
+      "statement": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 30=47 → B w.a 30 ≡ 1217705029144733 [MOD 2^48] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "n": 30,
+        "d": 47,
+        "offset": 1217705029144733,
+        "residue": 75144499766011
+      },
+      "reason": "Ohne feste Periode und ohne Raster erzwingt die Restklasse mindestens 75144499766011, oberhalb des Budgets.",
+      "root": "A022",
+      "checked": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 30=47 → B w.a 30 ≡ 1217705029144733 [MOD 2^48] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "A023",
+      "family": "A",
+      "statement": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 31=49 → B w.a 31 ≡ 3890704204080371 [MOD 2^50] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "n": 31,
+        "d": 49,
+        "offset": 3890704204080371,
+        "residue": 697189293476775
+      },
+      "reason": "Ohne feste Periode und ohne Raster erzwingt die Restklasse mindestens 697189293476775, oberhalb des Budgets.",
+      "root": "A023",
+      "checked": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 31=49 → B w.a 31 ≡ 3890704204080371 [MOD 2^50] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "A024",
+      "family": "A",
+      "statement": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 31=49 → B w.a 31 ≡ 3724664419202323 [MOD 2^50] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "n": 31,
+        "d": 49,
+        "offset": 3724664419202323,
+        "residue": 64811364092743
+      },
+      "reason": "Ohne feste Periode und ohne Raster erzwingt die Restklasse mindestens 64811364092743, oberhalb des Budgets.",
+      "root": "A024",
+      "checked": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 31=49 → B w.a 31 ≡ 3724664419202323 [MOD 2^50] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "A025",
+      "family": "A",
+      "statement": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 32=50 → B w.a 32 ≡ 11238177593603461 [MOD 2^51] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "n": 32,
+        "d": 50,
+        "offset": 11238177593603461,
+        "residue": 880853307097851
+      },
+      "reason": "Ohne feste Periode und ohne Raster erzwingt die Restklasse mindestens 880853307097851, oberhalb des Budgets.",
+      "root": "A025",
+      "checked": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 32=50 → B w.a 32 ≡ 11238177593603461 [MOD 2^51] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "A026",
+      "family": "A",
+      "statement": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 32=50 → B w.a 32 ≡ 12439210864427557 [MOD 2^51] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "n": 32,
+        "d": 50,
+        "offset": 12439210864427557,
+        "residue": 1008818354685531
+      },
+      "reason": "Ohne feste Periode und ohne Raster erzwingt die Restklasse mindestens 1008818354685531, oberhalb des Budgets.",
+      "root": "A026",
+      "checked": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 32=50 → B w.a 32 ≡ 12439210864427557 [MOD 2^51] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "A027",
+      "family": "A",
+      "statement": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 33=52 → B w.a 33 ≡ 37160814114497419 [MOD 2^53] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "n": 33,
+        "d": 52,
+        "offset": 37160814114497419,
+        "residue": 3624624971640487
+      },
+      "reason": "Ohne feste Periode und ohne Raster erzwingt die Restklasse mindestens 3624624971640487, oberhalb des Budgets.",
+      "root": "A027",
+      "checked": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 33=52 → B w.a 33 ≡ 37160814114497419 [MOD 2^53] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "A028",
+      "family": "A",
+      "statement": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 33=52 → B w.a 33 ≡ 36794091916592011 [MOD 2^53] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "n": 33,
+        "d": 52,
+        "offset": 36794091916592011,
+        "residue": 5380386372914855
+      },
+      "reason": "Ohne feste Periode und ohne Raster erzwingt die Restklasse mindestens 5380386372914855, oberhalb des Budgets.",
+      "root": "A028",
+      "checked": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 33=52 → B w.a 33 ≡ 36794091916592011 [MOD 2^53] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "A029",
+      "family": "A",
+      "statement": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 34=53 → B w.a 34 ≡ 116483442658599341 [MOD 2^54] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "n": 34,
+        "d": 53,
+        "offset": 116483442658599341,
+        "residue": 6103808947520251
+      },
+      "reason": "Ohne feste Periode und ohne Raster erzwingt die Restklasse mindestens 6103808947520251, oberhalb des Budgets.",
+      "root": "A029",
+      "checked": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 34=53 → B w.a 34 ≡ 116483442658599341 [MOD 2^54] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "A030",
+      "family": "A",
+      "statement": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 34=53 → B w.a 34 ≡ 115309224307726337 [MOD 2^54] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "n": 34,
+        "d": 53,
+        "offset": 115309224307726337,
+        "residue": 17205317206656071
+      },
+      "reason": "Ohne feste Periode und ohne Raster erzwingt die Restklasse mindestens 17205317206656071, oberhalb des Budgets.",
+      "root": "A030",
+      "checked": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 34=53 → B w.a 34 ≡ 115309224307726337 [MOD 2^54] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "A031",
+      "family": "A",
+      "statement": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 35=55 → B w.a 35 ≡ 372175388987507207 [MOD 2^56] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "n": 35,
+        "d": 55,
+        "offset": 372175388987507207,
+        "residue": 44819190220807163
+      },
+      "reason": "Ohne feste Periode und ohne Raster erzwingt die Restklasse mindestens 44819190220807163, oberhalb des Budgets.",
+      "root": "A031",
+      "checked": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 35=55 → B w.a 35 ≡ 372175388987507207 [MOD 2^56] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "A032",
+      "family": "A",
+      "statement": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 35=55 → B w.a 35 ≡ 369731416217425667 [MOD 2^56] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "n": 35,
+        "d": 55,
+        "offset": 369731416217425667,
+        "residue": 13250383318673223
+      },
+      "reason": "Ohne feste Periode und ohne Raster erzwingt die Restklasse mindestens 13250383318673223, oberhalb des Budgets.",
+      "root": "A032",
+      "checked": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 35=55 → B w.a 35 ≡ 369731416217425667 [MOD 2^56] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "A033",
+      "family": "A",
+      "statement": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 36=57 → B w.a 36 ≡ 1172482805730561461 [MOD 2^58] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "n": 36,
+        "d": 57,
+        "offset": 1172482805730561461,
+        "residue": 251361899276445275
+      },
+      "reason": "Ohne feste Periode und ohne Raster erzwingt die Restklasse mindestens 251361899276445275, oberhalb des Budgets.",
+      "root": "A033",
+      "checked": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 36=57 → B w.a 36 ≡ 1172482805730561461 [MOD 2^58] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "A034",
+      "family": "A",
+      "statement": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 36=57 → B w.a 36 ≡ 1101516290839919797 [MOD 2^58] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "n": 36,
+        "d": 57,
+        "offset": 1101516290839919797,
+        "residue": 139230232750516059
+      },
+      "reason": "Ohne feste Periode und ohne Raster erzwingt die Restklasse mindestens 139230232750516059, oberhalb des Budgets.",
+      "root": "A034",
+      "checked": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 36=57 → B w.a 36 ≡ 1101516290839919797 [MOD 2^58] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "A035",
+      "family": "A",
+      "statement": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 37=58 → B w.a 37 ≡ 3256306679037580027 [MOD 2^59] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "n": 37,
+        "d": 58,
+        "offset": 3256306679037580027,
+        "residue": 444889972669452967
+      },
+      "reason": "Ohne feste Periode und ohne Raster erzwingt die Restklasse mindestens 444889972669452967, oberhalb des Budgets.",
+      "root": "A035",
+      "checked": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 37=58 → B w.a 37 ≡ 3256306679037580027 [MOD 2^59] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "A036",
+      "family": "A",
+      "statement": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 37=58 → B w.a 37 ≡ 3288327682660433659 [MOD 2^59] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "n": 37,
+        "d": 58,
+        "offset": 3288327682660433659,
+        "residue": 576134874701557415
+      },
+      "reason": "Ohne feste Periode und ohne Raster erzwingt die Restklasse mindestens 576134874701557415, oberhalb des Budgets.",
+      "root": "A036",
+      "checked": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 37=58 → B w.a 37 ≡ 3288327682660433659 [MOD 2^59] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "A037",
+      "family": "A",
+      "statement": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 38=60 → B w.a 38 ≡ 11048467785601244401 [MOD 2^61] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "n": 38,
+        "d": 60,
+        "offset": 11048467785601244401,
+        "residue": 1981562694588894887
+      },
+      "reason": "Ohne feste Periode und ohne Raster erzwingt die Restklasse mindestens 1981562694588894887, oberhalb des Budgets.",
+      "root": "A037",
+      "checked": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 38=60 → B w.a 38 ≡ 11048467785601244401 [MOD 2^61] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "A038",
+      "family": "A",
+      "statement": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 38=60 → B w.a 38 ≡ 10225976138411379025 [MOD 2^61] → ¬ w.d ∣ B w.a w.k",
+      "parameters": {
+        "n": 38,
+        "d": 60,
+        "offset": 10225976138411379025,
+        "residue": 722311586040212295
+      },
+      "reason": "Ohne feste Periode und ohne Raster erzwingt die Restklasse mindestens 722311586040212295, oberhalb des Budgets.",
+      "root": "A038",
+      "checked": "∀ w : Word, (0 < w.d ∧ B w.a w.k < w.d*(984572842736+1)) → S w.a 38=60 → B w.a 38 ≡ 10225976138411379025 [MOD 2^61] → ¬ w.d ∣ B w.a w.k",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "B039",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → c.x 0 + 239638968*269872 ≤ 2688439913334 + 239638968*w.k → 7500 ≤ rises c + misses c",
+      "parameters": {
+        "k": 269872,
+        "threshold": 7500,
+        "base": 2688439913334,
+        "slope": 239638968,
+        "b": 17,
+        "no_height_floor": true,
+        "delta": 1,
+        "N": 2688679552302,
+        "restricted": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → c.x 0 + 239638968*269872 ≤ 2688181633008 + 239638968*w.k → 7500 ≤ rises c + misses c"
+      },
+      "reason": "Bei k=269873, N=2688679552302, g=7499, m=0 reicht Fenster 17 allein nicht. Mit um 258280326 reduzierter Höhengrenze bewiesen.",
+      "root": "B039_barrier",
+      "checked": "(10036182*269873+39900 : ℕ) ≤ 10816890*(17+1+(2688679552302-1)/258280326+(17+15)*7499+17*0) ∧ (2688679552302 : ℕ)+239638968*269872 ≤ 2688439913334+239638968*269873 ∧ ¬ (7500 : ℕ) ≤ 7499+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "B039_restricted"
+    },
+    {
+      "id": "B040",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → c.x 0 + 26626552*269872 ≤ 212622103926 + 26626552*w.k → 8100 ≤ rises c + misses c",
+      "parameters": {
+        "k": 269872,
+        "threshold": 8100,
+        "base": 212622103926,
+        "slope": 26626552,
+        "b": 15,
+        "no_height_floor": true,
+        "delta": 1,
+        "N": 212648730478,
+        "restricted": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → c.x 0 + 26626552*269872 ≤ 212593406112 + 26626552*w.k → 8100 ≤ rises c + misses c"
+      },
+      "reason": "Bei k=269873, N=212648730478, g=8099, m=0 reicht Fenster 15 allein nicht. Mit um 28697814 reduzierter Höhengrenze bewiesen.",
+      "root": "B040_barrier",
+      "checked": "(10036182*269873+39900 : ℕ) ≤ 10816890*(15+1+(212648730478-1)/28697814+(15+15)*8099+17*0) ∧ (212648730478 : ℕ)+26626552*269872 ≤ 212622103926+26626552*269873 ∧ ¬ (8100 : ℕ) ≤ 8099+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "B040_restricted"
+    },
+    {
+      "id": "B041",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 + 2958505*269872 ≤ 39567908214 + 2958505*w.k → 8500 ≤ rises c + misses c",
+      "parameters": {
+        "k": 269872,
+        "threshold": 8500,
+        "base": 39567908214,
+        "slope": 2958505,
+        "b": 13,
+        "no_height_floor": false,
+        "delta": 1,
+        "N": 39570866719,
+        "restricted": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 + 2958505*269872 ≤ 39564719568 + 2958505*w.k → 8500 ≤ rises c + misses c"
+      },
+      "reason": "Bei k=269873, N=39570866719, g=8499, m=0 reicht Fenster 13 allein nicht. Mit um 3188646 reduzierter Höhengrenze bewiesen.",
+      "root": "B041_barrier",
+      "checked": "(10036182*269873+39900 : ℕ) ≤ 10816890*(13+1+(39570866719-1)/3188646+(13+15)*8499+17*0) ∧ (39570866719 : ℕ)+2958505*269872 ≤ 39567908214+2958505*269873 ∧ ¬ (8500 : ℕ) ≤ 8499+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "B041_restricted"
+    },
+    {
+      "id": "B042",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 + 2958505*269872 ≤ 17247386214 + 2958505*w.k → 8750 ≤ rises c + misses c",
+      "parameters": {
+        "k": 269872,
+        "threshold": 8750,
+        "base": 17247386214,
+        "slope": 2958505,
+        "b": 13,
+        "no_height_floor": false,
+        "delta": 1,
+        "N": 17250344719,
+        "restricted": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 + 2958505*269872 ≤ 17244197568 + 2958505*w.k → 8750 ≤ rises c + misses c"
+      },
+      "reason": "Bei k=269873, N=17250344719, g=8749, m=0 reicht Fenster 13 allein nicht. Mit um 3188646 reduzierter Höhengrenze bewiesen.",
+      "root": "B042_barrier",
+      "checked": "(10036182*269873+39900 : ℕ) ≤ 10816890*(13+1+(17250344719-1)/3188646+(13+15)*8749+17*0) ∧ (17250344719 : ℕ)+2958505*269872 ≤ 17247386214+2958505*269873 ∧ ¬ (8750 : ℕ) ≤ 8749+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "B042_restricted"
+    },
+    {
+      "id": "B043",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 275000 ≤ w.k → c.x 0 + 718916904*275000 ≤ 5939930937348 + 718916904*w.k → 7500 ≤ rises c + misses c",
+      "parameters": {
+        "k": 275000,
+        "threshold": 7500,
+        "base": 5939930937348,
+        "slope": 718916904,
+        "b": 18,
+        "no_height_floor": true,
+        "delta": 13,
+        "N": 5949276857100,
+        "restricted": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 275000 ≤ w.k → c.x 0 + 718916904*275000 ≤ 5939156096370 + 718916904*w.k → 7500 ≤ rises c + misses c"
+      },
+      "reason": "Bei k=275013, N=5949276857100, g=7499, m=0 reicht Fenster 18 allein nicht. Mit um 774840978 reduzierter Höhengrenze bewiesen.",
+      "root": "B043_barrier",
+      "checked": "(10036182*275013+39900 : ℕ) ≤ 10816890*(18+1+(5949276857100-1)/774840978+(18+15)*7499+17*0) ∧ (5949276857100 : ℕ)+718916904*275000 ≤ 5939930937348+718916904*275013 ∧ ¬ (7500 : ℕ) ≤ 7499+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "B043_restricted"
+    },
+    {
+      "id": "B044",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 275000 ≤ w.k → c.x 0 + 79879656*275000 ≤ 350055935172 + 79879656*w.k → 8100 ≤ rises c + misses c",
+      "parameters": {
+        "k": 275000,
+        "threshold": 8100,
+        "base": 350055935172,
+        "slope": 79879656,
+        "b": 16,
+        "no_height_floor": true,
+        "delta": 13,
+        "N": 351094370700,
+        "restricted": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 275000 ≤ w.k → c.x 0 + 79879656*275000 ≤ 349969841730 + 79879656*w.k → 8100 ≤ rises c + misses c"
+      },
+      "reason": "Bei k=275013, N=351094370700, g=8099, m=0 reicht Fenster 16 allein nicht. Mit um 86093442 reduzierter Höhengrenze bewiesen.",
+      "root": "B044_barrier",
+      "checked": "(10036182*275013+39900 : ℕ) ≤ 10816890*(16+1+(351094370700-1)/86093442+(16+15)*8099+17*0) ∧ (351094370700 : ℕ)+79879656*275000 ≤ 350055935172+79879656*275013 ∧ ¬ (8100 : ℕ) ≤ 8099+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "B044_restricted"
+    },
+    {
+      "id": "B045",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 275000 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 + 8875517*275000 ≤ 82898418708 + 8875517*w.k → 8500 ≤ rises c + misses c",
+      "parameters": {
+        "k": 275000,
+        "threshold": 8500,
+        "base": 82898418708,
+        "slope": 8875517,
+        "b": 14,
+        "no_height_floor": false,
+        "delta": 13,
+        "N": 83013800429,
+        "restricted": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 275000 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 + 8875517*275000 ≤ 82888852770 + 8875517*w.k → 8500 ≤ rises c + misses c"
+      },
+      "reason": "Bei k=275013, N=83013800429, g=8499, m=0 reicht Fenster 14 allein nicht. Mit um 9565938 reduzierter Höhengrenze bewiesen.",
+      "root": "B045_barrier",
+      "checked": "(10036182*275013+39900 : ℕ) ≤ 10816890*(14+1+(83013800429-1)/9565938+(14+15)*8499+17*0) ∧ (83013800429 : ℕ)+8875517*275000 ≤ 82898418708+8875517*275013 ∧ ¬ (8500 : ℕ) ≤ 8499+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "B045_restricted"
+    },
+    {
+      "id": "B046",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 275000 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 + 2958505*275000 ≤ 32415775236 + 2958505*w.k → 8750 ≤ rises c + misses c",
+      "parameters": {
+        "k": 275000,
+        "threshold": 8750,
+        "base": 32415775236,
+        "slope": 2958505,
+        "b": 13,
+        "no_height_floor": false,
+        "delta": 13,
+        "N": 32454235801,
+        "restricted": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 275000 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 + 2958505*275000 ≤ 32412586590 + 2958505*w.k → 8750 ≤ rises c + misses c"
+      },
+      "reason": "Bei k=275013, N=32454235801, g=8749, m=0 reicht Fenster 13 allein nicht. Mit um 3188646 reduzierter Höhengrenze bewiesen.",
+      "root": "B046_barrier",
+      "checked": "(10036182*275013+39900 : ℕ) ≤ 10816890*(13+1+(32454235801-1)/3188646+(13+15)*8749+17*0) ∧ (32454235801 : ℕ)+2958505*275000 ≤ 32415775236+2958505*275013 ∧ ¬ (8750 : ℕ) ≤ 8749+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "B046_restricted"
+    },
+    {
+      "id": "B047",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 300000 ≤ w.k → c.x 0 + 19410756424*300000 ≤ 174938946966972 + 19410756424*w.k → 7500 ≤ rises c + misses c",
+      "parameters": {
+        "k": 300000,
+        "threshold": 7500,
+        "base": 174938946966972,
+        "slope": 19410756424,
+        "b": 21,
+        "no_height_floor": true,
+        "delta": 8,
+        "N": 175094233018364,
+        "restricted": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 300000 ≤ w.k → c.x 0 + 19410756424*300000 ≤ 174918026260566 + 19410756424*w.k → 7500 ≤ rises c + misses c"
+      },
+      "reason": "Bei k=300008, N=175094233018364, g=7499, m=0 reicht Fenster 21 allein nicht. Mit um 20920706406 reduzierter Höhengrenze bewiesen.",
+      "root": "B047_barrier",
+      "checked": "(10036182*300008+39900 : ℕ) ≤ 10816890*(21+1+(175094233018364-1)/20920706406+(21+15)*7499+17*0) ∧ (175094233018364 : ℕ)+19410756424*300000 ≤ 174938946966972+19410756424*300008 ∧ ¬ (7500 : ℕ) ≤ 7499+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "B047_restricted"
+    },
+    {
+      "id": "B048",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 300000 ≤ w.k → c.x 0 + 718916904*300000 ≤ 8571290898636 + 718916904*w.k → 8100 ≤ rises c + misses c",
+      "parameters": {
+        "k": 300000,
+        "threshold": 8100,
+        "base": 8571290898636,
+        "slope": 718916904,
+        "b": 18,
+        "no_height_floor": true,
+        "delta": 8,
+        "N": 8577042233868,
+        "restricted": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 300000 ≤ w.k → c.x 0 + 718916904*300000 ≤ 8570516057658 + 718916904*w.k → 8100 ≤ rises c + misses c"
+      },
+      "reason": "Bei k=300008, N=8577042233868, g=8099, m=0 reicht Fenster 18 allein nicht. Mit um 774840978 reduzierter Höhengrenze bewiesen.",
+      "root": "B048_barrier",
+      "checked": "(10036182*300008+39900 : ℕ) ≤ 10816890*(18+1+(8577042233868-1)/774840978+(18+15)*8099+17*0) ∧ (8577042233868 : ℕ)+718916904*300000 ≤ 8571290898636+718916904*300008 ∧ ¬ (8100 : ℕ) ≤ 8099+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "B048_restricted"
+    },
+    {
+      "id": "B049",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 300000 ≤ w.k → c.x 0 + 239638968*300000 ≤ 1643179434012 + 239638968*w.k → 8500 ≤ rises c + misses c",
+      "parameters": {
+        "k": 300000,
+        "threshold": 8500,
+        "base": 1643179434012,
+        "slope": 239638968,
+        "b": 17,
+        "no_height_floor": true,
+        "delta": 8,
+        "N": 1645096545756,
+        "restricted": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 300000 ≤ w.k → c.x 0 + 239638968*300000 ≤ 1642921153686 + 239638968*w.k → 8500 ≤ rises c + misses c"
+      },
+      "reason": "Bei k=300008, N=1645096545756, g=8499, m=0 reicht Fenster 17 allein nicht. Mit um 258280326 reduzierter Höhengrenze bewiesen.",
+      "root": "B049_barrier",
+      "checked": "(10036182*300008+39900 : ℕ) ≤ 10816890*(17+1+(1645096545756-1)/258280326+(17+15)*8499+17*0) ∧ (1645096545756 : ℕ)+239638968*300000 ≤ 1643179434012+239638968*300008 ∧ ¬ (8500 : ℕ) ≤ 8499+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "B049_restricted"
+    },
+    {
+      "id": "B050",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 300000 ≤ w.k → c.x 0 + 79879656*300000 ≤ 612296559504 + 79879656*w.k → 8750 ≤ rises c + misses c",
+      "parameters": {
+        "k": 300000,
+        "threshold": 8750,
+        "base": 612296559504,
+        "slope": 79879656,
+        "b": 16,
+        "no_height_floor": true,
+        "delta": 8,
+        "N": 612935596752,
+        "restricted": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 300000 ≤ w.k → c.x 0 + 79879656*300000 ≤ 612210466062 + 79879656*w.k → 8750 ≤ rises c + misses c"
+      },
+      "reason": "Bei k=300008, N=612935596752, g=8749, m=0 reicht Fenster 16 allein nicht. Mit um 86093442 reduzierter Höhengrenze bewiesen.",
+      "root": "B050_barrier",
+      "checked": "(10036182*300008+39900 : ℕ) ≤ 10816890*(16+1+(612935596752-1)/86093442+(16+15)*8749+17*0) ∧ (612935596752 : ℕ)+79879656*300000 ≤ 612296559504+79879656*300008 ∧ ¬ (8750 : ℕ) ≤ 8749+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "B050_restricted"
+    },
+    {
+      "id": "B051",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 350000 ≤ w.k → c.x 0 + 14150441433364*350000 ≤ 148744904542156422 + 14150441433364*w.k → 7500 ≤ rises c + misses c",
+      "parameters": {
+        "k": 350000,
+        "threshold": 7500,
+        "base": 148744904542156422,
+        "slope": 14150441433364,
+        "b": 27,
+        "no_height_floor": true,
+        "delta": 11,
+        "N": 148900559397923426,
+        "restricted": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 350000 ≤ w.k → c.x 0 + 14150441433364*350000 ≤ 148729653347186448 + 14150441433364*w.k → 7500 ≤ rises c + misses c"
+      },
+      "reason": "Bei k=350011, N=148900559397923426, g=7499, m=0 reicht Fenster 27 allein nicht. Mit um 15251194969974 reduzierter Höhengrenze bewiesen.",
+      "root": "B051_barrier",
+      "checked": "(10036182*350011+39900 : ℕ) ≤ 10816890*(27+1+(148900559397923426-1)/15251194969974+(27+15)*7499+17*0) ∧ (148900559397923426 : ℕ)+14150441433364*350000 ≤ 148744904542156422+14150441433364*350011 ∧ ¬ (7500 : ℕ) ≤ 7499+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "B051_restricted"
+    },
+    {
+      "id": "B052",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 350000 ≤ w.k → c.x 0 + 524090423457*350000 ≤ 5000697372932586 + 524090423457*w.k → 8100 ≤ rises c + misses c",
+      "parameters": {
+        "k": 350000,
+        "threshold": 8100,
+        "base": 5000697372932586,
+        "slope": 524090423457,
+        "b": 24,
+        "no_height_floor": true,
+        "delta": 11,
+        "N": 5006462367590613,
+        "restricted": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 350000 ≤ w.k → c.x 0 + 524090423457*350000 ≤ 5000132513859624 + 524090423457*w.k → 8100 ≤ rises c + misses c"
+      },
+      "reason": "Bei k=350011, N=5006462367590613, g=8099, m=0 reicht Fenster 24 allein nicht. Mit um 564859072962 reduzierter Höhengrenze bewiesen.",
+      "root": "B052_barrier",
+      "checked": "(10036182*350011+39900 : ℕ) ≤ 10816890*(24+1+(5006462367590613-1)/564859072962+(24+15)*8099+17*0) ∧ (5006462367590613 : ℕ)+524090423457*350000 ≤ 5000697372932586+524090423457*350011 ∧ ¬ (8100 : ℕ) ≤ 8099+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "B052_restricted"
+    },
+    {
+      "id": "B053",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 350000 ≤ w.k → c.x 0 + 58232269273*350000 ≤ 643500008342154 + 58232269273*w.k → 8500 ≤ rises c + misses c",
+      "parameters": {
+        "k": 350000,
+        "threshold": 8500,
+        "base": 643500008342154,
+        "slope": 58232269273,
+        "b": 22,
+        "no_height_floor": true,
+        "delta": 11,
+        "N": 644140563304157,
+        "restricted": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 350000 ≤ w.k → c.x 0 + 58232269273*350000 ≤ 643437246222936 + 58232269273*w.k → 8500 ≤ rises c + misses c"
+      },
+      "reason": "Bei k=350011, N=644140563304157, g=8499, m=0 reicht Fenster 22 allein nicht. Mit um 62762119218 reduzierter Höhengrenze bewiesen.",
+      "root": "B053_barrier",
+      "checked": "(10036182*350011+39900 : ℕ) ≤ 10816890*(22+1+(644140563304157-1)/62762119218+(22+15)*8499+17*0) ∧ (644140563304157 : ℕ)+58232269273*350000 ≤ 643500008342154+58232269273*350011 ∧ ¬ (8500 : ℕ) ≤ 8499+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "B053_restricted"
+    },
+    {
+      "id": "B054",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 350000 ≤ w.k → c.x 0 + 19410756424*350000 ≤ 204039649577718 + 19410756424*w.k → 8750 ≤ rises c + misses c",
+      "parameters": {
+        "k": 350000,
+        "threshold": 8750,
+        "base": 204039649577718,
+        "slope": 19410756424,
+        "b": 21,
+        "no_height_floor": true,
+        "delta": 11,
+        "N": 204253167898382,
+        "restricted": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 350000 ≤ w.k → c.x 0 + 19410756424*350000 ≤ 204018728871312 + 19410756424*w.k → 8750 ≤ rises c + misses c"
+      },
+      "reason": "Bei k=350011, N=204253167898382, g=8749, m=0 reicht Fenster 21 allein nicht. Mit um 20920706406 reduzierter Höhengrenze bewiesen.",
+      "root": "B054_barrier",
+      "checked": "(10036182*350011+39900 : ℕ) ≤ 10816890*(21+1+(204253167898382-1)/20920706406+(21+15)*8749+17*0) ∧ (204253167898382 : ℕ)+19410756424*350000 ≤ 204039649577718+19410756424*350011 ∧ ¬ (8750 : ℕ) ≤ 8749+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "B054_restricted"
+    },
+    {
+      "id": "B055",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 400000 ≤ w.k → c.x 0 + 10315671804922550*400000 ≤ 123911460028522607670 + 10315671804922550*w.k → 7500 ≤ rises c + misses c",
+      "parameters": {
+        "k": 400000,
+        "threshold": 7500,
+        "base": 123911460028522607670,
+        "slope": 10315671804922550,
+        "b": 33,
+        "no_height_floor": true,
+        "delta": 1,
+        "N": 123921775700327530220,
+        "restricted": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 400000 ≤ w.k → c.x 0 + 10315671804922550*400000 ≤ 123900341907389496624 + 10315671804922550*w.k → 7500 ≤ rises c + misses c"
+      },
+      "reason": "Bei k=400001, N=123921775700327530220, g=7499, m=0 reicht Fenster 33 allein nicht. Mit um 11118121133111046 reduzierter Höhengrenze bewiesen.",
+      "root": "B055_barrier",
+      "checked": "(10036182*400001+39900 : ℕ) ≤ 10816890*(33+1+(123921775700327530220-1)/11118121133111046+(33+15)*7499+17*0) ∧ (123921775700327530220 : ℕ)+10315671804922550*400000 ≤ 123911460028522607670+10315671804922550*400001 ∧ ¬ (7500 : ℕ) ≤ 7499+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "B055_restricted"
+    },
+    {
+      "id": "B056",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 400000 ≤ w.k → c.x 0 + 382061918700835*400000 ≤ 2736293145537885210 + 382061918700835*w.k → 8100 ≤ rises c + misses c",
+      "parameters": {
+        "k": 400000,
+        "threshold": 8100,
+        "base": 2736293145537885210,
+        "slope": 382061918700835,
+        "b": 30,
+        "no_height_floor": true,
+        "delta": 1,
+        "N": 2736675207456586045,
+        "restricted": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 400000 ≤ w.k → c.x 0 + 382061918700835*400000 ≤ 2735881363273695912 + 382061918700835*w.k → 8100 ≤ rises c + misses c"
+      },
+      "reason": "Bei k=400001, N=2736675207456586045, g=8099, m=0 reicht Fenster 30 allein nicht. Mit um 411782264189298 reduzierter Höhengrenze bewiesen.",
+      "root": "B056_barrier",
+      "checked": "(10036182*400001+39900 : ℕ) ≤ 10816890*(30+1+(2736675207456586045-1)/411782264189298+(30+15)*8099+17*0) ∧ (2736675207456586045 : ℕ)+382061918700835*400000 ≤ 2736293145537885210+382061918700835*400001 ∧ ¬ (8100 : ℕ) ≤ 8099+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "B056_restricted"
+    },
+    {
+      "id": "B057",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 400000 ≤ w.k → c.x 0 + 42451324300092*400000 ≤ 258278986816509690 + 42451324300092*w.k → 8500 ≤ rises c + misses c",
+      "parameters": {
+        "k": 400000,
+        "threshold": 8500,
+        "base": 258278986816509690,
+        "slope": 42451324300092,
+        "b": 28,
+        "no_height_floor": true,
+        "delta": 1,
+        "N": 258321438140809782,
+        "restricted": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 400000 ≤ w.k → c.x 0 + 42451324300092*400000 ≤ 258233233231599768 + 42451324300092*w.k → 8500 ≤ rises c + misses c"
+      },
+      "reason": "Bei k=400001, N=258321438140809782, g=8499, m=0 reicht Fenster 28 allein nicht. Mit um 45753584909922 reduzierter Höhengrenze bewiesen.",
+      "root": "B057_barrier",
+      "checked": "(10036182*400001+39900 : ℕ) ≤ 10816890*(28+1+(258321438140809782-1)/45753584909922+(28+15)*8499+17*0) ∧ (258321438140809782 : ℕ)+42451324300092*400000 ≤ 258278986816509690+42451324300092*400001 ∧ ¬ (8500 : ℕ) ≤ 8499+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "B057_restricted"
+    },
+    {
+      "id": "B058",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 400000 ≤ w.k → c.x 0 + 4716813811121*400000 ≤ 63012853884275910 + 4716813811121*w.k → 8750 ≤ rises c + misses c",
+      "parameters": {
+        "k": 400000,
+        "threshold": 8750,
+        "base": 63012853884275910,
+        "slope": 4716813811121,
+        "b": 26,
+        "no_height_floor": true,
+        "delta": 1,
+        "N": 63017570698087031,
+        "restricted": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 400000 ≤ w.k → c.x 0 + 4716813811121*400000 ≤ 63007770152619252 + 4716813811121*w.k → 8750 ≤ rises c + misses c"
+      },
+      "reason": "Bei k=400001, N=63017570698087031, g=8749, m=0 reicht Fenster 26 allein nicht. Mit um 5083731656658 reduzierter Höhengrenze bewiesen.",
+      "root": "B058_barrier",
+      "checked": "(10036182*400001+39900 : ℕ) ≤ 10816890*(26+1+(63017570698087031-1)/5083731656658+(26+15)*8749+17*0) ∧ (63017570698087031 : ℕ)+4716813811121*400000 ≤ 63012853884275910+4716813811121*400001 ∧ ¬ (8750 : ℕ) ≤ 8749+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "B058_restricted"
+    },
+    {
+      "id": "B059",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 500000 ≤ w.k → c.x 0 + 1827390313226614997552*500000 ≤ 42201372242176475773882374 + 1827390313226614997552*w.k → 7500 ≤ rises c + misses c",
+      "parameters": {
+        "k": 500000,
+        "threshold": 7500,
+        "base": 42201372242176475773882374,
+        "slope": 1827390313226614997552,
+        "b": 44,
+        "no_height_floor": true,
+        "delta": 8,
+        "N": 42215991364682288693862790,
+        "restricted": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 500000 ≤ w.k → c.x 0 + 1827390313226614997552*500000 ≤ 42199402700372108551416612 + 1827390313226614997552*w.k → 7500 ≤ rises c + misses c"
+      },
+      "reason": "Bei k=500008, N=42215991364682288693862790, g=7499, m=0 reicht Fenster 44 allein nicht. Mit um 1969541804367222465762 reduzierter Höhengrenze bewiesen.",
+      "root": "B059_barrier",
+      "checked": "(10036182*500008+39900 : ℕ) ≤ 10816890*(44+1+(42215991364682288693862790-1)/1969541804367222465762+(44+15)*7499+17*0) ∧ (42215991364682288693862790 : ℕ)+1827390313226614997552*500000 ≤ 42201372242176475773882374+1827390313226614997552*500008 ∧ ¬ (7500 : ℕ) ≤ 7499+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "B059_restricted"
+    },
+    {
+      "id": "B060",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 500000 ≤ w.k → c.x 0 + 67681122712096851761*500000 ≤ 753313267174085422367562 + 67681122712096851761*w.k → 8100 ≤ rises c + misses c",
+      "parameters": {
+        "k": 500000,
+        "threshold": 8100,
+        "base": 753313267174085422367562,
+        "slope": 67681122712096851761,
+        "b": 41,
+        "no_height_floor": true,
+        "delta": 8,
+        "N": 753854716155782197181650,
+        "restricted": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 500000 ≤ w.k → c.x 0 + 67681122712096851761*500000 ≤ 753240321181331080794756 + 67681122712096851761*w.k → 8100 ≤ rises c + misses c"
+      },
+      "reason": "Bei k=500008, N=753854716155782197181650, g=8099, m=0 reicht Fenster 41 allein nicht. Mit um 72945992754341572806 reduzierter Höhengrenze bewiesen.",
+      "root": "B060_barrier",
+      "checked": "(10036182*500008+39900 : ℕ) ≤ 10816890*(41+1+(753854716155782197181650-1)/72945992754341572806+(41+15)*8099+17*0) ∧ (753854716155782197181650 : ℕ)+67681122712096851761*500000 ≤ 753313267174085422367562+67681122712096851761*500008 ∧ ¬ (8100 : ℕ) ≤ 8099+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "B060_restricted"
+    },
+    {
+      "id": "B061",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 500000 ≤ w.k → c.x 0 + 7520124745788539084*500000 ≤ 39933878477848992135018 + 7520124745788539084*w.k → 8500 ≤ rises c + misses c",
+      "parameters": {
+        "k": 500000,
+        "threshold": 8500,
+        "base": 39933878477848992135018,
+        "slope": 7520124745788539084,
+        "b": 39,
+        "no_height_floor": true,
+        "delta": 8,
+        "N": 39994039475815300447690,
+        "restricted": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 500000 ≤ w.k → c.x 0 + 7520124745788539084*500000 ≤ 39925773367542954182484 + 7520124745788539084*w.k → 8500 ≤ rises c + misses c"
+      },
+      "reason": "Bei k=500008, N=39994039475815300447690, g=8499, m=0 reicht Fenster 39 allein nicht. Mit um 8105110306037952534 reduzierter Höhengrenze bewiesen.",
+      "root": "B061_barrier",
+      "checked": "(10036182*500008+39900 : ℕ) ≤ 10816890*(39+1+(39994039475815300447690-1)/8105110306037952534+(39+15)*8499+17*0) ∧ (39994039475815300447690 : ℕ)+7520124745788539084*500000 ≤ 39933878477848992135018+7520124745788539084*500008 ∧ ¬ (8500 : ℕ) ≤ 8499+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "B061_restricted"
+    },
+    {
+      "id": "B062",
+      "family": "B",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 500000 ≤ w.k → c.x 0 + 835569416198726564*500000 ≤ 8039368855777866919002 + 835569416198726564*w.k → 8750 ≤ rises c + misses c",
+      "parameters": {
+        "k": 500000,
+        "threshold": 8750,
+        "base": 8039368855777866919002,
+        "slope": 835569416198726564,
+        "b": 37,
+        "no_height_floor": true,
+        "delta": 8,
+        "N": 8046053411107456731514,
+        "restricted": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 500000 ≤ w.k → c.x 0 + 835569416198726564*500000 ≤ 8038468287966084924276 + 835569416198726564*w.k → 8750 ≤ rises c + misses c"
+      },
+      "reason": "Bei k=500008, N=8046053411107456731514, g=8749, m=0 reicht Fenster 37 allein nicht. Mit um 900567811781994726 reduzierter Höhengrenze bewiesen.",
+      "root": "B062_barrier",
+      "checked": "(10036182*500008+39900 : ℕ) ≤ 10816890*(37+1+(8046053411107456731514-1)/900567811781994726+(37+15)*8749+17*0) ∧ (8046053411107456731514 : ℕ)+835569416198726564*500000 ≤ 8039368855777866919002+835569416198726564*500008 ∧ ¬ (8750 : ℕ) ≤ 8749+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen",
+      "additional": "B062_restricted"
+    },
+    {
+      "id": "F063",
+      "family": "F",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → ∀ t : ℕ, 486*(6+32*t)+c.x 0 ≤ 486*w.k → t < rises c + misses c",
+      "parameters": {
+        "b": 5
+      },
+      "reason": "Freie Lastschwelle ohne externe Mindesthöhe oder Periodenschranke.",
+      "root": "F063",
+      "checked": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → ∀ t : ℕ, 486*(6+32*t)+c.x 0 ≤ 486*w.k → t < rises c + misses c",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "F064",
+      "family": "F",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → ∀ t : ℕ, 1458*(7+33*t)+c.x 0 ≤ 1458*w.k → t < rises c + misses c",
+      "parameters": {
+        "b": 6
+      },
+      "reason": "Freie Lastschwelle ohne externe Mindesthöhe oder Periodenschranke.",
+      "root": "F064",
+      "checked": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → ∀ t : ℕ, 1458*(7+33*t)+c.x 0 ≤ 1458*w.k → t < rises c + misses c",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "F065",
+      "family": "F",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → ∀ t : ℕ, 4374*(8+34*t)+c.x 0 ≤ 4374*w.k → t < rises c + misses c",
+      "parameters": {
+        "b": 7
+      },
+      "reason": "Freie Lastschwelle ohne externe Mindesthöhe oder Periodenschranke.",
+      "root": "F065",
+      "checked": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → ∀ t : ℕ, 4374*(8+34*t)+c.x 0 ≤ 4374*w.k → t < rises c + misses c",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "F066",
+      "family": "F",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → ∀ t : ℕ, 13122*(9+35*t)+c.x 0 ≤ 13122*w.k → t < rises c + misses c",
+      "parameters": {
+        "b": 8
+      },
+      "reason": "Freie Lastschwelle ohne externe Mindesthöhe oder Periodenschranke.",
+      "root": "F066",
+      "checked": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → ∀ t : ℕ, 13122*(9+35*t)+c.x 0 ≤ 13122*w.k → t < rises c + misses c",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "F067",
+      "family": "F",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → ∀ t : ℕ, 39366*(10+36*t)+c.x 0 ≤ 39366*w.k → t < rises c + misses c",
+      "parameters": {
+        "b": 9
+      },
+      "reason": "Freie Lastschwelle ohne externe Mindesthöhe oder Periodenschranke.",
+      "root": "F067",
+      "checked": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → ∀ t : ℕ, 39366*(10+36*t)+c.x 0 ≤ 39366*w.k → t < rises c + misses c",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "F068",
+      "family": "F",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → ∀ t : ℕ, 118098*(11+37*t)+c.x 0 ≤ 118098*w.k → t < rises c + misses c",
+      "parameters": {
+        "b": 10
+      },
+      "reason": "Freie Lastschwelle ohne externe Mindesthöhe oder Periodenschranke.",
+      "root": "F068",
+      "checked": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → ∀ t : ℕ, 118098*(11+37*t)+c.x 0 ≤ 118098*w.k → t < rises c + misses c",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "M069",
+      "family": "M",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 22=34 → B w.a 22 ≡ 84489202393 [MOD 2^35] → 8844 ≤ rises c + misses c",
+      "parameters": {
+        "n": 22,
+        "d": 34,
+        "offset": 84489202393,
+        "residue": 12350201663,
+        "b": 12,
+        "lower": 8844
+      },
+      "reason": "Die Kongruenz fixiert N auf 12350201663. Fenster 12 erhöht 8750 um 94.",
+      "root": "M069",
+      "checked": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 22=34 → B w.a 22 ≡ 84489202393 [MOD 2^35] → 8844 ≤ rises c + misses c",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "M070",
+      "family": "M",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 23=34 → B w.a 23 ≡ 193143658259 [MOD 2^35] → 8772 ≤ rises c + misses c",
+      "parameters": {
+        "n": 23,
+        "d": 34,
+        "offset": 193143658259,
+        "residue": 15269912743,
+        "b": 13,
+        "lower": 8772
+      },
+      "reason": "Die Kongruenz fixiert N auf 15269912743. Fenster 13 erhöht 8750 um 22.",
+      "root": "M070",
+      "checked": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 23=34 → B w.a 23 ≡ 193143658259 [MOD 2^35] → 8772 ≤ rises c + misses c",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "M071",
+      "family": "M",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 24=34 → B w.a 24 ≡ 504641205317 [MOD 2^35] → 8822 ≤ rises c + misses c",
+      "parameters": {
+        "n": 24,
+        "d": 34,
+        "offset": 504641205317,
+        "residue": 12970904603,
+        "b": 12,
+        "lower": 8822
+      },
+      "reason": "Die Kongruenz fixiert N auf 12970904603. Fenster 12 erhöht 8750 um 72.",
+      "root": "M071",
+      "checked": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 24=34 → B w.a 24 ≡ 504641205317 [MOD 2^35] → 8822 ≤ rises c + misses c",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "M072",
+      "family": "M",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 25=35 → B w.a 25 ≡ 950344970915 [MOD 2^36] → 8755 ≤ rises c + misses c",
+      "parameters": {
+        "n": 25,
+        "d": 35,
+        "offset": 950344970915,
+        "residue": 16759646207,
+        "b": 13,
+        "lower": 8755
+      },
+      "reason": "Die Kongruenz fixiert N auf 16759646207. Fenster 13 erhöht 8750 um 5.",
+      "root": "M072",
+      "checked": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 25=35 → B w.a 25 ≡ 950344970915 [MOD 2^36] → 8755 ≤ rises c + misses c",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "M073",
+      "family": "M",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 26=35 → B w.a 26 ≡ 8362500884473 [MOD 2^36] → 8916 ≤ rises c + misses c",
+      "parameters": {
+        "n": 26,
+        "d": 35,
+        "offset": 8362500884473,
+        "residue": 10275664495,
+        "b": 12,
+        "lower": 8916
+      },
+      "reason": "Die Kongruenz fixiert N auf 10275664495. Fenster 12 erhöht 8750 um 166.",
+      "root": "M073",
+      "checked": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 26=35 → B w.a 26 ≡ 8362500884473 [MOD 2^36] → 8916 ≤ rises c + misses c",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "M074",
+      "family": "M",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 27=42 → B w.a 27 ≡ 23221530246107 [MOD 2^43] → 8786 ≤ rises c + misses c",
+      "parameters": {
+        "n": 27,
+        "d": 42,
+        "offset": 23221530246107,
+        "residue": 14010244511,
+        "b": 13,
+        "lower": 8786
+      },
+      "reason": "Die Kongruenz fixiert N auf 14010244511. Fenster 13 erhöht 8750 um 36.",
+      "root": "M074",
+      "checked": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 27=42 → B w.a 27 ≡ 23221530246107 [MOD 2^43] → 8786 ≤ rises c + misses c",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "M075",
+      "family": "M",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 22=33 → B w.a 22 ≡ 93549038905 [MOD 2^34] → 8783 ≤ rises c + misses c",
+      "parameters": {
+        "n": 22,
+        "d": 33,
+        "offset": 93549038905,
+        "residue": 14259330527,
+        "b": 13,
+        "lower": 8783
+      },
+      "reason": "Die Kongruenz fixiert N auf 14259330527. Fenster 13 erhöht 8750 um 33.",
+      "root": "M075",
+      "checked": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 22=33 → B w.a 22 ≡ 93549038905 [MOD 2^34] → 8783 ≤ rises c + misses c",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "M076",
+      "family": "M",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 23=34 → B w.a 23 ≡ 179902913747 [MOD 2^35] → 8871 ≤ rises c + misses c",
+      "parameters": {
+        "n": 23,
+        "d": 34,
+        "offset": 179902913747,
+        "residue": 11573241703,
+        "b": 12,
+        "lower": 8871
+      },
+      "reason": "Die Kongruenz fixiert N auf 11573241703. Fenster 12 erhöht 8750 um 121.",
+      "root": "M076",
+      "checked": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 23=34 → B w.a 23 ≡ 179902913747 [MOD 2^35] → 8871 ≤ rises c + misses c",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "M077",
+      "family": "M",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 24=35 → B w.a 24 ≡ 712659050617 [MOD 2^36] → 8899 ≤ rises c + misses c",
+      "parameters": {
+        "n": 24,
+        "d": 35,
+        "offset": 712659050617,
+        "residue": 10745159015,
+        "b": 12,
+        "lower": 8899
+      },
+      "reason": "Die Kongruenz fixiert N auf 10745159015. Fenster 12 erhöht 8750 um 149.",
+      "root": "M077",
+      "checked": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 24=35 → B w.a 24 ≡ 712659050617 [MOD 2^36] → 8899 ≤ rises c + misses c",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "M078",
+      "family": "M",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 25=37 → B w.a 25 ≡ 2452336531987 [MOD 2^38] → 8766 ≤ rises c + misses c",
+      "parameters": {
+        "n": 25,
+        "d": 37,
+        "offset": 2452336531987,
+        "residue": 15776712239,
+        "b": 13,
+        "lower": 8766
+      },
+      "reason": "Die Kongruenz fixiert N auf 15776712239. Fenster 13 erhöht 8750 um 16.",
+      "root": "M078",
+      "checked": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 25=37 → B w.a 25 ≡ 2452336531987 [MOD 2^38] → 8766 ≤ rises c + misses c",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "M079",
+      "family": "M",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 26=34 → B w.a 26 ≡ 4577548576097 [MOD 2^35] → 8886 ≤ rises c + misses c",
+      "parameters": {
+        "n": 26,
+        "d": 34,
+        "offset": 4577548576097,
+        "residue": 11133761863,
+        "b": 12,
+        "lower": 8886
+      },
+      "reason": "Die Kongruenz fixiert N auf 11133761863. Fenster 12 erhöht 8750 um 136.",
+      "root": "M079",
+      "checked": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 26=34 → B w.a 26 ≡ 4577548576097 [MOD 2^35] → 8886 ≤ rises c + misses c",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "M080",
+      "family": "M",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 27=42 → B w.a 27 ≡ 32473249575815 [MOD 2^43] → 8879 ≤ rises c + misses c",
+      "parameters": {
+        "n": 27,
+        "d": 42,
+        "offset": 32473249575815,
+        "residue": 11325513563,
+        "b": 12,
+        "lower": 8879
+      },
+      "reason": "Die Kongruenz fixiert N auf 11325513563. Fenster 12 erhöht 8750 um 129.",
+      "root": "M080",
+      "checked": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 27=42 → B w.a 27 ≡ 32473249575815 [MOD 2^43] → 8879 ≤ rises c + misses c",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "M081",
+      "family": "M",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 22=34 → B w.a 22 ≡ 79644964637 [MOD 2^35] → 8788 ≤ rises c + misses c",
+      "parameters": {
+        "n": 22,
+        "d": 34,
+        "offset": 79644964637,
+        "residue": 13942511707,
+        "b": 12,
+        "lower": 8788
+      },
+      "reason": "Die Kongruenz fixiert N auf 13942511707. Fenster 12 erhöht 8750 um 38.",
+      "root": "M081",
+      "checked": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 22=34 → B w.a 22 ≡ 79644964637 [MOD 2^35] → 8788 ≤ rises c + misses c",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "M082",
+      "family": "M",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 23=34 → B w.a 23 ≡ 234461010707 [MOD 2^35] → 8935 ≤ rises c + misses c",
+      "parameters": {
+        "n": 23,
+        "d": 34,
+        "offset": 234461010707,
+        "residue": 9713783975,
+        "b": 12,
+        "lower": 8935
+      },
+      "reason": "Die Kongruenz fixiert N auf 9713783975. Fenster 12 erhöht 8750 um 185.",
+      "root": "M082",
+      "checked": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 23=34 → B w.a 23 ≡ 234461010707 [MOD 2^35] → 8935 ≤ rises c + misses c",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "M083",
+      "family": "M",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 24=38 → B w.a 24 ≡ 410953649377 [MOD 2^39] → 8888 ≤ rises c + misses c",
+      "parameters": {
+        "n": 24,
+        "d": 38,
+        "offset": 410953649377,
+        "residue": 11063995391,
+        "b": 12,
+        "lower": 8888
+      },
+      "reason": "Die Kongruenz fixiert N auf 11063995391. Fenster 12 erhöht 8750 um 138.",
+      "root": "M083",
+      "checked": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 24=38 → B w.a 24 ≡ 410953649377 [MOD 2^39] → 8888 ≤ rises c + misses c",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "M084",
+      "family": "M",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 25=39 → B w.a 25 ≡ 2917395235043 [MOD 2^40] → 8911 ≤ rises c + misses c",
+      "parameters": {
+        "n": 25,
+        "d": 39,
+        "offset": 2917395235043,
+        "residue": 10422324031,
+        "b": 12,
+        "lower": 8911
+      },
+      "reason": "Die Kongruenz fixiert N auf 10422324031. Fenster 12 erhöht 8750 um 161.",
+      "root": "M084",
+      "checked": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 25=39 → B w.a 25 ≡ 2917395235043 [MOD 2^40] → 8911 ≤ rises c + misses c",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "M085",
+      "family": "M",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 26=38 → B w.a 26 ≡ 4507859528557 [MOD 2^39] → 8784 ≤ rises c + misses c",
+      "parameters": {
+        "n": 26,
+        "d": 38,
+        "offset": 4507859528557,
+        "residue": 14133804827,
+        "b": 13,
+        "lower": 8784
+      },
+      "reason": "Die Kongruenz fixiert N auf 14133804827. Fenster 13 erhöht 8750 um 34.",
+      "root": "M085",
+      "checked": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 26=38 → B w.a 26 ≡ 4507859528557 [MOD 2^39] → 8784 ≤ rises c + misses c",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "M086",
+      "family": "M",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 27=40 → B w.a 27 ≡ 17031983149243 [MOD 2^41] → 8861 ≤ rises c + misses c",
+      "parameters": {
+        "n": 27,
+        "d": 40,
+        "offset": 17031983149243,
+        "residue": 11842714879,
+        "b": 12,
+        "lower": 8861
+      },
+      "reason": "Die Kongruenz fixiert N auf 11842714879. Fenster 12 erhöht 8750 um 111.",
+      "root": "M086",
+      "checked": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → S w.a 27=40 → B w.a 27 ≡ 17031983149243 [MOD 2^41] → 8861 ≤ rises c + misses c",
+      "status": "FORMAL BEWIESEN",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "P087",
+      "family": "P",
+      "statement": "∀ x y : ℕ, 2^31*y=3^20*x+14777792201 → 3087852615 ≤ x",
+      "parameters": {
+        "x": 940368967,
+        "y": 1526839966
+      },
+      "reason": "Ohne ungerades Ende genügt x=940368967, y=1526839966. Die Paritätsbedingung wieder aufnehmen.",
+      "root": "P087_refuted",
+      "checked": "¬ (∀ x y : ℕ, 2^31*y=3^20*x+14777792201 → 3087852615 ≤ x)",
+      "status": "FORMAL WIDERLEGT",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "lokale Gleichung"
+    },
+    {
+      "id": "P088",
+      "family": "P",
+      "statement": "∀ x y : ℕ, 2^33*y=3^21*x+45511372859 → 9835540391 ≤ x",
+      "parameters": {
+        "x": 1245605799,
+        "y": 1516830718
+      },
+      "reason": "Ohne ungerades Ende genügt x=1245605799, y=1516830718. Die Paritätsbedingung wieder aufnehmen.",
+      "root": "P088_refuted",
+      "checked": "¬ (∀ x y : ℕ, 2^33*y=3^21*x+45511372859 → 9835540391 ≤ x)",
+      "status": "FORMAL WIDERLEGT",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "lokale Gleichung"
+    },
+    {
+      "id": "P089",
+      "family": "P",
+      "statement": "∀ x y : ℕ, 2^34*y=3^22*x+140829085873 → 31310376871 ≤ x",
+      "parameters": {
+        "x": 14130507687,
+        "y": 25811040784
+      },
+      "reason": "Ohne ungerades Ende genügt x=14130507687, y=25811040784. Die Paritätsbedingung wieder aufnehmen.",
+      "root": "P089_refuted",
+      "checked": "¬ (∀ x y : ℕ, 2^34*y=3^22*x+140829085873 → 31310376871 ≤ x)",
+      "status": "FORMAL WIDERLEGT",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "lokale Gleichung"
+    },
+    {
+      "id": "P090",
+      "family": "P",
+      "statement": "∀ x y : ℕ, 2^36*y=3^23*x+461277415219 → 93282165831 ≤ x",
+      "parameters": {
+        "x": 24562689095,
+        "y": 33649988944
+      },
+      "reason": "Ohne ungerades Ende genügt x=24562689095, y=33649988944. Die Paritätsbedingung wieder aufnehmen.",
+      "root": "P090_refuted",
+      "checked": "¬ (∀ x y : ℕ, 2^36*y=3^23*x+461277415219 → 93282165831 ≤ x)",
+      "status": "FORMAL WIDERLEGT",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "lokale Gleichung"
+    },
+    {
+      "id": "P091",
+      "family": "P",
+      "statement": "∀ x y : ℕ, 2^38*y=3^24*x+1353361118777 → 477986975655 ≤ x",
+      "parameters": {
+        "x": 203109068711,
+        "y": 208689016772
+      },
+      "reason": "Ohne ungerades Ende genügt x=203109068711, y=208689016772. Die Paritätsbedingung wieder aufnehmen.",
+      "root": "P091_refuted",
+      "checked": "¬ (∀ x y : ℕ, 2^38*y=3^24*x+1353361118777 → 477986975655 ≤ x)",
+      "status": "FORMAL WIDERLEGT",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "lokale Gleichung"
+    },
+    {
+      "id": "P092",
+      "family": "P",
+      "statement": "∀ x y : ℕ, 2^39*y=3^25*x+4287908736683 → 761647647655 ≤ x",
+      "parameters": {
+        "x": 211891833767,
+        "y": 326569601728
+      },
+      "reason": "Ohne ungerades Ende genügt x=211891833767, y=326569601728. Die Paritätsbedingung wieder aufnehmen.",
+      "root": "P092_refuted",
+      "checked": "¬ (∀ x y : ℕ, 2^39*y=3^25*x+4287908736683 → 761647647655 ≤ x)",
+      "status": "FORMAL WIDERLEGT",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "lokale Gleichung"
+    },
+    {
+      "id": "W093",
+      "family": "W",
+      "statement": "∀ x y : ℕ, Odd y → 2^33*y=3^21*x+45537124703 → 1375626075 ≤ x",
+      "parameters": {
+        "x": 1375626075,
+        "y": 1675162309
+      },
+      "reason": "Scharfe lokale Schranke 1375626075 liegt im Budget. Präfix verlängern.",
+      "root": "W093",
+      "checked": "∀ x y : ℕ, Odd y → 2^33*y=3^21*x+45537124703 → 1375626075 ≤ x",
+      "status": "ZU SCHWACH",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "lokale Gleichung",
+      "additional": "witness21"
+    },
+    {
+      "id": "W094",
+      "family": "W",
+      "statement": "∀ x y : ℕ, Odd y → 2^34*y=3^22*x+145201308701 → 18555495259 ≤ x",
+      "parameters": {
+        "x": 18555495259,
+        "y": 33893803073
+      },
+      "reason": "Scharfe lokale Schranke 18555495259 liegt im Budget. Präfix verlängern.",
+      "root": "W094",
+      "checked": "∀ x y : ℕ, Odd y → 2^34*y=3^22*x+145201308701 → 18555495259 ≤ x",
+      "status": "ZU SCHWACH",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "lokale Gleichung",
+      "additional": "witness22"
+    },
+    {
+      "id": "W095",
+      "family": "W",
+      "statement": "∀ x y : ℕ, Odd y → 2^36*y=3^23*x+452783795287 → 18555495259 ≤ x",
+      "parameters": {
+        "x": 18555495259,
+        "y": 25420352305
+      },
+      "reason": "Scharfe lokale Schranke 18555495259 liegt im Budget. Präfix verlängern.",
+      "root": "W095",
+      "checked": "∀ x y : ℕ, Odd y → 2^36*y=3^23*x+452783795287 → 18555495259 ≤ x",
+      "status": "ZU SCHWACH",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "lokale Gleichung",
+      "additional": "witness23"
+    },
+    {
+      "id": "W096",
+      "family": "W",
+      "statement": "∀ x y : ℕ, Odd y → 2^38*y=3^24*x+1427070862597 → 18555495259 ≤ x",
+      "parameters": {
+        "x": 18555495259,
+        "y": 19065264229
+      },
+      "reason": "Scharfe lokale Schranke 18555495259 liegt im Budget. Präfix verlängern.",
+      "root": "W096",
+      "checked": "∀ x y : ℕ, Odd y → 2^38*y=3^24*x+1427070862597 → 18555495259 ≤ x",
+      "status": "ZU SCHWACH",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "lokale Gleichung",
+      "additional": "witness24"
+    },
+    {
+      "id": "O097",
+      "family": "O",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 17179869184 → 8751 ≤ rises c + misses c",
+      "parameters": {
+        "b": 13,
+        "g": 8750,
+        "m": 0,
+        "height": 17179869184,
+        "k": 269872
+      },
+      "reason": "Die Lastungleichung für b=13 erlaubt abstrakt g=8750, m=0. Weitere Kopplung nötig. Kein Zykluszeuge.",
+      "root": "O097_barrier",
+      "checked": "(10036182*269872+39900 : ℕ) ≤ 10816890*(5401+(13+15)*8750+17*0) ∧ ¬ (8751 : ℕ) ≤ 8750+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "O098",
+      "family": "O",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 34359738368 → 8559 ≤ rises c + misses c",
+      "parameters": {
+        "b": 13,
+        "g": 8558,
+        "m": 0,
+        "height": 34359738368,
+        "k": 269872
+      },
+      "reason": "Die Lastungleichung für b=13 erlaubt abstrakt g=8558, m=0. Weitere Kopplung nötig. Kein Zykluszeuge.",
+      "root": "O098_barrier",
+      "checked": "(10036182*269872+39900 : ℕ) ≤ 10816890*(10789+(13+15)*8558+17*0) ∧ ¬ (8559 : ℕ) ≤ 8558+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "O099",
+      "family": "O",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 68719476736 → 8388 ≤ rises c + misses c",
+      "parameters": {
+        "b": 14,
+        "g": 8387,
+        "m": 0,
+        "height": 68719476736,
+        "k": 269872
+      },
+      "reason": "Die Lastungleichung für b=14 erlaubt abstrakt g=8387, m=0. Weitere Kopplung nötig. Kein Zykluszeuge.",
+      "root": "O099_barrier",
+      "checked": "(10036182*269872+39900 : ℕ) ≤ 10816890*(7198+(14+15)*8387+17*0) ∧ ¬ (8388 : ℕ) ≤ 8387+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    },
+    {
+      "id": "O100",
+      "family": "O",
+      "statement": "∀ {w : Word} (c : Cycle w), (∀ i, c.x 0 ≤ c.x i) → 269872 ≤ w.k → 4000000 ≤ c.x 0 → c.x 0 ≤ 137438953472 → 8188 ≤ rises c + misses c",
+      "parameters": {
+        "b": 15,
+        "g": 8187,
+        "m": 0,
+        "height": 137438953472,
+        "k": 269872
+      },
+      "reason": "Die Lastungleichung für b=15 erlaubt abstrakt g=8187, m=0. Weitere Kopplung nötig. Kein Zykluszeuge.",
+      "root": "O100_barrier",
+      "checked": "(10036182*269872+39900 : ℕ) ≤ 10816890*(4805+(15+15)*8187+17*0) ∧ ¬ (8188 : ℕ) ≤ 8187+0",
+      "status": "OFFEN",
+      "axioms": [],
+      "scope": "allgemein unter den angegebenen Voraussetzungen"
+    }
+  ]
+}

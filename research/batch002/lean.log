@@ -1,0 +1,170 @@
+'Collatz.Batch002.R001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.R002' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.R003' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.R004' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.R005' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.R006' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.R007' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.R008' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.R009' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.R010' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.R011' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.R012' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.R013' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.R014' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.A015' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.A016' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.A017' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.A018' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.A019' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.A020' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.A021' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.A022' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.A023' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.A024' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.A025' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.A026' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.A027' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.A028' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.A029' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.A030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.A031' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.A032' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.A033' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.A034' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.A035' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.A036' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.A037' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.A038' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Batch002.B039 : Prop
+'Collatz.Batch002.B039_barrier' does not depend on any axioms
+'Collatz.Batch002.B039_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Batch002.B040 : Prop
+'Collatz.Batch002.B040_barrier' does not depend on any axioms
+'Collatz.Batch002.B040_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Batch002.B041 : Prop
+'Collatz.Batch002.B041_barrier' does not depend on any axioms
+'Collatz.Batch002.B041_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Batch002.B042 : Prop
+'Collatz.Batch002.B042_barrier' does not depend on any axioms
+'Collatz.Batch002.B042_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Batch002.B043 : Prop
+'Collatz.Batch002.B043_barrier' does not depend on any axioms
+'Collatz.Batch002.B043_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Batch002.B044 : Prop
+'Collatz.Batch002.B044_barrier' does not depend on any axioms
+'Collatz.Batch002.B044_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Batch002.B045 : Prop
+'Collatz.Batch002.B045_barrier' does not depend on any axioms
+'Collatz.Batch002.B045_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Batch002.B046 : Prop
+'Collatz.Batch002.B046_barrier' does not depend on any axioms
+'Collatz.Batch002.B046_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Batch002.B047 : Prop
+'Collatz.Batch002.B047_barrier' does not depend on any axioms
+'Collatz.Batch002.B047_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Batch002.B048 : Prop
+'Collatz.Batch002.B048_barrier' does not depend on any axioms
+'Collatz.Batch002.B048_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Batch002.B049 : Prop
+'Collatz.Batch002.B049_barrier' does not depend on any axioms
+'Collatz.Batch002.B049_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Batch002.B050 : Prop
+'Collatz.Batch002.B050_barrier' does not depend on any axioms
+'Collatz.Batch002.B050_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Batch002.B051 : Prop
+'Collatz.Batch002.B051_barrier' does not depend on any axioms
+'Collatz.Batch002.B051_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Batch002.B052 : Prop
+'Collatz.Batch002.B052_barrier' does not depend on any axioms
+'Collatz.Batch002.B052_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Batch002.B053 : Prop
+'Collatz.Batch002.B053_barrier' does not depend on any axioms
+'Collatz.Batch002.B053_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Batch002.B054 : Prop
+'Collatz.Batch002.B054_barrier' does not depend on any axioms
+'Collatz.Batch002.B054_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Batch002.B055 : Prop
+'Collatz.Batch002.B055_barrier' does not depend on any axioms
+'Collatz.Batch002.B055_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Batch002.B056 : Prop
+'Collatz.Batch002.B056_barrier' does not depend on any axioms
+'Collatz.Batch002.B056_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Batch002.B057 : Prop
+'Collatz.Batch002.B057_barrier' does not depend on any axioms
+'Collatz.Batch002.B057_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Batch002.B058 : Prop
+'Collatz.Batch002.B058_barrier' does not depend on any axioms
+'Collatz.Batch002.B058_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Batch002.B059 : Prop
+'Collatz.Batch002.B059_barrier' does not depend on any axioms
+'Collatz.Batch002.B059_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Batch002.B060 : Prop
+'Collatz.Batch002.B060_barrier' does not depend on any axioms
+'Collatz.Batch002.B060_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Batch002.B061 : Prop
+'Collatz.Batch002.B061_barrier' does not depend on any axioms
+'Collatz.Batch002.B061_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collatz.Batch002.B062 : Prop
+'Collatz.Batch002.B062_barrier' does not depend on any axioms
+'Collatz.Batch002.B062_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.F063' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.F064' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.F065' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.F066' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.F067' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.F068' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.M069' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.M070' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.M071' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.M072' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.M073' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.M074' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.M075' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.M076' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.M077' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.M078' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.M079' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.M080' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.M081' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.M082' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.M083' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.M084' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.M085' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.M086' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.P087_refuted' depends on axioms: [propext]
+'Collatz.Batch002.P088_refuted' depends on axioms: [propext]
+'Collatz.Batch002.P089_refuted' depends on axioms: [propext]
+'Collatz.Batch002.P090_refuted' depends on axioms: [propext]
+'Collatz.Batch002.P091_refuted' depends on axioms: [propext]
+'Collatz.Batch002.P092_refuted' depends on axioms: [propext]
+'Collatz.Batch002.W093' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.witness21' depends on axioms: [propext]
+'Collatz.Batch002.W094' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.witness22' depends on axioms: [propext]
+'Collatz.Batch002.W095' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.witness23' depends on axioms: [propext]
+'Collatz.Batch002.W096' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.witness24' depends on axioms: [propext]
+Collatz.Batch002.O097 : Prop
+'Collatz.Batch002.O097_barrier' does not depend on any axioms
+Collatz.Batch002.O098 : Prop
+'Collatz.Batch002.O098_barrier' does not depend on any axioms
+Collatz.Batch002.O099 : Prop
+'Collatz.Batch002.O099_barrier' does not depend on any axioms
+Collatz.Batch002.O100 : Prop
+'Collatz.Batch002.O100_barrier' does not depend on any axioms
+'Collatz.Batch002.old_A001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.old_A004' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.old_A013' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.old_A028' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.old_A031' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.old_A033' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.old_A035' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.old_A038' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.old_A039' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.old_A040' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.old_A050' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.old_A053' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.old_A055' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collatz.Batch002.old_A056' depends on axioms: [propext, Classical.choice, Quot.sound]
